@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { automaticVoice, resolveVoice, sortVoices, voiceInfo, voiceLang, voicesForLang, type VoiceLike } from './tts';
+import { automaticVoice, resolveVoice, sortVoices, speechEnglish, voiceInfo, voiceLang, voicesForLang, type VoiceLike } from './tts';
 
 const v = (name: string, lang: string, voiceURI = name, localService = true): VoiceLike => ({ name, lang, voiceURI, localService });
 
@@ -41,5 +41,22 @@ describe('sorting and selection', () => {
     expect(resolveVoice(all, 'Samantha', 'he')?.name).toBe('Samantha');
     expect(resolveVoice(all, 'missing', 'he')?.name).toBe('Alpha');
     expect(resolveVoice(all, null, 'en')?.name).toBe('Samantha');
+  });
+});
+
+describe('automatic English voice', () => {
+  it('prefers Samantha over a higher-ranked voice', () => {
+    const vs = [v('Alex', 'en-US', 'a.premium.alex'), v('Samantha', 'en-GB', 'com.apple.voice.compact.en-GB.Samantha'), v('Daniel', 'en-GB')];
+    expect(automaticVoice(vs, 'en')?.name).toBe('Samantha');
+    expect(automaticVoice(vs.slice(0, 1).concat(vs.slice(2)), 'en')?.name).toBe('Alex');
+  });
+});
+
+describe('speechEnglish', () => {
+  it('replaces Names of God and strips Hebrew and brackets', () => {
+    expect(speechEnglish('Blessed are You, Adonoy our God')).toBe('Blessed are You, Hashem our God');
+    expect(speechEnglish('adonai and ADONOY and Jehovah, Yahweh, YHWH')).toBe('Hashem and Hashem and Hashem, Hashem, Hashem');
+    expect(speechEnglish('Elohim; Shaddai; Yah! Yahoo')).toBe('Elokim; Shakai; Kah! Yahoo');
+    expect(speechEnglish('give [thanks] שָׁלוֹם now')).toBe('give thanks  now');
   });
 });

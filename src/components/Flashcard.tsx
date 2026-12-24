@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import type { StudyCard } from '../data';
 import type { Settings } from '../db/db';
 import { speak } from '../lib/tts';
+import { wordKey } from '../lib/words';
 import type { Rating } from '../lib/sm2';
 import { HebrewContext, HebrewText, MixedText } from './HebrewText';
 
@@ -139,10 +140,20 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
                   )}
                 </dl>
               )}
+              {card.type === 'vocab' && card.forms?.some((f) => wordKey(f) !== wordKey(card.he)) && (
+                <div data-testid="forms-block">
+                  <div className="mb-1 text-xs font-medium text-gray-500">Forms in this deck</div>
+                  <div className="flex flex-wrap justify-center gap-1.5">
+                    {card.forms.map((f) => (
+                      <HebrewText key={f} as="span" tight text={f} showNiqqud={settings.showNiqqud} className="rounded-full bg-parchment px-3 text-xl" />
+                    ))}
+                  </div>
+                </div>
+              )}
               {card.type === 'vocab' && card.ctx && (
                 <div data-testid="ctx-block" className="rounded-xl bg-parchment p-3">
                   <div className="mb-1 text-xs font-medium text-gray-500">In context · {card.prayer}</div>
-                  <HebrewContext before={card.ctx.before} word={card.he} after={card.ctx.after} showNiqqud={settings.showNiqqud} className="text-xl" />
+                  <HebrewContext before={card.ctx.before} word={card.ctx.word ?? card.he} after={card.ctx.after} showNiqqud={settings.showNiqqud} className="text-xl" />
                   {card.ctx.en && <p lang="en" className="mt-1 text-xs text-gray-500">{card.ctx.en}</p>}
                 </div>
               )}

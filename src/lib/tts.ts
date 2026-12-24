@@ -35,7 +35,22 @@ export function sortVoices<T extends VoiceLike>(voices: T[]): T[] {
 export const voicesForLang = <T extends VoiceLike>(voices: T[], lang: Lang): T[] =>
   sortVoices(voices.filter((v) => voiceLang(v) === lang));
 
-export const automaticVoice = <T extends VoiceLike>(voices: T[], lang: Lang): T | undefined => voicesForLang(voices, lang)[0];
+export const automaticVoice = <T extends VoiceLike>(voices: T[], lang: Lang): T | undefined => {
+  const ranked = voicesForLang(voices, lang);
+  return (lang === 'en' ? ranked.find((v) => /samantha/i.test(v.name)) : undefined) ?? ranked[0];
+};
+
+/** English text for TTS: Names of God are spoken the way they are said outside prayer. */
+export function speechEnglish(text: string): string {
+  return text
+    .replace(/[\u0590-\u05FF]/g, '')
+    .replace(/[[\]]/g, '')
+    .replace(/\bAdon(oy|ai)\b/gi, 'Hashem')
+    .replace(/\b(Jehovah|Yahweh|YHWH)\b/gi, 'Hashem')
+    .replace(/\bElohim\b/gi, 'Elokim')
+    .replace(/\bShaddai\b/gi, 'Shakai')
+    .replace(/\bYah\b/g, 'Kah');
+}
 
 /** Configured voice (any language) if present, otherwise the best voice for `lang`. */
 export function resolveVoice<T extends VoiceLike>(voices: T[], voiceURI: string | null | undefined, lang: Lang): T | undefined {
@@ -46,7 +61,7 @@ export function speak(text: string, lang: Lang, opts: { voiceURI?: string | null
   if (!ttsSupported()) return;
   const synth = window.speechSynthesis;
   synth.cancel();
-  const utter = new SpeechSynthesisUtterance(lang === 'he' ? speechText(text) : text.replace(/[[\]]/g, ''));
+  const utter = new SpeechSynthesisUtterance(lang === 'he' ? speechText(text) : speechEnglish(text));
   const voice = resolveVoice(synth.getVoices(), opts.voiceURI, lang);
   utter.lang = voice?.lang ?? (lang === 'he' ? 'he-IL' : 'en-US');
   if (voice) utter.voice = voice;

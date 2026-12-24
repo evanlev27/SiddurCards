@@ -13,7 +13,9 @@ export interface Card {
   notes?: string;
   long?: boolean;
   freq?: number;
-  ctx?: { before: string; after: string; en?: string };
+  ctx?: { before: string; after: string; en?: string; word?: string };
+  forms?: string[];
+  aliases?: string[];
 }
 
 export interface DeckFile {

@@ -1,10 +1,21 @@
+import { useEffect } from 'react';
 import { BrowserRouter, Outlet, Route, Routes } from 'react-router-dom';
 import { BottomNav } from './components/BottomNav';
+import { migrateLegacyProgress } from './db/migrate';
+import { useCatalog } from './hooks';
 import DeckPage from './pages/DeckPage';
 import DecksPage from './pages/DecksPage';
 import SettingsPage from './pages/SettingsPage';
 import StatsPage from './pages/StatsPage';
 import StudyPage from './pages/StudyPage';
+
+function Migrator() {
+  const cat = useCatalog();
+  useEffect(() => {
+    if (cat) void migrateLegacyProgress([...cat.decks.values()].flatMap((d) => d.cards));
+  }, [cat]);
+  return null;
+}
 
 function Layout() {
   return (
@@ -20,6 +31,7 @@ function Layout() {
 export default function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Migrator />
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<DecksPage />} />

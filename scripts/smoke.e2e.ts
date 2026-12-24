@@ -189,6 +189,24 @@ async function run() {
     check('context block shows the highlighted word', ((await page.getByTestId('ctx-word').textContent()) ?? '').length > 0);
     await checkLayout(page, '04-word-flipped-context');
 
+    // 4b. verb card with several forms in the deck
+    const withForms = deck.cards.filter((c) => (c.forms?.length ?? 0) >= 3);
+    const multi = (withForms.some((c) => c.partOfSpeech === 'verb') ? withForms.filter((c) => c.partOfSpeech === 'verb') : withForms)
+      .map((c) => ({ c, pos: deck.cards.filter((x) => x.prayer === c.prayer && x.order < c.order).length }))
+      .sort((x, y) => x.pos - y.pos)[0]?.c;
+    check('found a lemma card with 3+ forms', !!multi);
+    if (multi) {
+      await page.goto(`${URL_BASE}/study/shacharit-amidah?prayer=${encodeURIComponent(multi.prayer)}&all=1`);
+      await page.getByTestId('card-face').waitFor();
+      let steps = 0;
+      while ((await sessionState(page)).current !== multi.id && steps++ < 60) await rate(page, 'good');
+      check('reached the multi-form card', (await sessionState(page)).current === multi.id);
+      await page.getByTestId('flip').click();
+      await page.getByTestId('forms-block').waitFor();
+      check('forms chips shown', (await page.getByTestId('forms-block').locator('[lang="he"]').count()) >= 3);
+      await checkLayout(page, '04-forms-chips');
+    }
+
     await page.goto(`${URL_BASE}/study/shacharit-pesukei?prayer=Az%20Yashir&all=1`);
     await page.getByTestId('card-face').waitFor();
     await page.getByTestId('flip').click();

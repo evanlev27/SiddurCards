@@ -102,7 +102,10 @@ export default function DeckPage() {
       <ul className="space-y-2">
         {cards.slice(0, shown).map((c) => (
           <li key={c.id} className="rounded-xl border border-navy/10 bg-white p-3">
-            <HebrewText text={c.he} showNiqqud={settings.showNiqqud} className="text-xl" />
+            <div className="flex items-center justify-between gap-2">
+              <HebrewText text={c.he} showNiqqud={settings.showNiqqud} className="text-xl" />
+              {c.partOfSpeech && <span className="text-xs text-gray-400">{c.partOfSpeech}</span>}
+            </div>
             <div className="mt-1 flex items-start justify-between gap-2">
               <p className="min-w-0 text-sm text-gray-600 [overflow-wrap:anywhere]">
                 {c.en}

@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { updateSettings, useSettings } from '../db/repo';
 import { useVoices } from '../hooks';
-import { speak, ttsSupported, voiceInfo, voiceLang, voicesForLang, sortVoices, type Lang } from '../lib/tts';
+import { automaticVoice, speak, ttsSupported, voiceInfo, voiceLang, voicesForLang, sortVoices, type Lang } from '../lib/tts';
 import { Panel, Toggle } from './Controls';
 
 const PREVIEW: Record<Lang, string> = {
-  he: 'בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם',
-  en: 'Blessed are You, Lord our God, King of the universe',
+  he: 'מוֹדֶה אֲנִי לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם',
+  en: 'I give thanks before You, living and eternal King.',
 };
 
 const btn = 'min-h-11 rounded-lg border border-navy/30 px-4 font-medium text-navy active:bg-navy/5 disabled:opacity-40';
@@ -19,6 +19,8 @@ function VoiceField({ lang, label, all, voices }: { lang: Lang; label: string; a
   const groups = new Map<string, SpeechSynthesisVoice[]>();
   if (all) for (const v of sortVoices(voices)) groups.set(v.lang, [...(groups.get(v.lang) ?? []), v]);
   const listed = all ? voices : options;
+  const auto = automaticVoice(voices, lang);
+  const autoLabel = lang === 'en' && auto && /samantha/i.test(auto.name) ? 'Automatic (Samantha)' : 'Automatic (best available)';
   const orphan = value && !listed.some((v) => v.voiceURI === value);
   return (
     <div className="space-y-1 py-2">
@@ -31,7 +33,7 @@ function VoiceField({ lang, label, all, voices }: { lang: Lang; label: string; a
           value={value ?? ''}
           onChange={(e) => set(e.target.value || null)}
         >
-          <option value="">Automatic (best available)</option>
+          <option value="">{autoLabel}</option>
           {all
             ? [...groups].sort(([a], [b]) => a.localeCompare(b)).map(([g, vs]) => (
                 <optgroup key={g} label={g}>

@@ -5,14 +5,15 @@ A mobile-first, offline-capable PWA for learning Siddur Hebrew with flashcards. 
 Live app: https://evanlev27.github.io/SiddurCards/ (a GitHub Pages workflow deploys on every push to `main`).
 
 Features:
-- **Single-word cards** for the full weekday siddur (Shacharit, Mincha, Ma'ariv, seasonal additions, bedtime Shema) plus all of Berachot — 6059 unique words. Each word is a card shared across every deck it appears in, so progress is shared. The back shows the gloss, root/notes where known, and the word **in context**: the surrounding Hebrew (word highlighted), the prayer name, and the English of the phrase it came from.
+- **Base-form word cards** for the full weekday siddur (Shacharit, Mincha, Ma'ariv, seasonal additions, bedtime Shema) plus all of Berachot: 2062 lemmas. Each card is the dictionary form (verbs as the infinitive, e.g. לָלֶכֶת "to walk"; nouns and adjectives singular, without prefixes or suffixes). There is **one card per word across all decks**, so knowledge carries over between sections. The back shows the gloss, root and part of speech, the **forms of the word found in that deck**, and the word **in context** (surrounding Hebrew with the form highlighted, the prayer name, and the English of the phrase). Progress recorded under the older per-form cards is migrated automatically on first load (legacy rows are kept).
+- **Names of God are never shown or spoken.** They are excluded from the cards, and the build fails if one slips in. Text-to-speech substitutes how they are said outside prayer: הַשֵּׁם (Hashem) for the Name, Elokim/אֱלֹקִים, Kel (קֵל), Kah (קָהּ) and Shakai.
 - A **Shuffle ⇄ Siddur order toggle inside every study session**, niqqud on/off, HE→EN / EN→HE.
 - Text-to-speech via the browser's `speechSynthesis`, with a voice picker (see below).
 - A daily streak with a 7-day strip, JSON backup/restore, and import of your own Quizlet decks (these stay phrase/word pairs).
 
 ## Speech voices (Settings → Speech)
 
-The voice lists show every voice the browser exposes, tagged Premium / Enhanced / Siri / Compact / Default (and "online" for network voices), best first. "Automatic" picks the top-ranked voice for the language. "Show voices for all languages" lists every voice grouped by language, in case one is mislabeled. You can also set rate and pitch, preview each voice, tap **Refresh voices**, and open **Voice details** to see the Hebrew voices (name, language, URI, local/online).
+The English voice defaults to **Samantha** when the device has it (otherwise the best-ranked English voice). The voice lists show every voice the browser exposes, tagged Premium / Enhanced / Siri / Compact / Default (and "online" for network voices), best first. "Automatic" picks the top-ranked voice for the language. "Show voices for all languages" lists every voice grouped by language, in case one is mislabeled. You can also set rate and pitch, preview each voice, tap **Refresh voices**, and open **Voice details** to see the Hebrew voices (name, language, URI, local/online).
 
 Apple usually does not expose Siri voices to Safari or installed web apps, so they typically won't appear. Enhanced/Premium voices you download (iPhone Settings → Accessibility → Spoken Content → Voices → Hebrew) do; fully close SiddurCards and reopen it, then tap Refresh voices.
 
@@ -39,12 +40,9 @@ npm run generate-pwa-assets # regenerate public/icons/* from public/icons/logo.s
 ## Editing the decks
 
 - `scripts/deck_config.ts` lists services, decks and prayers (Sefaria refs, labels, slugs). Deck ids are used by the UI and by the vocab seed.
-- Decks are built by extracting every vocalized word from the Sefaria Hebrew text: words are tokenized on whitespace and maqaf, normalized with `wordKey` (`src/lib/words.ts`) so dagesh/meteg variants merge, and listed in first-occurrence order per deck. Card id is `w:<key>`; curated entries in `scripts/vocab_seed.json` (ids `v:…`) take precedence and keep their ids.
-- **Glosses** live in `scripts/glosses/gNNN.tsv` (`form<TAB>en<TAB>root<TAB>notes`; `#` comments and blank lines ignored; later files win). `build:data` fails if any word has no gloss.
-- Maintainer workflow for new or missing glosses:
-  1. `npm run words:worklist -- --remaining` writes `scripts/glosses/worklist.tsv` (with context and English) and `worklist_forms.txt` for words that still lack a gloss.
-  2. Add lines to a new `scripts/glosses/gNNN.tsv`.
-  3. `npm run build:data` (responses are cached in `scripts/.cache/`; it fails if anything is unglossed; `-- --allow-missing` skips unglossed words), then commit `src/data/`.
+- Decks are built by extracting every vocalized word from the Sefaria Hebrew text (`src/lib/words.ts`: tokenized on whitespace and maqaf, normalized with `wordKey` so dagesh/meteg variants merge). Each surface form is mapped to a **lemma** in `scripts/lemmas/lemma_map.tsv` (`form<TAB>lemma`; `-` excludes the form, used for divine names and junk). Lemmas are defined in `scripts/lemmas/lemmas.tsv` (`lemma<TAB>pos<TAB>en<TAB>root<TAB>notes`; pos is v, n, a, p, r, pn, num or x; a lemma may end with `#tag` to separate homographs, and the displayed Hebrew is the text before `#`). Card id is `l:<wordKey(lemma)>[#tag]`; the legacy `w:`/`v:` ids of its forms are stored in `aliases` for progress migration.
+- `build:data` is strict: it fails on an unmapped corpus form, a mapped lemma missing from `lemmas.tsv`, an empty gloss, an invalid pos, or any card that shows a Name of God.
+- **Adding or fixing words:** add the surface form to `scripts/lemmas/lemma_map.tsv` and, if the lemma is new, a row to `scripts/lemmas/lemmas.tsv`; then run `npm run build:data` (Sefaria responses are cached in `scripts/.cache/`) and commit `src/data/`. `npm run words:worklist` still lists corpus forms with their context to help with this (old per-form glosses live in `scripts/glosses/`).
 
 ## Importing your own cards
 

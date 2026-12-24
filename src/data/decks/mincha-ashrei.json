@@ -7,2863 +7,4353 @@
   ],
   "cards": [
     {
-      "id": "w:אַשְׁרֵי",
+      "id": "l:אַשְׁרֵי",
       "type": "vocab",
-      "he": "אַשְׁרֵי",
-      "en": "fortunate; happy is",
+      "he": "אַשְׁרֵי",
+      "en": "fortunate is; happy is",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 0,
-      "freq": 22,
+      "freq": 27,
+      "forms": [
+        "אַשְׁרֵי"
+      ],
+      "aliases": [
+        "w:אַשְׁרֵינוּ",
+        "w:אַשְׁרֵי",
+        "w:אַשְׁרֶיךָ"
+      ],
       "root": "א-ש-ר",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "",
         "after": "יוֹשְׁבֵי בֵיתֶךָ עוֹד יְהַלְלוּךָ",
+        "word": "אַשְׁרֵי",
         "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah."
       }
     },
     {
-      "id": "w:יוֹשְׁבֵי",
+      "id": "l:לָשֶׁבֶת",
       "type": "vocab",
-      "he": "יוֹשְׁבֵי",
-      "en": "those who dwell (in)",
+      "he": "לָשֶׁבֶת",
+      "en": "to sit; to dwell",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 1,
-      "freq": 6,
+      "freq": 28,
+      "forms": [
+        "יוֹשְׁבֵי"
+      ],
+      "aliases": [
+        "w:שְׁבוּ",
+        "w:וַיֵּשֶׁב",
+        "w:בְשִׁבְתְּךָ",
+        "v:beshivtecha",
+        "w:יוֹשְׁבֵי",
+        "w:ישְׁבֵי",
+        "w:לְשִׁבְתְּךָ",
+        "w:וְישְׁבֵי",
+        "w:יוֹשֵׁב",
+        "w:שִׁבְתִּי",
+        "w:ישֵׁב",
+        "w:יוֹשֶׁבֶת",
+        "w:יָשַׁבְנוּ"
+      ],
       "root": "י-ש-ב",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אַשְׁרֵי",
         "after": "בֵיתֶךָ עוֹד יְהַלְלוּךָ סֶּלָה:",
+        "word": "יוֹשְׁבֵי",
         "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah."
       }
     },
     {
-      "id": "w:בֵיתֶךָ",
+      "id": "l:בַיִת",
       "type": "vocab",
-      "he": "בֵּיתֶךָ",
-      "en": "Your house",
+      "he": "בַּיִת",
+      "en": "house; home; Temple",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 2,
-      "freq": 22,
+      "freq": 108,
+      "forms": [
+        "בֵּיתֶךָ",
+        "בֵּית"
+      ],
+      "aliases": [
+        "w:בֵית",
+        "w:בֵיתֶךָ",
+        "w:מִבֵּית",
+        "w:בֵיתוֹ",
+        "w:בְבֵיתֶךָ",
+        "v:beveitecha",
+        "w:שֶׁבֵּית",
+        "w:בְבֵית",
+        "w:הַבַּיִת",
+        "w:וּמִבֵּית",
+        "w:לְבֵיתְךָ",
+        "w:בֵיתָהּ",
+        "w:וּבֵיתְךָ",
+        "w:בַבַּיִת",
+        "w:בֵיתָם"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "אַשְׁרֵי יוֹשְׁבֵי",
         "after": "עוֹד יְהַלְלוּךָ סֶּלָה: אַשְׁרֵי",
+        "word": "בֵיתֶךָ",
         "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah."
       }
     },
     {
-      "id": "w:עוֹד",
+      "id": "l:עוֹד",
       "type": "vocab",
       "he": "עוֹד",
-      "en": "again; more; still",
+      "en": "still; again; more",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 3,
-      "freq": 13,
+      "freq": 16,
+      "forms": [
+        "עוֹד"
+      ],
+      "aliases": [
+        "w:עוֹד",
+        "w:וְעוֹד",
+        "w:בְעוֹדִי"
+      ],
       "root": "ע-ו-ד",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "אַשְׁרֵי יוֹשְׁבֵי בֵיתֶךָ",
         "after": "יְהַלְלוּךָ סֶּלָה: אַשְׁרֵי הָעָם",
+        "word": "עוֹד",
         "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah."
       }
     },
     {
-      "id": "w:יְהַלְלוּךָ",
+      "id": "l:לְהַלֵּל",
       "type": "vocab",
-      "he": "יְהַלְלוּךָ",
-      "en": "they will praise You",
+      "he": "לְהַלֵּל",
+      "en": "to praise",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 4,
-      "freq": 6,
+      "freq": 65,
+      "forms": [
+        "יְהַלְלוּךָ",
+        "וַאֲהַלְלָה"
+      ],
+      "aliases": [
+        "w:נְהַלֶּלְךָ",
+        "w:יְהַלְלוּךָ",
+        "w:וַאֲהַלְלָה",
+        "w:הַלְלִי",
+        "w:אֲהַלְלָה",
+        "w:הַלְלוּ",
+        "w:הַלְלוּהוּ",
+        "w:יְהַלְלוּ",
+        "w:תְהַלֵּל",
+        "w:וּמְהַלְלִים",
+        "w:וּלְהַלֵּל",
+        "w:וִיהַלְלוּ",
+        "w:וְהִלַּלְתֶּם"
+      ],
       "root": "ה-ל-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אַשְׁרֵי יוֹשְׁבֵי בֵיתֶךָ עוֹד",
         "after": "סֶּלָה: אַשְׁרֵי הָעָם שֶׁכָּכָה",
+        "word": "יְהַלְלוּךָ",
         "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah."
       }
     },
     {
-      "id": "w:סֶּלָה",
+      "id": "l:סֶלָה",
       "type": "vocab",
-      "he": "סֶּלָה",
-      "en": "Selah (liturgical affirmation)",
+      "he": "סֶלָה",
+      "en": "Selah (liturgical word: forever)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 5,
-      "freq": 12,
+      "freq": 47,
+      "forms": [
+        "סֶּלָה"
+      ],
+      "aliases": [
+        "w:סֶלָה",
+        "w:סֶּלָה"
+      ],
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "יוֹשְׁבֵי בֵיתֶךָ עוֹד יְהַלְלוּךָ",
         "after": "אַשְׁרֵי הָעָם שֶׁכָּכָה לּוֹ",
+        "word": "סֶּלָה",
         "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah."
       }
     },
     {
-      "id": "w:הָעָם",
+      "id": "l:עַם",
       "type": "vocab",
-      "he": "הָעָם",
-      "en": "the people",
+      "he": "עַם",
+      "en": "people; nation",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 6,
-      "freq": 14,
+      "freq": 181,
+      "forms": [
+        "הָעָם"
+      ],
+      "aliases": [
+        "w:עַמְּךָ",
+        "w:לְעַמּוֹ",
+        "w:הָעַמִּים",
+        "w:הָעָם",
+        "w:מֵעַמְּךָ",
+        "w:עַמֵּי",
+        "w:לְעַמְּךָ",
+        "w:עַמּוֹ",
+        "w:בָעַמִּים",
+        "w:עַם",
+        "w:עַמִּים",
+        "w:לָעָם",
+        "w:עַמֶּךָ",
+        "w:בְעַמּוֹ",
+        "w:לְעַמֶּךָ",
+        "w:בְעַמְּךָ",
+        "w:וּלְעַמְּךָ",
+        "w:וְעַמְּךָ",
+        "w:עַמָּךְ",
+        "w:לְעַמָּךְ",
+        "w:בָעָם",
+        "w:עַמִּי",
+        "w:לְעָם",
+        "w:עָם"
+      ],
       "root": "ע-מ-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "עוֹד יְהַלְלוּךָ סֶּלָה: אַשְׁרֵי",
         "after": "שֶׁכָּכָה לּוֹ אַשְׁרֵי הָעָם",
+        "word": "הָעָם",
         "en": "Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God."
       }
     },
     {
-      "id": "w:שֶׁכָּכָה",
+      "id": "l:כָכָה",
       "type": "vocab",
-      "he": "שֶׁכָּכָה",
-      "en": "that thus; whose lot is so",
+      "he": "כָּכָה",
+      "en": "so; thus",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 7,
       "freq": 4,
+      "forms": [
+        "שֶׁכָּכָה"
+      ],
+      "aliases": [
+        "w:שֶׁכָּכָה"
+      ],
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "יְהַלְלוּךָ סֶּלָה: אַשְׁרֵי הָעָם",
         "after": "לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה",
+        "word": "שֶׁכָּכָה",
         "en": "Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God."
       }
     },
     {
-      "id": "w:לּוֹ",
+      "id": "l:לְ",
       "type": "vocab",
-      "he": "לּוֹ",
-      "en": "for Himself; to him",
+      "he": "לְ",
+      "en": "to; for",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 8,
-      "freq": 11,
+      "freq": 311,
+      "forms": [
+        "לּוֹ",
+        "לָהֶם"
+      ],
+      "aliases": [
+        "w:לָנוּ",
+        "w:לְךָ",
+        "w:לָהֶם",
+        "w:לִי",
+        "w:לוֹ",
+        "w:לָךְ",
+        "w:וְלוֹ",
+        "w:לָכֶם",
+        "w:לּוֹ",
+        "w:לָהּ",
+        "w:לְהוֹן",
+        "w:וּלְכוֹן",
+        "w:לָּנוּ",
+        "w:לָּךְ",
+        "w:לְּךָ",
+        "w:וּלְךָ",
+        "w:וְלָנוּ",
+        "w:לָנָא",
+        "w:לָן",
+        "w:לִּי",
+        "w:לָמוֹ"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "סֶּלָה: אַשְׁרֵי הָעָם שֶׁכָּכָה",
         "after": "אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו:",
+        "word": "לּוֹ",
         "en": "Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God."
       }
     },
     {
-      "id": "w:שֶׁיְהֹוָה",
+      "id": "l:תְהִלָּה",
       "type": "vocab",
-      "he": "שֶׁיְהֹוָה",
-      "en": "whose God is the LORD",
+      "he": "תְּהִלָּה",
+      "en": "praise",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 9,
-      "freq": 4,
-      "ctx": {
-        "before": "שֶׁכָּכָה לּוֹ אַשְׁרֵי הָעָם",
-        "after": "אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ",
-        "en": "Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God."
-      }
-    },
-    {
-      "id": "w:אֱלֹהָיו",
-      "type": "vocab",
-      "he": "אֱלֹהָיו",
-      "en": "his God; its God",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 10,
-      "freq": 5,
-      "root": "א-ל-ה",
-      "ctx": {
-        "before": "לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה",
-        "after": "תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי",
-        "en": "Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God."
-      }
-    },
-    {
-      "id": "w:תְהִלָּה",
-      "type": "vocab",
-      "he": "תְּהִלָּה",
-      "en": "praise; a song of praise",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 11,
-      "freq": 7,
+      "freq": 36,
+      "forms": [
+        "תְּהִלָּה",
+        "תְּהִלַּת"
+      ],
+      "aliases": [
+        "w:תְהִלָּתוֹ",
+        "w:וְלִתְהִלָּה",
+        "w:בִתְהִלָּתֶךָ",
+        "w:בִתְהִלָּה",
+        "w:תְהִלָּה",
+        "w:תְהִלַּת",
+        "w:תְהִלֹּת",
+        "w:תְהִלּוֹת",
+        "w:תְהִלָּתֶךָ",
+        "v:tehilatecha",
+        "w:תְהִלָּתֵנוּ",
+        "w:תְהִלָּתְךָ"
+      ],
       "root": "ה-ל-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו:",
         "after": "לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּלֶךְ",
+        "word": "תְּהִלָּה",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:לְדָוִד",
+      "id": "l:דָוִד",
       "type": "vocab",
-      "he": "לְדָוִד",
-      "en": "of David; by David",
+      "he": "דָּוִד",
+      "en": "David",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 12,
-      "freq": 11,
+      "order": 10,
+      "freq": 34,
+      "forms": [
+        "לְדָוִד"
+      ],
+      "aliases": [
+        "w:לְדָוִד",
+        "w:דָוִד",
+        "w:דָוִיד"
+      ],
+      "partOfSpeech": "proper noun",
       "ctx": {
         "before": "הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה",
         "after": "אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּלֶךְ וַאֲבָרְכָה",
+        "word": "לְדָוִד",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:אֲרוֹמִמְךָ",
+      "id": "l:לְרוֹמֵם",
       "type": "vocab",
-      "he": "אֲרוֹמִמְךָ",
-      "en": "I will exalt You",
+      "he": "לְרוֹמֵם",
+      "en": "to exalt; to extol",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 13,
-      "freq": 4,
+      "order": 11,
+      "freq": 14,
+      "forms": [
+        "אֲרוֹמִמְךָ"
+      ],
+      "aliases": [
+        "w:אֲרוֹמִמְךָ",
+        "w:רוֹמְמוּ",
+        "w:וַאֲרֹמְמֶנְהוּ",
+        "w:רוֹמְמֵי",
+        "w:וְרוֹמְמוּ",
+        "w:וּנְרוֹמְמָה",
+        "w:יְרוֹמְמֵנִי"
+      ],
       "root": "ר-ו-ם",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד",
         "after": "אֱלוֹהַי הַמֶּלֶךְ וַאֲבָרְכָה שִׁמְךָ",
+        "word": "אֲרוֹמִמְךָ",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:אֱלוֹהַי",
+      "id": "l:מֶלֶךְ",
       "type": "vocab",
-      "he": "אֱלוֹהַי",
-      "en": "my God",
+      "he": "מֶלֶךְ",
+      "en": "king",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 14,
-      "freq": 3,
-      "root": "א-ל-ה",
-      "ctx": {
-        "before": "אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ",
-        "after": "הַמֶּלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם",
-        "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
-      }
-    },
-    {
-      "id": "w:הַמֶּלֶךְ",
-      "type": "vocab",
-      "he": "הַמֶּלֶךְ",
-      "en": "the King",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 15,
-      "freq": 22,
+      "order": 12,
+      "freq": 318,
+      "forms": [
+        "הַמֶּלֶךְ"
+      ],
+      "aliases": [
+        "w:מֶלֶךְ",
+        "v:melech",
+        "w:הַמֶּלֶךְ",
+        "w:מַלְכֵּנוּ",
+        "w:מְלָכִים",
+        "w:מַלְכֵי",
+        "w:בְמַלְכָּם",
+        "w:מַלְכֵיהֶם",
+        "w:לְמֶלֶךְ",
+        "w:וּמֶלֶךְ",
+        "w:מַלְכַיָּא",
+        "w:הַמְּלָכִים",
+        "w:כְמַלְכֵּנוּ",
+        "w:לְמַלְכֵּנוּ",
+        "w:מַלְכָּם",
+        "w:מַלְכּוֹ"
+      ],
       "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי",
         "after": "וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד:",
+        "word": "הַמֶּלֶךְ",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:וַאֲבָרְכָה",
+      "id": "l:לְבָרֵךְ",
       "type": "vocab",
-      "he": "וַאֲבָרְכָה",
-      "en": "and I will bless",
+      "he": "לְבָרֵךְ",
+      "en": "to bless",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 16,
-      "freq": 3,
+      "order": 13,
+      "freq": 86,
+      "forms": [
+        "וַאֲבָרְכָה",
+        "אֲבָרְכֶךָּ",
+        "יְבָרְכוּכָה",
+        "וִיבָרֵךְ",
+        "נְבָרֵךְ"
+      ],
+      "aliases": [
+        "w:יְבָרֶכְךָ",
+        "w:בָרְכִי",
+        "w:בָרֵךְ",
+        "w:אֲבָרֶכְךָ",
+        "w:וּלְבָרֵךְ",
+        "w:בָרְכֵם",
+        "w:וּבָרֵךְ",
+        "w:בָרְכוּ",
+        "w:וַאֲבָרְכָה",
+        "w:אֲבָרְכֶךָּ",
+        "w:יְבָרְכוּכָה",
+        "w:וִיבָרֵךְ",
+        "w:נְבָרֵךְ",
+        "w:בֵרַךְ",
+        "w:וַיְבָרֶךְ",
+        "w:וּמְבָרְכִים",
+        "w:מְבָרֵךְ",
+        "w:בָרְכֵנוּ",
+        "w:לְבָרֵךְ",
+        "w:הַמְבָרֵךְ",
+        "w:אֲבָרְכֶךָ",
+        "w:יְבָרֵךְ",
+        "w:וּמְבָרְכֶיךָ",
+        "w:וִיבָרְכֶךָּ",
+        "w:וּבֵרַכְךָ",
+        "w:וּבֵרַךְ",
+        "w:בֵרַכְךָ",
+        "w:וִיבָרְכֵנוּ",
+        "w:יְבָרְכֵנוּ",
+        "w:וּבֵרַכְתָּ",
+        "w:וּנְבָרֶכְךָ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּלֶךְ",
         "after": "שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־",
+        "word": "וַאֲבָרְכָה",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:שִׁמְךָ",
+      "id": "l:שֵׁם",
       "type": "vocab",
-      "he": "שִׁמְךָ",
-      "en": "Your name",
+      "he": "שֵׁם",
+      "en": "name",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 17,
-      "freq": 43,
+      "order": 14,
+      "freq": 274,
+      "forms": [
+        "שִׁמְךָ",
+        "שֵׁם",
+        "שְׁמֵהּ"
+      ],
+      "aliases": [
+        "w:שֵׁם",
+        "v:shem",
+        "w:שְׁמֶךָ",
+        "w:לְשֵׁם",
+        "w:בְשֵׁם",
+        "w:וּכְשֵׁם",
+        "w:שְׁמוֹ",
+        "v:shemo",
+        "w:הַשֵּׁם",
+        "w:לִשְׁמֶךָ",
+        "w:שִׁמְךָ",
+        "w:מִשְּׁמָא",
+        "w:שְׁמֵהּ",
+        "w:בִשְׁמוֹ",
+        "w:שֵׁמוֹת",
+        "w:וּשְׁמוֹ",
+        "w:לִשְׁמוֹ",
+        "w:לְשִׁמְךָ",
+        "w:וְשִׁמְךָ",
+        "w:כְשֵׁם",
+        "w:בְשִׁמְךָ",
+        "w:שְׁמֵנוּ",
+        "w:וְלִשְׁמֵהּ",
+        "w:וּבְשֵׁם",
+        "w:בִשְׁמֶךָ",
+        "w:כְשִׁמְךָ",
+        "w:שְׁמִי",
+        "w:וְשֵׁם"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּלֶךְ וַאֲבָרְכָה",
         "after": "לְעוֹלָם וָעֶד: בְּכָל־יוֹם",
+        "word": "שִׁמְךָ",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:לְעוֹלָם",
+      "id": "l:עוֹלָם",
       "type": "vocab",
-      "he": "לְעוֹלָם",
-      "en": "forever; to eternity",
+      "he": "עוֹלָם",
+      "en": "world; eternity; forever",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 18,
-      "freq": 89,
+      "order": 15,
+      "freq": 295,
+      "forms": [
+        "לְעוֹלָם",
+        "עֹלָמִים",
+        "עוֹלָם"
+      ],
+      "aliases": [
+        "w:לְעוֹלָם",
+        "w:הָעוֹלָם",
+        "w:בָעוֹלָם",
+        "w:לָעוֹלָם",
+        "w:עוֹלָם",
+        "w:לְעוֹלָמִים",
+        "w:הָעוֹלָמִים",
+        "w:בְעֹלָמֶךָ",
+        "w:הָעֹלָם",
+        "w:מֵעוֹלָם",
+        "w:לְעֹלָם",
+        "w:עֹלָמִים",
+        "w:וּלְעוֹלְמֵי",
+        "w:עוֹלָמִים",
+        "w:בְעוֹלָמֶךָ",
+        "w:עוֹלְמֵי",
+        "w:הָעוֹלָמוֹת",
+        "w:בְעוֹלָמוֹ"
+      ],
       "root": "ע-ל-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "אֱלוֹהַי הַמֶּלֶךְ וַאֲבָרְכָה שִׁמְךָ",
         "after": "וָעֶד: בְּכָל־יוֹם אֲבָרְכֶךָּ",
+        "word": "לְעוֹלָם",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "w:וָעֶד",
+      "id": "l:עַד",
       "type": "vocab",
-      "he": "וָעֶד",
-      "en": "and ever",
+      "he": "עַד",
+      "en": "until; up to; forever",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 19,
-      "freq": 57,
+      "order": 16,
+      "freq": 141,
+      "forms": [
+        "וָעֶד",
+        "וְעַד"
+      ],
+      "aliases": [
+        "w:לָעַד",
+        "w:וָעֶד",
+        "w:וְעַד",
+        "w:עֲדֵי",
+        "w:עַד"
+      ],
       "root": "ע-ד-ה",
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "הַמֶּלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם",
         "after": "בְּכָל־יוֹם אֲבָרְכֶךָּ וַאֲהַלְלָה",
+        "word": "וָעֶד",
         "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
       }
     },
     {
-      "id": "v:bechol",
+      "id": "l:כֹל",
       "type": "vocab",
-      "he": "בְּכָל",
-      "en": "with all; with every",
+      "he": "כֹּל",
+      "en": "all; every; everything",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 20,
-      "freq": 76,
-      "partOfSpeech": "preposition + noun",
+      "order": 17,
+      "freq": 583,
+      "forms": [
+        "בְּכָל",
+        "לַכֹּל",
+        "כָּל",
+        "לְכָל",
+        "כֹּל",
+        "לְכֹל",
+        "מִכָּל"
+      ],
+      "aliases": [
+        "w:לְכָל",
+        "w:כָל",
+        "w:בְכָל",
+        "v:bechol",
+        "w:כֻלָּנוּ",
+        "w:מִכָּל",
+        "w:כֻלָּם",
+        "w:וְכָל",
+        "w:וְכֹל",
+        "w:כֹל",
+        "w:הַכֹּל",
+        "v:hakol",
+        "w:וּבְכָל",
+        "w:לְכֹל",
+        "w:בְכֹל",
+        "w:כֻלּוֹ",
+        "w:בַכֹּל",
+        "w:לַכֹּל",
+        "w:לְכֻלָּם",
+        "w:מִכֹּל",
+        "w:וְכֻלָּם",
+        "w:שֶׁבְּכָל",
+        "w:כְכָל",
+        "w:וּמִכָּל",
+        "w:כֻלְּכֶם",
+        "w:שֶׁכָּל",
+        "w:וּבְכֹל",
+        "w:וּלְכָל",
+        "w:שֶׁכֻּלּוֹ",
+        "w:שֶׁהַכֹּל",
+        "w:לַכּל"
+      ],
+      "root": "כ-ל-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד:",
         "after": "יוֹם אֲבָרְכֶךָּ וַאֲהַלְלָה שִׁמְךָ",
+        "word": "בְּכָל",
         "en": "Every day I will bless You and extol Your Name forever and ever."
       }
     },
     {
-      "id": "w:יוֹם",
+      "id": "l:יוֹם",
       "type": "vocab",
       "he": "יוֹם",
       "en": "day",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 21,
-      "freq": 93,
+      "order": 18,
+      "freq": 384,
+      "forms": [
+        "יוֹם",
+        "וּבְיוֹמֵיכוֹן"
+      ],
+      "aliases": [
+        "w:הַיּוֹם",
+        "v:hayom",
+        "w:יָמִים",
+        "w:וּבַיּוֹם",
+        "w:הַיָּמִים",
+        "w:בַיּוֹם",
+        "w:מִיָּמִים",
+        "w:בְיוֹם",
+        "w:הַיָּמִין",
+        "w:יוֹם",
+        "w:וִימֵי",
+        "w:בְיָמֵינוּ",
+        "w:לַיּוֹם",
+        "w:יְמוֹת",
+        "w:כִימֵי",
+        "w:לְיוֹם",
+        "w:וּבְיוֹמֵיכוֹן",
+        "w:מִיּוֹם",
+        "w:כְהַיּוֹם",
+        "w:מִימוֹת",
+        "w:יְמֵיכֶם",
+        "w:בַיָּמִים",
+        "w:בִימֵי",
+        "w:יְמֵי",
+        "w:כְיוֹם",
+        "w:כַיּוֹם",
+        "w:יָמֵינוּ",
+        "w:מִימֵי",
+        "w:וְיוֹם",
+        "w:יָמֶיךָ",
+        "w:וָיוֹם",
+        "w:לִימוֹת",
+        "w:וְיָמִים"
+      ],
       "root": "י-ו-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־",
         "after": "אֲבָרְכֶךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם",
+        "word": "יוֹם",
         "en": "Every day I will bless You and extol Your Name forever and ever."
       }
     },
     {
-      "id": "w:אֲבָרְכֶךָּ",
+      "id": "l:גָדוֹל",
       "type": "vocab",
-      "he": "אֲבָרְכֶךָּ",
-      "en": "I will bless You",
+      "he": "גָּדוֹל",
+      "en": "great; big",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 22,
-      "freq": 2,
-      "root": "ב-ר-ך",
-      "ctx": {
-        "before": "לְעוֹלָם וָעֶד: בְּכָל־יוֹם",
-        "after": "וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד:",
-        "en": "Every day I will bless You and extol Your Name forever and ever."
-      }
-    },
-    {
-      "id": "w:וַאֲהַלְלָה",
-      "type": "vocab",
-      "he": "וַאֲהַלְלָה",
-      "en": "and I will praise",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 23,
-      "freq": 3,
-      "root": "ה-ל-ל",
-      "ctx": {
-        "before": "וָעֶד: בְּכָל־יוֹם אֲבָרְכֶךָּ",
-        "after": "שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל",
-        "en": "Every day I will bless You and extol Your Name forever and ever."
-      }
-    },
-    {
-      "id": "w:גָדוֹל",
-      "type": "vocab",
-      "he": "גָּדוֹל",
-      "en": "great; big (כֹּהֵן גָּדוֹל = High Priest)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 24,
-      "freq": 31,
+      "order": 19,
+      "freq": 75,
+      "forms": [
+        "גָּדוֹל",
+        "וּגְדָל"
+      ],
+      "aliases": [
+        "w:הַגָּדוֹל",
+        "v:hagadol",
+        "w:גָדוֹל",
+        "w:גְדוֹלָה",
+        "w:וּגְדָל",
+        "w:הַגְּדֹלָה",
+        "w:גְדוֹל",
+        "w:גְדֹלִים",
+        "w:הָגָּדוֹל",
+        "w:גְדֹלוֹת",
+        "w:גְדוֹלוֹת",
+        "w:הַגְּדוֹלָה",
+        "w:הַגָּדֹל",
+        "w:הַגְּדֹלִים"
+      ],
       "root": "ג-ד-ל",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד:",
         "after": "יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ",
+        "word": "גָּדוֹל",
         "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
       }
     },
     {
-      "id": "v:hashem",
+      "id": "l:מְהֻלָּל",
       "type": "vocab",
-      "he": "יְהֹוָה",
-      "en": "the LORD (the Divine Name)",
+      "he": "מְהֻלָּל",
+      "en": "praised; extolled",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 25,
-      "freq": 759,
-      "partOfSpeech": "proper noun",
-      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
-      "ctx": {
-        "before": "שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל",
-        "after": "וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין",
-        "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
-      }
-    },
-    {
-      "id": "w:וּמְהֻלָּל",
-      "type": "vocab",
-      "he": "וּמְהֻלָּל",
-      "en": "and praised",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 26,
-      "freq": 5,
+      "order": 20,
+      "freq": 8,
+      "forms": [
+        "וּמְהֻלָּל"
+      ],
+      "aliases": [
+        "w:הַמְהֻלָּל",
+        "w:מְהֻלָּל",
+        "w:וּמְהֻלָּל"
+      ],
       "root": "ה-ל-ל",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה",
         "after": "מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵקֶר:",
+        "word": "וּמְהֻלָּל",
         "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
       }
     },
     {
-      "id": "w:מְאֹד",
+      "id": "l:מְאֹד",
       "type": "vocab",
       "he": "מְאֹד",
-      "en": "very; greatly",
+      "en": "very; greatly; (as a noun) might",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 27,
-      "freq": 17,
+      "order": 21,
+      "freq": 21,
+      "forms": [
+        "מְאֹד"
+      ],
+      "aliases": [
+        "w:מְאֹד",
+        "w:מְאֹדֶךָ",
+        "v:meodecha"
+      ],
+      "root": "מ-א-ד",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל",
         "after": "וְלִגְדֻלָּתוֹ אֵין חֵקֶר: דּוֹר",
+        "word": "מְאֹד",
         "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
       }
     },
     {
-      "id": "w:וְלִגְדֻלָּתוֹ",
+      "id": "l:גְדֻלָּה",
       "type": "vocab",
-      "he": "וְלִגְדֻלָּתוֹ",
-      "en": "and His greatness",
+      "he": "גְּדֻלָּה",
+      "en": "greatness",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 28,
-      "freq": 3,
+      "order": 22,
+      "freq": 17,
+      "forms": [
+        "וְלִגְדֻלָּתוֹ",
+        "וּגְדֻלָּתְךָ"
+      ],
+      "aliases": [
+        "w:גְדֻלָּתוֹ",
+        "w:גְדֻלַּת",
+        "w:וְלִגְדֻלָּתוֹ",
+        "w:וּגְדֻלָּתְךָ",
+        "w:הַגְּדֻלָּה",
+        "w:גְדֻלָּה"
+      ],
       "root": "ג-ד-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד",
         "after": "אֵין חֵקֶר: דּוֹר לְדוֹר",
+        "word": "וְלִגְדֻלָּתוֹ",
         "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
       }
     },
     {
-      "id": "w:אֵין",
+      "id": "l:אַיִן",
       "type": "vocab",
-      "he": "אֵין",
-      "en": "there is no; without",
+      "he": "אַיִן",
+      "en": "there is no; nothing; without",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 29,
-      "freq": 49,
+      "order": 23,
+      "freq": 82,
+      "forms": [
+        "אֵין"
+      ],
+      "aliases": [
+        "w:שֶׁאֵין",
+        "w:וְאֵין",
+        "w:אֵין",
+        "w:וְאֵינוֹ",
+        "w:שֶׁאֵינוֹ",
+        "w:כְאַיִן",
+        "w:אָיִן",
+        "w:אֵינוֹ",
+        "w:אֵינָם",
+        "w:וְאֵינִי"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ",
         "after": "חֵקֶר: דּוֹר לְדוֹר יְשַׁבַּח",
+        "word": "אֵין",
         "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
       }
     },
     {
-      "id": "w:חֵקֶר",
+      "id": "l:חֵקֶר",
       "type": "vocab",
       "he": "חֵקֶר",
-      "en": "limit; searching (אֵין חֵקֶר = unfathomable)",
+      "en": "searching; limit",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 30,
+      "order": 24,
       "freq": 4,
+      "forms": [
+        "חֵקֶר"
+      ],
+      "aliases": [
+        "w:חֵקֶר"
+      ],
       "root": "ח-ק-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין",
         "after": "דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ",
+        "word": "חֵקֶר",
         "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
       }
     },
     {
-      "id": "w:דוֹר",
+      "id": "l:דוֹר",
       "type": "vocab",
       "he": "דּוֹר",
       "en": "generation",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 31,
-      "freq": 11,
+      "order": 25,
+      "freq": 57,
+      "forms": [
+        "דּוֹר",
+        "לְדוֹר",
+        "וָדֹר"
+      ],
+      "aliases": [
+        "w:לְדֹרֹתָם",
+        "w:לְדֹרֹתֵיכֶם",
+        "w:דוֹר",
+        "w:דֹר",
+        "w:וָדֹר",
+        "w:לְדֹר",
+        "w:לְדוֹר",
+        "w:דוֹרוֹתֵינוּ",
+        "w:דוֹרוֹת",
+        "w:וָדוֹר",
+        "w:דוֹרִים"
+      ],
       "root": "ד-ו-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵקֶר:",
         "after": "לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ",
+        "word": "דּוֹר",
         "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
       }
     },
     {
-      "id": "w:לְדוֹר",
+      "id": "l:לְשַׁבֵּחַ",
       "type": "vocab",
-      "he": "לְדוֹר",
-      "en": "to generation",
+      "he": "לְשַׁבֵּחַ",
+      "en": "to praise",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 32,
-      "freq": 13,
-      "root": "ד-ו-ר",
-      "ctx": {
-        "before": "וְלִגְדֻלָּתוֹ אֵין חֵקֶר: דּוֹר",
-        "after": "יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ:",
-        "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
-      }
-    },
-    {
-      "id": "w:יְשַׁבַּח",
-      "type": "vocab",
-      "he": "יְשַׁבַּח",
-      "en": "will praise",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 33,
-      "freq": 3,
+      "order": 26,
+      "freq": 16,
+      "forms": [
+        "יְשַׁבַּח"
+      ],
+      "aliases": [
+        "w:וּלְשַׁבֵּחֲךָ",
+        "w:וּנְשַׁבֵּחֲךָ",
+        "w:יְשַׁבַּח",
+        "w:שַׁבְּחִי",
+        "w:וּמְשַׁבְּחִים",
+        "w:מְשַׁבְּחִים",
+        "w:שִׁבְּחוּ",
+        "w:דִמְשַׁבְּחִין",
+        "w:לְשַׁבֵּחַ"
+      ],
       "root": "ש-ב-ח",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אֵין חֵקֶר: דּוֹר לְדוֹר",
         "after": "מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר",
+        "word": "יְשַׁבַּח",
         "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
       }
     },
     {
-      "id": "w:מַעֲשֶׂיךָ",
+      "id": "l:מַעֲשֶׂה",
       "type": "vocab",
-      "he": "מַעֲשֶׂיךָ",
-      "en": "Your works",
+      "he": "מַעֲשֶׂה",
+      "en": "deed; work; act",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 34,
-      "freq": 11,
+      "order": 27,
+      "freq": 53,
+      "forms": [
+        "מַעֲשֶׂיךָ",
+        "מַעֲשָׂיו"
+      ],
+      "aliases": [
+        "w:הַמַּעֲשִׂים",
+        "w:וּבְמַעֲשִׂים",
+        "w:מַעֲשֵׂיהֶם",
+        "w:מַעֲשֵׂי",
+        "w:מַעֲשֵׂה",
+        "w:בְמַעֲשָׂיו",
+        "w:מַעֲשֶׂיךָ",
+        "w:מַעֲשָׂיו",
+        "w:מַעֲשִׂים",
+        "w:וּמַעֲשֵׂה",
+        "w:וּמַעֲשִׂים",
+        "w:בְמַעֲשֶׂה",
+        "w:בְמַעֲשֵׂה",
+        "w:מַעֲשֹה",
+        "w:וּמַעֲשֹה"
+      ],
       "root": "ע-ש-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "חֵקֶר: דּוֹר לְדוֹר יְשַׁבַּח",
         "after": "וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר כְּבוֹד",
+        "word": "מַעֲשֶׂיךָ",
         "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
       }
     },
     {
-      "id": "w:וּגְבוּרֹתֶיךָ",
+      "id": "l:גְבוּרָה",
       "type": "vocab",
-      "he": "וּגְבוּרֹתֶיךָ",
-      "en": "and Your mighty acts",
+      "he": "גְּבוּרָה",
+      "en": "might; strength; mighty deed",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 35,
-      "freq": 3,
+      "order": 28,
+      "freq": 35,
+      "forms": [
+        "וּגְבוּרֹתֶיךָ",
+        "וּגְבוּרָתְךָ",
+        "גְּבוּרֹתָיו"
+      ],
+      "aliases": [
+        "w:וּבִגְבוּרָתְךָ",
+        "w:בִגְבוּרָה",
+        "w:גְבוּרָתֵנוּ",
+        "w:וּגְבוּרֹתֶיךָ",
+        "w:וּגְבוּרָתְךָ",
+        "w:גְבוּרֹתָיו",
+        "w:בִגְבוּרַת",
+        "w:בִגְבוּרֹתָיו",
+        "w:וְהַגְּבוּרָה",
+        "w:וּגְבוּרָה",
+        "w:גְבוּרוֹת",
+        "w:הַגְּבוּרוֹת",
+        "w:גְבוּרָתְךָ",
+        "w:מִגְבוּרָתָם",
+        "w:בִגְבוּרוֹת",
+        "w:גְבוּרְתֵּהּ",
+        "w:גְבוּרָתוֹ",
+        "w:וּגְבוּרָתוֹ"
+      ],
       "root": "ג-ב-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ",
         "after": "יַגִּידוּ: הֲדַר כְּבוֹד הוֹדֶךָ",
+        "word": "וּגְבוּרֹתֶיךָ",
         "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
       }
     },
     {
-      "id": "w:יַגִּידוּ",
+      "id": "l:לְהַגִּיד",
       "type": "vocab",
-      "he": "יַגִּידוּ",
-      "en": "(they) will declare; tell",
+      "he": "לְהַגִּיד",
+      "en": "to tell; to declare",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 29,
+      "freq": 11,
+      "forms": [
+        "יַגִּידוּ"
+      ],
+      "aliases": [
+        "w:וְהִגַּדְתָּ",
+        "w:הֲיַגִּיד",
+        "w:יַגִּידוּ",
+        "w:מַגִּיד",
+        "w:יַגִּיד",
+        "v:yagid",
+        "w:נַגִּיד"
+      ],
+      "root": "נ-ג-ד",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ",
+        "after": "הֲדַר כְּבוֹד הוֹדֶךָ וְדִבְרֵי",
+        "word": "יַגִּידוּ",
+        "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
+      }
+    },
+    {
+      "id": "l:הָדָר",
+      "type": "vocab",
+      "he": "הָדָר",
+      "en": "splendor; glory",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 30,
+      "freq": 10,
+      "forms": [
+        "הֲדַר"
+      ],
+      "aliases": [
+        "w:וְהָדָר",
+        "w:הֲדַר",
+        "w:הָדָר"
+      ],
+      "root": "ה-ד-ר",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ:",
+        "after": "כְּבוֹד הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ",
+        "word": "הֲדַר",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
+    },
+    {
+      "id": "l:כָבוֹד",
+      "type": "vocab",
+      "he": "כָּבוֹד",
+      "en": "glory; honor",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 31,
+      "freq": 81,
+      "forms": [
+        "כְּבוֹד",
+        "וּכְבוֹד"
+      ],
+      "aliases": [
+        "w:כְבוֹד",
+        "v:kevod",
+        "w:כְבוֹדֶךָ",
+        "w:הַכָּבוֹד",
+        "w:כָבוֹד",
+        "w:כְבוֹדוֹ",
+        "w:וּכְבוֹד",
+        "w:בְכָבוֹד",
+        "w:וְהַכָּבוֹד",
+        "w:כְבוֹדֵנוּ",
+        "w:וְכָבוֹד",
+        "w:לִכְבוֹדוֹ",
+        "w:וְלִכְבוֹד",
+        "w:בִכְבוֹדוֹ",
+        "w:בִכְבוֹדִי",
+        "w:כְבוֹדִי"
+      ],
+      "root": "כ-ב-ד",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר",
+        "after": "הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה:",
+        "word": "כְּבוֹד",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
+    },
+    {
+      "id": "l:הוֹד",
+      "type": "vocab",
+      "he": "הוֹד",
+      "en": "majesty; glory",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 32,
+      "freq": 10,
+      "forms": [
+        "הוֹדֶךָ"
+      ],
+      "aliases": [
+        "w:הוֹד",
+        "w:הוֹדֶךָ",
+        "w:הוֹדוֹ",
+        "w:וְהַהוֹד"
+      ],
+      "root": "ה-ו-ד",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר כְּבוֹד",
+        "after": "וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה: וֶעֱזוּז",
+        "word": "הוֹדֶךָ",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
+    },
+    {
+      "id": "l:דָבָר",
+      "type": "vocab",
+      "he": "דָּבָר",
+      "en": "word; thing; matter",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 33,
+      "freq": 58,
+      "forms": [
+        "וְדִבְרֵי"
+      ],
+      "aliases": [
+        "w:בְדִבְרֵי",
+        "w:דִבְרֵי",
+        "w:דְבָרִים",
+        "w:דָבָר",
+        "w:הַדְּבָרִים",
+        "v:hadevarim",
+        "w:הַדָּבָר",
+        "w:בַדָּבָר",
+        "w:וְדָבָר",
+        "w:וְדִבְרֵי",
+        "w:דְבָרוֹ",
+        "w:דְבָרָיו",
+        "w:דְבָרֶיךָ",
+        "w:וְלִדְבָרוֹ",
+        "w:דְבָרַי",
+        "w:וּדְבָרָיו",
+        "w:וּדְבָרְךָ",
+        "w:וּבְדִבְרֵי",
+        "w:וּבִדְבַר",
+        "w:דְבַר",
+        "w:וּדְבַר",
+        "w:וּדְבָרַי",
+        "w:בִדְבָרוֹ"
+      ],
+      "root": "ד-ב-ר",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "יַגִּידוּ: הֲדַר כְּבוֹד הוֹדֶךָ",
+        "after": "נִפְלְאֹתֶיךָ אָשִׂיחָה: וֶעֱזוּז נוֹרְאֹתֶיךָ",
+        "word": "וְדִבְרֵי",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
+    },
+    {
+      "id": "l:נִפְלָאוֹת",
+      "type": "vocab",
+      "he": "נִפְלָאוֹת",
+      "en": "wonders",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 34,
+      "freq": 18,
+      "forms": [
+        "נִפְלְאֹתֶיךָ"
+      ],
+      "aliases": [
+        "w:וְנִפְלָאוֹת",
+        "w:נִפְלְאוֹתָיו",
+        "w:נִפְלְאֹתָיו",
+        "w:נִפְלְאֹתֶיךָ",
+        "w:נִפְלָאוֹת",
+        "w:הַנִּפְלָאוֹת",
+        "w:נִפְלְאוֹתֶיךָ"
+      ],
+      "root": "פ-ל-א",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "הֲדַר כְּבוֹד הוֹדֶךָ וְדִבְרֵי",
+        "after": "אָשִׂיחָה: וֶעֱזוּז נוֹרְאֹתֶיךָ יֹאמֵרוּ",
+        "word": "נִפְלְאֹתֶיךָ",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
+    },
+    {
+      "id": "l:לָשִׂיחַ",
+      "type": "vocab",
+      "he": "לָשִׂיחַ",
+      "en": "to speak; to tell; to meditate",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
+      "order": 35,
+      "freq": 5,
+      "forms": [
+        "אָשִׂיחָה"
+      ],
+      "aliases": [
+        "w:שִׂיחוּ",
+        "w:אָשִׂיחָה",
+        "w:נָשִׂיחַ"
+      ],
+      "root": "ש-י-ח",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "כְּבוֹד הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ",
+        "after": "וֶעֱזוּז נוֹרְאֹתֶיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ",
+        "word": "אָשִׂיחָה",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
+    },
+    {
+      "id": "l:עֱזוּז",
+      "type": "vocab",
+      "he": "עֱזוּז",
+      "en": "might; power",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
       "order": 36,
       "freq": 3,
-      "root": "נ-ג-ד",
-      "ctx": {
-        "before": "לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ",
-        "after": "הֲדַר כְּבוֹד הוֹדֶךָ וְדִבְרֵי",
-        "en": "One generation to another will praise Your works, and Your mighty acts they will declare."
-      }
-    },
-    {
-      "id": "w:הֲדַר",
-      "type": "vocab",
-      "he": "הֲדַר",
-      "en": "splendor of; glory of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 37,
-      "freq": 6,
-      "root": "ה-ד-ר",
-      "ctx": {
-        "before": "יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ:",
-        "after": "כְּבוֹד הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ",
-        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
-      }
-    },
-    {
-      "id": "v:kevod",
-      "type": "vocab",
-      "he": "כְּבוֹד",
-      "en": "the glory of; the honor of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 38,
-      "freq": 25,
-      "root": "כ-ב-ד",
-      "partOfSpeech": "noun (construct)",
-      "ctx": {
-        "before": "מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר",
-        "after": "הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה:",
-        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
-      }
-    },
-    {
-      "id": "w:הוֹדֶךָ",
-      "type": "vocab",
-      "he": "הוֹדֶךָ",
-      "en": "Your majesty",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 39,
-      "freq": 3,
-      "root": "ה-ו-ד",
-      "ctx": {
-        "before": "וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר כְּבוֹד",
-        "after": "וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה: וֶעֱזוּז",
-        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
-      }
-    },
-    {
-      "id": "w:וְדִבְרֵי",
-      "type": "vocab",
-      "he": "וְדִבְרֵי",
-      "en": "and the words of; the accounts of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 40,
-      "freq": 3,
-      "root": "ד-ב-ר",
-      "ctx": {
-        "before": "יַגִּידוּ: הֲדַר כְּבוֹד הוֹדֶךָ",
-        "after": "נִפְלְאֹתֶיךָ אָשִׂיחָה: וֶעֱזוּז נוֹרְאֹתֶיךָ",
-        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
-      }
-    },
-    {
-      "id": "w:נִפְלְאֹתֶיךָ",
-      "type": "vocab",
-      "he": "נִפְלְאֹתֶיךָ",
-      "en": "Your wonders",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 41,
-      "freq": 3,
-      "root": "פ-ל-א",
-      "ctx": {
-        "before": "הֲדַר כְּבוֹד הוֹדֶךָ וְדִבְרֵי",
-        "after": "אָשִׂיחָה: וֶעֱזוּז נוֹרְאֹתֶיךָ יֹאמֵרוּ",
-        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
-      }
-    },
-    {
-      "id": "w:אָשִׂיחָה",
-      "type": "vocab",
-      "he": "אָשִׂיחָה",
-      "en": "I will speak; I will tell",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 42,
-      "freq": 3,
-      "root": "ש-י-ח",
-      "ctx": {
-        "before": "כְּבוֹד הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ",
-        "after": "וֶעֱזוּז נוֹרְאֹתֶיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ",
-        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
-      }
-    },
-    {
-      "id": "w:וֶעֱזוּז",
-      "type": "vocab",
-      "he": "וֶעֱזוּז",
-      "en": "and the might of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 43,
-      "freq": 3,
+      "forms": [
+        "וֶעֱזוּז"
+      ],
+      "aliases": [
+        "w:וֶעֱזוּז"
+      ],
       "root": "ע-ז-ז",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה:",
         "after": "נוֹרְאֹתֶיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶנָּה:",
+        "word": "וֶעֱזוּז",
         "en": "Of Your awesome might, they will speak, and Your greatness I will recount."
       }
     },
     {
-      "id": "w:נוֹרְאֹתֶיךָ",
+      "id": "l:נוֹרָא",
       "type": "vocab",
-      "he": "נוֹרְאֹתֶיךָ",
-      "en": "Your awesome deeds",
+      "he": "נוֹרָא",
+      "en": "awesome; awe-inspiring",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 44,
-      "freq": 2,
+      "order": 37,
+      "freq": 23,
+      "forms": [
+        "נוֹרְאֹתֶיךָ"
+      ],
+      "aliases": [
+        "w:נוֹרָא",
+        "w:וְנוֹרָא",
+        "w:נוֹרְאֹתֶיךָ",
+        "w:וְהַנּוֹרָא",
+        "v:vehanora",
+        "w:נוֹרְאוֹתֶיךָ"
+      ],
       "root": "י-ר-א",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה: וֶעֱזוּז",
         "after": "יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶנָּה: זֵכֶר",
+        "word": "נוֹרְאֹתֶיךָ",
         "en": "Of Your awesome might, they will speak, and Your greatness I will recount."
       }
     },
     {
-      "id": "w:יֹאמֵרוּ",
+      "id": "l:לוֹמַר",
       "type": "vocab",
-      "he": "יֹאמֵרוּ",
-      "en": "(they) will speak; tell",
+      "he": "לוֹמַר",
+      "en": "to say",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 45,
-      "freq": 9,
+      "order": 38,
+      "freq": 141,
+      "forms": [
+        "יֹאמֵרוּ"
+      ],
+      "aliases": [
+        "w:לֵּאמֹר",
+        "w:וַיֹּאמֶר",
+        "w:לֵאמֹר",
+        "w:וְאָמַרְתָּ",
+        "w:אֹמַר",
+        "w:אָמַר",
+        "w:וְיֹאמַר",
+        "w:נֹּאמַר",
+        "w:וְאוֹמְרִים",
+        "w:שֶׁיֹּאמַר",
+        "w:אוֹמֵר",
+        "w:אָמְרָה",
+        "w:אָמַרְתָּ",
+        "w:אָמַרְתִּי",
+        "w:שֶׁאָמַר",
+        "w:וְיֹאמְרוּ",
+        "w:וַיֹּאמְרוּ",
+        "w:יֹאמֵרוּ",
+        "w:וְאָמְרוּ",
+        "w:וְאָמַר",
+        "w:לוֹמַר",
+        "w:יֹאמְרוּ",
+        "w:ואוֹמְרִים",
+        "w:אוֹמְרִים",
+        "w:הָאֹמְרִים",
+        "w:וַיּאמֶר",
+        "w:וְנֹאמַר",
+        "w:יֹאמַר",
+        "w:בֶאֱמֹר",
+        "w:וַאֲמַרְתֶּם",
+        "w:אֹמְרִים",
+        "w:בֶאֱמוֹר",
+        "w:אִמְרוּ"
+      ],
       "root": "א-מ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "נִפְלְאֹתֶיךָ אָשִׂיחָה: וֶעֱזוּז נוֹרְאֹתֶיךָ",
         "after": "וּגְדֻלָּתְךָ אֲסַפְּרֶנָּה: זֵכֶר רַב־",
+        "word": "יֹאמֵרוּ",
         "en": "Of Your awesome might, they will speak, and Your greatness I will recount."
       }
     },
     {
-      "id": "w:וּגְדֻלָּתְךָ",
+      "id": "l:לְסַפֵּר",
       "type": "vocab",
-      "he": "וּגְדֻלָּתְךָ",
-      "en": "and Your greatness",
+      "he": "לְסַפֵּר",
+      "en": "to tell; to recount",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 46,
-      "freq": 3,
-      "root": "ג-ד-ל",
-      "ctx": {
-        "before": "אָשִׂיחָה: וֶעֱזוּז נוֹרְאֹתֶיךָ יֹאמֵרוּ",
-        "after": "אֲסַפְּרֶנָּה: זֵכֶר רַב־טוּבְךָ",
-        "en": "Of Your awesome might, they will speak, and Your greatness I will recount."
-      }
-    },
-    {
-      "id": "w:אֲסַפְּרֶנָּה",
-      "type": "vocab",
-      "he": "אֲסַפְּרֶנָּה",
-      "en": "I will recount it",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 47,
-      "freq": 3,
+      "order": 39,
+      "freq": 10,
+      "forms": [
+        "אֲסַפְּרֶנָּה"
+      ],
+      "aliases": [
+        "w:סַפְּרוּ",
+        "w:אֲסַפְּרֶנָּה",
+        "w:מְסַפְּרִים",
+        "w:וּנְסַפֵּר",
+        "w:תְסַפְּרוּ",
+        "w:נְסַפֵּר"
+      ],
       "root": "ס-פ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וֶעֱזוּז נוֹרְאֹתֶיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ",
         "after": "זֵכֶר רַב־טוּבְךָ יַבִּיעוּ",
+        "word": "אֲסַפְּרֶנָּה",
         "en": "Of Your awesome might, they will speak, and Your greatness I will recount."
       }
     },
     {
-      "id": "w:זֵכֶר",
+      "id": "l:זֵכֶר",
       "type": "vocab",
       "he": "זֵכֶר",
-      "en": "remembrance; mention of",
+      "en": "remembrance; mention; memory",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 48,
-      "freq": 5,
+      "order": 40,
+      "freq": 10,
+      "forms": [
+        "זֵכֶר"
+      ],
+      "aliases": [
+        "w:לְזֵכֶר",
+        "w:זִכְרְךָ",
+        "w:זֵכֶר",
+        "w:זִכְרֶךָ",
+        "w:זִכְרוֹ"
+      ],
       "root": "ז-כ-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "נוֹרְאֹתֶיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶנָּה:",
         "after": "רַב־טוּבְךָ יַבִּיעוּ וְצִדְקָתְךָ",
+        "word": "זֵכֶר",
         "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult."
       }
     },
     {
-      "id": "w:רַב",
+      "id": "l:רַב",
       "type": "vocab",
       "he": "רַב",
-      "en": "abundance of; much",
+      "en": "much; many; great",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 49,
-      "freq": 9,
+      "order": 41,
+      "freq": 62,
+      "forms": [
+        "רַב"
+      ],
+      "aliases": [
+        "w:רַבָּה",
+        "v:rabba",
+        "w:הָרַבִּים",
+        "w:בָרַבִּים",
+        "w:רַבּוֹת",
+        "w:רַב",
+        "w:וְרַב",
+        "w:רַבִּים",
+        "w:וְרַבִּים",
+        "w:רָב",
+        "w:בְרַבִּים"
+      ],
       "root": "ר-ב-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶנָּה: זֵכֶר",
         "after": "טוּבְךָ יַבִּיעוּ וְצִדְקָתְךָ יְרַנֵּנוּ:",
+        "word": "רַב",
         "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult."
       }
     },
     {
-      "id": "w:טוּבְךָ",
+      "id": "l:טוּב",
       "type": "vocab",
-      "he": "טוּבְךָ",
-      "en": "Your goodness",
+      "he": "טוּב",
+      "en": "goodness; good things",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 50,
-      "freq": 7,
+      "order": 42,
+      "freq": 24,
+      "forms": [
+        "טוּבְךָ"
+      ],
+      "aliases": [
+        "w:טוּבְךָ",
+        "w:וּבְטוּבְךָ",
+        "w:וּבְטוּבוֹ",
+        "w:בְטוּבוֹ",
+        "w:מִטּוּבֶךָ",
+        "w:מִטּוּב",
+        "w:בְטוּב",
+        "w:מִטּוּבָהּ"
+      ],
       "root": "ט-ו-ב",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וּגְדֻלָּתְךָ אֲסַפְּרֶנָּה: זֵכֶר רַב־",
         "after": "יַבִּיעוּ וְצִדְקָתְךָ יְרַנֵּנוּ: חַנּוּן",
+        "word": "טוּבְךָ",
         "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult."
       }
     },
     {
-      "id": "w:יַבִּיעוּ",
+      "id": "l:לְהַבִּיעַ",
       "type": "vocab",
-      "he": "יַבִּיעוּ",
-      "en": "(they) will express; pour forth",
+      "he": "לְהַבִּיעַ",
+      "en": "to express; to pour forth",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 51,
+      "order": 43,
       "freq": 4,
+      "forms": [
+        "יַבִּיעוּ"
+      ],
+      "aliases": [
+        "w:יַבִּיעוּ"
+      ],
       "root": "נ-ב-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אֲסַפְּרֶנָּה: זֵכֶר רַב־טוּבְךָ",
         "after": "וְצִדְקָתְךָ יְרַנֵּנוּ: חַנּוּן וְרַחוּם",
+        "word": "יַבִּיעוּ",
         "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult."
       }
     },
     {
-      "id": "w:וְצִדְקָתְךָ",
+      "id": "l:צְדָקָה",
       "type": "vocab",
-      "he": "וְצִדְקָתְךָ",
-      "en": "and Your righteousness",
+      "he": "צְדָקָה",
+      "en": "righteousness; charity",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 52,
-      "freq": 5,
+      "order": 44,
+      "freq": 30,
+      "forms": [
+        "וְצִדְקָתְךָ"
+      ],
+      "aliases": [
+        "w:וְצִדְקָתְךָ",
+        "w:צִדְקוֹתֵינוּ",
+        "w:צִּדְקוֹתֵינוּ",
+        "w:צִדְקָתְךָ",
+        "w:צְדָקוֹת",
+        "w:צְדָקָה",
+        "w:וּצְדָקָה",
+        "w:צִדְקֹתֶיךָ",
+        "w:צִדְקֹתֵינוּ",
+        "w:הַצְּדָקָה"
+      ],
       "root": "צ-ד-ק",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "זֵכֶר רַב־טוּבְךָ יַבִּיעוּ",
         "after": "יְרַנֵּנוּ: חַנּוּן וְרַחוּם יְהֹוָה",
+        "word": "וְצִדְקָתְךָ",
         "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult."
       }
     },
     {
-      "id": "w:יְרַנֵּנוּ",
+      "id": "l:לְרַנֵּן",
       "type": "vocab",
-      "he": "יְרַנֵּנוּ",
-      "en": "(they) will sing joyfully",
+      "he": "לְרַנֵּן",
+      "en": "to sing for joy",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 53,
-      "freq": 4,
+      "order": 45,
+      "freq": 11,
+      "forms": [
+        "יְרַנֵּנוּ"
+      ],
+      "aliases": [
+        "w:יְרַנְּנוּ",
+        "w:יְרַנֵּנוּ",
+        "w:נְרַנְּנָה",
+        "w:הַרְנִינוּ",
+        "w:וִירַנְּנוּ"
+      ],
       "root": "ר-נ-ן",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "רַב־טוּבְךָ יַבִּיעוּ וְצִדְקָתְךָ",
         "after": "חַנּוּן וְרַחוּם יְהֹוָה אֶרֶךְ",
+        "word": "יְרַנֵּנוּ",
         "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult."
       }
     },
     {
-      "id": "w:חַנּוּן",
+      "id": "l:חַנּוּן",
       "type": "vocab",
       "he": "חַנּוּן",
       "en": "gracious",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 54,
-      "freq": 17,
+      "order": 46,
+      "freq": 21,
+      "forms": [
+        "חַנּוּן"
+      ],
+      "aliases": [
+        "w:חַנּוּן",
+        "w:וְחַנּוּן"
+      ],
       "root": "ח-נ-ן",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "טוּבְךָ יַבִּיעוּ וְצִדְקָתְךָ יְרַנֵּנוּ:",
         "after": "וְרַחוּם יְהֹוָה אֶרֶךְ אַפַּיִם",
+        "word": "חַנּוּן",
         "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness."
       }
     },
     {
-      "id": "w:וְרַחוּם",
+      "id": "l:רַחוּם",
       "type": "vocab",
-      "he": "וְרַחוּם",
-      "en": "and merciful",
+      "he": "רַחוּם",
+      "en": "merciful; compassionate",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 55,
-      "freq": 14,
+      "order": 47,
+      "freq": 25,
+      "forms": [
+        "וְרַחוּם"
+      ],
+      "aliases": [
+        "w:רַחוּם",
+        "w:וְרַחוּם"
+      ],
       "root": "ר-ח-ם",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יַבִּיעוּ וְצִדְקָתְךָ יְרַנֵּנוּ: חַנּוּן",
         "after": "יְהֹוָה אֶרֶךְ אַפַּיִם וּגְדָל־",
+        "word": "וְרַחוּם",
         "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness."
       }
     },
     {
-      "id": "w:אֶרֶךְ",
+      "id": "l:אָרֵךְ",
       "type": "vocab",
-      "he": "אֶרֶךְ",
+      "he": "אָרֵךְ",
       "en": "long; slow (to anger)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 56,
+      "order": 48,
       "freq": 8,
+      "forms": [
+        "אֶרֶךְ"
+      ],
+      "aliases": [
+        "w:אֶרֶךְ"
+      ],
       "root": "א-ר-ך",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יְרַנֵּנוּ: חַנּוּן וְרַחוּם יְהֹוָה",
         "after": "אַפַּיִם וּגְדָל־חָסֶד: טוֹב־",
+        "word": "אֶרֶךְ",
         "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness."
       }
     },
     {
-      "id": "w:אַפַּיִם",
+      "id": "l:אַף#anger",
       "type": "vocab",
-      "he": "אַפַּיִם",
-      "en": "anger (אֶרֶךְ אַפַּיִם = slow to anger)",
+      "he": "אַף",
+      "en": "anger; nose",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 57,
-      "freq": 8,
+      "order": 49,
+      "freq": 31,
+      "forms": [
+        "אַפַּיִם"
+      ],
+      "aliases": [
+        "w:אַפְּךָ",
+        "w:בְאַפּוֹ",
+        "w:אַפּוֹ",
+        "w:אַפַּיִם",
+        "w:אַפֶּיךָ",
+        "w:אַפֶּךָ",
+        "w:בְאַפְּךָ",
+        "w:בְאַף"
+      ],
       "root": "א-נ-ף",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "חַנּוּן וְרַחוּם יְהֹוָה אֶרֶךְ",
         "after": "וּגְדָל־חָסֶד: טוֹב־יְהֹוָה",
+        "word": "אַפַּיִם",
         "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness."
       }
     },
     {
-      "id": "w:וּגְדָל",
+      "id": "l:חֶסֶד",
       "type": "vocab",
-      "he": "וּגְדָל",
-      "en": "and great in",
+      "he": "חֶסֶד",
+      "en": "kindness; lovingkindness",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 58,
-      "freq": 3,
-      "root": "ג-ד-ל",
-      "ctx": {
-        "before": "וְרַחוּם יְהֹוָה אֶרֶךְ אַפַּיִם",
-        "after": "חָסֶד: טוֹב־יְהֹוָה לַכֹּל",
-        "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness."
-      }
-    },
-    {
-      "id": "w:חָסֶד",
-      "type": "vocab",
-      "he": "חָסֶד",
-      "en": "kindness (pausal)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 59,
-      "freq": 3,
+      "order": 50,
+      "freq": 91,
+      "forms": [
+        "חָסֶד"
+      ],
+      "aliases": [
+        "w:חֲסָדִים",
+        "v:chasadim",
+        "w:חַסְדְּךָ",
+        "w:וּבְחַסְדְּךָ",
+        "w:וּבְחֶסֶד",
+        "w:חַסְדֶּךָ",
+        "w:חֶסֶד",
+        "w:חַסְדּוֹ",
+        "w:וּלְחֶסֶד",
+        "w:הַחֶסֶד",
+        "w:חַסְדֵּנוּ",
+        "w:וַחֲסָדֶיךָ",
+        "w:בְחַסְדְּךָ",
+        "w:חָסֶד",
+        "w:לְחַסְדּוֹ",
+        "w:חַסְדֵי",
+        "w:בְחֶסֶד",
+        "w:חֲסָדֶיךָ",
+        "w:וָחֶסֶד",
+        "w:כְחַסְדֶּךָ"
+      ],
       "root": "ח-ס-ד",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יְהֹוָה אֶרֶךְ אַפַּיִם וּגְדָל־",
         "after": "טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו",
+        "word": "חָסֶד",
         "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness."
       }
     },
     {
-      "id": "w:טוֹב",
+      "id": "l:טוֹב",
       "type": "vocab",
       "he": "טוֹב",
       "en": "good",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 60,
-      "freq": 36,
+      "order": 51,
+      "freq": 85,
+      "forms": [
+        "טוֹב"
+      ],
+      "aliases": [
+        "w:טוֹב",
+        "w:הַטּוֹב",
+        "w:טוֹבִים",
+        "v:tovim",
+        "w:טּוֹב",
+        "w:הַטֹּבָה",
+        "w:וְטוֹב",
+        "w:הַטּוֹבוֹת",
+        "w:הַטּוֹבִים",
+        "w:וָטוֹב",
+        "w:הַטּוֹבָה",
+        "w:לַטּוֹב"
+      ],
       "root": "ט-ו-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "אֶרֶךְ אַפַּיִם וּגְדָל־חָסֶד:",
         "after": "יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־",
+        "word": "טוֹב",
         "en": "Adonoy is good to all, His mercy encompasses all His works."
       }
     },
     {
-      "id": "w:לַכֹּל",
+      "id": "l:רַחֲמִים",
       "type": "vocab",
-      "he": "לַכֹּל",
-      "en": "to all",
+      "he": "רַחֲמִים",
+      "en": "mercy; compassion",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 61,
-      "freq": 10,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "וּגְדָל־חָסֶד: טוֹב־יְהֹוָה",
-        "after": "וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו:",
-        "en": "Adonoy is good to all, His mercy encompasses all His works."
-      }
-    },
-    {
-      "id": "w:וְרַחֲמָיו",
-      "type": "vocab",
-      "he": "וְרַחֲמָיו",
-      "en": "and His mercies",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 62,
-      "freq": 3,
+      "order": 52,
+      "freq": 107,
+      "forms": [
+        "וְרַחֲמָיו"
+      ],
+      "aliases": [
+        "w:וּבְרַחֲמִים",
+        "w:וּלְרַחֲמִים",
+        "w:וְרַחֲמִים",
+        "w:רַחֲמָיו",
+        "w:רַחֲמֶיךָ",
+        "w:הָרַחֲמִים",
+        "w:וְרַחֲמָיו",
+        "w:בְרַחֲמִים",
+        "w:בְרַחֲמֶיךָ",
+        "w:רַחֲמִים",
+        "w:בְרַחֲמָיו"
+      ],
       "root": "ר-ח-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "חָסֶד: טוֹב־יְהֹוָה לַכֹּל",
         "after": "עַל־כָּל־מַעֲשָׂיו: יוֹדוּךָ",
+        "word": "וְרַחֲמָיו",
         "en": "Adonoy is good to all, His mercy encompasses all His works."
       }
     },
     {
-      "id": "v:al",
+      "id": "l:עַל",
       "type": "vocab",
       "he": "עַל",
-      "en": "on; upon; about",
+      "en": "on; upon; about; over",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 63,
-      "freq": 249,
-      "partOfSpeech": "preposition",
+      "order": 53,
+      "freq": 557,
+      "forms": [
+        "עַל"
+      ],
+      "aliases": [
+        "w:עַל",
+        "v:al",
+        "w:וְעַל",
+        "w:עֲלֵיהֶם",
+        "w:עָלַי",
+        "w:מֵעָלֵינוּ",
+        "w:עָלֵינוּ",
+        "w:עָלֶיהָ",
+        "w:עָלָיו",
+        "w:עָלָי",
+        "w:עֲלֵהֶם",
+        "w:וְעָלֵינוּ",
+        "w:עָלֶיךָ",
+        "w:עֲלֵי",
+        "w:עֲלֵיכֶם"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו",
         "after": "כָּל־מַעֲשָׂיו: יוֹדוּךָ יְהֹוָה",
+        "word": "עַל",
         "en": "Adonoy is good to all, His mercy encompasses all His works."
       }
     },
     {
-      "id": "w:כָל",
+      "id": "l:לְהוֹדוֹת",
       "type": "vocab",
-      "he": "כָּל",
-      "en": "all; every",
+      "he": "לְהוֹדוֹת",
+      "en": "to thank; to praise; to acknowledge",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 64,
-      "freq": 245,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־",
-        "after": "מַעֲשָׂיו: יוֹדוּךָ יְהֹוָה כָּל־",
-        "en": "Adonoy is good to all, His mercy encompasses all His works."
-      }
-    },
-    {
-      "id": "w:מַעֲשָׂיו",
-      "type": "vocab",
-      "he": "מַעֲשָׂיו",
-      "en": "His works",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 65,
-      "freq": 7,
-      "root": "ע-ש-ה",
-      "ctx": {
-        "before": "לַכֹּל וְרַחֲמָיו עַל־כָּל־",
-        "after": "יוֹדוּךָ יְהֹוָה כָּל־מַעֲשֶׂיךָ",
-        "en": "Adonoy is good to all, His mercy encompasses all His works."
-      }
-    },
-    {
-      "id": "w:יוֹדוּךָ",
-      "type": "vocab",
-      "he": "יוֹדוּךָ",
-      "en": "(they) will thank You",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 66,
-      "freq": 14,
+      "order": 54,
+      "freq": 64,
+      "forms": [
+        "יוֹדוּךָ"
+      ],
+      "aliases": [
+        "w:מוֹדֶה",
+        "v:modeh",
+        "w:וּמוֹדֶה",
+        "w:לְהוֹדוֹת",
+        "w:וְהוֹדוּ",
+        "w:הֲיוֹדְךָ",
+        "w:אוֹדֶךָּ",
+        "w:הוֹדוּ",
+        "w:יוֹדוּךָ",
+        "w:מוֹדִים",
+        "w:נוֹדֶה",
+        "w:וְנוֹדֶה",
+        "w:יוֹדֶה",
+        "w:וּמוֹדִים"
+      ],
       "root": "י-ד-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו:",
         "after": "יְהֹוָה כָּל־מַעֲשֶׂיךָ וַחֲסִידֶיךָ",
+        "word": "יוֹדוּךָ",
         "en": "All Your works will thank You, Adonoy, and Your pious ones will bless You."
       }
     },
     {
-      "id": "w:וַחֲסִידֶיךָ",
+      "id": "l:חָסִיד",
       "type": "vocab",
-      "he": "וַחֲסִידֶיךָ",
-      "en": "and Your pious ones",
+      "he": "חָסִיד",
+      "en": "pious; devoted; kind",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 67,
-      "freq": 4,
+      "order": 55,
+      "freq": 18,
+      "forms": [
+        "וַחֲסִידֶיךָ",
+        "וְחָסִיד"
+      ],
+      "aliases": [
+        "w:חֲסִידָיו",
+        "w:וַחֲסִידֶיךָ",
+        "w:וְחָסִיד",
+        "w:חֲסִידִים",
+        "w:הַחֲסִידִים",
+        "w:חָסִיד"
+      ],
       "root": "ח-ס-ד",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יוֹדוּךָ יְהֹוָה כָּל־מַעֲשֶׂיךָ",
         "after": "יְבָרְכוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ",
+        "word": "וַחֲסִידֶיךָ",
         "en": "All Your works will thank You, Adonoy, and Your pious ones will bless You."
       }
     },
     {
-      "id": "w:יְבָרְכוּכָה",
+      "id": "l:מַלְכוּת",
       "type": "vocab",
-      "he": "יְבָרְכוּכָה",
-      "en": "(they) will bless You",
+      "he": "מַלְכוּת",
+      "en": "kingship; kingdom; sovereignty",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 68,
-      "freq": 3,
-      "root": "ב-ר-ך",
-      "ctx": {
-        "before": "יְהֹוָה כָּל־מַעֲשֶׂיךָ וַחֲסִידֶיךָ",
-        "after": "כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ",
-        "en": "All Your works will thank You, Adonoy, and Your pious ones will bless You."
-      }
-    },
-    {
-      "id": "w:מַלְכוּתְךָ",
-      "type": "vocab",
-      "he": "מַלְכוּתְךָ",
-      "en": "Your kingship; Your kingdom",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 69,
-      "freq": 9,
+      "order": 56,
+      "freq": 64,
+      "forms": [
+        "מַלְכוּתְךָ",
+        "מַלְכוּתוֹ",
+        "מַלְכוּת",
+        "מַלְכוּתֵהּ"
+      ],
+      "aliases": [
+        "w:מַלְכוּתוֹ",
+        "v:malchuto",
+        "w:וּמַלְכוּתוֹ",
+        "w:מַלְכוּתֵהּ",
+        "w:מַלְכוּתְךָ",
+        "w:מַלְכוּת",
+        "w:וּמַלְכוּת",
+        "w:וּמַלְכוּתָא",
+        "w:בְמַלְכוּת",
+        "w:מַלְכוּתֶךָ",
+        "w:הַמַּלְכוּת"
+      ],
       "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מַעֲשֶׂיךָ וַחֲסִידֶיךָ יְבָרְכוּכָה: כְּבוֹד",
         "after": "יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּרוּ: לְהוֹדִיעַ",
+        "word": "מַלְכוּתְךָ",
         "en": "Of the honor of Your kingship, they will speak, and Your might they will declare."
       }
     },
     {
-      "id": "w:וּגְבוּרָתְךָ",
+      "id": "l:לְדַבֵּר",
       "type": "vocab",
-      "he": "וּגְבוּרָתְךָ",
-      "en": "and Your might",
+      "he": "לְדַבֵּר",
+      "en": "to speak",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 70,
-      "freq": 3,
-      "root": "ג-ב-ר",
-      "ctx": {
-        "before": "יְבָרְכוּכָה: כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ",
-        "after": "יְדַבֵּרוּ: לְהוֹדִיעַ לִבְנֵי הָאָדָם",
-        "en": "Of the honor of Your kingship, they will speak, and Your might they will declare."
-      }
-    },
-    {
-      "id": "w:יְדַבֵּרוּ",
-      "type": "vocab",
-      "he": "יְדַבֵּרוּ",
-      "en": "(they) will speak",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 71,
-      "freq": 3,
+      "order": 57,
+      "freq": 33,
+      "forms": [
+        "יְדַבֵּרוּ",
+        "יְדַבֶּר"
+      ],
+      "aliases": [
+        "w:וַיְדַבֵּר",
+        "w:וְדוֹבֵר",
+        "w:וְדִבַּרְתָּ",
+        "v:vedibarta",
+        "w:יְדַבֵּרוּ",
+        "w:יְדַבֶּר",
+        "w:לְדַבֵּר",
+        "w:דַבֵּר",
+        "w:דִבַּרְתָּ",
+        "w:מִדַּבֵּר",
+        "w:דִבַּרְנוּ",
+        "w:נְּדַבֵּר",
+        "w:יְדַבְּרוּ",
+        "w:אֲדַבְּרָה",
+        "w:דִבֶּר"
+      ],
       "root": "ד-ב-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ",
         "after": "לְהוֹדִיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו",
+        "word": "יְדַבֵּרוּ",
         "en": "Of the honor of Your kingship, they will speak, and Your might they will declare."
       }
     },
     {
-      "id": "w:לְהוֹדִיעַ",
+      "id": "l:לְהוֹדִיעַ",
       "type": "vocab",
       "he": "לְהוֹדִיעַ",
-      "en": "to make known",
+      "en": "to make known; to inform",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 72,
-      "freq": 3,
+      "order": 58,
+      "freq": 8,
+      "forms": [
+        "לְהוֹדִיעַ"
+      ],
+      "aliases": [
+        "w:הוֹדִיעוּ",
+        "w:לְהוֹדִיעַ",
+        "w:כְהוֹדַעְתָּ",
+        "w:וְהוֹדַעְתָּם",
+        "w:שֶׁהוֹדַעְתָּנוּ"
+      ],
       "root": "י-ד-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּרוּ:",
         "after": "לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד",
+        "word": "לְהוֹדִיעַ",
         "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
       }
     },
     {
-      "id": "w:לִבְנֵי",
+      "id": "l:בֵן",
       "type": "vocab",
-      "he": "לִבְנֵי",
-      "en": "to the children of",
+      "he": "בֵּן",
+      "en": "son; child",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 73,
-      "freq": 11,
+      "order": 59,
+      "freq": 129,
+      "forms": [
+        "לִבְנֵי"
+      ],
+      "aliases": [
+        "w:וּבְנֵי",
+        "w:בִבְנֵי",
+        "w:לְבִנְךָ",
+        "w:בְבָנֶיךָ",
+        "w:בִנְךָ",
+        "w:בָנַי",
+        "w:בֶן",
+        "w:בְנוֹ",
+        "w:בְנִי",
+        "w:מִבֶּן",
+        "w:בְנֵי",
+        "w:לְבָנֶיךָ",
+        "v:levanecha",
+        "w:וּבָנָיו",
+        "w:בָנָיו",
+        "w:וְלִבְנֵיהֶם",
+        "w:לִבְנֵי",
+        "w:בְבֶן",
+        "w:בָנַיִךְ",
+        "w:בְנֵיכֶם",
+        "w:בָנֵינוּ",
+        "w:לִבְנֵיהֶם",
+        "w:בְנֵיהֶם",
+        "w:בָנֶיךָ",
+        "w:מִבְּנֵי",
+        "w:בָנִים",
+        "w:וּבְנֵיהֶם",
+        "w:בָנָיךְ",
+        "w:וְלִבְנֵי",
+        "w:וּבִנְךָ",
+        "w:לְבֶן"
+      ],
       "root": "ב-נ-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּרוּ: לְהוֹדִיעַ",
         "after": "הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר",
+        "word": "לִבְנֵי",
         "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
       }
     },
     {
-      "id": "w:הָאָדָם",
+      "id": "l:אָדָם",
       "type": "vocab",
-      "he": "הָאָדָם",
-      "en": "the man; mankind",
+      "he": "אָדָם",
+      "en": "person; man; mankind",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 74,
-      "freq": 6,
+      "order": 60,
+      "freq": 37,
+      "forms": [
+        "הָאָדָם"
+      ],
+      "aliases": [
+        "w:הָאָדָם",
+        "w:שֶׁאָדָם",
+        "w:אָדָם",
+        "w:בָאָדָם",
+        "w:מֵאָדָם",
+        "w:לְאָדָם",
+        "w:כְאָדָם",
+        "w:וְאָדָם"
+      ],
       "root": "א-ד-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וּגְבוּרָתְךָ יְדַבֵּרוּ: לְהוֹדִיעַ לִבְנֵי",
         "after": "גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ:",
+        "word": "הָאָדָם",
         "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
       }
     },
     {
-      "id": "w:גְבוּרֹתָיו",
+      "id": "l:מֶמְשָׁלָה",
       "type": "vocab",
-      "he": "גְּבוּרֹתָיו",
-      "en": "His mighty acts",
+      "he": "מֶמְשָׁלָה",
+      "en": "dominion; rule; government",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 75,
-      "freq": 3,
-      "root": "ג-ב-ר",
-      "ctx": {
-        "before": "יְדַבֵּרוּ: לְהוֹדִיעַ לִבְנֵי הָאָדָם",
-        "after": "וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ",
-        "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
-      }
-    },
-    {
-      "id": "w:וּכְבוֹד",
-      "type": "vocab",
-      "he": "וּכְבוֹד",
-      "en": "and the glory of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 76,
-      "freq": 3,
-      "root": "כ-ב-ד",
-      "ctx": {
-        "before": "לְהוֹדִיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו",
-        "after": "הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת",
-        "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
-      }
-    },
-    {
-      "id": "v:malchuto",
-      "type": "vocab",
-      "he": "מַלְכוּתוֹ",
-      "en": "His kingdom; His sovereignty",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 77,
-      "freq": 10,
-      "root": "מ-ל-ך",
-      "partOfSpeech": "noun + suffix",
-      "ctx": {
-        "before": "הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר",
-        "after": "מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים",
-        "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
-      }
-    },
-    {
-      "id": "w:מַלְכוּת",
-      "type": "vocab",
-      "he": "מַלְכוּת",
-      "en": "kingship of; kingdom of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 78,
-      "freq": 9,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְךָ",
-        "after": "כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־",
-        "en": "Your kingship is the kingship for all times, and Your dominion is in every generation."
-      }
-    },
-    {
-      "id": "w:עֹלָמִים",
-      "type": "vocab",
-      "he": "עֹלָמִים",
-      "en": "eternities; worlds",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 79,
-      "freq": 3,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "מַלְכוּתוֹ: מַלְכוּתְךָ מַלְכוּת כָּל־",
-        "after": "וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר:",
-        "en": "Your kingship is the kingship for all times, and Your dominion is in every generation."
-      }
-    },
-    {
-      "id": "w:וּמֶמְשַׁלְתְּךָ",
-      "type": "vocab",
-      "he": "וּמֶמְשַׁלְתְּךָ",
-      "en": "and Your dominion",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 80,
-      "freq": 3,
+      "order": 61,
+      "freq": 5,
+      "forms": [
+        "וּמֶמְשַׁלְתְּךָ"
+      ],
+      "aliases": [
+        "w:וְהַמֶּמְשָׁלָה",
+        "w:וּמֶמְשַׁלְתְּךָ",
+        "w:וּמֶמְשָׁלָה"
+      ],
       "root": "מ-ש-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים",
         "after": "בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ",
+        "word": "וּמֶמְשַׁלְתְּךָ",
         "en": "Your kingship is the kingship for all times, and Your dominion is in every generation."
       }
     },
     {
-      "id": "w:וָדֹר",
+      "id": "l:לִסְמֹךְ",
       "type": "vocab",
-      "he": "וָדֹר",
-      "en": "and generation",
+      "he": "לִסְמֹךְ",
+      "en": "to support; to rely on",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 81,
-      "freq": 10,
-      "root": "ד-ו-ר",
-      "ctx": {
-        "before": "עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר",
-        "after": "סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים",
-        "en": "Your kingship is the kingship for all times, and Your dominion is in every generation."
-      }
-    },
-    {
-      "id": "w:סוֹמֵךְ",
-      "type": "vocab",
-      "he": "סוֹמֵךְ",
-      "en": "supports; upholds",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 82,
-      "freq": 6,
+      "order": 62,
+      "freq": 9,
+      "forms": [
+        "סוֹמֵךְ"
+      ],
+      "aliases": [
+        "w:סוֹמֵךְ",
+        "w:סָמִיכְנָא",
+        "w:יִסְמְכֵנִי",
+        "w:וְתִסְמְכֵנוּ"
+      ],
       "root": "ס-מ-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר:",
         "after": "יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף",
+        "word": "סוֹמֵךְ",
         "en": "Adonoy supports all the fallen, and straightens all the bent."
       }
     },
     {
-      "id": "w:לְכָל",
+      "id": "l:לִנְפֹּל",
       "type": "vocab",
-      "he": "לְכָל",
-      "en": "to all; for all",
+      "he": "לִנְפֹּל",
+      "en": "to fall",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 83,
-      "freq": 47,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה",
-        "after": "הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים:",
-        "en": "Adonoy supports all the fallen, and straightens all the bent."
-      }
-    },
-    {
-      "id": "w:הַנֹּפְלִים",
-      "type": "vocab",
-      "he": "הַנֹּפְלִים",
-      "en": "those who fall; the fallen",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 84,
-      "freq": 3,
+      "order": 63,
+      "freq": 25,
+      "forms": [
+        "הַנֹּפְלִים"
+      ],
+      "aliases": [
+        "w:הַנֹּפְלִים",
+        "w:תִפֹּל",
+        "w:נוֹפְלִים",
+        "w:נִפְּלָה",
+        "w:אֶפֹּלָה",
+        "w:וְנָפָלוּ",
+        "w:וְיִפֹּלוּ",
+        "w:תִפֹּלוּ",
+        "w:וַיִּפְּלוּ",
+        "w:יִפֹּל",
+        "w:הַנּוֹפָלֶת"
+      ],
       "root": "נ-פ-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־",
         "after": "וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־",
+        "word": "הַנֹּפְלִים",
         "en": "Adonoy supports all the fallen, and straightens all the bent."
       }
     },
     {
-      "id": "w:וְזוֹקֵף",
+      "id": "l:לִזְקֹף",
       "type": "vocab",
-      "he": "וְזוֹקֵף",
-      "en": "and straightens",
+      "he": "לִזְקֹף",
+      "en": "to straighten; to raise up",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 85,
-      "freq": 3,
+      "order": 64,
+      "freq": 5,
+      "forms": [
+        "וְזוֹקֵף"
+      ],
+      "aliases": [
+        "w:זוֹקֵף",
+        "w:וְזוֹקֵף",
+        "w:זֹקֵף"
+      ],
       "root": "ז-ק-ף",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים",
         "after": "לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל",
+        "word": "וְזוֹקֵף",
         "en": "Adonoy supports all the fallen, and straightens all the bent."
       }
     },
     {
-      "id": "w:הַכְּפוּפִים",
+      "id": "l:כָפוּף",
       "type": "vocab",
-      "he": "הַכְּפוּפִים",
-      "en": "the bent; those bowed down",
+      "he": "כָּפוּף",
+      "en": "bent; bowed down",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 86,
-      "freq": 3,
+      "order": 65,
+      "freq": 5,
+      "forms": [
+        "הַכְּפוּפִים"
+      ],
+      "aliases": [
+        "w:כְפוּפִים",
+        "w:הַכְּפוּפִים"
+      ],
       "root": "כ-פ-ף",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־",
         "after": "עֵינֵי־כֹל אֵלֶיךָ יְשַׂבֵּרוּ",
+        "word": "הַכְּפוּפִים",
         "en": "Adonoy supports all the fallen, and straightens all the bent."
       }
     },
     {
-      "id": "w:עֵינֵי",
+      "id": "l:עַיִן",
       "type": "vocab",
-      "he": "עֵינֵי",
-      "en": "eyes of",
+      "he": "עַיִן",
+      "en": "eye",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 87,
-      "freq": 3,
+      "order": 66,
+      "freq": 59,
+      "forms": [
+        "עֵינֵי"
+      ],
+      "aliases": [
+        "w:עֵינֶיךָ",
+        "v:einecha",
+        "w:מֵעֵינָי",
+        "w:בְעֵינֶיךָ",
+        "w:וּבְעֵינֵי",
+        "w:עֵינָיו",
+        "w:לְעֵינֵיכֶם",
+        "w:כְעֵין",
+        "w:עֵינֵי",
+        "w:לְעֵינֵי",
+        "w:עֵינֵינוּ",
+        "w:עֵינֵיכֶם",
+        "w:לְעֵינֵינוּ",
+        "w:עֵינִי",
+        "w:עַיִן",
+        "w:עֵינַי",
+        "w:עֵינָי",
+        "w:עָיִן",
+        "w:בְעֵינָיו",
+        "w:בְעֵינֵי"
+      ],
       "root": "ע-י-ן",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים:",
         "after": "כֹל אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה",
+        "word": "עֵינֵי",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:כֹל",
+      "id": "l:אֶל",
       "type": "vocab",
-      "he": "כֹּל",
-      "en": "all; everything",
+      "he": "אֶל",
+      "en": "to; toward",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 88,
-      "freq": 17,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "וְזוֹקֵף לְכָל־הַכְּפוּפִים: עֵינֵי־",
-        "after": "אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־",
-        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
-      }
-    },
-    {
-      "id": "w:אֵלֶיךָ",
-      "type": "vocab",
-      "he": "אֵלֶיךָ",
-      "en": "to you; toward you",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 89,
-      "freq": 30,
+      "order": 67,
+      "freq": 115,
+      "forms": [
+        "אֵלֶיךָ"
+      ],
+      "aliases": [
+        "w:אֵלֶיךָ",
+        "w:אֶל",
+        "w:אֵלָיו",
+        "w:אֲלֵיכֶם",
+        "w:אֲלֵהֶם",
+        "w:וְאֶל",
+        "w:אֵלֵינוּ",
+        "w:אֵלַי"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל",
         "after": "יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־לָהֶם",
+        "word": "אֵלֶיךָ",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:יְשַׂבֵּרוּ",
+      "id": "l:לְשַׂבֵּר",
       "type": "vocab",
-      "he": "יְשַׂבֵּרוּ",
-      "en": "(they) look hopefully; wait",
+      "he": "לְשַׂבֵּר",
+      "en": "to hope; to wait expectantly",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 90,
-      "freq": 3,
+      "order": 68,
+      "freq": 4,
+      "forms": [
+        "יְשַׂבֵּרוּ"
+      ],
+      "aliases": [
+        "w:יְשַׂבֵּרוּ",
+        "w:יְשַׂבֵּרוּן"
+      ],
       "root": "ש-ב-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "הַכְּפוּפִים: עֵינֵי־כֹל אֵלֶיךָ",
         "after": "וְאַתָּה נוֹתֵן־לָהֶם אֶת־",
+        "word": "יְשַׂבֵּרוּ",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:וְאַתָּה",
+      "id": "l:אַתָּה",
       "type": "vocab",
-      "he": "וְאַתָּה",
-      "en": "and You",
+      "he": "אַתָּה",
+      "en": "you (m. sg.)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 91,
-      "freq": 31,
+      "order": 69,
+      "freq": 318,
+      "forms": [
+        "וְאַתָּה"
+      ],
+      "aliases": [
+        "w:אַתָּה",
+        "v:ata",
+        "w:וְאַתָּה",
+        "w:אָתָּה",
+        "w:שָׁאַתָּה"
+      ],
+      "partOfSpeech": "pronoun",
       "ctx": {
         "before": "עֵינֵי־כֹל אֵלֶיךָ יְשַׂבֵּרוּ",
         "after": "נוֹתֵן־לָהֶם אֶת־אָכְלָם",
+        "word": "וְאַתָּה",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:נוֹתֵן",
+      "id": "l:לָתֵת",
       "type": "vocab",
-      "he": "נוֹתֵן",
-      "en": "giver of; gives",
+      "he": "לָתֵת",
+      "en": "to give; to put; to grant",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 92,
-      "freq": 10,
+      "order": 70,
+      "freq": 128,
+      "forms": [
+        "נוֹתֵן"
+      ],
+      "aliases": [
+        "w:שֶׁנָּתַתָּ",
+        "w:וְנָתַן",
+        "w:נוֹתֵן",
+        "w:לָתֶת",
+        "w:וּנְתָנָהּ",
+        "w:נְתָנוֹ",
+        "w:נָתַן",
+        "w:הַנּוֹתֵן",
+        "w:וּתְנֵנוּ",
+        "w:וְלָתֶת",
+        "w:אֶתֵּן",
+        "w:וְנָתַתָּ",
+        "w:וְנָתַתָּה",
+        "w:שֶׁיִּתֵּן",
+        "w:וְתֵן",
+        "w:תְנוּ",
+        "w:נֹתֵן",
+        "w:תִתֶּן",
+        "w:הַנֹּתֵן",
+        "w:לָתֵת",
+        "w:וַתִּתֵּן",
+        "w:וְנוֹתְנִים",
+        "w:יִתֵּנוּ",
+        "w:וְנָתַתִּי",
+        "w:תִתֵּן",
+        "w:וְנָתְנוּ",
+        "w:נָתַתָּ",
+        "w:תִתְּנֵנוּ",
+        "w:שֶׁנָּתַן",
+        "w:וּתְנוּ",
+        "w:הַנְּתוּנִים",
+        "w:נָתַתִּי",
+        "w:יִתֶּן",
+        "w:יִתְּנוּ",
+        "w:תִתְּנֵנִי",
+        "w:יִתֵּן",
+        "w:הַנְּתוּנָה",
+        "w:וְיִתֶּן",
+        "w:וּנְתָנָם",
+        "w:וַיִּתְּנֵם",
+        "w:נָתְנָה",
+        "w:וְתִתְּנֵנוּ"
+      ],
       "root": "נ-ת-ן",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "כֹל אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה",
         "after": "לָהֶם אֶת־אָכְלָם בְּעִתּוֹ:",
+        "word": "נוֹתֵן",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:לָהֶם",
+      "id": "l:אֵת#obj",
       "type": "vocab",
-      "he": "לָהֶם",
-      "en": "to them; for them",
+      "he": "אֵת",
+      "en": "(marks the definite direct object)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 93,
-      "freq": 24,
-      "ctx": {
-        "before": "אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־",
-        "after": "אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵחַ",
-        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
-      }
-    },
-    {
-      "id": "w:אֶת",
-      "type": "vocab",
-      "he": "אֶת",
-      "en": "(marks the direct object)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 94,
-      "freq": 284,
+      "order": 71,
+      "freq": 398,
+      "forms": [
+        "אֶת",
+        "וְאֶת",
+        "וְאֵת"
+      ],
+      "aliases": [
+        "w:אֶת",
+        "w:אֶתְכֶם",
+        "w:אֵת",
+        "v:et",
+        "w:וְאֶת",
+        "w:וְאֵת",
+        "w:אֹתוֹ",
+        "w:אוֹתוֹ",
+        "w:אוֹתָם",
+        "w:אֹתָהּ",
+        "w:אֹתָם",
+        "w:אוֹתָהּ",
+        "w:אוֹתָנוּ",
+        "w:אוֹתִי",
+        "w:אֹתְךָ",
+        "w:אֹתִי",
+        "w:אוֹתָךְ"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־לָהֶם",
         "after": "אָכְלָם בְּעִתּוֹ: פּוֹתֵחַ אֶת־",
+        "word": "אֶת",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:אָכְלָם",
+      "id": "l:אֹכֶל",
       "type": "vocab",
-      "he": "אָכְלָם",
-      "en": "their food",
+      "he": "אֹכֶל",
+      "en": "food",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 95,
+      "order": 72,
       "freq": 5,
+      "forms": [
+        "אָכְלָם"
+      ],
+      "aliases": [
+        "w:אָכְלָם"
+      ],
       "root": "א-כ-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וְאַתָּה נוֹתֵן־לָהֶם אֶת־",
         "after": "בְּעִתּוֹ: פּוֹתֵחַ אֶת־יָדֶךָ",
+        "word": "אָכְלָם",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:בְעִתּוֹ",
+      "id": "l:עֵת",
       "type": "vocab",
-      "he": "בְּעִתּוֹ",
-      "en": "in its time; at its proper time",
+      "he": "עֵת",
+      "en": "time; season",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 96,
-      "freq": 8,
+      "order": 73,
+      "freq": 41,
+      "forms": [
+        "בְּעִתּוֹ"
+      ],
+      "aliases": [
+        "w:עֵת",
+        "w:לְעֵת",
+        "w:בְעֵת",
+        "w:בָעֵת",
+        "w:וּבָעֵת",
+        "w:בְעִתּוֹ",
+        "w:וְעֵת",
+        "w:עִתָּם",
+        "w:עִתִּים",
+        "w:עִתֶּיךָ"
+      ],
       "root": "ע-ת-ת",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "נוֹתֵן־לָהֶם אֶת־אָכְלָם",
         "after": "פּוֹתֵחַ אֶת־יָדֶךָ וּמַשְׂבִּיעַ",
+        "word": "בְּעִתּוֹ",
         "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
       }
     },
     {
-      "id": "w:פוֹתֵחַ",
+      "id": "l:לִפְתֹּחַ",
       "type": "vocab",
-      "he": "פּוֹתֵחַ",
-      "en": "opens",
+      "he": "לִפְתֹּחַ",
+      "en": "to open",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 97,
-      "freq": 6,
+      "order": 74,
+      "freq": 24,
+      "forms": [
+        "פּוֹתֵחַ"
+      ],
+      "aliases": [
+        "w:פוֹתֵחַ",
+        "w:פִתַּחְתָּ",
+        "w:פוֹתְחִים",
+        "w:תִפְתָּח",
+        "v:tiftach",
+        "w:פְתַח",
+        "w:הַפּוֹתֵחַ",
+        "w:דְתִפְתַּח",
+        "w:יִפְתַּח",
+        "w:תִפְתַּח",
+        "w:הַפְּתוּחָה"
+      ],
       "root": "פ-ת-ח",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "לָהֶם אֶת־אָכְלָם בְּעִתּוֹ:",
         "after": "אֶת־יָדֶךָ וּמַשְׂבִּיעַ לְכָל־",
+        "word": "פּוֹתֵחַ",
         "en": "You open Your hand and satisfy the desire of every living being."
       }
     },
     {
-      "id": "v:yadecha",
+      "id": "l:יָד",
       "type": "vocab",
-      "he": "יָדֶךָ",
-      "en": "your hand; your arm",
+      "he": "יָד",
+      "en": "hand",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 98,
-      "freq": 13,
-      "partOfSpeech": "noun + suffix",
-      "notes": "From יָד (hand).",
+      "order": 75,
+      "freq": 120,
+      "forms": [
+        "יָדֶךָ"
+      ],
+      "aliases": [
+        "w:יָדָיִם",
+        "w:יְדֵי",
+        "w:יָדֶךָ",
+        "v:yadecha",
+        "w:הַיָּד",
+        "w:יָד",
+        "w:יָדְךָ",
+        "w:בְיָד",
+        "w:יָדְכָה",
+        "w:בְיָדוֹ",
+        "w:יַד",
+        "w:לִידֵי",
+        "w:יָדוֹ",
+        "w:יָדֶיךָ",
+        "w:יְדֵיהֶם",
+        "w:בְיָדָם",
+        "w:וּבְיָדְךָ",
+        "w:מִיַּד",
+        "w:יָדִי",
+        "w:יֶדְכֶם",
+        "w:בְיָדֶךָ",
+        "w:בְיַד",
+        "w:יָדֵינוּ",
+        "w:וּמִיַּד",
+        "w:וּבְיַד",
+        "w:בִידֵי",
+        "w:בְיָדֵינוּ",
+        "w:בְיָדְךָ",
+        "w:לְיָדְךָ",
+        "w:יָדָיו",
+        "w:יָדָים"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "אָכְלָם בְּעִתּוֹ: פּוֹתֵחַ אֶת־",
         "after": "וּמַשְׂבִּיעַ לְכָל־חַי רָצוֹן:",
+        "word": "יָדֶךָ",
         "en": "You open Your hand and satisfy the desire of every living being."
       }
     },
     {
-      "id": "w:וּמַשְׂבִּיעַ",
+      "id": "l:לְהַשְׂבִּיעַ",
       "type": "vocab",
-      "he": "וּמַשְׂבִּיעַ",
-      "en": "and satisfies",
+      "he": "לְהַשְׂבִּיעַ",
+      "en": "to satisfy",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 99,
-      "freq": 5,
+      "order": 76,
+      "freq": 14,
+      "forms": [
+        "וּמַשְׂבִּיעַ"
+      ],
+      "aliases": [
+        "w:וּמַשְׂבִּיעַ",
+        "w:יַשְׂבִּיעֵךְ",
+        "w:וְשַׂבְּעֵנוּ",
+        "w:אַשְׂבִּיעֶךָּ",
+        "w:אַשְׂבִּיעֵהוּ"
+      ],
       "root": "ש-ב-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "בְּעִתּוֹ: פּוֹתֵחַ אֶת־יָדֶךָ",
         "after": "לְכָל־חַי רָצוֹן: צַדִּיק",
+        "word": "וּמַשְׂבִּיעַ",
         "en": "You open Your hand and satisfy the desire of every living being."
       }
     },
     {
-      "id": "v:chai",
+      "id": "l:חַי",
       "type": "vocab",
       "he": "חַי",
       "en": "living; alive",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 100,
-      "freq": 15,
+      "order": 77,
+      "freq": 24,
+      "forms": [
+        "חַי"
+      ],
+      "aliases": [
+        "w:חַי",
+        "v:chai",
+        "w:וְחַי",
+        "w:חֵי",
+        "w:חָיִים",
+        "w:חָי"
+      ],
       "root": "ח-י-ה",
       "partOfSpeech": "adjective",
       "ctx": {
         "before": "אֶת־יָדֶךָ וּמַשְׂבִּיעַ לְכָל־",
         "after": "רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־",
+        "word": "חַי",
         "en": "You open Your hand and satisfy the desire of every living being."
       }
     },
     {
-      "id": "w:רָצוֹן",
+      "id": "l:רָצוֹן",
       "type": "vocab",
       "he": "רָצוֹן",
       "en": "will; desire; favor",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 101,
-      "freq": 33,
+      "order": 78,
+      "freq": 73,
+      "forms": [
+        "רָצוֹן",
+        "רְצוֹן"
+      ],
+      "aliases": [
+        "w:רָצוֹן",
+        "w:כִרְצוֹנוֹ",
+        "w:רְצוֹנֶךָ",
+        "w:בִרְצוֹנוֹ",
+        "w:בִרְצוֹנְךָ",
+        "w:רְצוֹן",
+        "w:וּבְרָצוֹן",
+        "w:בְרָצוֹן",
+        "w:לְרָצוֹן",
+        "w:וּלְרָצוֹן",
+        "w:רְצוֹנוֹ",
+        "w:וּבִרְצוֹנְךָ"
+      ],
       "root": "ר-צ-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יָדֶךָ וּמַשְׂבִּיעַ לְכָל־חַי",
         "after": "צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו",
+        "word": "רָצוֹן",
         "en": "You open Your hand and satisfy the desire of every living being."
       }
     },
     {
-      "id": "w:צַדִּיק",
+      "id": "l:צַדִּיק",
       "type": "vocab",
-      "he": "צַדִּיק",
-      "en": "righteous; just",
+      "he": "צַדִּיק",
+      "en": "righteous",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 102,
-      "freq": 7,
+      "order": 79,
+      "freq": 22,
+      "forms": [
+        "צַדִּיק"
+      ],
+      "aliases": [
+        "w:צַדִּיק",
+        "w:צַדִּיקִים",
+        "w:הַצַּדִּיקִים",
+        "w:לַצַּדִּיקִים",
+        "w:צַדִּיקַיָּא",
+        "w:צַדִיקִים"
+      ],
       "root": "צ-ד-ק",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "וּמַשְׂבִּיעַ לְכָל־חַי רָצוֹן:",
         "after": "יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד",
+        "word": "צַדִּיק",
         "en": "Adonoy is just in all His ways and benevolent in all His deeds."
       }
     },
     {
-      "id": "w:דְרָכָיו",
+      "id": "l:דֶרֶךְ",
       "type": "vocab",
-      "he": "דְּרָכָיו",
-      "en": "His ways",
+      "he": "דֶּרֶךְ",
+      "en": "way; road; path",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 103,
-      "freq": 3,
+      "order": 80,
+      "freq": 35,
+      "forms": [
+        "דְּרָכָיו"
+      ],
+      "aliases": [
+        "w:בַדֶּרֶךְ",
+        "v:vaderech",
+        "w:דְרָכָיו",
+        "w:וְדֶרֶךְ",
+        "w:דַרְכֶּךָ",
+        "w:דְרָכֵינוּ",
+        "w:דְרָכֶיהָ",
+        "w:דַרְכֵי",
+        "w:בִדְרָכַי",
+        "w:דְרָכֶיךָ",
+        "w:דְרָכָו",
+        "w:בִדְרָכָיו",
+        "w:לְדַרְכּוֹ"
+      ],
       "root": "ד-ר-ך",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־",
         "after": "וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב",
+        "word": "דְּרָכָיו",
         "en": "Adonoy is just in all His ways and benevolent in all His deeds."
       }
     },
     {
-      "id": "w:וְחָסִיד",
-      "type": "vocab",
-      "he": "וְחָסִיד",
-      "en": "and kind; benevolent",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 104,
-      "freq": 3,
-      "root": "ח-ס-ד",
-      "ctx": {
-        "before": "צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו",
-        "after": "בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה",
-        "en": "Adonoy is just in all His ways and benevolent in all His deeds."
-      }
-    },
-    {
-      "id": "w:קָרוֹב",
+      "id": "l:קָרוֹב",
       "type": "vocab",
       "he": "קָרוֹב",
-      "en": "near; close",
+      "en": "near; close (בְּקָרוֹב = soon)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 105,
-      "freq": 4,
+      "order": 81,
+      "freq": 13,
+      "forms": [
+        "קָרוֹב"
+      ],
+      "aliases": [
+        "w:קָרוֹב",
+        "w:קְרֹבוֹ",
+        "w:בְקָרוֹב",
+        "w:וְלַקָּרוֹב",
+        "w:וּקְרוֹבִים"
+      ],
       "root": "ק-ר-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו:",
         "after": "יְהֹוָה לְכָל־קֹרְאָיו לְכֹל",
+        "word": "קָרוֹב",
         "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
       }
     },
     {
-      "id": "w:קֹרְאָיו",
+      "id": "l:לִקְרֹא",
       "type": "vocab",
-      "he": "קֹרְאָיו",
-      "en": "those who call upon Him",
+      "he": "לִקְרֹא",
+      "en": "to call; to read; to proclaim",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 106,
-      "freq": 3,
+      "order": 82,
+      "freq": 49,
+      "forms": [
+        "קֹרְאָיו",
+        "יִקְרָאֻהוּ"
+      ],
+      "aliases": [
+        "w:אֶקְרָא",
+        "w:וַיִּקְרָא",
+        "w:קָרָאתָ",
+        "w:קָרְאֵנוּ",
+        "w:קִרְאוּ",
+        "w:קֹרְאָיו",
+        "w:יִקְרָאֻהוּ",
+        "w:יִקְרָא",
+        "w:יִקְרָאוּ",
+        "w:קְרָאתִיךָ",
+        "w:וְקָרָא",
+        "w:קוֹרְאֶיךָ",
+        "w:קֹרְאֶיךָ",
+        "w:יִקְרְאוּ",
+        "w:תִקְרֵי",
+        "w:יִקְרָאֵנִי"
+      ],
       "root": "ק-ר-א",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־",
         "after": "לְכֹל אֲשֶׁר יִקְרָאֻהוּ בֶאֱמֶת:",
+        "word": "קֹרְאָיו",
         "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
       }
     },
     {
-      "id": "w:לְכֹל",
+      "id": "l:אֲשֶׁר",
       "type": "vocab",
-      "he": "לְכֹל",
-      "en": "to all; over all",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 107,
-      "freq": 6,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו",
-        "after": "אֲשֶׁר יִקְרָאֻהוּ בֶאֱמֶת: רְצוֹן־",
-        "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
-      }
-    },
-    {
-      "id": "v:asher",
-      "type": "vocab",
-      "he": "אֲשֶׁר",
+      "he": "אֲשֶׁר",
       "en": "that; which; who",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 108,
-      "freq": 128,
-      "partOfSpeech": "relative pronoun",
+      "order": 83,
+      "freq": 133,
+      "forms": [
+        "אֲשֶׁר"
+      ],
+      "aliases": [
+        "w:אֲשֶׁר",
+        "v:asher",
+        "w:וַאֲשֶׁר"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "יְהֹוָה לְכָל־קֹרְאָיו לְכֹל",
         "after": "יִקְרָאֻהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו",
+        "word": "אֲשֶׁר",
         "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
       }
     },
     {
-      "id": "w:יִקְרָאֻהוּ",
+      "id": "l:אֱמֶת",
       "type": "vocab",
-      "he": "יִקְרָאֻהוּ",
-      "en": "(they) call upon Him",
+      "he": "אֱמֶת",
+      "en": "truth",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 109,
-      "freq": 3,
-      "root": "ק-ר-א",
-      "ctx": {
-        "before": "לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר",
-        "after": "בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה",
-        "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
-      }
-    },
-    {
-      "id": "w:בֶאֱמֶת",
-      "type": "vocab",
-      "he": "בֶּאֱמֶת",
-      "en": "in truth; with the truth of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 110,
-      "freq": 13,
+      "order": 84,
+      "freq": 53,
+      "forms": [
+        "בֶּאֱמֶת"
+      ],
+      "aliases": [
+        "w:בֶאֱמֶת",
+        "w:אֱמֶת",
+        "w:הָאֱמֶת",
+        "w:אֲמִתֶּךָ",
+        "w:וַאֲמִתְּךָ",
+        "w:וֶאֱמֶת",
+        "w:אֲמִתּוֹ"
+      ],
       "root": "א-מ-ן",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻהוּ",
         "after": "רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־",
+        "word": "בֶאֱמֶת",
         "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
       }
     },
     {
-      "id": "w:רְצוֹן",
+      "id": "l:יָרֵא",
       "type": "vocab",
-      "he": "רְצוֹן",
-      "en": "the will of; desire of",
+      "he": "יָרֵא",
+      "en": "fearing; one who fears",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 111,
-      "freq": 5,
-      "root": "ר-צ-ה",
-      "ctx": {
-        "before": "לְכֹל אֲשֶׁר יִקְרָאֻהוּ בֶאֱמֶת:",
-        "after": "יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם",
-        "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
-      }
-    },
-    {
-      "id": "w:יְרֵאָיו",
-      "type": "vocab",
-      "he": "יְרֵאָיו",
-      "en": "those who fear Him",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 112,
-      "freq": 4,
+      "order": 85,
+      "freq": 12,
+      "forms": [
+        "יְרֵאָיו"
+      ],
+      "aliases": [
+        "w:יְרֵא",
+        "w:לִירֵאָיו",
+        "w:יְרֵאָיו"
+      ],
       "root": "י-ר-א",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "אֲשֶׁר יִקְרָאֻהוּ בֶאֱמֶת: רְצוֹן־",
         "after": "יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע",
+        "word": "יְרֵאָיו",
         "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
       }
     },
     {
-      "id": "w:יַעֲשֶׂה",
+      "id": "l:לַעֲשׂוֹת",
       "type": "vocab",
-      "he": "יַעֲשֶׂה",
-      "en": "will make; may He make",
+      "he": "לַעֲשׂוֹת",
+      "en": "to do; to make",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 113,
-      "freq": 18,
+      "order": 86,
+      "freq": 197,
+      "forms": [
+        "יַעֲשֶׂה"
+      ],
+      "aliases": [
+        "w:עֹשֵׂיהֶם",
+        "w:לַעֲשׂוֹת",
+        "w:שֶׁעָשָׂה",
+        "w:עָשָׂה",
+        "w:עֹשִׂי",
+        "w:עָשַׂנִי",
+        "w:שֶׁעָשַׂנִי",
+        "w:תַעַשׂ",
+        "w:עָשִׂיתָ",
+        "w:תַעֲשֶׂה",
+        "w:עֲשֵׂה",
+        "w:וְעָשִׂיתָ",
+        "w:עוֹשֶׂה",
+        "w:יַעֲשֶׂה",
+        "w:וְעוֹשֶׂה",
+        "w:עָשָׂנוּ",
+        "w:עֹשֶׂה",
+        "w:עֹשָׂה",
+        "w:בְעֹשָׂיו",
+        "w:עֹשֵׂה",
+        "w:וַתַּעַשׂ",
+        "w:שֶׁעָשִׂיתָ",
+        "w:עוֹשִׂים",
+        "w:לְעֹשֵׂה",
+        "w:וְלַעֲשׂוֹת",
+        "w:וְעָשׂוּ",
+        "w:וַעֲשִׂיתֶם",
+        "w:וַעֲשֵׂה",
+        "w:תַעַשׁ",
+        "w:נַּעֲשֶׂה",
+        "w:וְעֹשֶׂה",
+        "w:וְיַעֲשֶׂה",
+        "w:הָעֹשֶׂה",
+        "w:וְעֹשֵׂה",
+        "w:עוֹשֵׂךְ",
+        "w:עוֹשֹה",
+        "w:שֶׁעָשֹה",
+        "w:לַעֲשֹוֹת"
+      ],
       "root": "ע-ש-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִקְרָאֻהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו",
         "after": "וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם:",
+        "word": "יַעֲשֶׂה",
         "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
       }
     },
     {
-      "id": "w:וְאֶת",
+      "id": "l:שַׁוְעָה",
       "type": "vocab",
-      "he": "וְאֶת",
-      "en": "and (marks the direct object)",
+      "he": "שַׁוְעָה",
+      "en": "cry for help",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 114,
-      "freq": 34,
-      "ctx": {
-        "before": "בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה",
-        "after": "שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר",
-        "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
-      }
-    },
-    {
-      "id": "w:שַׁוְעָתָם",
-      "type": "vocab",
-      "he": "שַׁוְעָתָם",
-      "en": "their cry",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 115,
-      "freq": 3,
+      "order": 87,
+      "freq": 7,
+      "forms": [
+        "שַׁוְעָתָם"
+      ],
+      "aliases": [
+        "w:שַׁוְעָתֵנוּ",
+        "w:שַׁוְעָתָם",
+        "w:שַׁוְּעָם"
+      ],
       "root": "ש-ו-ע",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־",
         "after": "יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה",
+        "word": "שַׁוְעָתָם",
         "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
       }
     },
     {
-      "id": "w:יִשְׁמַע",
+      "id": "l:לִשְׁמֹעַ",
       "type": "vocab",
-      "he": "יִשְׁמַע",
-      "en": "He will hear",
+      "he": "לִשְׁמֹעַ",
+      "en": "to hear; to listen; to obey",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 116,
-      "freq": 3,
+      "order": 88,
+      "freq": 70,
+      "forms": [
+        "יִשְׁמַע"
+      ],
+      "aliases": [
+        "w:שְׁמַע",
+        "v:shema",
+        "w:שָׁמֹעַ",
+        "w:שָׁמַעְתָּ",
+        "w:שָׁמַעְנוּ",
+        "w:וּשְׁמַע",
+        "w:יִשְׁמַע",
+        "w:שָׁמְעוּ",
+        "w:שִׁמְעָה",
+        "w:לִשְׁמֹעַ",
+        "w:תִשְׁמְעוּ",
+        "w:שֶׁיִּשְׁמַע",
+        "w:שׁוֹמֵעַ",
+        "w:וּשְׁמָע",
+        "w:שְׁמָעָה",
+        "w:שׁוֹמֵע",
+        "w:תִשְׁמַע",
+        "w:שֶׁנִּשְׁמַע",
+        "w:וָאֶשְׁמַע",
+        "w:וּשְׁמָעִית",
+        "w:יִשְׁמָע",
+        "w:אֶשְׁמָע",
+        "w:שֹׁמֵעַ",
+        "w:שָׁמוֹעַ"
+      ],
       "root": "ש-מ-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם",
         "after": "וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־",
+        "word": "יִשְׁמַע",
         "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
       }
     },
     {
-      "id": "w:וְיוֹשִׁיעֵם",
+      "id": "l:לְהוֹשִׁיעַ",
       "type": "vocab",
-      "he": "וְיוֹשִׁיעֵם",
-      "en": "and He will save them",
+      "he": "לְהוֹשִׁיעַ",
+      "en": "to save; to deliver",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 117,
-      "freq": 3,
+      "order": 89,
+      "freq": 61,
+      "forms": [
+        "וְיוֹשִׁיעֵם"
+      ],
+      "aliases": [
+        "w:הוֹשִׁיעָה",
+        "w:הוֹשִׁיעֵנוּ",
+        "w:וְיוֹשִׁיעֵם",
+        "w:וַיּוֹשַׁע",
+        "w:לְהוֹשִׁיעַ",
+        "w:וְהוֹשִׁיעֵנוּ",
+        "w:וְהוֹשִׁיעָה",
+        "w:הושִׁיעֵנוּ",
+        "w:וְהושִׁיעֵנוּ",
+        "w:הוֹשִׁיעֵנִי",
+        "w:הוֹשִׁיעַ",
+        "w:יוֹשִׁיעַ",
+        "w:וְיוֹשִׁיעֵנוּ"
+      ],
       "root": "י-ש-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע",
         "after": "שׁוֹמֵר יְהֹוָה אֶת־כָּל־",
+        "word": "וְיוֹשִׁיעֵם",
         "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them."
       }
     },
     {
-      "id": "w:שׁוֹמֵר",
+      "id": "l:לִשְׁמֹר",
       "type": "vocab",
-      "he": "שׁוֹמֵר",
-      "en": "guards; watches over",
+      "he": "לִשְׁמֹר",
+      "en": "to guard; to keep; to observe",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 118,
-      "freq": 13,
+      "order": 90,
+      "freq": 54,
+      "forms": [
+        "שׁוֹמֵר"
+      ],
+      "aliases": [
+        "w:וְיִשְׁמְרֶךָ",
+        "w:וְשָׁמַרְתָּ",
+        "w:שָׁמְרֵם",
+        "w:שׁוֹמֵר",
+        "w:הַשֹּׁמֵר",
+        "w:שֹׁמֵר",
+        "w:תִשְׁמָר",
+        "w:מִשֹּׁמְרִים",
+        "w:שֹׁמְרִים",
+        "w:לִשְׁמֹר",
+        "w:שְׁמוֹר",
+        "w:שָׁמְרָה",
+        "w:שֶׁנִּשְׁמֹר",
+        "w:וּשְׁמֹר",
+        "w:וּלְשֹׁמְרֵי",
+        "w:לְשׁוֹמְרֵי",
+        "w:שׁוֹמְרֵנוּ",
+        "w:וּשְׁמוֹר",
+        "w:לִשְׁמָרְךָ",
+        "w:שֹׁמְרֶךָ",
+        "w:יִשְׁמָרְךָ",
+        "w:יִשְׁמֹר",
+        "w:יִשְׁמָר"
+      ],
       "root": "ש-מ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם:",
         "after": "יְהֹוָה אֶת־כָּל־אֹהֲבָיו",
+        "word": "שׁוֹמֵר",
         "en": "Adonoy watches over all those who love Him, and will destroy all the wicked."
       }
     },
     {
-      "id": "w:אֹהֲבָיו",
+      "id": "l:לֶאֱהֹב",
       "type": "vocab",
-      "he": "אֹהֲבָיו",
-      "en": "those who love Him",
+      "he": "לֶאֱהֹב",
+      "en": "to love",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 119,
-      "freq": 3,
+      "order": 91,
+      "freq": 23,
+      "forms": [
+        "אֹהֲבָיו"
+      ],
+      "aliases": [
+        "w:אָהַבְתִּי",
+        "w:אָהַבְתָּ",
+        "w:אֹהַבְךָ",
+        "w:שֶׁאָהַבְתָּ",
+        "w:וְאָהַבְתָּ",
+        "v:veahavta",
+        "w:אֹהֲבָיו",
+        "w:אֹהֵב",
+        "w:אֲהַבְתָּנוּ",
+        "w:לְאֹהֲבֵי",
+        "w:לְאֹהֲבַי",
+        "w:אָהָבְתָּ",
+        "w:אוֹהֵב",
+        "w:וַאֲהֵבְךָ",
+        "w:אֲהֵבְךָ",
+        "w:וְאֹהֵב"
+      ],
       "root": "א-ה-ב",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "שׁוֹמֵר יְהֹוָה אֶת־כָּל־",
         "after": "וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד:",
+        "word": "אֹהֲבָיו",
         "en": "Adonoy watches over all those who love Him, and will destroy all the wicked."
       }
     },
     {
-      "id": "w:וְאֵת",
+      "id": "l:רָשָׁע",
       "type": "vocab",
-      "he": "וְאֵת",
-      "en": "and (marks the direct object)",
+      "he": "רָשָׁע",
+      "en": "wicked; wicked person",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 120,
-      "freq": 8,
-      "ctx": {
-        "before": "יְהֹוָה אֶת־כָּל־אֹהֲבָיו",
-        "after": "כָּל־הָרְשָׁעִים יַשְׁמִיד: תְּהִלַּת",
-        "en": "Adonoy watches over all those who love Him, and will destroy all the wicked."
-      }
-    },
-    {
-      "id": "w:הָרְשָׁעִים",
-      "type": "vocab",
-      "he": "הָרְשָׁעִים",
-      "en": "the wicked",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 121,
-      "freq": 3,
+      "order": 92,
+      "freq": 31,
+      "forms": [
+        "הָרְשָׁעִים"
+      ],
+      "aliases": [
+        "w:לְרָשָׁע",
+        "w:הָרְשָׁעִים",
+        "w:רְשָׁעִים",
+        "w:הָרְשָׁעָה",
+        "w:וּרְשָׁעִים",
+        "w:הָרָשָׁע",
+        "w:רִשְׁעֵי",
+        "w:לָרָשָׁע",
+        "w:הַרְשָׁעִים"
+      ],
       "root": "ר-ש-ע",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "כָּל־אֹהֲבָיו וְאֵת כָּל־",
         "after": "יַשְׁמִיד: תְּהִלַּת יְהֹוָה יְדַבֶּר",
+        "word": "הָרְשָׁעִים",
         "en": "Adonoy watches over all those who love Him, and will destroy all the wicked."
       }
     },
     {
-      "id": "w:יַשְׁמִיד",
+      "id": "l:לְהַשְׁמִיד",
       "type": "vocab",
-      "he": "יַשְׁמִיד",
-      "en": "He will destroy",
+      "he": "לְהַשְׁמִיד",
+      "en": "to destroy; to annihilate",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 122,
-      "freq": 3,
+      "order": 93,
+      "freq": 7,
+      "forms": [
+        "יַשְׁמִיד"
+      ],
+      "aliases": [
+        "w:יַשְׁמִיד",
+        "w:לְהַשְׁמִיד"
+      ],
       "root": "ש-מ-ד",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים",
         "after": "תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי",
+        "word": "יַשְׁמִיד",
         "en": "Adonoy watches over all those who love Him, and will destroy all the wicked."
       }
     },
     {
-      "id": "w:תְהִלַּת",
+      "id": "l:פֶה",
       "type": "vocab",
-      "he": "תְּהִלַּת",
-      "en": "praise of",
+      "he": "פֶּה",
+      "en": "mouth",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 123,
-      "freq": 3,
-      "root": "ה-ל-ל",
-      "ctx": {
-        "before": "וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד:",
-        "after": "יְהֹוָה יְדַבֶּר פִּי וִיבָרֵךְ",
-        "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
-      }
-    },
-    {
-      "id": "w:יְדַבֶּר",
-      "type": "vocab",
-      "he": "יְדַבֶּר",
-      "en": "will speak",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 124,
-      "freq": 3,
-      "root": "ד-ב-ר",
-      "ctx": {
-        "before": "הָרְשָׁעִים יַשְׁמִיד: תְּהִלַּת יְהֹוָה",
-        "after": "פִּי וִיבָרֵךְ כָּל־בָּשָׂר",
-        "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
-      }
-    },
-    {
-      "id": "w:פִי",
-      "type": "vocab",
-      "he": "פִי",
-      "en": "my mouth",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 125,
-      "freq": 12,
+      "order": 94,
+      "freq": 37,
+      "forms": [
+        "פִי"
+      ],
+      "aliases": [
+        "w:בְפִינוּ",
+        "w:וּבְפִי",
+        "w:בְפִיךָ",
+        "w:מִפִּי",
+        "w:בְפִי",
+        "w:פִיהוּ",
+        "w:פִיךָ",
+        "w:פִי",
+        "w:פִיהֶם",
+        "w:וּפִי",
+        "v:ufi",
+        "w:מִפִּינוּ",
+        "w:פִיּוֹת",
+        "w:פֶה",
+        "w:מִפִּיךָ",
+        "w:וּמִפִּי",
+        "w:פִיו",
+        "w:פִינוּ"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יַשְׁמִיד: תְּהִלַּת יְהֹוָה יְדַבֶּר",
         "after": "וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם",
+        "word": "פִּי",
         "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
       }
     },
     {
-      "id": "w:וִיבָרֵךְ",
+      "id": "l:בָשָׂר",
       "type": "vocab",
-      "he": "וִיבָרֵךְ",
-      "en": "and (it) will bless",
+      "he": "בָּשָׂר",
+      "en": "flesh; body",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 126,
-      "freq": 4,
-      "root": "ב-ר-ך",
-      "ctx": {
-        "before": "תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי",
-        "after": "כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ",
-        "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
-      }
-    },
-    {
-      "id": "w:בָשָׂר",
-      "type": "vocab",
-      "he": "בָּשָׂר",
-      "en": "flesh; living creatures",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 127,
-      "freq": 9,
+      "order": 95,
+      "freq": 15,
+      "forms": [
+        "בָּשָׂר"
+      ],
+      "aliases": [
+        "w:בָשָׂר",
+        "w:בְשָׂרוֹ",
+        "w:בְשָׂרִי",
+        "w:בְשַׂר",
+        "w:בִבְשָׂרֵנוּ"
+      ],
       "root": "ב-ש-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יְדַבֶּר פִּי וִיבָרֵךְ כָּל־",
         "after": "שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד:",
+        "word": "בָּשָׂר",
         "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
       }
     },
     {
-      "id": "v:shem",
+      "id": "l:קֹדֶשׁ",
       "type": "vocab",
-      "he": "שֵׁם",
-      "en": "name",
+      "he": "קֹדֶשׁ",
+      "en": "holiness; holy place; sanctuary",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 128,
-      "freq": 40,
-      "partOfSpeech": "noun",
-      "ctx": {
-        "before": "פִּי וִיבָרֵךְ כָּל־בָּשָׂר",
-        "after": "קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַחְנוּ",
-        "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
-      }
-    },
-    {
-      "id": "w:קָדְשׁוֹ",
-      "type": "vocab",
-      "he": "קָדְשׁוֹ",
-      "en": "His holiness",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 129,
-      "freq": 14,
+      "order": 96,
+      "freq": 58,
+      "forms": [
+        "קָדְשׁוֹ"
+      ],
+      "aliases": [
+        "w:קֹדֶשׁ",
+        "w:קָדְשְׁךָ",
+        "w:בַקֹּדֶשׁ",
+        "w:קָדָשִׁים",
+        "w:קָדְשֵׁי",
+        "w:קָדְשׁוֹ",
+        "w:קָדְשֶׁךָ",
+        "w:בְקָדְשׁוֹ",
+        "w:הַקֹּדֶשׁ",
+        "w:מִקֹּדֶשׁ",
+        "w:הַקּדֶשׁ"
+      ],
       "root": "ק-ד-ש",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם",
         "after": "לְעוֹלָם וָעֶד: וַאֲנַחְנוּ נְבָרֵךְ",
+        "word": "קָדְשׁוֹ",
         "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
       }
     },
     {
-      "id": "w:וַאֲנַחְנוּ",
+      "id": "l:אֲנַחְנוּ",
       "type": "vocab",
-      "he": "וַאֲנַחְנוּ",
-      "en": "and we",
+      "he": "אֲנַחְנוּ",
+      "en": "we",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 130,
-      "freq": 13,
+      "order": 97,
+      "freq": 38,
+      "forms": [
+        "וַאֲנַחְנוּ"
+      ],
+      "aliases": [
+        "w:אֲנַחְנוּ",
+        "w:אָנוּ",
+        "w:שֶׁאֲנַחְנוּ",
+        "w:וַאֲנַחְנוּ",
+        "w:אֲנָחְנוּ"
+      ],
+      "partOfSpeech": "pronoun",
       "ctx": {
         "before": "שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד:",
         "after": "נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־",
+        "word": "וַאֲנַחְנוּ",
         "en": "And we will bless God from now forever. Praise God."
       }
     },
     {
-      "id": "w:נְבָרֵךְ",
+      "id": "l:עַתָּה",
       "type": "vocab",
-      "he": "נְבָרֵךְ",
-      "en": "we will bless",
+      "he": "עַתָּה",
+      "en": "now",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 131,
-      "freq": 5,
-      "root": "ב-ר-ך",
-      "ctx": {
-        "before": "קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַחְנוּ",
-        "after": "יָהּ מֵעַתָּה וְעַד־עוֹלָם",
-        "en": "And we will bless God from now forever. Praise God."
-      }
-    },
-    {
-      "id": "w:יָהּ",
-      "type": "vocab",
-      "he": "יָהּ",
-      "en": "God (Yah, short form of the Divine Name)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 132,
-      "freq": 13,
-      "ctx": {
-        "before": "לְעוֹלָם וָעֶד: וַאֲנַחְנוּ נְבָרֵךְ",
-        "after": "מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:",
-        "en": "And we will bless God from now forever. Praise God."
-      }
-    },
-    {
-      "id": "w:מֵעַתָּה",
-      "type": "vocab",
-      "he": "מֵעַתָּה",
-      "en": "from now",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 133,
-      "freq": 13,
+      "order": 98,
+      "freq": 25,
+      "forms": [
+        "מֵעַתָּה"
+      ],
+      "aliases": [
+        "w:עַתָּה",
+        "w:וְעַתָּה",
+        "w:מֵעַתָּה",
+        "w:מַעַתָּה"
+      ],
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "וָעֶד: וַאֲנַחְנוּ נְבָרֵךְ יָהּ",
         "after": "וְעַד־עוֹלָם הַלְלוּיָהּ:",
+        "word": "מֵעַתָּה",
         "en": "And we will bless God from now forever. Praise God."
       }
     },
     {
-      "id": "w:וְעַד",
+      "id": "l:לְהִתְגַּדֵּל",
       "type": "vocab",
-      "he": "וְעַד",
-      "en": "and until; and up to",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 134,
-      "freq": 22,
-      "ctx": {
-        "before": "וַאֲנַחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה",
-        "after": "עוֹלָם הַלְלוּיָהּ:",
-        "en": "And we will bless God from now forever. Praise God."
-      }
-    },
-    {
-      "id": "w:עוֹלָם",
-      "type": "vocab",
-      "he": "עוֹלָם",
-      "en": "world; eternity (אֲדוֹן עוֹלָם = Master of the world)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 135,
-      "freq": 64,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־",
-        "after": "הַלְלוּיָהּ:",
-        "en": "And we will bless God from now forever. Praise God."
-      }
-    },
-    {
-      "id": "w:הַלְלוּיָהּ",
-      "type": "vocab",
-      "he": "הַלְלוּיָהּ",
-      "en": "praise God! (Halleluyah)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 136,
-      "freq": 23,
-      "root": "ה-ל-ל",
-      "ctx": {
-        "before": "יָהּ מֵעַתָּה וְעַד־עוֹלָם",
-        "after": "",
-        "en": "And we will bless God from now forever. Praise God."
-      }
-    },
-    {
-      "id": "w:יִתְגַּדַּל",
-      "type": "vocab",
-      "he": "יִתְגַּדַּל",
-      "en": "may (it) be magnified; grow great",
+      "he": "לְהִתְגַּדֵּל",
+      "en": "to be magnified; to be exalted",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:3",
-      "order": 137,
+      "order": 99,
       "freq": 16,
+      "forms": [
+        "יִתְגַּדַּל"
+      ],
+      "aliases": [
+        "w:יִתְגַּדַּל"
+      ],
       "root": "ג-ד-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "",
         "after": "וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (אָמֵן)",
+        "word": "יִתְגַּדַּל",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:וְיִתְקַדַּשׁ",
+      "id": "l:לְהִתְקַדֵּשׁ",
       "type": "vocab",
-      "he": "וְיִתְקַדַּשׁ",
-      "en": "and be sanctified",
+      "he": "לְהִתְקַדֵּשׁ",
+      "en": "to be sanctified",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:3",
-      "order": 138,
-      "freq": 16,
+      "order": 100,
+      "freq": 17,
+      "forms": [
+        "וְיִתְקַדַּשׁ"
+      ],
+      "aliases": [
+        "w:וְיִתְקַדַּשׁ",
+        "w:וְאֶתְקַדֵּשׁ"
+      ],
       "root": "ק-ד-ש",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְגַּדַּל",
         "after": "שְׁמֵהּ רַבָּא (אָמֵן)",
+        "word": "וְיִתְקַדַּשׁ",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:שְׁמֵהּ",
+      "id": "l:רַבָּא",
       "type": "vocab",
-      "he": "שְׁמֵהּ",
-      "en": "His name (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:3",
-      "order": 139,
-      "freq": 49,
-      "ctx": {
-        "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ",
-        "after": "רַבָּא (אָמֵן)",
-        "en": "Exalted and sanctified be His great Name"
-      }
-    },
-    {
-      "id": "w:רַבָּא",
-      "type": "vocab",
-      "he": "רַבָּא",
+      "he": "רַבָּא",
       "en": "great (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:3",
-      "order": 140,
+      "order": 101,
       "freq": 45,
+      "forms": [
+        "רַבָּא"
+      ],
+      "aliases": [
+        "w:רַבָּא"
+      ],
       "root": "ר-ב-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ",
         "after": "(אָמֵן)",
+        "word": "רַבָּא",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:אָמֵן",
+      "id": "l:אָמֵן",
       "type": "vocab",
       "he": "אָמֵן",
-      "en": "amen; so be it; truly",
+      "en": "amen; so be it",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:3",
-      "order": 141,
-      "freq": 99,
+      "order": 102,
+      "freq": 103,
+      "forms": [
+        "אָמֵן"
+      ],
+      "aliases": [
+        "w:אָמֵן",
+        "w:וְאָמֵן"
+      ],
       "root": "א-מ-ן",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא",
         "after": "",
+        "word": "אָמֵן",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:בְעָלְמָא",
+      "id": "l:עָלְמָא",
       "type": "vocab",
-      "he": "בְּעָלְמָא",
-      "en": "in the world (Aramaic)",
+      "he": "עָלְמָא",
+      "en": "world; eternity (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 142,
-      "freq": 32,
+      "order": 103,
+      "freq": 97,
+      "forms": [
+        "בְּעָלְמָא",
+        "לְעָלַם",
+        "וּלְעָלְמֵי",
+        "עָלְמַיָּא"
+      ],
+      "aliases": [
+        "w:בְעָלְמָא",
+        "w:לְעָלַם",
+        "w:וּלְעָלְמֵי",
+        "w:עָלְמַיָּא",
+        "w:עָלְמָא"
+      ],
       "root": "ע-ל-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "",
-        "after": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ"
+        "after": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ",
+        "word": "בְּעָלְמָא"
       }
     },
     {
-      "id": "w:דִי",
+      "id": "l:דִי",
       "type": "vocab",
-      "he": "דִּי",
-      "en": "which; that (Aramaic)",
+      "he": "דִּי",
+      "en": "which; that; who (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 143,
-      "freq": 22,
+      "order": 104,
+      "freq": 25,
+      "forms": [
+        "דִּי"
+      ],
+      "aliases": [
+        "w:דִי",
+        "w:וְדִי"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "בְּעָלְמָא",
-        "after": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ"
+        "after": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ",
+        "word": "דִּי"
       }
     },
     {
-      "id": "w:בְרָא",
+      "id": "l:לִבְרֹא",
       "type": "vocab",
-      "he": "בְרָא",
-      "en": "(He) created (Aramaic)",
+      "he": "לִבְרֹא",
+      "en": "to create",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 144,
-      "freq": 16,
+      "order": 105,
+      "freq": 26,
+      "forms": [
+        "בְרָא"
+      ],
+      "aliases": [
+        "w:וּבָרָא",
+        "w:בְרָאתָהּ",
+        "w:בְרָא",
+        "w:וּבוֹרֵא",
+        "w:שֶׁבְּרָאָנוּ",
+        "w:בָרָא",
+        "w:שֶׁבָּרָאתָּ"
+      ],
       "root": "ב-ר-א",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "בְּעָלְמָא דִּי־",
-        "after": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן"
+        "after": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן",
+        "word": "בְרָא"
       }
     },
     {
-      "id": "w:כִרְעוּתֵהּ",
+      "id": "l:רְעוּת",
       "type": "vocab",
-      "he": "כִרְעוּתֵהּ",
-      "en": "according to His will (Aramaic)",
+      "he": "רְעוּת",
+      "en": "will; desire (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 145,
-      "freq": 16,
+      "order": 106,
+      "freq": 19,
+      "forms": [
+        "כִרְעוּתֵהּ"
+      ],
+      "aliases": [
+        "w:כִרְעוּתֵהּ",
+        "w:רְעוּתָךְ",
+        "w:רַעֲוָא"
+      ],
       "root": "ר-ע-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "בְּעָלְמָא דִּי־בְרָא",
-        "after": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן"
+        "after": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
+        "word": "כִרְעוּתֵהּ"
       }
     },
     {
-      "id": "w:וְיַמְלִיךְ",
+      "id": "l:לְהַמְלִיךְ",
       "type": "vocab",
-      "he": "וְיַמְלִיךְ",
-      "en": "and may (He) establish (His kingdom); cause to reign",
+      "he": "לְהַמְלִיךְ",
+      "en": "to proclaim king; to crown",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 146,
-      "freq": 16,
+      "order": 107,
+      "freq": 19,
+      "forms": [
+        "וְיַמְלִיךְ"
+      ],
+      "aliases": [
+        "w:וְיַמְלִיךְ",
+        "w:וְנַמְלִיכְךָ",
+        "w:וּמַמְלִיכִים",
+        "w:וְהִמְלִיכוּ"
+      ],
       "root": "מ-ל-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "בְּעָלְמָא דִּי־בְרָא כִרְעוּתֵהּ",
-        "after": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי"
+        "after": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי",
+        "word": "וְיַמְלִיךְ"
       }
     },
     {
-      "id": "w:מַלְכוּתֵהּ",
+      "id": "l:חַיִּין",
       "type": "vocab",
-      "he": "מַלְכוּתֵהּ",
-      "en": "His kingdom (Aramaic)",
+      "he": "חַיִּין",
+      "en": "life (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 147,
-      "freq": 19,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ",
-        "after": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־"
-      }
-    },
-    {
-      "id": "w:בְחַיֵּיכוֹן",
-      "type": "vocab",
-      "he": "בְּחַיֵּיכוֹן",
-      "en": "in your lifetime (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 148,
-      "freq": 16,
+      "order": 108,
+      "freq": 20,
+      "forms": [
+        "בְּחַיֵּיכוֹן"
+      ],
+      "aliases": [
+        "w:בְחַיֵּיכוֹן",
+        "w:וְחַיִּין",
+        "w:חַיִּין",
+        "w:וּלְחַיִּין"
+      ],
       "root": "ח-י-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ",
-        "after": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית"
+        "after": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית",
+        "word": "בְּחַיֵּיכוֹן"
       }
     },
     {
-      "id": "w:וּבְיוֹמֵיכוֹן",
+      "id": "l:חַיִּים",
       "type": "vocab",
-      "he": "וּבְיוֹמֵיכוֹן",
-      "en": "and in your days (Aramaic)",
+      "he": "חַיִּים",
+      "en": "life",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 149,
-      "freq": 16,
-      "root": "י-ו-ם",
-      "ctx": {
-        "before": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן",
-        "after": "וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל"
-      }
-    },
-    {
-      "id": "w:וּבְחַיֵּי",
-      "type": "vocab",
-      "he": "וּבְחַיֵּי",
-      "en": "and in the life of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 150,
-      "freq": 16,
+      "order": 109,
+      "freq": 120,
+      "forms": [
+        "וּבְחַיֵּי"
+      ],
+      "aliases": [
+        "w:חַיִּים",
+        "w:חַיֵּינוּ",
+        "w:חַיֵּיהֶם",
+        "w:וּבְחַיֵּי",
+        "w:וְחַיִּים",
+        "w:בְחַיָּי",
+        "w:לְחַיִּים",
+        "w:בַחַיִּים",
+        "w:הַחַיִּים",
+        "w:וְחַיֵּי",
+        "w:וּלְחַיֵּי",
+        "w:חַיַּי",
+        "w:חַיֶּיךָ",
+        "w:לֶחָי",
+        "w:לְחַיֵּי"
+      ],
       "root": "ח-י-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
-        "after": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא"
+        "after": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא",
+        "word": "וּבְחַיֵּי"
       }
     },
     {
-      "id": "w:דְכָל",
+      "id": "l:כֹלָּא",
       "type": "vocab",
-      "he": "דְכָל",
-      "en": "of all (Aramaic)",
+      "he": "כֹּלָּא",
+      "en": "all (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 151,
-      "freq": 20,
+      "order": 110,
+      "freq": 23,
+      "forms": [
+        "דְכָל"
+      ],
+      "aliases": [
+        "w:דְכָל",
+        "w:לְכֹלָּא",
+        "w:כֹלָּא"
+      ],
       "root": "כ-ל-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי",
-        "after": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן"
+        "after": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן",
+        "word": "דְכָל"
       }
     },
     {
-      "id": "w:בֵית",
+      "id": "l:יִשְׂרָאֵל",
       "type": "vocab",
-      "he": "בֵּית",
-      "en": "house of",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 152,
-      "freq": 52,
-      "ctx": {
-        "before": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־",
-        "after": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב"
-      }
-    },
-    {
-      "id": "v:yisrael",
-      "type": "vocab",
-      "he": "יִשְׂרָאֵל",
+      "he": "יִשְׂרָאֵל",
       "en": "Israel",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 153,
-      "freq": 210,
+      "order": 111,
+      "freq": 225,
+      "forms": [
+        "יִשְׂרָאֵל"
+      ],
+      "aliases": [
+        "w:יִשְׂרָאֵל",
+        "v:yisrael",
+        "w:בְיִשְׂרָאֵל",
+        "w:וְיִשְׂרָאֵל",
+        "w:לְיִשְׂרָאֵל",
+        "w:וּבְיִשְׂרָאֵל"
+      ],
       "partOfSpeech": "proper noun",
       "ctx": {
         "before": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית",
-        "after": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ"
+        "after": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ",
+        "word": "יִשְׂרָאֵל"
       }
     },
     {
-      "id": "w:בַעֲגָלָא",
+      "id": "l:עֲגָלָא",
       "type": "vocab",
-      "he": "בַּעֲגָלָא",
-      "en": "swiftly; quickly (Aramaic)",
+      "he": "עֲגָלָא",
+      "en": "swiftly (Aramaic: בַּעֲגָלָא)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 154,
+      "order": 112,
       "freq": 17,
+      "forms": [
+        "בַּעֲגָלָא"
+      ],
+      "aliases": [
+        "w:בַעֲגָלָא"
+      ],
       "root": "ע-ג-ל",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל",
-        "after": "וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:"
+        "after": "וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
+        "word": "בַּעֲגָלָא"
       }
     },
     {
-      "id": "w:וּבִזְמַן",
+      "id": "l:זְמַן",
       "type": "vocab",
-      "he": "וּבִזְמַן",
-      "en": "and at a time (Aramaic)",
+      "he": "זְמַן",
+      "en": "time; season",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 155,
-      "freq": 17,
+      "order": 113,
+      "freq": 28,
+      "forms": [
+        "וּבִזְמַן"
+      ],
+      "aliases": [
+        "w:זְמַן",
+        "w:בִזְמַן",
+        "w:וּבִזְמַן",
+        "w:בַזְּמַן",
+        "w:בִזְּמַן",
+        "w:הַזְּמַנִּים",
+        "w:וּזְמַן",
+        "w:וְהַזְּמַנִּים"
+      ],
       "root": "ז-מ-ן",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא",
-        "after": "קָרִיב וְאִמְרוּ אָמֵן:"
+        "after": "קָרִיב וְאִמְרוּ אָמֵן:",
+        "word": "וּבִזְמַן"
       }
     },
     {
-      "id": "w:קָרִיב",
+      "id": "l:קָרִיב",
       "type": "vocab",
       "he": "קָרִיב",
-      "en": "soon; near (Aramaic)",
+      "en": "near; soon (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 156,
+      "order": 114,
       "freq": 17,
+      "forms": [
+        "קָרִיב"
+      ],
+      "aliases": [
+        "w:קָרִיב"
+      ],
       "root": "ק-ר-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן",
-        "after": "וְאִמְרוּ אָמֵן:"
+        "after": "וְאִמְרוּ אָמֵן:",
+        "word": "קָרִיב"
       }
     },
     {
-      "id": "w:וְאִמְרוּ",
+      "id": "l:לְמֵימַר",
       "type": "vocab",
-      "he": "וְאִמְרוּ",
-      "en": "and say! (Aramaic)",
+      "he": "לְמֵימַר",
+      "en": "to say (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 157,
-      "freq": 64,
+      "order": 115,
+      "freq": 86,
+      "forms": [
+        "וְאִמְרוּ",
+        "דַּאֲמִירָן"
+      ],
+      "aliases": [
+        "w:וְאִמְרוּ",
+        "w:דַאֲמִירָן",
+        "w:אֵמַר",
+        "w:וְאָמְרִין",
+        "w:לְמֵימְרָא"
+      ],
       "root": "א-מ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב",
-        "after": "אָמֵן:"
+        "after": "אָמֵן:",
+        "word": "וְאִמְרוּ"
       }
     },
     {
-      "id": "w:יְהֵא",
+      "id": "l:לִהְיוֹת",
       "type": "vocab",
-      "he": "יְהֵא",
-      "en": "should be; may (he) be (Aramaic-style)",
+      "he": "לִהְיוֹת",
+      "en": "to be; to become; to happen",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:5",
-      "order": 158,
-      "freq": 34,
+      "order": 116,
+      "freq": 237,
+      "forms": [
+        "יְהֵא"
+      ],
+      "aliases": [
+        "w:יְהִי",
+        "w:שֶׁתְּהֵא",
+        "w:וְנִהְיֶה",
+        "w:וּתְהֵא",
+        "w:וְהָיוּ",
+        "v:vehayu",
+        "w:וְהָיָה",
+        "w:יִהְיוּ",
+        "w:לִהְיוֹת",
+        "w:וִיהִי",
+        "w:תִהְיֶה",
+        "w:יִהְיֶה",
+        "w:וַיְהִי",
+        "w:הָיָה",
+        "w:הֹוֶה",
+        "w:יְהֵא",
+        "w:הָיוּ",
+        "w:וְהָיְתָה",
+        "w:הָיְתָה",
+        "w:וְלִהְיוֹת",
+        "w:שֶׁיְּהֵא",
+        "w:שֶׁהָיָה",
+        "w:הָיִיתִי",
+        "w:הֱיֵה",
+        "w:בִהְיוֹתְכֶם",
+        "w:וַיֶּהִי",
+        "w:תִהְיֶינָה",
+        "w:וִהְיִיתֶם",
+        "w:תְהִי",
+        "w:וּתְהִי",
+        "w:תְהֵא",
+        "w:הָיִינוּ",
+        "w:הָיִיתָ",
+        "w:וְיִהְיֶה",
+        "w:שֶׁתִּהְיֶה",
+        "w:הֱוֵה",
+        "w:וְהָיִיתָ",
+        "w:תִהְיֶיןָ",
+        "w:וִיְהִי",
+        "w:שֶׁהָיְתָה",
+        "w:וְיִהְיוּ",
+        "w:נִהְיָה"
+      ],
       "root": "ה-י-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "",
         "after": "שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם",
+        "word": "יְהֵא",
         "en": "May His great Name be blessed forever and for all eternity."
       }
     },
     {
-      "id": "w:מְבָרַךְ",
+      "id": "l:מְבֹרָךְ",
       "type": "vocab",
-      "he": "מְבָרַךְ",
-      "en": "blessed (Aramaic)",
+      "he": "מְבֹרָךְ",
+      "en": "blessed (one who is blessed)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:5",
-      "order": 159,
-      "freq": 16,
+      "order": 117,
+      "freq": 30,
+      "forms": [
+        "מְבָרַךְ"
+      ],
+      "aliases": [
+        "w:מְבָרַךְ",
+        "w:מְבֹרָךְ",
+        "w:הַמְּבֹרָךְ",
+        "w:וּמְבֹרָךְ",
+        "w:הַמְבֹרָךְ",
+        "w:וּמְבוֹרָךְ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יְהֵא שְׁמֵהּ רַבָּא",
         "after": "לְעָלַם וּלְעָלְמֵי עָלְמַיָּא",
+        "word": "מְבָרַךְ",
         "en": "May His great Name be blessed forever and for all eternity."
       }
     },
     {
-      "id": "w:לְעָלַם",
+      "id": "l:לְהִתְבָּרֵךְ",
       "type": "vocab",
-      "he": "לְעָלַם",
-      "en": "forever (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:5",
-      "order": 160,
-      "freq": 22,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ",
-        "after": "וּלְעָלְמֵי עָלְמַיָּא",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:וּלְעָלְמֵי",
-      "type": "vocab",
-      "he": "וּלְעָלְמֵי",
-      "en": "and to the eternities of (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:5",
-      "order": 161,
-      "freq": 21,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם",
-        "after": "עָלְמַיָּא",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:עָלְמַיָּא",
-      "type": "vocab",
-      "he": "עָלְמַיָּא",
-      "en": "eternities; all ages (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:5",
-      "order": 162,
-      "freq": 21,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי",
-        "after": "",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:יִתְבָּרַךְ",
-      "type": "vocab",
-      "he": "יִתְבָּרַךְ",
-      "en": "may (it) be blessed",
+      "he": "לְהִתְבָּרֵךְ",
+      "en": "to be blessed; to bless oneself",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 163,
-      "freq": 33,
+      "order": 118,
+      "freq": 39,
+      "forms": [
+        "יִתְבָּרַךְ"
+      ],
+      "aliases": [
+        "w:יִתְבָּרַךְ",
+        "w:וְהִתְבָּרְכוּ",
+        "w:תִתְבָּרַךְ",
+        "w:יְבֹרַךְ",
+        "w:שֶׁנִּתְבָּרְכוּ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "",
         "after": "וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא",
+        "word": "יִתְבָּרַךְ",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִשְׁתַּבַּח",
+      "id": "l:לְהִשְׁתַּבֵּחַ",
       "type": "vocab",
-      "he": "וְיִשְׁתַּבַּח",
-      "en": "and praised",
+      "he": "לְהִשְׁתַּבֵּחַ",
+      "en": "to be praised; to take pride",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 164,
-      "freq": 17,
+      "order": 119,
+      "freq": 23,
+      "forms": [
+        "וְיִשְׁתַּבַּח"
+      ],
+      "aliases": [
+        "w:וְיִשְׁתַּבַּח",
+        "w:לְהִשְׁתַּבֵּחַ",
+        "w:יִשְׁתַּבַּח"
+      ],
       "root": "ש-ב-ח",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ",
         "after": "וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר",
+        "word": "וְיִשְׁתַּבַּח",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְפָּאַר",
+      "id": "l:לְהִתְפָּאֵר",
       "type": "vocab",
-      "he": "וְיִתְפָּאַר",
-      "en": "and be glorified",
+      "he": "לְהִתְפָּאֵר",
+      "en": "to be glorified; to glory",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 165,
-      "freq": 17,
+      "order": 120,
+      "freq": 18,
+      "forms": [
+        "וְיִתְפָּאַר"
+      ],
+      "aliases": [
+        "w:וְיִתְפָּאַר",
+        "w:יִתְפָּאָר"
+      ],
       "root": "פ-א-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח",
         "after": "וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה",
+        "word": "וְיִתְפָּאַר",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְרוֹמַם",
+      "id": "l:לְהִתְרוֹמֵם",
       "type": "vocab",
-      "he": "וְיִתְרוֹמַם",
-      "en": "and be exalted",
+      "he": "לְהִתְרוֹמֵם",
+      "en": "to be exalted",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 166,
+      "order": 121,
       "freq": 19,
+      "forms": [
+        "וְיִתְרוֹמַם"
+      ],
+      "aliases": [
+        "w:וְיִתְרוֹמַם"
+      ],
       "root": "ר-ו-ם",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר",
         "after": "וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל",
+        "word": "וְיִתְרוֹמַם",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְנַשֵּׂא",
+      "id": "l:לְהִתְנַשֵּׂא",
       "type": "vocab",
-      "he": "וְיִתְנַשֵּׂא",
-      "en": "and be uplifted",
+      "he": "לְהִתְנַשֵּׂא",
+      "en": "to be exalted; to rise up",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 167,
-      "freq": 16,
+      "order": 122,
+      "freq": 20,
+      "forms": [
+        "וְיִתְנַשֵּׂא"
+      ],
+      "aliases": [
+        "w:וְיִתְנַשֵּׂא",
+        "w:וְהַמִּתְנַשֵּׂא",
+        "w:מִתְנַשְּׂאִים"
+      ],
       "root": "נ-ש-א",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם",
         "after": "וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ",
+        "word": "וְיִתְנַשֵּׂא",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְהַדָּר",
+      "id": "l:לְהִתְהַדֵּר",
       "type": "vocab",
-      "he": "וְיִתְהַדָּר",
-      "en": "and be honored",
+      "he": "לְהִתְהַדֵּר",
+      "en": "to be glorified; to be honored",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 168,
-      "freq": 16,
+      "order": 123,
+      "freq": 17,
+      "forms": [
+        "וְיִתְהַדָּר"
+      ],
+      "aliases": [
+        "w:וְיִתְהַדָּר",
+        "w:וְיִתְהַדַּר"
+      ],
       "root": "ה-ד-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא",
         "after": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
+        "word": "וְיִתְהַדָּר",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְעַלֶּה",
+      "id": "l:לְהִתְעַלּוֹת",
       "type": "vocab",
-      "he": "וְיִתְעַלֶּה",
-      "en": "and be elevated",
+      "he": "לְהִתְעַלּוֹת",
+      "en": "to be elevated; to be exalted",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 169,
+      "order": 124,
       "freq": 17,
+      "forms": [
+        "וְיִתְעַלֶּה"
+      ],
+      "aliases": [
+        "w:וְיִתְעַלֶּה"
+      ],
       "root": "ע-ל-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר",
         "after": "וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ",
+        "word": "וְיִתְעַלֶּה",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְהַלָּל",
+      "id": "l:לְהִתְהַלֵּל",
       "type": "vocab",
-      "he": "וְיִתְהַלָּל",
-      "en": "and be praised",
+      "he": "לְהִתְהַלֵּל",
+      "en": "to glory; to take pride; to be praised",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 170,
-      "freq": 16,
+      "order": 125,
+      "freq": 17,
+      "forms": [
+        "וְיִתְהַלָּל"
+      ],
+      "aliases": [
+        "w:וְיִתְהַלָּל",
+        "w:הִתְהַלְּלוּ"
+      ],
       "root": "ה-ל-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה",
         "after": "שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא",
+        "word": "וְיִתְהַלָּל",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:דְקוּדְשָׁא",
+      "id": "l:קֻדְשָׁא",
       "type": "vocab",
-      "he": "דְקוּדְשָׁא",
-      "en": "of the Holy One (Aramaic)",
+      "he": "קֻדְשָׁא",
+      "en": "holiness; the Holy One (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 171,
-      "freq": 16,
+      "order": 126,
+      "freq": 21,
+      "forms": [
+        "דְקוּדְשָׁא"
+      ],
+      "aliases": [
+        "w:קוּדְשָׁא",
+        "w:דְקוּדְשָׁא",
+        "w:דְקֻדְשָׁא",
+        "w:קֻדְשָׁא"
+      ],
       "root": "ק-ד-ש",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ",
         "after": "בְּרִיךְ הוּא",
+        "word": "דְקוּדְשָׁא",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:בְרִיךְ",
+      "id": "l:בְרִיךְ",
       "type": "vocab",
-      "he": "בְּרִיךְ",
+      "he": "בְּרִיךְ",
       "en": "blessed (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 172,
+      "order": 127,
       "freq": 25,
+      "forms": [
+        "בְּרִיךְ"
+      ],
+      "aliases": [
+        "w:בְרִיךְ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
         "after": "הוּא",
+        "word": "בְּרִיךְ",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:לְעֵלָּא",
+      "id": "l:לְעֵלָּא",
       "type": "vocab",
-      "he": "לְעֵלָּא",
+      "he": "לְעֵלָּא",
       "en": "above; beyond (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 173,
+      "order": 128,
       "freq": 48,
+      "forms": [
+        "לְעֵלָּא"
+      ],
+      "aliases": [
+        "w:לְעֵלָּא"
+      ],
       "root": "ע-ל-ה",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "",
         "after": "מִן־כָּל־( לְעֵלָּא",
+        "word": "לְעֵלָּא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:מִן",
+      "id": "l:מִן",
       "type": "vocab",
       "he": "מִן",
-      "en": "from",
+      "en": "from; of",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 174,
-      "freq": 62,
+      "order": 129,
+      "freq": 92,
+      "forms": [
+        "מִן"
+      ],
+      "aliases": [
+        "w:מֵהֶם",
+        "w:מִמֶּנִּי",
+        "w:מִן",
+        "w:מִמֶּנּוּ",
+        "w:מִמֶּנָּה",
+        "w:שֶׁמֵּהֶם",
+        "w:מֵהֶן",
+        "w:מֶנוּ",
+        "w:מִמֶּנוּ",
+        "w:מִמְּךָ"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "לְעֵלָּא",
         "after": "כָּל־( לְעֵלָּא לְעֵלָּא",
+        "word": "מִן",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:מִכָּל",
+      "id": "l:בִרְכְתָא",
       "type": "vocab",
-      "he": "מִכָּל",
-      "en": "from all",
+      "he": "בִּרְכְתָא",
+      "en": "blessing (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 175,
-      "freq": 30,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "כָּל־( לְעֵלָּא לְעֵלָּא",
-        "after": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
-        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
-      }
-    },
-    {
-      "id": "w:בִרְכָתָא",
-      "type": "vocab",
-      "he": "בִּרְכָתָא",
-      "en": "blessings (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 176,
+      "order": 130,
       "freq": 16,
+      "forms": [
+        "בִּרְכָתָא"
+      ],
+      "aliases": [
+        "w:בִרְכָתָא"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "( לְעֵלָּא לְעֵלָּא מִכָּל)",
         "after": "וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא דַּאֲמִירָן",
+        "word": "בִּרְכָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:וְשִׁירָתָא",
+      "id": "l:שִׁירָתָא",
       "type": "vocab",
-      "he": "וְשִׁירָתָא",
-      "en": "and songs (Aramaic)",
+      "he": "שִׁירָתָא",
+      "en": "song (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 177,
+      "order": 131,
       "freq": 16,
+      "forms": [
+        "וְשִׁירָתָא"
+      ],
+      "aliases": [
+        "w:וְשִׁירָתָא"
+      ],
       "root": "ש-י-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "לְעֵלָּא לְעֵלָּא מִכָּל) בִּרְכָתָא",
         "after": "תֻּשְׁבְּחָתָא וְנֶחָמָתָא דַּאֲמִירָן בְּעָלְמָא",
+        "word": "וְשִׁירָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:תֻשְׁבְּחָתָא",
+      "id": "l:תִשְׁבָּחָה",
       "type": "vocab",
-      "he": "תֻּשְׁבְּחָתָא",
-      "en": "praises (Aramaic)",
+      "he": "תִּשְׁבָּחָה",
+      "en": "praise; song of praise",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 178,
-      "freq": 16,
+      "order": 132,
+      "freq": 21,
+      "forms": [
+        "תֻּשְׁבְּחָתָא"
+      ],
+      "aliases": [
+        "w:תֻשְׁבְּחָתָא",
+        "w:בַתִּשְׁבָּחוֹת",
+        "w:וְתִשְׁבָּחוֹת",
+        "w:תֻשְׁבְּחָן"
+      ],
       "root": "ש-ב-ח",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "לְעֵלָּא מִכָּל) בִּרְכָתָא וְשִׁירָתָא",
         "after": "וְנֶחָמָתָא דַּאֲמִירָן בְּעָלְמָא וְאִמְרוּ",
+        "word": "תֻּשְׁבְּחָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:וְנֶחָמָתָא",
+      "id": "l:נֶחָמָה",
       "type": "vocab",
-      "he": "וְנֶחָמָתָא",
-      "en": "and consolations (Aramaic)",
+      "he": "נֶחָמָה",
+      "en": "consolation; comfort",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 179,
-      "freq": 16,
+      "order": 133,
+      "freq": 21,
+      "forms": [
+        "וְנֶחָמָתָא"
+      ],
+      "aliases": [
+        "w:וְנֶחָמָתָא",
+        "w:וְנֶחָמוֹת",
+        "w:בְנֶחָמַת",
+        "w:הַנֶּחָמוֹת",
+        "w:נֶחָמָה"
+      ],
       "root": "נ-ח-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מִכָּל) בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא",
         "after": "דַּאֲמִירָן בְּעָלְמָא וְאִמְרוּ אָמֵן:",
-        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
-      }
-    },
-    {
-      "id": "w:דַאֲמִירָן",
-      "type": "vocab",
-      "he": "דַּאֲמִירָן",
-      "en": "that are uttered (Aramaic)",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 180,
-      "freq": 16,
-      "root": "א-מ-ר",
-      "ctx": {
-        "before": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
-        "after": "בְּעָלְמָא וְאִמְרוּ אָמֵן:",
+        "word": "וְנֶחָמָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     }

@@ -10,7 +10,7 @@
 - `npm test` — vitest, TZ forced to America/New_York (`vite.config.ts` + `vitest.global-setup.ts`). Includes `src/data/decks.test.ts` which validates the generated deck JSON.
 - `npm run build` — `tsc -b && vite build`; must have zero TS errors.
 - `npm run smoke` — Playwright (playwright-core) e2e at 390x844; needs a prior `npm run build`; spawns/kills `vite preview` on port 4173; screenshots go to `e2e-artifacts/` (gitignored). Edge may be blocked by policy, in which case it uses the bundled headless Chromium.
-- `npm run build:data` — regenerate `src/data/decks/*.json` + `manifest.json` (single-word cards) from Sefaria (cached in `scripts/.cache/`). Fails if any corpus word lacks a gloss; `-- --allow-missing` skips them.
+- `npm run build:data` — regenerate `src/data/decks/*.json` + `manifest.json` (one card per lemma) from Sefaria (cached in `scripts/.cache/`). Strict: fails on unmapped forms, missing/invalid lemma rows, or any divine name on a card; `-- --allow-missing` skips problem forms. `DATA_OUT_DIR` redirects output for dry runs.
 - `npm run words:worklist [-- --remaining]` — writes `scripts/glosses/worklist.tsv` / `worklist_forms.txt` for words needing glosses. Add glosses as new `scripts/glosses/gNNN.tsv` files (`form<TAB>en<TAB>root<TAB>notes`).
 - `npm run generate-pwa-assets` — rebuild `public/icons/*` from `public/icons/logo.svg`.
 
@@ -20,7 +20,9 @@
 - `src/data/` — generated decks, `types.ts`, `index.ts` (lazy deck loading, catalog incl. custom decks, global siddur ordering).
 - `src/pages/`, `src/components/`, `src/hooks.ts` — UI. All Hebrew renders through `HebrewText` (rtl, font, niqqud toggle).
 - `scripts/` — `deck_config.ts`, `vocab_seed.json` (curated words), `glosses/*.tsv`, `build_siddur_decks.ts`, `smoke.e2e.ts`.
-- Built-in decks are single-word vocab cards (`src/lib/words.ts` for tokenizing/`wordKey`); each card has `freq` and `ctx` (surrounding Hebrew + phrase English) shown on the card back. Custom imported decks are phrase cards.
+- Built-in decks are one vocab card per **lemma** (infinitive/singular base form; id `l:…`, shared by every deck). Data: `scripts/lemmas/lemma_map.tsv` (form→lemma, `-` = excluded) and `scripts/lemmas/lemmas.tsv` (lemma, pos, en, root, notes; `#tag` separates homographs). To add a word: add the form to the map, add the lemma if new, then `npm run build:data`. Pure logic in `src/lib/lemmas.ts`, tokenizing in `src/lib/words.ts`. Cards carry `forms` (forms seen in that deck), `aliases` (legacy `w:`/`v:` ids; `src/db/migrate.ts` copies old progress onto lemma ids) and `ctx` (context + highlighted `word`). Custom imported decks are phrase cards.
+- **Divine names:** never on cards (map them to `-`), never spoken. `isForbiddenWord`/`speechText` in `src/lib/hebrew.ts` and `speechEnglish` in `src/lib/tts.ts` substitute Hashem/Elokim/Kel/Kah/Shakai; the build and `decks.test.ts` enforce it.
+- Default English voice is Samantha when available (`automaticVoice` in `src/lib/tts.ts`).
 - Speech: `src/lib/tts.ts` (voice tagging/sorting/resolution, tested), `useVoices` in `src/hooks.ts`, UI in `src/components/SpeechSettings.tsx`. Apple generally doesn't expose Siri voices to web apps.
 - Live site: https://evanlev27.github.io/SiddurCards/ — GitHub Pages workflow deploys on push to `main`.
 

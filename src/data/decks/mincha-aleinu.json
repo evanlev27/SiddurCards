@@ -8,2901 +8,4036 @@
   ],
   "cards": [
     {
-      "id": "w:עָלֵינוּ",
+      "id": "l:עַל",
       "type": "vocab",
-      "he": "עָלֵינוּ",
-      "en": "upon us; on us",
+      "he": "עַל",
+      "en": "on; upon; about; over",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 0,
-      "freq": 95,
+      "freq": 557,
+      "forms": [
+        "עָלֵינוּ",
+        "וְעַל",
+        "עַל",
+        "עֲלֵיהֶם"
+      ],
+      "aliases": [
+        "w:עַל",
+        "v:al",
+        "w:וְעַל",
+        "w:עֲלֵיהֶם",
+        "w:עָלַי",
+        "w:מֵעָלֵינוּ",
+        "w:עָלֵינוּ",
+        "w:עָלֶיהָ",
+        "w:עָלָיו",
+        "w:עָלָי",
+        "w:עֲלֵהֶם",
+        "w:וְעָלֵינוּ",
+        "w:עָלֶיךָ",
+        "w:עֲלֵי",
+        "w:עֲלֵיכֶם"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "",
-        "after": "לְשַׁבֵּחַ לַאֲדוֹן הַכֹּל לָתֵת"
+        "after": "לְשַׁבֵּחַ לַאֲדוֹן הַכֹּל לָתֵת",
+        "word": "עָלֵינוּ"
       }
     },
     {
-      "id": "w:לְשַׁבֵּחַ",
+      "id": "l:לְשַׁבֵּחַ",
       "type": "vocab",
-      "he": "לְשַׁבֵּחַ",
+      "he": "לְשַׁבֵּחַ",
       "en": "to praise",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 1,
-      "freq": 3,
+      "freq": 16,
+      "forms": [
+        "לְשַׁבֵּחַ"
+      ],
+      "aliases": [
+        "w:וּלְשַׁבֵּחֲךָ",
+        "w:וּנְשַׁבֵּחֲךָ",
+        "w:יְשַׁבַּח",
+        "w:שַׁבְּחִי",
+        "w:וּמְשַׁבְּחִים",
+        "w:מְשַׁבְּחִים",
+        "w:שִׁבְּחוּ",
+        "w:דִמְשַׁבְּחִין",
+        "w:לְשַׁבֵּחַ"
+      ],
       "root": "ש-ב-ח",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "עָלֵינוּ",
-        "after": "לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה"
+        "after": "לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה",
+        "word": "לְשַׁבֵּחַ"
       }
     },
     {
-      "id": "w:לַאֲדוֹן",
+      "id": "l:אָדוֹן",
       "type": "vocab",
-      "he": "לַאֲדוֹן",
-      "en": "to the Master of",
+      "he": "אָדוֹן",
+      "en": "master; lord",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 2,
-      "freq": 3,
+      "freq": 22,
+      "forms": [
+        "לַאֲדוֹן"
+      ],
+      "aliases": [
+        "w:אֲדוֹן",
+        "w:אֲדוֹנֵינוּ",
+        "w:אָדוֹן",
+        "w:לַאֲדוֹן",
+        "w:כַאדוֹנֵנוּ",
+        "w:לַאדוֹנֵנוּ",
+        "w:אֲדוֹנֵנוּ",
+        "w:הָאֲדֹנִים"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "עָלֵינוּ לְשַׁבֵּחַ",
-        "after": "הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר"
+        "after": "הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר",
+        "word": "לַאֲדוֹן"
       }
     },
     {
-      "id": "v:hakol",
+      "id": "l:כֹל",
       "type": "vocab",
-      "he": "הַכֹּל",
-      "en": "everything; all",
+      "he": "כֹּל",
+      "en": "all; every; everything",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 3,
-      "freq": 13,
-      "partOfSpeech": "noun with article",
+      "freq": 583,
+      "forms": [
+        "הַכֹּל",
+        "כְּכָל",
+        "וְכָל",
+        "כָּל",
+        "כֻּלָּם",
+        "מִכָּל"
+      ],
+      "aliases": [
+        "w:לְכָל",
+        "w:כָל",
+        "w:בְכָל",
+        "v:bechol",
+        "w:כֻלָּנוּ",
+        "w:מִכָּל",
+        "w:כֻלָּם",
+        "w:וְכָל",
+        "w:וְכֹל",
+        "w:כֹל",
+        "w:הַכֹּל",
+        "v:hakol",
+        "w:וּבְכָל",
+        "w:לְכֹל",
+        "w:בְכֹל",
+        "w:כֻלּוֹ",
+        "w:בַכֹּל",
+        "w:לַכֹּל",
+        "w:לְכֻלָּם",
+        "w:מִכֹּל",
+        "w:וְכֻלָּם",
+        "w:שֶׁבְּכָל",
+        "w:כְכָל",
+        "w:וּמִכָּל",
+        "w:כֻלְּכֶם",
+        "w:שֶׁכָּל",
+        "w:וּבְכֹל",
+        "w:וּלְכָל",
+        "w:שֶׁכֻּלּוֹ",
+        "w:שֶׁהַכֹּל",
+        "w:לַכּל"
+      ],
+      "root": "כ-ל-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "עָלֵינוּ לְשַׁבֵּחַ לַאֲדוֹן",
-        "after": "לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית"
+        "after": "לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית",
+        "word": "הַכֹּל"
       }
     },
     {
-      "id": "w:לָתֵת",
+      "id": "l:לָתֵת",
       "type": "vocab",
       "he": "לָתֵת",
-      "en": "to give",
+      "en": "to give; to put; to grant",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 4,
-      "freq": 10,
+      "freq": 128,
+      "forms": [
+        "לָתֵת",
+        "יִתֵּנוּ"
+      ],
+      "aliases": [
+        "w:שֶׁנָּתַתָּ",
+        "w:וְנָתַן",
+        "w:נוֹתֵן",
+        "w:לָתֶת",
+        "w:וּנְתָנָהּ",
+        "w:נְתָנוֹ",
+        "w:נָתַן",
+        "w:הַנּוֹתֵן",
+        "w:וּתְנֵנוּ",
+        "w:וְלָתֶת",
+        "w:אֶתֵּן",
+        "w:וְנָתַתָּ",
+        "w:וְנָתַתָּה",
+        "w:שֶׁיִּתֵּן",
+        "w:וְתֵן",
+        "w:תְנוּ",
+        "w:נֹתֵן",
+        "w:תִתֶּן",
+        "w:הַנֹּתֵן",
+        "w:לָתֵת",
+        "w:וַתִּתֵּן",
+        "w:וְנוֹתְנִים",
+        "w:יִתֵּנוּ",
+        "w:וְנָתַתִּי",
+        "w:תִתֵּן",
+        "w:וְנָתְנוּ",
+        "w:נָתַתָּ",
+        "w:תִתְּנֵנוּ",
+        "w:שֶׁנָּתַן",
+        "w:וּתְנוּ",
+        "w:הַנְּתוּנִים",
+        "w:נָתַתִּי",
+        "w:יִתֶּן",
+        "w:יִתְּנוּ",
+        "w:תִתְּנֵנִי",
+        "w:יִתֵּן",
+        "w:הַנְּתוּנָה",
+        "w:וְיִתֶּן",
+        "w:וּנְתָנָם",
+        "w:וַיִּתְּנֵם",
+        "w:נָתְנָה",
+        "w:וְתִתְּנֵנוּ"
+      ],
       "root": "נ-ת-ן",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "עָלֵינוּ לְשַׁבֵּחַ לַאֲדוֹן הַכֹּל",
-        "after": "גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא"
+        "after": "גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא",
+        "word": "לָתֵת"
       }
     },
     {
-      "id": "w:גְדֻלָּה",
+      "id": "l:גְדֻלָּה",
       "type": "vocab",
-      "he": "גְּדֻלָּה",
+      "he": "גְּדֻלָּה",
       "en": "greatness",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 5,
-      "freq": 4,
+      "freq": 17,
+      "forms": [
+        "גְּדֻלָּה"
+      ],
+      "aliases": [
+        "w:גְדֻלָּתוֹ",
+        "w:גְדֻלַּת",
+        "w:וְלִגְדֻלָּתוֹ",
+        "w:וּגְדֻלָּתְךָ",
+        "w:הַגְּדֻלָּה",
+        "w:גְדֻלָּה"
+      ],
       "root": "ג-ד-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "לְשַׁבֵּחַ לַאֲדוֹן הַכֹּל לָתֵת",
-        "after": "לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ"
+        "after": "לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ",
+        "word": "גְּדֻלָּה"
       }
     },
     {
-      "id": "w:לְיוֹצֵר",
+      "id": "l:יוֹצֵר",
       "type": "vocab",
-      "he": "לְיוֹצֵר",
-      "en": "to the Creator of; the Former of",
+      "he": "יוֹצֵר",
+      "en": "Creator; Former",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 6,
-      "freq": 3,
+      "freq": 15,
+      "forms": [
+        "לְיוֹצֵר"
+      ],
+      "aliases": [
+        "w:יוֹצֵר",
+        "w:לְיוֹצְרָם",
+        "w:יוֹצְרֵנוּ",
+        "w:יֹצְרֵנוּ",
+        "w:לְיוֹצֵר",
+        "w:הַיֹּצֵר",
+        "w:יוֹצְרֵךְ"
+      ],
       "root": "י-צ-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "לַאֲדוֹן הַכֹּל לָתֵת גְּדֻלָּה",
-        "after": "בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי"
+        "after": "בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי",
+        "word": "לְיוֹצֵר"
       }
     },
     {
-      "id": "w:בְרֵאשִׁית",
+      "id": "l:בְרֵאשִׁית",
       "type": "vocab",
-      "he": "בְרֵאשִׁית",
-      "en": "creation; the beginning (עוֹשֶׂה בְרֵאשִׁית = Maker of creation)",
+      "he": "בְּרֵאשִׁית",
+      "en": "creation; the beginning",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 7,
       "freq": 9,
+      "forms": [
+        "בְרֵאשִׁית"
+      ],
+      "aliases": [
+        "w:בְרֵאשִׁית"
+      ],
       "root": "ר-א-ש",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "הַכֹּל לָתֵת גְּדֻלָּה לְיוֹצֵר",
-        "after": "שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת"
+        "after": "שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת",
+        "word": "בְּרֵאשִׁית"
       }
     },
     {
-      "id": "w:שֶׁלֹּא",
-      "type": "vocab",
-      "he": "שֶׁלֹּא",
-      "en": "that (He) did not; who did not",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 8,
-      "freq": 16,
-      "ctx": {
-        "before": "לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית",
-        "after": "עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֺא"
-      }
-    },
-    {
-      "id": "w:עָשָׂנוּ",
-      "type": "vocab",
-      "he": "עָשָׂנוּ",
-      "en": "(He) made us",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 9,
-      "freq": 4,
-      "root": "ע-ש-ה",
-      "ctx": {
-        "before": "גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא",
-        "after": "כְּגוֹיֵי הָאֲרָצוֹת וְלֺא שָׂמָנוּ"
-      }
-    },
-    {
-      "id": "w:כְגוֹיֵי",
-      "type": "vocab",
-      "he": "כְּגוֹיֵי",
-      "en": "like the nations of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 10,
-      "freq": 3,
-      "ctx": {
-        "before": "לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ",
-        "after": "הָאֲרָצוֹת וְלֺא שָׂמָנוּ כְּמִשְׁפְּחוֹת"
-      }
-    },
-    {
-      "id": "w:הָאֲרָצוֹת",
-      "type": "vocab",
-      "he": "הָאֲרָצוֹת",
-      "en": "the lands",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 11,
-      "freq": 3,
-      "ctx": {
-        "before": "בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי",
-        "after": "וְלֺא שָׂמָנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה"
-      }
-    },
-    {
-      "id": "w:וְלֹא",
-      "type": "vocab",
-      "he": "וְלֹא",
-      "en": "and not",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 12,
-      "freq": 83,
-      "ctx": {
-        "before": "שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת",
-        "after": "שָׂמָנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֺּא"
-      }
-    },
-    {
-      "id": "w:שָׂמָנוּ",
-      "type": "vocab",
-      "he": "שָׂמָנוּ",
-      "en": "(He) placed us; made us",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 13,
-      "freq": 3,
-      "root": "ש-י-ם",
-      "ctx": {
-        "before": "עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֺא",
-        "after": "כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֺּא שָׂם"
-      }
-    },
-    {
-      "id": "w:כְמִשְׁפְּחוֹת",
-      "type": "vocab",
-      "he": "כְּמִשְׁפְּחוֹת",
-      "en": "like the families of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 14,
-      "freq": 3,
-      "root": "ש-פ-ח",
-      "ctx": {
-        "before": "כְּגוֹיֵי הָאֲרָצוֹת וְלֺא שָׂמָנוּ",
-        "after": "הָאֲדָמָה שֶׁלֺּא שָׂם חֶלְקֵנוּ"
-      }
-    },
-    {
-      "id": "w:הָאֲדָמָה",
-      "type": "vocab",
-      "he": "הָאֲדָמָה",
-      "en": "the land; the ground",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 15,
-      "freq": 12,
-      "root": "א-ד-ם",
-      "ctx": {
-        "before": "הָאֲרָצוֹת וְלֺא שָׂמָנוּ כְּמִשְׁפְּחוֹת",
-        "after": "שֶׁלֺּא שָׂם חֶלְקֵנוּ כָּהֶם"
-      }
-    },
-    {
-      "id": "w:שָׂם",
-      "type": "vocab",
-      "he": "שָׂם",
-      "en": "placed; set",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 16,
-      "freq": 4,
-      "root": "ש-י-ם",
-      "ctx": {
-        "before": "שָׂמָנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֺּא",
-        "after": "חֶלְקֵנוּ כָּהֶם וְגוֹרָלֵנוּ כְּכָל"
-      }
-    },
-    {
-      "id": "w:חֶלְקֵנוּ",
-      "type": "vocab",
-      "he": "חֶלְקֵנוּ",
-      "en": "our portion; our share",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 17,
-      "freq": 11,
-      "root": "ח-ל-ק",
-      "ctx": {
-        "before": "כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֺּא שָׂם",
-        "after": "כָּהֶם וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם:"
-      }
-    },
-    {
-      "id": "w:כָהֶם",
-      "type": "vocab",
-      "he": "כָּהֶם",
-      "en": "like them",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 18,
-      "freq": 3,
-      "ctx": {
-        "before": "הָאֲדָמָה שֶׁלֺּא שָׂם חֶלְקֵנוּ",
-        "after": "וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם"
-      }
-    },
-    {
-      "id": "w:וְגוֹרָלֵנוּ",
-      "type": "vocab",
-      "he": "וְגוֹרָלֵנוּ",
-      "en": "and our lot; our destiny",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 19,
-      "freq": 3,
-      "root": "ג-ר-ל",
-      "ctx": {
-        "before": "שֶׁלֺּא שָׂם חֶלְקֵנוּ כָּהֶם",
-        "after": "כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים"
-      }
-    },
-    {
-      "id": "w:כְכָל",
-      "type": "vocab",
-      "he": "כְּכָל",
-      "en": "according to all",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 20,
-      "freq": 4,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "שָׂם חֶלְקֵנוּ כָּהֶם וְגוֹרָלֵנוּ",
-        "after": "הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל"
-      }
-    },
-    {
-      "id": "w:הֲמוֹנָם",
-      "type": "vocab",
-      "he": "הֲמוֹנָם",
-      "en": "their multitude; their masses",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 21,
-      "freq": 3,
-      "root": "ה-מ-ה",
-      "ctx": {
-        "before": "חֶלְקֵנוּ כָּהֶם וְגוֹרָלֵנוּ כְּכָל",
-        "after": "שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק"
-      }
-    },
-    {
-      "id": "w:שֶׁהֵם",
-      "type": "vocab",
-      "he": "שֶׁהֵם",
-      "en": "for they (are)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 22,
-      "freq": 47,
-      "ctx": {
-        "before": "כָּהֶם וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם:",
-        "after": "מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים"
-      }
-    },
-    {
-      "id": "w:מִשְׁתַּחֲוִים",
-      "type": "vocab",
-      "he": "מִשְׁתַּחֲוִים",
-      "en": "bow down (pl.)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 23,
-      "freq": 4,
-      "root": "ש-ח-ה",
-      "ctx": {
-        "before": "וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם",
-        "after": "לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים אֶל"
-      }
-    },
-    {
-      "id": "w:לָהֶבֶל",
-      "type": "vocab",
-      "he": "לָהֶבֶל",
-      "en": "to vanity; to emptiness",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 24,
-      "freq": 3,
-      "root": "ה-ב-ל",
-      "ctx": {
-        "before": "כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים",
-        "after": "וָרִיק וּמִתְפַּלְּלִים אֶל אֵל"
-      }
-    },
-    {
-      "id": "w:וָרִיק",
-      "type": "vocab",
-      "he": "וָרִיק",
-      "en": "and emptiness; nothingness",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 25,
-      "freq": 3,
-      "root": "ר-י-ק",
-      "ctx": {
-        "before": "הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל",
-        "after": "וּמִתְפַּלְּלִים אֶל אֵל לֹא"
-      }
-    },
-    {
-      "id": "w:וּמִתְפַּלְּלִים",
-      "type": "vocab",
-      "he": "וּמִתְפַּלְּלִים",
-      "en": "and pray (pl.)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 26,
-      "freq": 3,
-      "root": "פ-ל-ל",
-      "ctx": {
-        "before": "שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק",
-        "after": "אֶל אֵל לֹא יוֹשִׁיעַ,"
-      }
-    },
-    {
-      "id": "w:אֶל",
-      "type": "vocab",
-      "he": "אֶל",
-      "en": "to; toward",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 27,
-      "freq": 67,
-      "ctx": {
-        "before": "מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים",
-        "after": "אֵל לֹא יוֹשִׁיעַ, וַאֲנַחְנוּ"
-      }
-    },
-    {
-      "id": "w:אֵל",
-      "type": "vocab",
-      "he": "אֵל",
-      "en": "God; Mighty One",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 28,
-      "freq": 67,
-      "root": "א-ל-ה",
-      "ctx": {
-        "before": "לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים אֶל",
-        "after": "לֹא יוֹשִׁיעַ, וַאֲנַחְנוּ כּוֹרְעִים"
-      }
-    },
-    {
-      "id": "w:לֹא",
+      "id": "l:לֹא",
       "type": "vocab",
       "he": "לֹא",
       "en": "no; not",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 29,
-      "freq": 107,
+      "order": 8,
+      "freq": 217,
+      "forms": [
+        "שֶׁלֹּא",
+        "וְלֹא",
+        "לֹא"
+      ],
+      "aliases": [
+        "w:וְשֶׁלֹּא",
+        "w:וְלֹא",
+        "w:לֹא",
+        "w:שֶׁלֹּא",
+        "w:הֲלֹא",
+        "w:כְלֹא",
+        "w:וַהֲלֹא",
+        "w:לֹֹא",
+        "w:שֶׁלֹא"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
-        "before": "וָרִיק וּמִתְפַּלְּלִים אֶל אֵל",
-        "after": "יוֹשִׁיעַ, וַאֲנַחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים"
+        "before": "לָתֵת גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית",
+        "after": "עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֺא",
+        "word": "שֶׁלֺּא"
       }
     },
     {
-      "id": "w:יוֹשִׁיעַ",
+      "id": "l:לַעֲשׂוֹת",
       "type": "vocab",
-      "he": "יוֹשִׁיעַ",
-      "en": "will (not) save; cannot save",
+      "he": "לַעֲשׂוֹת",
+      "en": "to do; to make",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 30,
+      "order": 9,
+      "freq": 197,
+      "forms": [
+        "עָשָׂנוּ",
+        "עוֹשֶׂה",
+        "יַעֲשֶׂה"
+      ],
+      "aliases": [
+        "w:עֹשֵׂיהֶם",
+        "w:לַעֲשׂוֹת",
+        "w:שֶׁעָשָׂה",
+        "w:עָשָׂה",
+        "w:עֹשִׂי",
+        "w:עָשַׂנִי",
+        "w:שֶׁעָשַׂנִי",
+        "w:תַעַשׂ",
+        "w:עָשִׂיתָ",
+        "w:תַעֲשֶׂה",
+        "w:עֲשֵׂה",
+        "w:וְעָשִׂיתָ",
+        "w:עוֹשֶׂה",
+        "w:יַעֲשֶׂה",
+        "w:וְעוֹשֶׂה",
+        "w:עָשָׂנוּ",
+        "w:עֹשֶׂה",
+        "w:עֹשָׂה",
+        "w:בְעֹשָׂיו",
+        "w:עֹשֵׂה",
+        "w:וַתַּעַשׂ",
+        "w:שֶׁעָשִׂיתָ",
+        "w:עוֹשִׂים",
+        "w:לְעֹשֵׂה",
+        "w:וְלַעֲשׂוֹת",
+        "w:וְעָשׂוּ",
+        "w:וַעֲשִׂיתֶם",
+        "w:וַעֲשֵׂה",
+        "w:תַעַשׁ",
+        "w:נַּעֲשֶׂה",
+        "w:וְעֹשֶׂה",
+        "w:וְיַעֲשֶׂה",
+        "w:הָעֹשֶׂה",
+        "w:וְעֹשֵׂה",
+        "w:עוֹשֵׂךְ",
+        "w:עוֹשֹה",
+        "w:שֶׁעָשֹה",
+        "w:לַעֲשֹוֹת"
+      ],
+      "root": "ע-ש-ה",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "גְּדֻלָּה לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא",
+        "after": "כְּגוֹיֵי הָאֲרָצוֹת וְלֺא שָׂמָנוּ",
+        "word": "עָשָׂנוּ"
+      }
+    },
+    {
+      "id": "l:גוֹי",
+      "type": "vocab",
+      "he": "גּוֹי",
+      "en": "nation; gentile",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 10,
+      "freq": 42,
+      "forms": [
+        "כְּגוֹיֵי"
+      ],
+      "aliases": [
+        "w:גוֹי",
+        "w:גוֹיֵי",
+        "w:מִגּוֹי",
+        "w:בַגּוֹיִם",
+        "w:הַגּוֹיִם",
+        "w:גוֹיִם",
+        "w:כְגוֹיֵי",
+        "w:בְגוֹיִם"
+      ],
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "לְיוֹצֵר בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ",
+        "after": "הָאֲרָצוֹת וְלֺא שָׂמָנוּ כְּמִשְׁפְּחוֹת",
+        "word": "כְּגוֹיֵי"
+      }
+    },
+    {
+      "id": "l:אֶרֶץ",
+      "type": "vocab",
+      "he": "אֶרֶץ",
+      "en": "land; earth; country",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 11,
+      "freq": 146,
+      "forms": [
+        "הָאֲרָצוֹת",
+        "אָרֶץ",
+        "הָאָרֶץ"
+      ],
+      "aliases": [
+        "w:אֶרֶץ",
+        "w:בְאֶרֶץ",
+        "w:הָאָרֶץ",
+        "w:וּמֵאַרְצְךָ",
+        "w:וְהָאָרֶץ",
+        "w:וּבָאָרֶץ",
+        "w:מֵאֶרֶץ",
+        "w:מֵאַרְצוֹ",
+        "w:וָאָרֶץ",
+        "w:אָרֶץ",
+        "w:לָאָרֶץ",
+        "w:אַרְצוֹ",
+        "w:לְאַרְצֵנוּ",
+        "w:אַרְצְכֶם",
+        "w:הָאֲרָצוֹת",
+        "w:בָאָרֶץ",
+        "w:אַרְצְךָ",
+        "w:אַרְצָה",
+        "w:אַרְצֶךָ"
+      ],
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בְּרֵאשִׁית שֶׁלֺּא עָשָׂנוּ כְּגוֹיֵי",
+        "after": "וְלֺא שָׂמָנוּ כְּמִשְׁפְּחוֹת הָאֲדָמָה",
+        "word": "הָאֲרָצוֹת"
+      }
+    },
+    {
+      "id": "l:לָשִׂים",
+      "type": "vocab",
+      "he": "לָשִׂים",
+      "en": "to put; to place; to set",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 12,
+      "freq": 39,
+      "forms": [
+        "שָׂמָנוּ",
+        "שָׂם"
+      ],
+      "aliases": [
+        "w:וְיָשֵׂם",
+        "w:וַיָּשֶׂם",
+        "w:וְשָׂמוֹ",
+        "w:הַשָּׂם",
+        "w:וְשַׂמְתָּ",
+        "w:וְשַׂמְתֶּם",
+        "w:יָשִׂים",
+        "w:וְשִׂים",
+        "w:שִׂים",
+        "w:שָׂם",
+        "w:שַׂמְתִּי",
+        "w:שָׂמָנוּ",
+        "w:שָׂמוֹ",
+        "w:שַׂמְתָּ",
+        "w:תָשִׂים",
+        "w:יְשִׂימָם",
+        "w:אָשִׂים"
+      ],
+      "root": "ש-י-ם",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "עָשָׂנוּ כְּגוֹיֵי הָאֲרָצוֹת וְלֺא",
+        "after": "כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֺּא שָׂם",
+        "word": "שָׂמָנוּ"
+      }
+    },
+    {
+      "id": "l:מִשְׁפָּחָה",
+      "type": "vocab",
+      "he": "מִשְׁפָּחָה",
+      "en": "family",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 13,
+      "freq": 4,
+      "forms": [
+        "כְּמִשְׁפְּחוֹת"
+      ],
+      "aliases": [
+        "w:מִשְׁפְּחוֹת",
+        "w:כְמִשְׁפְּחוֹת"
+      ],
+      "root": "ש-פ-ח",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "כְּגוֹיֵי הָאֲרָצוֹת וְלֺא שָׂמָנוּ",
+        "after": "הָאֲדָמָה שֶׁלֺּא שָׂם חֶלְקֵנוּ",
+        "word": "כְּמִשְׁפְּחוֹת"
+      }
+    },
+    {
+      "id": "l:אֲדָמָה",
+      "type": "vocab",
+      "he": "אֲדָמָה",
+      "en": "ground; land; earth",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 14,
+      "freq": 21,
+      "forms": [
+        "הָאֲדָמָה"
+      ],
+      "aliases": [
+        "w:לְאַדְמָתוֹ",
+        "w:וְהָאֲדָמָה",
+        "w:הָאֲדָמָה",
+        "w:אֲדָמָה",
+        "w:בְאַדְמַת",
+        "w:אַדְמָתֶךָ",
+        "w:אַדְמָתְךָ",
+        "w:אַדְמַת"
+      ],
+      "root": "א-ד-ם",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "הָאֲרָצוֹת וְלֺא שָׂמָנוּ כְּמִשְׁפְּחוֹת",
+        "after": "שֶׁלֺּא שָׂם חֶלְקֵנוּ כָּהֶם",
+        "word": "הָאֲדָמָה"
+      }
+    },
+    {
+      "id": "l:חֵלֶק",
+      "type": "vocab",
+      "he": "חֵלֶק",
+      "en": "portion; share",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 15,
+      "freq": 11,
+      "forms": [
+        "חֶלְקֵנוּ"
+      ],
+      "aliases": [
+        "w:חֶלְקֵנוּ"
+      ],
+      "root": "ח-ל-ק",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "כְּמִשְׁפְּחוֹת הָאֲדָמָה שֶׁלֺּא שָׂם",
+        "after": "כָּהֶם וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם:",
+        "word": "חֶלְקֵנוּ"
+      }
+    },
+    {
+      "id": "l:כְ",
+      "type": "vocab",
+      "he": "כְּ",
+      "en": "like; as",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 16,
+      "freq": 4,
+      "forms": [
+        "כָּהֶם"
+      ],
+      "aliases": [
+        "w:כָהֶם",
+        "w:כָכֶם"
+      ],
+      "partOfSpeech": "particle/preposition",
+      "ctx": {
+        "before": "הָאֲדָמָה שֶׁלֺּא שָׂם חֶלְקֵנוּ",
+        "after": "וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם",
+        "word": "כָּהֶם"
+      }
+    },
+    {
+      "id": "l:גוֹרָל",
+      "type": "vocab",
+      "he": "גּוֹרָל",
+      "en": "lot; fate; destiny",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 17,
+      "freq": 4,
+      "forms": [
+        "וְגוֹרָלֵנוּ"
+      ],
+      "aliases": [
+        "w:גוֹרָלֵנוּ",
+        "w:וְגוֹרָלֵנוּ"
+      ],
+      "root": "ג-ר-ל",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "שֶׁלֺּא שָׂם חֶלְקֵנוּ כָּהֶם",
+        "after": "כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים",
+        "word": "וְגוֹרָלֵנוּ"
+      }
+    },
+    {
+      "id": "l:הָמוֹן",
+      "type": "vocab",
+      "he": "הָמוֹן",
+      "en": "multitude; crowd",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 18,
       "freq": 3,
+      "forms": [
+        "הֲמוֹנָם"
+      ],
+      "aliases": [
+        "w:הֲמוֹנָם"
+      ],
+      "root": "ה-מ-ה",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "חֶלְקֵנוּ כָּהֶם וְגוֹרָלֵנוּ כְּכָל",
+        "after": "שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק",
+        "word": "הֲמוֹנָם"
+      }
+    },
+    {
+      "id": "l:הֵם",
+      "type": "vocab",
+      "he": "הֵם",
+      "en": "they",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 19,
+      "freq": 64,
+      "forms": [
+        "שֶׁהֵם"
+      ],
+      "aliases": [
+        "w:וְהֵם",
+        "w:הֵמָּה",
+        "w:הָהֵם",
+        "w:הֵם",
+        "w:שֶׁהֵם"
+      ],
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "כָּהֶם וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם:",
+        "after": "מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים",
+        "word": "שֶׁהֵם"
+      }
+    },
+    {
+      "id": "l:לְהִשְׁתַּחֲווֹת",
+      "type": "vocab",
+      "he": "לְהִשְׁתַּחֲווֹת",
+      "en": "to bow down; to prostrate oneself",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 20,
+      "freq": 24,
+      "forms": [
+        "מִשְׁתַּחֲוִים",
+        "וּמִשְׁתַּחֲוִים"
+      ],
+      "aliases": [
+        "w:אֶשְׁתַּחֲוֶה",
+        "w:וְנִשְׁתַּחֲוֶה",
+        "w:הִשְׁתַּחֲווּ",
+        "w:וְהִשְׁתַּחֲווּ",
+        "w:מִשְׁתַּחֲוִים",
+        "w:וְהִשְׁתַּחֲוִיתֶם",
+        "w:תִשְׁתַּחֲוֶה",
+        "w:וּמִשְׁתַּחֲוִים",
+        "w:תִשְׁתַּחְוֶה",
+        "w:וְיִשְׁתַּחֲווּ"
+      ],
+      "root": "ש-ח-ה",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "וְגוֹרָלֵנוּ כְּכָל הֲמוֹנָם: שֶׁהֵם",
+        "after": "לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים אֶל",
+        "word": "מִשְׁתַּחֲוִים"
+      }
+    },
+    {
+      "id": "l:הֶבֶל",
+      "type": "vocab",
+      "he": "הֶבֶל",
+      "en": "vanity; breath; futility",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 21,
+      "freq": 6,
+      "forms": [
+        "לָהֶבֶל"
+      ],
+      "aliases": [
+        "w:הֶבֶל",
+        "w:הָבֶל",
+        "w:לָהֶבֶל"
+      ],
+      "root": "ה-ב-ל",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "כְּכָל הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים",
+        "after": "וָרִיק וּמִתְפַּלְּלִים אֶל אֵל",
+        "word": "לָהֶבֶל"
+      }
+    },
+    {
+      "id": "l:רִיק",
+      "type": "vocab",
+      "he": "רִיק",
+      "en": "emptiness; vanity (לָרִיק = in vain)",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 22,
+      "freq": 5,
+      "forms": [
+        "וָרִיק"
+      ],
+      "aliases": [
+        "w:לָרִיק",
+        "w:וָרִיק"
+      ],
+      "root": "ר-י-ק",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "הֲמוֹנָם: שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל",
+        "after": "וּמִתְפַּלְּלִים אֶל אֵל לֹא",
+        "word": "וָרִיק"
+      }
+    },
+    {
+      "id": "l:לְהִתְפַּלֵּל",
+      "type": "vocab",
+      "he": "לְהִתְפַּלֵּל",
+      "en": "to pray",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 23,
+      "freq": 5,
+      "forms": [
+        "וּמִתְפַּלְּלִים"
+      ],
+      "aliases": [
+        "w:וּמִתְפַּלְּלִים",
+        "w:לְהִתְפַּלֵּל"
+      ],
+      "root": "פ-ל-ל",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "שֶׁהֵם מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק",
+        "after": "אֶל אֵל לֹא יוֹשִׁיעַ,",
+        "word": "וּמִתְפַּלְּלִים"
+      }
+    },
+    {
+      "id": "l:אֶל",
+      "type": "vocab",
+      "he": "אֶל",
+      "en": "to; toward",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 24,
+      "freq": 115,
+      "forms": [
+        "אֶל",
+        "אֵלֶיךָ"
+      ],
+      "aliases": [
+        "w:אֵלֶיךָ",
+        "w:אֶל",
+        "w:אֵלָיו",
+        "w:אֲלֵיכֶם",
+        "w:אֲלֵהֶם",
+        "w:וְאֶל",
+        "w:אֵלֵינוּ",
+        "w:אֵלַי"
+      ],
+      "partOfSpeech": "particle/preposition",
+      "ctx": {
+        "before": "מִשְׁתַּחֲוִים לָהֶבֶל וָרִיק וּמִתְפַּלְּלִים",
+        "after": "אֵל לֹא יוֹשִׁיעַ, וַאֲנַחְנוּ",
+        "word": "אֶל"
+      }
+    },
+    {
+      "id": "l:לְהוֹשִׁיעַ",
+      "type": "vocab",
+      "he": "לְהוֹשִׁיעַ",
+      "en": "to save; to deliver",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 25,
+      "freq": 61,
+      "forms": [
+        "יוֹשִׁיעַ"
+      ],
+      "aliases": [
+        "w:הוֹשִׁיעָה",
+        "w:הוֹשִׁיעֵנוּ",
+        "w:וְיוֹשִׁיעֵם",
+        "w:וַיּוֹשַׁע",
+        "w:לְהוֹשִׁיעַ",
+        "w:וְהוֹשִׁיעֵנוּ",
+        "w:וְהוֹשִׁיעָה",
+        "w:הושִׁיעֵנוּ",
+        "w:וְהושִׁיעֵנוּ",
+        "w:הוֹשִׁיעֵנִי",
+        "w:הוֹשִׁיעַ",
+        "w:יוֹשִׁיעַ",
+        "w:וְיוֹשִׁיעֵנוּ"
+      ],
       "root": "י-ש-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וּמִתְפַּלְּלִים אֶל אֵל לֹא",
-        "after": "וַאֲנַחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים"
+        "after": "וַאֲנַחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים",
+        "word": "יוֹשִׁיעַ"
       }
     },
     {
-      "id": "w:וַאֲנַחְנוּ",
+      "id": "l:אֲנַחְנוּ",
       "type": "vocab",
-      "he": "וַאֲנַחְנוּ",
-      "en": "and we",
+      "he": "אֲנַחְנוּ",
+      "en": "we",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 31,
-      "freq": 13,
+      "order": 26,
+      "freq": 38,
+      "forms": [
+        "וַאֲנַחְנוּ"
+      ],
+      "aliases": [
+        "w:אֲנַחְנוּ",
+        "w:אָנוּ",
+        "w:שֶׁאֲנַחְנוּ",
+        "w:וַאֲנַחְנוּ",
+        "w:אֲנָחְנוּ"
+      ],
+      "partOfSpeech": "pronoun",
       "ctx": {
         "before": "אֶל אֵל לֹא יוֹשִׁיעַ,",
-        "after": "כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי"
+        "after": "כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי",
+        "word": "וַאֲנַחְנוּ"
       }
     },
     {
-      "id": "w:כוֹרְעִים",
+      "id": "l:לִכְרֹעַ",
       "type": "vocab",
-      "he": "כּוֹרְעִים",
-      "en": "bend the knee; kneel (pl.)",
+      "he": "לִכְרֹעַ",
+      "en": "to kneel; to bow",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 32,
-      "freq": 3,
+      "order": 27,
+      "freq": 11,
+      "forms": [
+        "כּוֹרְעִים",
+        "תִכְרַע",
+        "יִכְרְעוּ"
+      ],
+      "aliases": [
+        "w:וְאֶכְרָעָה",
+        "w:כָרְעוּ",
+        "w:כוֹרְעִים",
+        "w:תִכְרַע",
+        "w:יִכְרְעוּ"
+      ],
       "root": "כ-ר-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אֵל לֹא יוֹשִׁיעַ, וַאֲנַחְנוּ",
-        "after": "וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶלֶךְ"
+        "after": "וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶלֶךְ",
+        "word": "כּוֹרְעִים"
       }
     },
     {
-      "id": "w:וּמִשְׁתַּחֲוִים",
+      "id": "l:לְהוֹדוֹת",
       "type": "vocab",
-      "he": "וּמִשְׁתַּחֲוִים",
-      "en": "and bow down (pl.)",
+      "he": "לְהוֹדוֹת",
+      "en": "to thank; to praise; to acknowledge",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 33,
-      "freq": 3,
-      "root": "ש-ח-ה",
-      "ctx": {
-        "before": "לֹא יוֹשִׁיעַ, וַאֲנַחְנוּ כּוֹרְעִים",
-        "after": "וּמוֹדִים לִפְנֵי מֶלֶךְ מַלְכֵי"
-      }
-    },
-    {
-      "id": "w:וּמוֹדִים",
-      "type": "vocab",
-      "he": "וּמוֹדִים",
-      "en": "and give thanks; acknowledge (pl.)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 34,
-      "freq": 3,
+      "order": 28,
+      "freq": 64,
+      "forms": [
+        "וּמוֹדִים"
+      ],
+      "aliases": [
+        "w:מוֹדֶה",
+        "v:modeh",
+        "w:וּמוֹדֶה",
+        "w:לְהוֹדוֹת",
+        "w:וְהוֹדוּ",
+        "w:הֲיוֹדְךָ",
+        "w:אוֹדֶךָּ",
+        "w:הוֹדוּ",
+        "w:יוֹדוּךָ",
+        "w:מוֹדִים",
+        "w:נוֹדֶה",
+        "w:וְנוֹדֶה",
+        "w:יוֹדֶה",
+        "w:וּמוֹדִים"
+      ],
       "root": "י-ד-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יוֹשִׁיעַ, וַאֲנַחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים",
-        "after": "לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים"
+        "after": "לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים",
+        "word": "וּמוֹדִים"
       }
     },
     {
-      "id": "w:לִפְנֵי",
+      "id": "l:לִפְנֵי",
       "type": "vocab",
       "he": "לִפְנֵי",
       "en": "before; in front of",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 35,
-      "freq": 14,
+      "order": 29,
+      "freq": 120,
+      "forms": [
+        "לִפְנֵי",
+        "לְפָנֶיךָ"
+      ],
+      "aliases": [
+        "w:לְפָנֶיךָ",
+        "v:lefanecha",
+        "w:לִפְנֵי",
+        "w:מִלְּפָנֶיךָ",
+        "w:מִפְּנֵי",
+        "w:לְפָנָיו",
+        "w:מִלְּפָנָיו",
+        "w:מִלִּפְנֵי",
+        "w:לִפְנֵיהֶם",
+        "w:וּמִלְּפָנֶיךָ",
+        "w:מִפָּנֶיךָ",
+        "w:מִלְּפָנֵינוּ",
+        "w:לִפְנֵיכֶם",
+        "w:וּמִלְּפָנַי",
+        "w:מִלְפָנֶיךָ"
+      ],
       "root": "פ-נ-ה",
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "וַאֲנַחְנוּ כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים",
-        "after": "מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ"
+        "after": "מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ",
+        "word": "לִפְנֵי"
       }
     },
     {
-      "id": "v:melech",
+      "id": "l:מֶלֶךְ",
       "type": "vocab",
       "he": "מֶלֶךְ",
       "en": "king",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 36,
-      "freq": 127,
+      "order": 30,
+      "freq": 318,
+      "forms": [
+        "מֶלֶךְ",
+        "מַלְכֵי",
+        "הַמְּלָכִים",
+        "מַלְכֵּנוּ",
+        "לְמֶלֶךְ"
+      ],
+      "aliases": [
+        "w:מֶלֶךְ",
+        "v:melech",
+        "w:הַמֶּלֶךְ",
+        "w:מַלְכֵּנוּ",
+        "w:מְלָכִים",
+        "w:מַלְכֵי",
+        "w:בְמַלְכָּם",
+        "w:מַלְכֵיהֶם",
+        "w:לְמֶלֶךְ",
+        "w:וּמֶלֶךְ",
+        "w:מַלְכַיָּא",
+        "w:הַמְּלָכִים",
+        "w:כְמַלְכֵּנוּ",
+        "w:לְמַלְכֵּנוּ",
+        "w:מַלְכָּם",
+        "w:מַלְכּוֹ"
+      ],
       "root": "מ-ל-ך",
       "partOfSpeech": "noun",
       "ctx": {
         "before": "כּוֹרְעִים וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי",
-        "after": "מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ"
+        "after": "מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ",
+        "word": "מֶלֶךְ"
       }
     },
     {
-      "id": "w:מַלְכֵי",
+      "id": "l:קָדוֹשׁ",
       "type": "vocab",
-      "he": "מַלְכֵי",
-      "en": "kings of",
+      "he": "קָדוֹשׁ",
+      "en": "holy; Holy One",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 31,
+      "freq": 82,
+      "forms": [
+        "הַקָּדוֹשׁ"
+      ],
+      "aliases": [
+        "w:הַקָּדוֹשׁ",
+        "w:קְדוֹשׁוֹת",
+        "w:קָדוֹשׁ",
+        "w:וְהַקָּדוֹשׁ",
+        "w:קְדוֹשִׁים",
+        "w:קְדשִׁים",
+        "w:קְדוֹשׁ",
+        "w:וּקְדוֹשִׁים",
+        "w:וְקָדוֹשׁ",
+        "w:קְדוֹשֶׁךָ",
+        "w:לְקָדוֹשׁ",
+        "w:הַקְּדוֹשָׁה",
+        "w:קְדוֹשֵׁנוּ",
+        "w:קְדוֹשָׁיו"
+      ],
+      "root": "ק-ד-ש",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים",
+        "after": "בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה",
+        "word": "הַקָּדוֹשׁ"
+      }
+    },
+    {
+      "id": "l:בָרוּךְ",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 32,
+      "freq": 251,
+      "forms": [
+        "בָּרוּךְ"
+      ],
+      "aliases": [
+        "w:בָרוּךְ",
+        "v:baruch",
+        "w:וּבָרוּךְ"
+      ],
+      "root": "ב-ר-ך",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ",
+        "after": "הוּא, שֶׁהוּא נוֹטֶה שָׁמַיִם",
+        "word": "בָּרוּךְ"
+      }
+    },
+    {
+      "id": "l:הוּא",
+      "type": "vocab",
+      "he": "הוּא",
+      "en": "he; it; He",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 33,
+      "freq": 51,
+      "forms": [
+        "שֶׁהוּא",
+        "הַהוּא"
+      ],
+      "aliases": [
+        "w:הַהוּא",
+        "w:וְהוּא",
+        "w:שֶׁהוּא",
+        "w:כְשֶׁהוּא",
+        "w:דְהוּא",
+        "w:וְשֶׁהוּא"
+      ],
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא,",
+        "after": "נוֹטֶה שָׁמַיִם וְיוֹסֵד אָרֶץ,",
+        "word": "שֶׁהוּא"
+      }
+    },
+    {
+      "id": "l:לִנְטוֹת",
+      "type": "vocab",
+      "he": "לִנְטוֹת",
+      "en": "to stretch out; to extend",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 34,
+      "freq": 7,
+      "forms": [
+        "נוֹטֶה"
+      ],
+      "aliases": [
+        "w:נוֹטֶה",
+        "w:הַנְּטוּיָה",
+        "w:נָטִיתָ"
+      ],
+      "root": "נ-ט-ה",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא",
+        "after": "שָׁמַיִם וְיוֹסֵד אָרֶץ, וּמוֹשַׁב",
+        "word": "נוֹטֶה"
+      }
+    },
+    {
+      "id": "l:שָׁמַיִם",
+      "type": "vocab",
+      "he": "שָׁמַיִם",
+      "en": "heaven; sky",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 35,
+      "freq": 80,
+      "forms": [
+        "שָׁמַיִם",
+        "בַּשָּׁמַיִם"
+      ],
+      "aliases": [
+        "w:שָׁמַיִם",
+        "w:מִשְּׁמֵי",
+        "w:שְׁמֵי",
+        "w:הַשָּׁמַיִם",
+        "w:הַשָּׁמָיִם",
+        "w:בַשָּׁמַיִם",
+        "w:וּבִשְׁמֵי",
+        "w:שֶׁבַּשָּׁמַיִם",
+        "w:וְשָׁמָיִם",
+        "w:בִשְׁמֵי",
+        "w:מִשָּׁמַיִם"
+      ],
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה",
+        "after": "וְיוֹסֵד אָרֶץ, וּמוֹשַׁב יְקָרוֹ",
+        "word": "שָׁמַיִם"
+      }
+    },
+    {
+      "id": "l:לִיסֹד",
+      "type": "vocab",
+      "he": "לִיסֹד",
+      "en": "to found; to establish",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
+      "order": 36,
+      "freq": 7,
+      "forms": [
+        "וְיוֹסֵד"
+      ],
+      "aliases": [
+        "w:יְסָדָהּ",
+        "w:וְיוֹסֵד",
+        "w:יָסַד",
+        "w:יָסַדְתָּ"
+      ],
+      "root": "י-ס-ד",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "הוּא, שֶׁהוּא נוֹטֶה שָׁמַיִם",
+        "after": "אָרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם",
+        "word": "וְיוֹסֵד"
+      }
+    },
+    {
+      "id": "l:מוֹשָׁב",
+      "type": "vocab",
+      "he": "מוֹשָׁב",
+      "en": "seat; dwelling",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 37,
-      "freq": 4,
-      "root": "מ-ל-ך",
+      "freq": 6,
+      "forms": [
+        "וּמוֹשַׁב"
+      ],
+      "aliases": [
+        "w:לְמוֹשָׁב",
+        "w:מוֹשָׁבֶךָ",
+        "w:מֹושְׁבוֹתֵיהֶם",
+        "w:וּמוֹשַׁב"
+      ],
+      "root": "י-ש-ב",
+      "partOfSpeech": "noun",
       "ctx": {
-        "before": "וּמִשְׁתַּחֲוִים וּמוֹדִים לִפְנֵי מֶלֶךְ",
-        "after": "הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא,"
+        "before": "נוֹטֶה שָׁמַיִם וְיוֹסֵד אָרֶץ,",
+        "after": "יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת",
+        "word": "וּמוֹשַׁב"
       }
     },
     {
-      "id": "w:הַמְּלָכִים",
+      "id": "l:יְקָר",
       "type": "vocab",
-      "he": "הַמְּלָכִים",
-      "en": "the kings",
+      "he": "יְקָר",
+      "en": "glory; honor; preciousness",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 38,
-      "freq": 4,
-      "root": "מ-ל-ך",
+      "freq": 11,
+      "forms": [
+        "יְקָרוֹ",
+        "יְקָר"
+      ],
+      "aliases": [
+        "w:דִיקַר",
+        "w:יְקָרֵהּ",
+        "w:יְקָרָא",
+        "w:יְקָרוֹ",
+        "w:יְקָר"
+      ],
+      "root": "י-ק-ר",
+      "partOfSpeech": "noun",
       "ctx": {
-        "before": "וּמוֹדִים לִפְנֵי מֶלֶךְ מַלְכֵי",
-        "after": "הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא"
+        "before": "שָׁמַיִם וְיוֹסֵד אָרֶץ, וּמוֹשַׁב",
+        "after": "בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת עֻזּוֹ",
+        "word": "יְקָרוֹ"
       }
     },
     {
-      "id": "w:הַקָּדוֹשׁ",
+      "id": "l:מֵעַל",
       "type": "vocab",
-      "he": "הַקָּדוֹשׁ",
-      "en": "the Holy (One)",
+      "he": "מֵעַל",
+      "en": "above; from upon",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 39,
-      "freq": 14,
-      "root": "ק-ד-ש",
+      "freq": 16,
+      "forms": [
+        "מִמַּעַל"
+      ],
+      "aliases": [
+        "w:מִמַּעַל",
+        "w:מֵעַל",
+        "w:וּמֵעַל",
+        "w:מֵעָל"
+      ],
+      "root": "ע-ל-ה",
+      "partOfSpeech": "particle/preposition",
       "ctx": {
-        "before": "לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים",
-        "after": "בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה"
+        "before": "אָרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם",
+        "after": "וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים,",
+        "word": "מִמַּעַל"
       }
     },
     {
-      "id": "v:baruch",
+      "id": "l:שְׁכִינָה",
       "type": "vocab",
-      "he": "בָּרוּךְ",
-      "en": "blessed; praised; source of blessing",
+      "he": "שְׁכִינָה",
+      "en": "Divine Presence (Shechinah)",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 40,
-      "freq": 246,
-      "root": "ב-ר-ך",
-      "partOfSpeech": "passive participle",
+      "freq": 16,
+      "forms": [
+        "וּשְׁכִינַת"
+      ],
+      "aliases": [
+        "w:וּשְׁכִינְתֵּהּ",
+        "w:שְׁכִינָתוֹ",
+        "w:שְׁכִינְתֵּהּ",
+        "w:וּשְׁכִינַת",
+        "w:וּשְׁכִינְתֵּיהּ",
+        "w:שְׁכִינַת"
+      ],
+      "root": "ש-כ-ן",
+      "partOfSpeech": "noun",
       "ctx": {
-        "before": "מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ",
-        "after": "הוּא, שֶׁהוּא נוֹטֶה שָׁמַיִם"
+        "before": "וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל,",
+        "after": "עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא",
+        "word": "וּשְׁכִינַת"
       }
     },
     {
-      "id": "w:שֶׁהוּא",
+      "id": "l:עֹז",
       "type": "vocab",
-      "he": "שֶׁהוּא",
-      "en": "that he is; whether he is",
+      "he": "עֹז",
+      "en": "strength; might",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 41,
-      "freq": 12,
+      "freq": 30,
+      "forms": [
+        "עֻזּוֹ",
+        "עֻזֶּךָ"
+      ],
+      "aliases": [
+        "w:הָעֹז",
+        "w:עֹז",
+        "w:וְעֻזּוֹ",
+        "w:וָעֹז",
+        "w:עֻזּוֹ",
+        "w:עָזִּי",
+        "w:בְעָזְּךָ",
+        "w:עֻזֵּנוּ",
+        "w:עֻזְּךָ",
+        "w:עֻזֶּךָ",
+        "w:עוֹז"
+      ],
+      "root": "ע-ז-ז",
+      "partOfSpeech": "noun",
       "ctx": {
-        "before": "הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא,",
-        "after": "נוֹטֶה שָׁמַיִם וְיוֹסֵד אָרֶץ,"
+        "before": "יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת",
+        "after": "בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֺהֵינוּ",
+        "word": "עֻזּוֹ"
       }
     },
     {
-      "id": "w:נוֹטֶה",
+      "id": "l:גֹבַהּ",
       "type": "vocab",
-      "he": "נוֹטֶה",
-      "en": "spreads out; stretches out",
+      "he": "גֹּבַהּ",
+      "en": "height; loftiness",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 42,
-      "freq": 5,
-      "root": "נ-ט-ה",
+      "freq": 3,
+      "forms": [
+        "בְּגָבְהֵי"
+      ],
+      "aliases": [
+        "w:בְגָבְהֵי"
+      ],
+      "root": "ג-ב-ה",
+      "partOfSpeech": "noun",
       "ctx": {
-        "before": "הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁהוּא",
-        "after": "שָׁמַיִם וְיוֹסֵד אָרֶץ, וּמוֹשַׁב"
+        "before": "בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת עֻזּוֹ",
+        "after": "מְרוֹמִים, הוּא אֱלֺהֵינוּ אֵין",
+        "word": "בְּגָבְהֵי"
       }
     },
     {
-      "id": "w:שָׁמַיִם",
+      "id": "l:מָרוֹם",
       "type": "vocab",
-      "he": "שָׁמַיִם",
-      "en": "heavens; sky",
+      "he": "מָרוֹם",
+      "en": "height; on high; heaven",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 43,
-      "freq": 15,
+      "freq": 27,
+      "forms": [
+        "מְרוֹמִים",
+        "בִּמְרוֹמָיו"
+      ],
+      "aliases": [
+        "w:בִמְרוֹמָיו",
+        "w:בַמְּרוֹמִים",
+        "w:מָרוֹם",
+        "w:מְרוֹמָא",
+        "w:מְרוֹמִים",
+        "w:בַמָּרוֹם"
+      ],
+      "root": "ר-ו-ם",
+      "partOfSpeech": "noun",
       "ctx": {
-        "before": "בָּרוּךְ הוּא, שֶׁהוּא נוֹטֶה",
-        "after": "וְיוֹסֵד אָרֶץ, וּמוֹשַׁב יְקָרוֹ"
+        "before": "מִמַּעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי",
+        "after": "הוּא אֱלֺהֵינוּ אֵין עוֹד,",
+        "word": "מְרוֹמִים"
       }
     },
     {
-      "id": "w:וְיוֹסֵד",
+      "id": "l:אַיִן",
       "type": "vocab",
-      "he": "וְיוֹסֵד",
-      "en": "and lays the foundation of; establishes",
+      "he": "אַיִן",
+      "en": "there is no; nothing; without",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 44,
-      "freq": 3,
-      "root": "י-ס-ד",
+      "freq": 82,
+      "forms": [
+        "אֵין"
+      ],
+      "aliases": [
+        "w:שֶׁאֵין",
+        "w:וְאֵין",
+        "w:אֵין",
+        "w:וְאֵינוֹ",
+        "w:שֶׁאֵינוֹ",
+        "w:כְאַיִן",
+        "w:אָיִן",
+        "w:אֵינוֹ",
+        "w:אֵינָם",
+        "w:וְאֵינִי"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
-        "before": "הוּא, שֶׁהוּא נוֹטֶה שָׁמַיִם",
-        "after": "אָרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם"
+        "before": "בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֺהֵינוּ",
+        "after": "עוֹד, אֱמֶת מַלְכֵּנוּ אֶפֶס",
+        "word": "אֵין"
       }
     },
     {
-      "id": "w:אָרֶץ",
+      "id": "l:עוֹד",
       "type": "vocab",
-      "he": "אָרֶץ",
-      "en": "earth; ground (pausal)",
+      "he": "עוֹד",
+      "en": "still; again; more",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
       "order": 45,
-      "freq": 15,
-      "ctx": {
-        "before": "שֶׁהוּא נוֹטֶה שָׁמַיִם וְיוֹסֵד",
-        "after": "וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל,"
-      }
-    },
-    {
-      "id": "w:וּמוֹשַׁב",
-      "type": "vocab",
-      "he": "וּמוֹשַׁב",
-      "en": "and the seat of; dwelling of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 46,
-      "freq": 3,
-      "root": "י-ש-ב",
-      "ctx": {
-        "before": "נוֹטֶה שָׁמַיִם וְיוֹסֵד אָרֶץ,",
-        "after": "יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת"
-      }
-    },
-    {
-      "id": "w:יְקָרוֹ",
-      "type": "vocab",
-      "he": "יְקָרוֹ",
-      "en": "His glory; His honor",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 47,
-      "freq": 3,
-      "root": "י-ק-ר",
-      "ctx": {
-        "before": "שָׁמַיִם וְיוֹסֵד אָרֶץ, וּמוֹשַׁב",
-        "after": "בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת עֻזּוֹ"
-      }
-    },
-    {
-      "id": "w:בַשָּׁמַיִם",
-      "type": "vocab",
-      "he": "בַּשָּׁמַיִם",
-      "en": "in the heavens",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 48,
-      "freq": 13,
-      "ctx": {
-        "before": "וְיוֹסֵד אָרֶץ, וּמוֹשַׁב יְקָרוֹ",
-        "after": "מִמַּעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי"
-      }
-    },
-    {
-      "id": "w:מִמַּעַל",
-      "type": "vocab",
-      "he": "מִמַּעַל",
-      "en": "above; on top",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 49,
-      "freq": 8,
-      "root": "ע-ל-ה",
-      "ctx": {
-        "before": "אָרֶץ, וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם",
-        "after": "וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי מְרוֹמִים,"
-      }
-    },
-    {
-      "id": "w:וּשְׁכִינַת",
-      "type": "vocab",
-      "he": "וּשְׁכִינַת",
-      "en": "and the presence of; dwelling of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 50,
-      "freq": 3,
-      "root": "ש-כ-ן",
-      "ctx": {
-        "before": "וּמוֹשַׁב יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל,",
-        "after": "עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא"
-      }
-    },
-    {
-      "id": "w:עֻזּוֹ",
-      "type": "vocab",
-      "he": "עֻזּוֹ",
-      "en": "His strength; His might",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 51,
-      "freq": 6,
-      "root": "ע-ז-ז",
-      "ctx": {
-        "before": "יְקָרוֹ בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת",
-        "after": "בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֺהֵינוּ"
-      }
-    },
-    {
-      "id": "w:בְגָבְהֵי",
-      "type": "vocab",
-      "he": "בְּגָבְהֵי",
-      "en": "in the loftiest (heights); in the heights of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 52,
-      "freq": 3,
-      "root": "ג-ב-ה",
-      "ctx": {
-        "before": "בַּשָּׁמַיִם מִמַּעַל, וּשְׁכִינַת עֻזּוֹ",
-        "after": "מְרוֹמִים, הוּא אֱלֺהֵינוּ אֵין"
-      }
-    },
-    {
-      "id": "w:מְרוֹמִים",
-      "type": "vocab",
-      "he": "מְרוֹמִים",
-      "en": "heights; on high",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 53,
-      "freq": 3,
-      "root": "ר-ו-ם",
-      "ctx": {
-        "before": "מִמַּעַל, וּשְׁכִינַת עֻזּוֹ בְּגָבְהֵי",
-        "after": "הוּא אֱלֺהֵינוּ אֵין עוֹד,"
-      }
-    },
-    {
-      "id": "v:eloheinu",
-      "type": "vocab",
-      "he": "אֱלֹהֵינוּ",
-      "en": "our God",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 54,
-      "freq": 203,
-      "root": "א-ל-ה",
-      "partOfSpeech": "noun + suffix",
-      "ctx": {
-        "before": "עֻזּוֹ בְּגָבְהֵי מְרוֹמִים, הוּא",
-        "after": "אֵין עוֹד, אֱמֶת מַלְכֵּנוּ"
-      }
-    },
-    {
-      "id": "w:אֵין",
-      "type": "vocab",
-      "he": "אֵין",
-      "en": "there is no; without",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 55,
-      "freq": 49,
-      "ctx": {
-        "before": "בְּגָבְהֵי מְרוֹמִים, הוּא אֱלֺהֵינוּ",
-        "after": "עוֹד, אֱמֶת מַלְכֵּנוּ אֶפֶס"
-      }
-    },
-    {
-      "id": "w:עוֹד",
-      "type": "vocab",
-      "he": "עוֹד",
-      "en": "again; more; still",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 56,
-      "freq": 13,
+      "freq": 16,
+      "forms": [
+        "עוֹד"
+      ],
+      "aliases": [
+        "w:עוֹד",
+        "w:וְעוֹד",
+        "w:בְעוֹדִי"
+      ],
       "root": "ע-ו-ד",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "מְרוֹמִים, הוּא אֱלֺהֵינוּ אֵין",
-        "after": "אֱמֶת מַלְכֵּנוּ אֶפֶס זוּלָתוֹ"
+        "after": "אֱמֶת מַלְכֵּנוּ אֶפֶס זוּלָתוֹ",
+        "word": "עוֹד"
       }
     },
     {
-      "id": "w:אֱמֶת",
+      "id": "l:אֱמֶת",
       "type": "vocab",
       "he": "אֱמֶת",
       "en": "truth",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 57,
-      "freq": 30,
+      "order": 46,
+      "freq": 53,
+      "forms": [
+        "אֱמֶת"
+      ],
+      "aliases": [
+        "w:בֶאֱמֶת",
+        "w:אֱמֶת",
+        "w:הָאֱמֶת",
+        "w:אֲמִתֶּךָ",
+        "w:וַאֲמִתְּךָ",
+        "w:וֶאֱמֶת",
+        "w:אֲמִתּוֹ"
+      ],
       "root": "א-מ-ן",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "הוּא אֱלֺהֵינוּ אֵין עוֹד,",
-        "after": "מַלְכֵּנוּ אֶפֶס זוּלָתוֹ כַּכָּתוּב"
+        "after": "מַלְכֵּנוּ אֶפֶס זוּלָתוֹ כַּכָּתוּב",
+        "word": "אֱמֶת"
       }
     },
     {
-      "id": "w:מַלְכֵּנוּ",
-      "type": "vocab",
-      "he": "מַלְכֵּנוּ",
-      "en": "our King",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 58,
-      "freq": 140,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "אֱלֺהֵינוּ אֵין עוֹד, אֱמֶת",
-        "after": "אֶפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ"
-      }
-    },
-    {
-      "id": "w:אֶפֶס",
+      "id": "l:אֶפֶס",
       "type": "vocab",
       "he": "אֶפֶס",
-      "en": "nothing; none (other)",
+      "en": "nothing; end; none",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 59,
-      "freq": 3,
+      "order": 47,
+      "freq": 6,
+      "forms": [
+        "אֶפֶס"
+      ],
+      "aliases": [
+        "w:אַפְסֵי",
+        "w:אֶפֶס"
+      ],
       "root": "א-פ-ס",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "אֵין עוֹד, אֱמֶת מַלְכֵּנוּ",
-        "after": "זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ"
+        "after": "זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ",
+        "word": "אֶפֶס"
       }
     },
     {
-      "id": "w:זוּלָתוֹ",
+      "id": "l:זוּלַת",
       "type": "vocab",
-      "he": "זוּלָתוֹ",
-      "en": "besides Him; other than Him",
+      "he": "זוּלַת",
+      "en": "except; besides; other than",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 60,
-      "freq": 4,
+      "order": 48,
+      "freq": 8,
+      "forms": [
+        "זוּלָתוֹ"
+      ],
+      "aliases": [
+        "w:לְזוּלָתוֹ",
+        "w:זוּלָתֶךָ",
+        "w:זוּלָתוֹ",
+        "w:זוּלָתִי"
+      ],
       "root": "ז-ו-ל",
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "עוֹד, אֱמֶת מַלְכֵּנוּ אֶפֶס",
-        "after": "כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם"
+        "after": "כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם",
+        "word": "זוּלָתוֹ"
       }
     },
     {
-      "id": "w:כַכָּתוּב",
+      "id": "l:לִכְתֹּב",
       "type": "vocab",
-      "he": "כַּכָּתוּב",
-      "en": "as is written",
+      "he": "לִכְתֹּב",
+      "en": "to write; to inscribe",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 61,
-      "freq": 12,
+      "order": 49,
+      "freq": 54,
+      "forms": [
+        "כַּכָּתוּב"
+      ],
+      "aliases": [
+        "w:כַכָּתוּב",
+        "w:וּכְתַבְתָּם",
+        "v:uchtavtam",
+        "w:שֶּׁכָּתוּב",
+        "w:שֶׁכָּתַבְתָּ",
+        "w:כָתוּב",
+        "w:וְכָתְבֵנוּ",
+        "w:וּכְתוֹב",
+        "w:הַכְּתוּבָה",
+        "w:וְנִכָּתֵב",
+        "w:כָתְבֵנוּ",
+        "w:וּכְתִיב",
+        "w:דִכְתִיב",
+        "w:שֶׁכָּתוּב"
+      ],
       "root": "כ-ת-ב",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אֱמֶת מַלְכֵּנוּ אֶפֶס זוּלָתוֹ",
-        "after": "בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ"
+        "after": "בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ",
+        "word": "כַּכָּתוּב"
       }
     },
     {
-      "id": "w:בְתוֹרָתוֹ",
+      "id": "l:תוֹרָה",
       "type": "vocab",
-      "he": "בְּתוֹרָתוֹ",
-      "en": "in His Torah",
+      "he": "תּוֹרָה",
+      "en": "Torah; teaching; law",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 62,
-      "freq": 6,
+      "order": 50,
+      "freq": 84,
+      "forms": [
+        "בְּתוֹרָתוֹ",
+        "בְּתוֹרָתֶךָ"
+      ],
+      "aliases": [
+        "w:תוֹרָה",
+        "w:תוֹרָתְךָ",
+        "w:תוֹרָתֶךָ",
+        "w:תוֹרָתוֹ",
+        "w:הַתּוֹרָה",
+        "w:בְתוֹרָתוֹ",
+        "w:תוֹרַת",
+        "w:בְתוֹרָתֶךָ",
+        "w:שֶׁהַתּוֹרָה",
+        "w:וְתוֹרָתְךָ",
+        "w:לְתוֹרָתֶךָ",
+        "w:בַתּוֹרָה",
+        "w:בְתוֹרָתְךָ",
+        "w:לַתּוֹרָה",
+        "w:תוֹרָתִי",
+        "w:וּמִתּוֹרָתְךָ"
+      ],
       "root": "י-ר-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מַלְכֵּנוּ אֶפֶס זוּלָתוֹ כַּכָּתוּב",
-        "after": "וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל"
+        "after": "וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל",
+        "word": "בְּתוֹרָתוֹ"
       }
     },
     {
-      "id": "w:וְיָדַעְתָּ",
+      "id": "l:לָדַעַת",
       "type": "vocab",
-      "he": "וְיָדַעְתָּ",
-      "en": "and you shall know",
+      "he": "לָדַעַת",
+      "en": "to know",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 63,
-      "freq": 3,
+      "order": 51,
+      "freq": 40,
+      "forms": [
+        "וְיָדַעְתָּ",
+        "וְיֵדְעוּ"
+      ],
+      "aliases": [
+        "w:וְיָדוּעַ",
+        "w:יוֹדְעֵי",
+        "w:לְיֹדְעֶיךָ",
+        "w:וְיָדַעַתְּ",
+        "w:וְיוֹדֵעַ",
+        "w:יָדַעְתִּי",
+        "w:וְיֵדְעוּ",
+        "w:יוֹדֵעַ",
+        "w:דְעוּ",
+        "w:יְדָעוּם",
+        "w:יָדַעְתָּ",
+        "w:יָדַעְנוּ",
+        "w:נֵדַע",
+        "w:יָדַע",
+        "w:וְיָדַעְתָּ",
+        "w:יָדְעוּ",
+        "w:יֹדֵעַ",
+        "w:וִידַעְתֶּם",
+        "w:לָדַעַת",
+        "w:ּלָדַעַת"
+      ],
       "root": "י-ד-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "אֶפֶס זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ",
-        "after": "הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ"
+        "after": "הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ",
+        "word": "וְיָדַעְתָּ"
       }
     },
     {
-      "id": "v:hayom",
+      "id": "l:יוֹם",
       "type": "vocab",
-      "he": "הַיּוֹם",
-      "en": "today; this day",
+      "he": "יוֹם",
+      "en": "day",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 64,
-      "freq": 79,
-      "partOfSpeech": "noun with article",
+      "order": 52,
+      "freq": 384,
+      "forms": [
+        "הַיּוֹם",
+        "בַּיּוֹם",
+        "וּבְיוֹמֵיכוֹן"
+      ],
+      "aliases": [
+        "w:הַיּוֹם",
+        "v:hayom",
+        "w:יָמִים",
+        "w:וּבַיּוֹם",
+        "w:הַיָּמִים",
+        "w:בַיּוֹם",
+        "w:מִיָּמִים",
+        "w:בְיוֹם",
+        "w:הַיָּמִין",
+        "w:יוֹם",
+        "w:וִימֵי",
+        "w:בְיָמֵינוּ",
+        "w:לַיּוֹם",
+        "w:יְמוֹת",
+        "w:כִימֵי",
+        "w:לְיוֹם",
+        "w:וּבְיוֹמֵיכוֹן",
+        "w:מִיּוֹם",
+        "w:כְהַיּוֹם",
+        "w:מִימוֹת",
+        "w:יְמֵיכֶם",
+        "w:בַיָּמִים",
+        "w:בִימֵי",
+        "w:יְמֵי",
+        "w:כְיוֹם",
+        "w:כַיּוֹם",
+        "w:יָמֵינוּ",
+        "w:מִימֵי",
+        "w:וְיוֹם",
+        "w:יָמֶיךָ",
+        "w:וָיוֹם",
+        "w:לִימוֹת",
+        "w:וְיָמִים"
+      ],
+      "root": "י-ו-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "זוּלָתוֹ כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ",
-        "after": "וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ כִּי"
+        "after": "וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ כִּי",
+        "word": "הַיּוֹם"
       }
     },
     {
-      "id": "w:וַהֲשֵׁבֹתָ",
+      "id": "l:לְהָשִׁיב",
       "type": "vocab",
-      "he": "וַהֲשֵׁבֹתָ",
-      "en": "and you shall take (it) to heart",
+      "he": "לְהָשִׁיב",
+      "en": "to return; to restore; to bring back",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 65,
-      "freq": 3,
+      "order": 53,
+      "freq": 35,
+      "forms": [
+        "וַהֲשֵׁבֹתָ"
+      ],
+      "aliases": [
+        "w:לְהָשִׁיב",
+        "w:הָשֵׁב",
+        "w:וַיָּשֶׁב",
+        "w:הֲשִׁיבֵנוּ",
+        "w:הָשִׁיבָה",
+        "w:תְשִׁיבֵנוּ",
+        "w:וְהָשֵׁב",
+        "w:וַהֲשֵׁבוֹתָ",
+        "w:וּלְהָשִׁיב",
+        "w:תָשֵׁב",
+        "w:וַהֲשֵׁבֹתָ",
+        "w:אָשִׁיב"
+      ],
       "root": "ש-ו-ב",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "כַּכָּתוּב בְּתוֹרָתוֹ וְיָדַעְתָּ הַיּוֹם",
-        "after": "אֶל לְבָבֶךָ כִּי יְהֹוָה"
+        "after": "אֶל לְבָבֶךָ כִּי יְהֹוָה",
+        "word": "וַהֲשֵׁבֹתָ"
       }
     },
     {
-      "id": "w:לְבָבֶךָ",
+      "id": "l:לֵבָב",
       "type": "vocab",
-      "he": "לְבָבֶךָ",
-      "en": "your heart (pausal)",
+      "he": "לֵבָב",
+      "en": "heart",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 66,
-      "freq": 7,
+      "order": 54,
+      "freq": 42,
+      "forms": [
+        "לְבָבֶךָ"
+      ],
+      "aliases": [
+        "w:לְבָבֵנוּ",
+        "w:בִלְבָבוֹ",
+        "w:לְבָבְךָ",
+        "v:levavcha",
+        "w:לְבָבֶךָ",
+        "w:לְבָבוֹ",
+        "w:לְבַבְכֶם",
+        "w:לֵבָב",
+        "w:כִלְבָבֶךָ",
+        "w:לְבַב",
+        "w:לְבָבָם",
+        "w:בְלֵבָב",
+        "w:מִלְּבָבְךָ",
+        "w:בִלְבַבְכֶם"
+      ],
       "root": "ל-ב-ב",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וְיָדַעְתָּ הַיּוֹם וַהֲשֵׁבֹתָ אֶל",
-        "after": "כִּי יְהֹוָה הוּא הָאֱלֺהִים"
+        "after": "כִּי יְהֹוָה הוּא הָאֱלֺהִים",
+        "word": "לְבָבֶךָ"
       }
     },
     {
-      "id": "w:כִי",
+      "id": "l:כִי",
       "type": "vocab",
-      "he": "כִּי",
+      "he": "כִּי",
       "en": "for; because; that; when",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 67,
+      "order": 55,
       "freq": 282,
+      "forms": [
+        "כִּי"
+      ],
+      "aliases": [
+        "w:כִי"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "הַיּוֹם וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ",
-        "after": "יְהֹוָה הוּא הָאֱלֺהִים בַּשָּׁמַיִם"
+        "after": "יְהֹוָה הוּא הָאֱלֺהִים בַּשָּׁמַיִם",
+        "word": "כִּי"
       }
     },
     {
-      "id": "v:hashem",
+      "id": "l:תַחַת",
       "type": "vocab",
-      "he": "יְהֹוָה",
-      "en": "the LORD (the Divine Name)",
+      "he": "תַּחַת",
+      "en": "under; beneath; instead of",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 68,
-      "freq": 759,
-      "partOfSpeech": "proper noun",
-      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
-      "ctx": {
-        "before": "וַהֲשֵׁבֹתָ אֶל לְבָבֶךָ כִּי",
-        "after": "הוּא הָאֱלֺהִים בַּשָּׁמַיִם מִמַּעַל"
-      }
-    },
-    {
-      "id": "w:הָאֱלֹהִים",
-      "type": "vocab",
-      "he": "הָאֱלֹהִים",
-      "en": "God; the God",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 69,
-      "freq": 11,
-      "root": "א-ל-ה",
-      "ctx": {
-        "before": "לְבָבֶךָ כִּי יְהֹוָה הוּא",
-        "after": "בַּשָּׁמַיִם מִמַּעַל וְעַל הָאָרֶץ"
-      }
-    },
-    {
-      "id": "w:וְעַל",
-      "type": "vocab",
-      "he": "וְעַל",
-      "en": "and on; and through",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 70,
-      "freq": 137,
-      "ctx": {
-        "before": "הוּא הָאֱלֺהִים בַּשָּׁמַיִם מִמַּעַל",
-        "after": "הָאָרֶץ מִתָּחַת אֵין עוֹד:"
-      }
-    },
-    {
-      "id": "w:הָאָרֶץ",
-      "type": "vocab",
-      "he": "הָאָרֶץ",
-      "en": "the earth; the land",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 71,
-      "freq": 68,
-      "ctx": {
-        "before": "הָאֱלֺהִים בַּשָּׁמַיִם מִמַּעַל וְעַל",
-        "after": "מִתָּחַת אֵין עוֹד:"
-      }
-    },
-    {
-      "id": "w:מִתָּחַת",
-      "type": "vocab",
-      "he": "מִתָּחַת",
-      "en": "below; beneath",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:1",
-      "order": 72,
-      "freq": 3,
+      "order": 56,
+      "freq": 10,
+      "forms": [
+        "מִתָּחַת"
+      ],
+      "aliases": [
+        "w:תַחַת",
+        "w:מִתָּחַת",
+        "w:מִתַּחַת",
+        "w:מִתַָּחַת",
+        "w:וְתַחַת",
+        "w:תָחַת"
+      ],
       "root": "ת-ח-ת",
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "בַּשָּׁמַיִם מִמַּעַל וְעַל הָאָרֶץ",
-        "after": "אֵין עוֹד:"
+        "after": "אֵין עוֹד:",
+        "word": "מִתָּחַת"
       }
     },
     {
-      "id": "v:al",
+      "id": "l:כֵן",
       "type": "vocab",
-      "he": "עַל",
-      "en": "on; upon; about",
+      "he": "כֵּן",
+      "en": "so; thus; yes",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 73,
-      "freq": 249,
-      "partOfSpeech": "preposition",
-      "ctx": {
-        "before": "",
-        "after": "כֵּן נְקַוֶּה לְךָ יְהֹוָה"
-      }
-    },
-    {
-      "id": "w:כֵן",
-      "type": "vocab",
-      "he": "כֵּן",
-      "en": "so; thus",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 74,
-      "freq": 21,
+      "order": 57,
+      "freq": 22,
+      "forms": [
+        "כֵּן"
+      ],
+      "aliases": [
+        "w:כֵן",
+        "w:וְכֵן"
+      ],
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "עַל",
-        "after": "נְקַוֶּה לְךָ יְהֹוָה אֱלֺהֵינוּ"
+        "after": "נְקַוֶּה לְךָ יְהֹוָה אֱלֺהֵינוּ",
+        "word": "כֵּן"
       }
     },
     {
-      "id": "w:נְקַוֶּה",
+      "id": "l:לְקַוּוֹת",
       "type": "vocab",
-      "he": "נְקַוֶּה",
-      "en": "we hope; we put our hope",
+      "he": "לְקַוּוֹת",
+      "en": "to hope; to wait for",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 75,
-      "freq": 3,
+      "order": 58,
+      "freq": 26,
+      "forms": [
+        "נְקַוֶּה"
+      ],
+      "aliases": [
+        "w:קֹוֶיךָ",
+        "w:קִוִּיתִי",
+        "w:קִוְּתָה",
+        "w:קִוִּינוּ",
+        "w:מְקַוֶּה",
+        "w:נְקַוֶּה",
+        "w:קַוֵּה",
+        "w:וְקַוֵּה"
+      ],
       "root": "ק-ו-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "עַל כֵּן",
-        "after": "לְךָ יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת"
+        "after": "לְךָ יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת",
+        "word": "נְקַוֶּה"
       }
     },
     {
-      "id": "w:לְךָ",
+      "id": "l:לְ",
       "type": "vocab",
-      "he": "לְךָ",
-      "en": "to you; for you",
+      "he": "לְ",
+      "en": "to; for",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 76,
-      "freq": 62,
+      "order": 59,
+      "freq": 311,
+      "forms": [
+        "לְךָ"
+      ],
+      "aliases": [
+        "w:לָנוּ",
+        "w:לְךָ",
+        "w:לָהֶם",
+        "w:לִי",
+        "w:לוֹ",
+        "w:לָךְ",
+        "w:וְלוֹ",
+        "w:לָכֶם",
+        "w:לּוֹ",
+        "w:לָהּ",
+        "w:לְהוֹן",
+        "w:וּלְכוֹן",
+        "w:לָּנוּ",
+        "w:לָּךְ",
+        "w:לְּךָ",
+        "w:וּלְךָ",
+        "w:וְלָנוּ",
+        "w:לָנָא",
+        "w:לָן",
+        "w:לִּי",
+        "w:לָמוֹ"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "עַל כֵּן נְקַוֶּה",
-        "after": "יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת מְהֵרָה"
+        "after": "יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת מְהֵרָה",
+        "word": "לְךָ"
       }
     },
     {
-      "id": "w:לִרְאוֹת",
+      "id": "l:לִרְאוֹת",
       "type": "vocab",
       "he": "לִרְאוֹת",
       "en": "to see",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 77,
-      "freq": 5,
+      "order": 60,
+      "freq": 43,
+      "forms": [
+        "לִרְאוֹת"
+      ],
+      "aliases": [
+        "w:נִרְאֶה",
+        "w:רוֹאֵינוּ",
+        "w:וַיַּרְא",
+        "w:יִרְאֶה",
+        "w:וַתֵּרֶא",
+        "w:וּרְאִיתֶם",
+        "w:רְאֵה",
+        "w:וּרְאֵה",
+        "w:וְנִרְאֶה",
+        "w:לִרְאוֹת",
+        "w:רָאוּ",
+        "w:רָאִינוּ",
+        "w:וְרָאוּ",
+        "w:יִרְאוּ",
+        "w:תִרְאֶה",
+        "w:רָאִיתִי",
+        "w:רֹאֵינוּ",
+        "w:רָאָם"
+      ],
       "root": "ר-א-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "נְקַוֶּה לְךָ יְהֹוָה אֱלֺהֵינוּ",
-        "after": "מְהֵרָה בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר"
+        "after": "מְהֵרָה בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר",
+        "word": "לִרְאוֹת"
       }
     },
     {
-      "id": "w:מְהֵרָה",
+      "id": "l:מְהֵרָה",
       "type": "vocab",
       "he": "מְהֵרָה",
-      "en": "swiftly; quickly",
+      "en": "quickly; soon (בִּמְהֵרָה = speedily)",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 61,
+      "freq": 43,
+      "forms": [
+        "מְהֵרָה"
+      ],
+      "aliases": [
+        "w:בִמְהֵרָה",
+        "w:מְהֵרָה"
+      ],
+      "root": "מ-ה-ר",
+      "partOfSpeech": "expression",
+      "ctx": {
+        "before": "לְךָ יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת",
+        "after": "בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר גִּלּוּלִים",
+        "word": "מְהֵרָה"
+      }
+    },
+    {
+      "id": "l:תִפְאֶרֶת",
+      "type": "vocab",
+      "he": "תִּפְאֶרֶת",
+      "en": "splendor; glory; beauty",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 62,
+      "freq": 10,
+      "forms": [
+        "בְּתִפְאֶרֶת"
+      ],
+      "aliases": [
+        "w:וְתִפְאַרְתּוֹ",
+        "w:וְהַתִּפְאֶרֶת",
+        "w:תִפְאַרְתֶּךָ",
+        "w:וְתִפְאֶרֶת",
+        "w:וְתִפְאַרְתְּךָ",
+        "w:בְתִפְאֶרֶת",
+        "w:תִפְאֶרֶת"
+      ],
+      "root": "פ-א-ר",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת מְהֵרָה",
+        "after": "עֻזֶּךָ לְהַעֲבִיר גִּלּוּלִים מִן",
+        "word": "בְּתִפְאֶרֶת"
+      }
+    },
+    {
+      "id": "l:לְהַעֲבִיר",
+      "type": "vocab",
+      "he": "לְהַעֲבִיר",
+      "en": "to remove; to cause to pass; to transfer",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 63,
+      "freq": 14,
+      "forms": [
+        "לְהַעֲבִיר"
+      ],
+      "aliases": [
+        "w:וְהַעֲבַרְתָּ",
+        "w:הַמַּעֲבִיר",
+        "w:הֶעֱבַרְתָּ",
+        "w:וּלְהַעֲבִירָם",
+        "w:וְהַעֲבֵר",
+        "w:לְהַעֲבִיר",
+        "w:וּמַעֲבִיר"
+      ],
+      "root": "ע-ב-ר",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "לִרְאוֹת מְהֵרָה בְּתִפְאֶרֶת עֻזֶּךָ",
+        "after": "גִּלּוּלִים מִן הָאָרֶץ וְהָאֱלִילִים",
+        "word": "לְהַעֲבִיר"
+      }
+    },
+    {
+      "id": "l:גִלּוּלִים",
+      "type": "vocab",
+      "he": "גִּלּוּלִים",
+      "en": "idols",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 64,
+      "freq": 3,
+      "forms": [
+        "גִּלּוּלִים"
+      ],
+      "aliases": [
+        "w:גִלּוּלִים"
+      ],
+      "root": "ג-ל-ל",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "מְהֵרָה בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר",
+        "after": "מִן הָאָרֶץ וְהָאֱלִילִים כָּרוֹת",
+        "word": "גִּלּוּלִים"
+      }
+    },
+    {
+      "id": "l:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from; of",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 65,
+      "freq": 92,
+      "forms": [
+        "מִן"
+      ],
+      "aliases": [
+        "w:מֵהֶם",
+        "w:מִמֶּנִּי",
+        "w:מִן",
+        "w:מִמֶּנּוּ",
+        "w:מִמֶּנָּה",
+        "w:שֶׁמֵּהֶם",
+        "w:מֵהֶן",
+        "w:מֶנוּ",
+        "w:מִמֶּנוּ",
+        "w:מִמְּךָ"
+      ],
+      "partOfSpeech": "particle/preposition",
+      "ctx": {
+        "before": "בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר גִּלּוּלִים",
+        "after": "הָאָרֶץ וְהָאֱלִילִים כָּרוֹת יִכָּרֵתוּן",
+        "word": "מִן"
+      }
+    },
+    {
+      "id": "l:אֱלִיל",
+      "type": "vocab",
+      "he": "אֱלִיל",
+      "en": "idol; worthless thing",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 66,
+      "freq": 4,
+      "forms": [
+        "וְהָאֱלִילִים"
+      ],
+      "aliases": [
+        "w:אֱלִילִים",
+        "w:וְהָאֱלִילִים"
+      ],
+      "root": "א-ל-ל",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "לְהַעֲבִיר גִּלּוּלִים מִן הָאָרֶץ",
+        "after": "כָּרוֹת יִכָּרֵתוּן לְתַקֵּן עוֹלָם",
+        "word": "וְהָאֱלִילִים"
+      }
+    },
+    {
+      "id": "l:לִכְרֹת",
+      "type": "vocab",
+      "he": "לִכְרֹת",
+      "en": "to cut; to make (a covenant)",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 67,
+      "freq": 5,
+      "forms": [
+        "כָּרוֹת"
+      ],
+      "aliases": [
+        "w:כָרַת",
+        "w:וְכָרוֹת",
+        "w:כָרוֹת"
+      ],
+      "root": "כ-ר-ת",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "גִּלּוּלִים מִן הָאָרֶץ וְהָאֱלִילִים",
+        "after": "יִכָּרֵתוּן לְתַקֵּן עוֹלָם בְּמַלְכוּת",
+        "word": "כָּרוֹת"
+      }
+    },
+    {
+      "id": "l:לְהִכָּרֵת",
+      "type": "vocab",
+      "he": "לְהִכָּרֵת",
+      "en": "to be cut off; to be destroyed",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 68,
+      "freq": 6,
+      "forms": [
+        "יִכָּרֵתוּן"
+      ],
+      "aliases": [
+        "w:יִכָּרֵתוּ",
+        "w:יִכָּרֵתוּן"
+      ],
+      "root": "כ-ר-ת",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "מִן הָאָרֶץ וְהָאֱלִילִים כָּרוֹת",
+        "after": "לְתַקֵּן עוֹלָם בְּמַלְכוּת שַׁדַּי",
+        "word": "יִכָּרֵתוּן"
+      }
+    },
+    {
+      "id": "l:לְתַקֵּן",
+      "type": "vocab",
+      "he": "לְתַקֵּן",
+      "en": "to repair; to perfect; to set right",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 69,
+      "freq": 7,
+      "forms": [
+        "לְתַקֵּן"
+      ],
+      "aliases": [
+        "w:לְתַקֵּן",
+        "w:וְתַקְּנֵנוּ",
+        "w:יְתֻקַּן",
+        "w:וּלְתַקֵּן"
+      ],
+      "root": "ת-ק-ן",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "הָאָרֶץ וְהָאֱלִילִים כָּרוֹת יִכָּרֵתוּן",
+        "after": "עוֹלָם בְּמַלְכוּת שַׁדַּי וְכָל",
+        "word": "לְתַקֵּן"
+      }
+    },
+    {
+      "id": "l:עוֹלָם",
+      "type": "vocab",
+      "he": "עוֹלָם",
+      "en": "world; eternity; forever",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 70,
+      "freq": 295,
+      "forms": [
+        "עוֹלָם",
+        "לְעוֹלָם",
+        "וּלְעוֹלְמֵי",
+        "לְעֹלָם"
+      ],
+      "aliases": [
+        "w:לְעוֹלָם",
+        "w:הָעוֹלָם",
+        "w:בָעוֹלָם",
+        "w:לָעוֹלָם",
+        "w:עוֹלָם",
+        "w:לְעוֹלָמִים",
+        "w:הָעוֹלָמִים",
+        "w:בְעֹלָמֶךָ",
+        "w:הָעֹלָם",
+        "w:מֵעוֹלָם",
+        "w:לְעֹלָם",
+        "w:עֹלָמִים",
+        "w:וּלְעוֹלְמֵי",
+        "w:עוֹלָמִים",
+        "w:בְעוֹלָמֶךָ",
+        "w:עוֹלְמֵי",
+        "w:הָעוֹלָמוֹת",
+        "w:בְעוֹלָמוֹ"
+      ],
+      "root": "ע-ל-ם",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "וְהָאֱלִילִים כָּרוֹת יִכָּרֵתוּן לְתַקֵּן",
+        "after": "בְּמַלְכוּת שַׁדַּי וְכָל בְּנֵי",
+        "word": "עוֹלָם"
+      }
+    },
+    {
+      "id": "l:מַלְכוּת",
+      "type": "vocab",
+      "he": "מַלְכוּת",
+      "en": "kingship; kingdom; sovereignty",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 71,
+      "freq": 64,
+      "forms": [
+        "בְּמַלְכוּת",
+        "מַלְכוּתֶךָ",
+        "הַמַּלְכוּת",
+        "מַלְכוּתֵהּ"
+      ],
+      "aliases": [
+        "w:מַלְכוּתוֹ",
+        "v:malchuto",
+        "w:וּמַלְכוּתוֹ",
+        "w:מַלְכוּתֵהּ",
+        "w:מַלְכוּתְךָ",
+        "w:מַלְכוּת",
+        "w:וּמַלְכוּת",
+        "w:וּמַלְכוּתָא",
+        "w:בְמַלְכוּת",
+        "w:מַלְכוּתֶךָ",
+        "w:הַמַּלְכוּת"
+      ],
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "כָּרוֹת יִכָּרֵתוּן לְתַקֵּן עוֹלָם",
+        "after": "שַׁדַּי וְכָל בְּנֵי בָשָׂר",
+        "word": "בְּמַלְכוּת"
+      }
+    },
+    {
+      "id": "l:בֵן",
+      "type": "vocab",
+      "he": "בֵּן",
+      "en": "son; child",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 72,
+      "freq": 129,
+      "forms": [
+        "בְּנֵי"
+      ],
+      "aliases": [
+        "w:וּבְנֵי",
+        "w:בִבְנֵי",
+        "w:לְבִנְךָ",
+        "w:בְבָנֶיךָ",
+        "w:בִנְךָ",
+        "w:בָנַי",
+        "w:בֶן",
+        "w:בְנוֹ",
+        "w:בְנִי",
+        "w:מִבֶּן",
+        "w:בְנֵי",
+        "w:לְבָנֶיךָ",
+        "v:levanecha",
+        "w:וּבָנָיו",
+        "w:בָנָיו",
+        "w:וְלִבְנֵיהֶם",
+        "w:לִבְנֵי",
+        "w:בְבֶן",
+        "w:בָנַיִךְ",
+        "w:בְנֵיכֶם",
+        "w:בָנֵינוּ",
+        "w:לִבְנֵיהֶם",
+        "w:בְנֵיהֶם",
+        "w:בָנֶיךָ",
+        "w:מִבְּנֵי",
+        "w:בָנִים",
+        "w:וּבְנֵיהֶם",
+        "w:בָנָיךְ",
+        "w:וְלִבְנֵי",
+        "w:וּבִנְךָ",
+        "w:לְבֶן"
+      ],
+      "root": "ב-נ-ה",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "עוֹלָם בְּמַלְכוּת שַׁדַּי וְכָל",
+        "after": "בָשָׂר יִקְרְאוּ בִשְׁמֶךָ, לְהַפְנוֹת",
+        "word": "בְּנֵי"
+      }
+    },
+    {
+      "id": "l:בָשָׂר",
+      "type": "vocab",
+      "he": "בָּשָׂר",
+      "en": "flesh; body",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 73,
+      "freq": 15,
+      "forms": [
+        "בָּשָׂר"
+      ],
+      "aliases": [
+        "w:בָשָׂר",
+        "w:בְשָׂרוֹ",
+        "w:בְשָׂרִי",
+        "w:בְשַׂר",
+        "w:בִבְשָׂרֵנוּ"
+      ],
+      "root": "ב-ש-ר",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בְּמַלְכוּת שַׁדַּי וְכָל בְּנֵי",
+        "after": "יִקְרְאוּ בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ",
+        "word": "בָשָׂר"
+      }
+    },
+    {
+      "id": "l:לִקְרֹא",
+      "type": "vocab",
+      "he": "לִקְרֹא",
+      "en": "to call; to read; to proclaim",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 74,
+      "freq": 49,
+      "forms": [
+        "יִקְרְאוּ"
+      ],
+      "aliases": [
+        "w:אֶקְרָא",
+        "w:וַיִּקְרָא",
+        "w:קָרָאתָ",
+        "w:קָרְאֵנוּ",
+        "w:קִרְאוּ",
+        "w:קֹרְאָיו",
+        "w:יִקְרָאֻהוּ",
+        "w:יִקְרָא",
+        "w:יִקְרָאוּ",
+        "w:קְרָאתִיךָ",
+        "w:וְקָרָא",
+        "w:קוֹרְאֶיךָ",
+        "w:קֹרְאֶיךָ",
+        "w:יִקְרְאוּ",
+        "w:תִקְרֵי",
+        "w:יִקְרָאֵנִי"
+      ],
+      "root": "ק-ר-א",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "שַׁדַּי וְכָל בְּנֵי בָשָׂר",
+        "after": "בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ כָּל",
+        "word": "יִקְרְאוּ"
+      }
+    },
+    {
+      "id": "l:שֵׁם",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 75,
+      "freq": 274,
+      "forms": [
+        "בִשְׁמֶךָ",
+        "שִׁמְךָ",
+        "וּשְׁמוֹ",
+        "שְׁמֵהּ"
+      ],
+      "aliases": [
+        "w:שֵׁם",
+        "v:shem",
+        "w:שְׁמֶךָ",
+        "w:לְשֵׁם",
+        "w:בְשֵׁם",
+        "w:וּכְשֵׁם",
+        "w:שְׁמוֹ",
+        "v:shemo",
+        "w:הַשֵּׁם",
+        "w:לִשְׁמֶךָ",
+        "w:שִׁמְךָ",
+        "w:מִשְּׁמָא",
+        "w:שְׁמֵהּ",
+        "w:בִשְׁמוֹ",
+        "w:שֵׁמוֹת",
+        "w:וּשְׁמוֹ",
+        "w:לִשְׁמוֹ",
+        "w:לְשִׁמְךָ",
+        "w:וְשִׁמְךָ",
+        "w:כְשֵׁם",
+        "w:בְשִׁמְךָ",
+        "w:שְׁמֵנוּ",
+        "w:וְלִשְׁמֵהּ",
+        "w:וּבְשֵׁם",
+        "w:בִשְׁמֶךָ",
+        "w:כְשִׁמְךָ",
+        "w:שְׁמִי",
+        "w:וְשֵׁם"
+      ],
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "וְכָל בְּנֵי בָשָׂר יִקְרְאוּ",
+        "after": "לְהַפְנוֹת אֵלֶיךָ כָּל רִשְׁעֵי",
+        "word": "בִשְׁמֶךָ"
+      }
+    },
+    {
+      "id": "l:לְהַפְנוֹת",
+      "type": "vocab",
+      "he": "לְהַפְנוֹת",
+      "en": "to turn (something) toward",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 76,
+      "freq": 3,
+      "forms": [
+        "לְהַפְנוֹת"
+      ],
+      "aliases": [
+        "w:לְהַפְנוֹת"
+      ],
+      "root": "פ-נ-ה",
+      "partOfSpeech": "verb",
+      "ctx": {
+        "before": "בְּנֵי בָשָׂר יִקְרְאוּ בִשְׁמֶךָ,",
+        "after": "אֵלֶיךָ כָּל רִשְׁעֵי אָרֶץ,",
+        "word": "לְהַפְנוֹת"
+      }
+    },
+    {
+      "id": "l:רָשָׁע",
+      "type": "vocab",
+      "he": "רָשָׁע",
+      "en": "wicked; wicked person",
+      "prayer": "Aleinu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
+      "order": 77,
+      "freq": 31,
+      "forms": [
+        "רִשְׁעֵי"
+      ],
+      "aliases": [
+        "w:לְרָשָׁע",
+        "w:הָרְשָׁעִים",
+        "w:רְשָׁעִים",
+        "w:הָרְשָׁעָה",
+        "w:וּרְשָׁעִים",
+        "w:הָרָשָׁע",
+        "w:רִשְׁעֵי",
+        "w:לָרָשָׁע",
+        "w:הַרְשָׁעִים"
+      ],
+      "root": "ר-ש-ע",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ כָּל",
+        "after": "אָרֶץ, יַכִּירוּ וְיֵדְעוּ כָּל",
+        "word": "רִשְׁעֵי"
+      }
+    },
+    {
+      "id": "l:לְהַכִּיר",
+      "type": "vocab",
+      "he": "לְהַכִּיר",
+      "en": "to recognize",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
       "order": 78,
-      "freq": 31,
-      "root": "מ-ה-ר",
+      "freq": 5,
+      "forms": [
+        "יַכִּירוּ"
+      ],
+      "aliases": [
+        "w:יַכִּירוּ"
+      ],
+      "root": "נ-כ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
-        "before": "לְךָ יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת",
-        "after": "בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר גִּלּוּלִים"
+        "before": "אֵלֶיךָ כָּל רִשְׁעֵי אָרֶץ,",
+        "after": "וְיֵדְעוּ כָּל יוֹשְׁבֵי תֵבֵל",
+        "word": "יַכִּירוּ"
       }
     },
     {
-      "id": "w:בְתִפְאֶרֶת",
+      "id": "l:לָשֶׁבֶת",
       "type": "vocab",
-      "he": "בְּתִפְאֶרֶת",
-      "en": "in the splendor of",
+      "he": "לָשֶׁבֶת",
+      "en": "to sit; to dwell",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
       "order": 79,
-      "freq": 3,
-      "root": "פ-א-ר",
+      "freq": 28,
+      "forms": [
+        "יוֹשְׁבֵי"
+      ],
+      "aliases": [
+        "w:שְׁבוּ",
+        "w:וַיֵּשֶׁב",
+        "w:בְשִׁבְתְּךָ",
+        "v:beshivtecha",
+        "w:יוֹשְׁבֵי",
+        "w:ישְׁבֵי",
+        "w:לְשִׁבְתְּךָ",
+        "w:וְישְׁבֵי",
+        "w:יוֹשֵׁב",
+        "w:שִׁבְתִּי",
+        "w:ישֵׁב",
+        "w:יוֹשֶׁבֶת",
+        "w:יָשַׁבְנוּ"
+      ],
+      "root": "י-ש-ב",
+      "partOfSpeech": "verb",
       "ctx": {
-        "before": "יְהֹוָה אֱלֺהֵינוּ לִרְאוֹת מְהֵרָה",
-        "after": "עֻזֶּךָ לְהַעֲבִיר גִּלּוּלִים מִן"
+        "before": "אָרֶץ, יַכִּירוּ וְיֵדְעוּ כָּל",
+        "after": "תֵבֵל כִּי לְךָ תִכְרַע",
+        "word": "יוֹשְׁבֵי"
       }
     },
     {
-      "id": "w:עֻזֶּךָ",
+      "id": "l:תֵבֵל",
       "type": "vocab",
-      "he": "עֻזֶּךָ",
-      "en": "Your strength",
+      "he": "תֵּבֵל",
+      "en": "world; inhabited earth",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
       "order": 80,
-      "freq": 4,
-      "root": "ע-ז-ז",
-      "ctx": {
-        "before": "אֱלֺהֵינוּ לִרְאוֹת מְהֵרָה בְּתִפְאֶרֶת",
-        "after": "לְהַעֲבִיר גִּלּוּלִים מִן הָאָרֶץ"
-      }
-    },
-    {
-      "id": "w:לְהַעֲבִיר",
-      "type": "vocab",
-      "he": "לְהַעֲבִיר",
-      "en": "to remove; to cause to pass",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 81,
-      "freq": 3,
-      "root": "ע-ב-ר",
-      "ctx": {
-        "before": "לִרְאוֹת מְהֵרָה בְּתִפְאֶרֶת עֻזֶּךָ",
-        "after": "גִּלּוּלִים מִן הָאָרֶץ וְהָאֱלִילִים"
-      }
-    },
-    {
-      "id": "w:גִלּוּלִים",
-      "type": "vocab",
-      "he": "גִּלּוּלִים",
-      "en": "idols; abominations",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 82,
-      "freq": 3,
-      "root": "ג-ל-ל",
-      "ctx": {
-        "before": "מְהֵרָה בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר",
-        "after": "מִן הָאָרֶץ וְהָאֱלִילִים כָּרוֹת"
-      }
-    },
-    {
-      "id": "w:מִן",
-      "type": "vocab",
-      "he": "מִן",
-      "en": "from",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 83,
-      "freq": 62,
-      "ctx": {
-        "before": "בְּתִפְאֶרֶת עֻזֶּךָ לְהַעֲבִיר גִּלּוּלִים",
-        "after": "הָאָרֶץ וְהָאֱלִילִים כָּרוֹת יִכָּרֵתוּן"
-      }
-    },
-    {
-      "id": "w:וְהָאֱלִילִים",
-      "type": "vocab",
-      "he": "וְהָאֱלִילִים",
-      "en": "and the false gods; idols",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 84,
-      "freq": 3,
-      "root": "א-ל-ל",
-      "ctx": {
-        "before": "לְהַעֲבִיר גִּלּוּלִים מִן הָאָרֶץ",
-        "after": "כָּרוֹת יִכָּרֵתוּן לְתַקֵּן עוֹלָם"
-      }
-    },
-    {
-      "id": "w:כָרוֹת",
-      "type": "vocab",
-      "he": "כָּרוֹת",
-      "en": "cut off (כָּרוֹת יִכָּרֵתוּן = utterly cut off)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 85,
-      "freq": 3,
-      "root": "כ-ר-ת",
-      "ctx": {
-        "before": "גִּלּוּלִים מִן הָאָרֶץ וְהָאֱלִילִים",
-        "after": "יִכָּרֵתוּן לְתַקֵּן עוֹלָם בְּמַלְכוּת"
-      }
-    },
-    {
-      "id": "w:יִכָּרֵתוּן",
-      "type": "vocab",
-      "he": "יִכָּרֵתוּן",
-      "en": "will be cut off",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 86,
-      "freq": 3,
-      "root": "כ-ר-ת",
-      "ctx": {
-        "before": "מִן הָאָרֶץ וְהָאֱלִילִים כָּרוֹת",
-        "after": "לְתַקֵּן עוֹלָם בְּמַלְכוּת שַׁדַּי"
-      }
-    },
-    {
-      "id": "w:לְתַקֵּן",
-      "type": "vocab",
-      "he": "לְתַקֵּן",
-      "en": "to perfect; to repair (לְתַקֵּן עוֹלָם = to perfect the world)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 87,
-      "freq": 3,
-      "root": "ת-ק-ן",
-      "ctx": {
-        "before": "הָאָרֶץ וְהָאֱלִילִים כָּרוֹת יִכָּרֵתוּן",
-        "after": "עוֹלָם בְּמַלְכוּת שַׁדַּי וְכָל"
-      }
-    },
-    {
-      "id": "w:עוֹלָם",
-      "type": "vocab",
-      "he": "עוֹלָם",
-      "en": "world; eternity (אֲדוֹן עוֹלָם = Master of the world)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 88,
-      "freq": 64,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "וְהָאֱלִילִים כָּרוֹת יִכָּרֵתוּן לְתַקֵּן",
-        "after": "בְּמַלְכוּת שַׁדַּי וְכָל בְּנֵי"
-      }
-    },
-    {
-      "id": "w:בְמַלְכוּת",
-      "type": "vocab",
-      "he": "בְּמַלְכוּת",
-      "en": "under the kingship of; through the sovereignty of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 89,
-      "freq": 3,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "כָּרוֹת יִכָּרֵתוּן לְתַקֵּן עוֹלָם",
-        "after": "שַׁדַּי וְכָל בְּנֵי בָשָׂר"
-      }
-    },
-    {
-      "id": "w:שַׁדַּי",
-      "type": "vocab",
-      "he": "שַׁדַּי",
-      "en": "Shaddai (the Almighty)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 90,
-      "freq": 8,
-      "ctx": {
-        "before": "יִכָּרֵתוּן לְתַקֵּן עוֹלָם בְּמַלְכוּת",
-        "after": "וְכָל בְּנֵי בָשָׂר יִקְרְאוּ"
-      }
-    },
-    {
-      "id": "w:וְכָל",
-      "type": "vocab",
-      "he": "וְכָל",
-      "en": "and every; and all",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 91,
-      "freq": 37,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "לְתַקֵּן עוֹלָם בְּמַלְכוּת שַׁדַּי",
-        "after": "בְּנֵי בָשָׂר יִקְרְאוּ בִשְׁמֶךָ,"
-      }
-    },
-    {
-      "id": "w:בְנֵי",
-      "type": "vocab",
-      "he": "בְּנֵי",
-      "en": "children of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 92,
-      "freq": 24,
-      "root": "ב-נ-ה",
-      "ctx": {
-        "before": "עוֹלָם בְּמַלְכוּת שַׁדַּי וְכָל",
-        "after": "בָשָׂר יִקְרְאוּ בִשְׁמֶךָ, לְהַפְנוֹת"
-      }
-    },
-    {
-      "id": "w:בָשָׂר",
-      "type": "vocab",
-      "he": "בָּשָׂר",
-      "en": "flesh; living creatures",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 93,
-      "freq": 9,
-      "root": "ב-ש-ר",
-      "ctx": {
-        "before": "בְּמַלְכוּת שַׁדַּי וְכָל בְּנֵי",
-        "after": "יִקְרְאוּ בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ"
-      }
-    },
-    {
-      "id": "w:יִקְרְאוּ",
-      "type": "vocab",
-      "he": "יִקְרְאוּ",
-      "en": "(they) will call",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 94,
-      "freq": 3,
-      "root": "ק-ר-א",
-      "ctx": {
-        "before": "שַׁדַּי וְכָל בְּנֵי בָשָׂר",
-        "after": "בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ כָּל"
-      }
-    },
-    {
-      "id": "w:בִשְׁמֶךָ",
-      "type": "vocab",
-      "he": "בִשְׁמֶךָ",
-      "en": "upon Your name",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 95,
-      "freq": 3,
-      "ctx": {
-        "before": "וְכָל בְּנֵי בָשָׂר יִקְרְאוּ",
-        "after": "לְהַפְנוֹת אֵלֶיךָ כָּל רִשְׁעֵי"
-      }
-    },
-    {
-      "id": "w:לְהַפְנוֹת",
-      "type": "vocab",
-      "he": "לְהַפְנוֹת",
-      "en": "to turn (to You)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 96,
-      "freq": 3,
-      "root": "פ-נ-ה",
-      "ctx": {
-        "before": "בְּנֵי בָשָׂר יִקְרְאוּ בִשְׁמֶךָ,",
-        "after": "אֵלֶיךָ כָּל רִשְׁעֵי אָרֶץ,"
-      }
-    },
-    {
-      "id": "w:אֵלֶיךָ",
-      "type": "vocab",
-      "he": "אֵלֶיךָ",
-      "en": "to you; toward you",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 97,
-      "freq": 30,
-      "ctx": {
-        "before": "בָשָׂר יִקְרְאוּ בִשְׁמֶךָ, לְהַפְנוֹת",
-        "after": "כָּל רִשְׁעֵי אָרֶץ, יַכִּירוּ"
-      }
-    },
-    {
-      "id": "w:כָל",
-      "type": "vocab",
-      "he": "כָּל",
-      "en": "all; every",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 98,
-      "freq": 245,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "יִקְרְאוּ בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ",
-        "after": "רִשְׁעֵי אָרֶץ, יַכִּירוּ וְיֵדְעוּ"
-      }
-    },
-    {
-      "id": "w:רִשְׁעֵי",
-      "type": "vocab",
-      "he": "רִשְׁעֵי",
-      "en": "the wicked of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 99,
-      "freq": 3,
-      "root": "ר-ש-ע",
-      "ctx": {
-        "before": "בִשְׁמֶךָ, לְהַפְנוֹת אֵלֶיךָ כָּל",
-        "after": "אָרֶץ, יַכִּירוּ וְיֵדְעוּ כָּל"
-      }
-    },
-    {
-      "id": "w:יַכִּירוּ",
-      "type": "vocab",
-      "he": "יַכִּירוּ",
-      "en": "(they) will recognize",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 100,
-      "freq": 5,
-      "root": "נ-כ-ר",
-      "ctx": {
-        "before": "אֵלֶיךָ כָּל רִשְׁעֵי אָרֶץ,",
-        "after": "וְיֵדְעוּ כָּל יוֹשְׁבֵי תֵבֵל"
-      }
-    },
-    {
-      "id": "w:וְיֵדְעוּ",
-      "type": "vocab",
-      "he": "וְיֵדְעוּ",
-      "en": "and (they) will know",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 101,
-      "freq": 5,
-      "root": "י-ד-ע",
-      "ctx": {
-        "before": "כָּל רִשְׁעֵי אָרֶץ, יַכִּירוּ",
-        "after": "כָּל יוֹשְׁבֵי תֵבֵל כִּי"
-      }
-    },
-    {
-      "id": "w:יוֹשְׁבֵי",
-      "type": "vocab",
-      "he": "יוֹשְׁבֵי",
-      "en": "those who dwell (in)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 102,
-      "freq": 6,
-      "root": "י-ש-ב",
-      "ctx": {
-        "before": "אָרֶץ, יַכִּירוּ וְיֵדְעוּ כָּל",
-        "after": "תֵבֵל כִּי לְךָ תִכְרַע"
-      }
-    },
-    {
-      "id": "w:תֵבֵל",
-      "type": "vocab",
-      "he": "תֵּבֵל",
-      "en": "the world; the inhabited earth",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 103,
       "freq": 7,
+      "forms": [
+        "תֵּבֵל"
+      ],
+      "aliases": [
+        "w:תֵבֵל"
+      ],
       "root": "י-ב-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יַכִּירוּ וְיֵדְעוּ כָּל יוֹשְׁבֵי",
-        "after": "כִּי לְךָ תִכְרַע כָּל"
+        "after": "כִּי לְךָ תִכְרַע כָּל",
+        "word": "תֵבֵל"
       }
     },
     {
-      "id": "w:תִכְרַע",
+      "id": "l:בֶרֶךְ",
       "type": "vocab",
-      "he": "תִכְרַע",
-      "en": "will bend; kneel",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 104,
-      "freq": 3,
-      "root": "כ-ר-ע",
-      "ctx": {
-        "before": "יוֹשְׁבֵי תֵבֵל כִּי לְךָ",
-        "after": "כָּל בֶּרֶךְ תִּשָּׁבַע כָּל"
-      }
-    },
-    {
-      "id": "w:בֶרֶךְ",
-      "type": "vocab",
-      "he": "בֶּרֶךְ",
+      "he": "בֶּרֶךְ",
       "en": "knee",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 105,
+      "order": 81,
       "freq": 4,
+      "forms": [
+        "בֶּרֶךְ"
+      ],
+      "aliases": [
+        "w:בֶרֶךְ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "כִּי לְךָ תִכְרַע כָּל",
-        "after": "תִּשָּׁבַע כָּל לָשׁוֹן: לְפָנֶיךָ"
+        "after": "תִּשָּׁבַע כָּל לָשׁוֹן: לְפָנֶיךָ",
+        "word": "בֶּרֶךְ"
       }
     },
     {
-      "id": "w:תִשָּׁבַע",
+      "id": "l:לְהִשָּׁבַע",
       "type": "vocab",
-      "he": "תִּשָּׁבַע",
-      "en": "will swear (allegiance)",
+      "he": "לְהִשָּׁבַע",
+      "en": "to swear; to take an oath",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 106,
-      "freq": 3,
+      "order": 82,
+      "freq": 17,
+      "forms": [
+        "תִּשָּׁבַע"
+      ],
+      "aliases": [
+        "w:נִשְׁבַּע",
+        "w:שֶׁנִּשְׁבַּעְתָּ",
+        "w:נִשְׁבַּעְתִּי",
+        "w:נִשְׁבַּעְתָּ",
+        "w:תִשָּׁבַע"
+      ],
       "root": "ש-ב-ע",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "לְךָ תִכְרַע כָּל בֶּרֶךְ",
-        "after": "כָּל לָשׁוֹן: לְפָנֶיךָ יְהֹוָה"
+        "after": "כָּל לָשׁוֹן: לְפָנֶיךָ יְהֹוָה",
+        "word": "תִּשָּׁבַע"
       }
     },
     {
-      "id": "w:לָשׁוֹן",
+      "id": "l:לָשׁוֹן",
       "type": "vocab",
       "he": "לָשׁוֹן",
       "en": "tongue; language",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 107,
-      "freq": 3,
+      "order": 83,
+      "freq": 10,
+      "forms": [
+        "לָשׁוֹן"
+      ],
+      "aliases": [
+        "w:בִלְשׁוֹן",
+        "w:וְלָשׁוֹן",
+        "w:לְשׁוֹנִי",
+        "w:לָשׁוֹן",
+        "w:וּלְשׁוֹנֵנוּ"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "כָּל בֶּרֶךְ תִּשָּׁבַע כָּל",
-        "after": "לְפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ יִכְרְעוּ"
+        "after": "לְפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ יִכְרְעוּ",
+        "word": "לָשׁוֹן"
       }
     },
     {
-      "id": "v:lefanecha",
+      "id": "l:לִנְפֹּל",
       "type": "vocab",
-      "he": "לְפָנֶיךָ",
-      "en": "before You; in Your presence",
+      "he": "לִנְפֹּל",
+      "en": "to fall",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 108,
-      "freq": 53,
-      "root": "פ-נ-ה",
-      "partOfSpeech": "preposition + suffix",
-      "notes": "From פָּנִים (face): lit. 'to Your face'.",
-      "ctx": {
-        "before": "בֶּרֶךְ תִּשָּׁבַע כָּל לָשׁוֹן:",
-        "after": "יְהֹוָה אֱלֺהֵינוּ יִכְרְעוּ וְיִפֹּלוּ,"
-      }
-    },
-    {
-      "id": "w:יִכְרְעוּ",
-      "type": "vocab",
-      "he": "יִכְרְעוּ",
-      "en": "(they) will kneel",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 109,
-      "freq": 3,
-      "root": "כ-ר-ע",
-      "ctx": {
-        "before": "לָשׁוֹן: לְפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ",
-        "after": "וְיִפֹּלוּ, וְלִכְבוֹד שִׁמְךָ יְקָר"
-      }
-    },
-    {
-      "id": "w:וְיִפֹּלוּ",
-      "type": "vocab",
-      "he": "וְיִפֹּלוּ",
-      "en": "and (they) will fall (prostrate)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 110,
-      "freq": 3,
+      "order": 84,
+      "freq": 25,
+      "forms": [
+        "וְיִפֹּלוּ"
+      ],
+      "aliases": [
+        "w:הַנֹּפְלִים",
+        "w:תִפֹּל",
+        "w:נוֹפְלִים",
+        "w:נִפְּלָה",
+        "w:אֶפֹּלָה",
+        "w:וְנָפָלוּ",
+        "w:וְיִפֹּלוּ",
+        "w:תִפֹּלוּ",
+        "w:וַיִּפְּלוּ",
+        "w:יִפֹּל",
+        "w:הַנּוֹפָלֶת"
+      ],
       "root": "נ-פ-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "לְפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ יִכְרְעוּ",
-        "after": "וְלִכְבוֹד שִׁמְךָ יְקָר יִתֵּנוּ,"
+        "after": "וְלִכְבוֹד שִׁמְךָ יְקָר יִתֵּנוּ,",
+        "word": "וְיִפֹּלוּ"
       }
     },
     {
-      "id": "w:וְלִכְבוֹד",
+      "id": "l:כָבוֹד",
       "type": "vocab",
-      "he": "וְלִכְבוֹד",
-      "en": "and to the glory of",
+      "he": "כָּבוֹד",
+      "en": "glory; honor",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 111,
-      "freq": 3,
+      "order": 85,
+      "freq": 81,
+      "forms": [
+        "וְלִכְבוֹד",
+        "בְּכָבוֹד"
+      ],
+      "aliases": [
+        "w:כְבוֹד",
+        "v:kevod",
+        "w:כְבוֹדֶךָ",
+        "w:הַכָּבוֹד",
+        "w:כָבוֹד",
+        "w:כְבוֹדוֹ",
+        "w:וּכְבוֹד",
+        "w:בְכָבוֹד",
+        "w:וְהַכָּבוֹד",
+        "w:כְבוֹדֵנוּ",
+        "w:וְכָבוֹד",
+        "w:לִכְבוֹדוֹ",
+        "w:וְלִכְבוֹד",
+        "w:בִכְבוֹדוֹ",
+        "w:בִכְבוֹדִי",
+        "w:כְבוֹדִי"
+      ],
       "root": "כ-ב-ד",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יְהֹוָה אֱלֺהֵינוּ יִכְרְעוּ וְיִפֹּלוּ,",
-        "after": "שִׁמְךָ יְקָר יִתֵּנוּ, וִיקַבְּלוּ"
+        "after": "שִׁמְךָ יְקָר יִתֵּנוּ, וִיקַבְּלוּ",
+        "word": "וְלִכְבוֹד"
       }
     },
     {
-      "id": "w:שִׁמְךָ",
+      "id": "l:לְקַבֵּל",
       "type": "vocab",
-      "he": "שִׁמְךָ",
-      "en": "Your name",
+      "he": "לְקַבֵּל",
+      "en": "to receive; to accept",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 112,
-      "freq": 43,
-      "ctx": {
-        "before": "אֱלֺהֵינוּ יִכְרְעוּ וְיִפֹּלוּ, וְלִכְבוֹד",
-        "after": "יְקָר יִתֵּנוּ, וִיקַבְּלוּ כֻלָּם"
-      }
-    },
-    {
-      "id": "w:יְקָר",
-      "type": "vocab",
-      "he": "יְקָר",
-      "en": "honor; homage",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 113,
-      "freq": 3,
-      "root": "י-ק-ר",
-      "ctx": {
-        "before": "יִכְרְעוּ וְיִפֹּלוּ, וְלִכְבוֹד שִׁמְךָ",
-        "after": "יִתֵּנוּ, וִיקַבְּלוּ כֻלָּם אֶת"
-      }
-    },
-    {
-      "id": "w:יִתֵּנוּ",
-      "type": "vocab",
-      "he": "יִתֵּנוּ",
-      "en": "(they) will offer; give",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 114,
-      "freq": 4,
-      "root": "נ-ת-ן",
-      "ctx": {
-        "before": "וְיִפֹּלוּ, וְלִכְבוֹד שִׁמְךָ יְקָר",
-        "after": "וִיקַבְּלוּ כֻלָּם אֶת עֹל"
-      }
-    },
-    {
-      "id": "w:וִיקַבְּלוּ",
-      "type": "vocab",
-      "he": "וִיקַבְּלוּ",
-      "en": "and (they) will accept",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 115,
-      "freq": 3,
+      "order": 86,
+      "freq": 25,
+      "forms": [
+        "וִיקַבְּלוּ"
+      ],
+      "aliases": [
+        "w:קַבֵּל",
+        "w:מְקַבְּלִים",
+        "w:וְקַבֵּל",
+        "w:תְקַבֵּל",
+        "w:לְקַבֵּל",
+        "w:וּלְקַבֵּל",
+        "w:וּמְקַבְּלִין",
+        "w:וִיקַבְּלוּ",
+        "w:קִבְּלוּ",
+        "w:וַיְקַבְּלֵם"
+      ],
       "root": "ק-ב-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְלִכְבוֹד שִׁמְךָ יְקָר יִתֵּנוּ,",
-        "after": "כֻלָּם אֶת עֹל מַלְכוּתֶךָ,"
+        "after": "כֻלָּם אֶת עֹל מַלְכוּתֶךָ,",
+        "word": "וִיקַבְּלוּ"
       }
     },
     {
-      "id": "w:כֻלָּם",
+      "id": "l:אֵת#obj",
       "type": "vocab",
-      "he": "כֻּלָּם",
-      "en": "all of them",
+      "he": "אֵת",
+      "en": "(marks the definite direct object)",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 116,
-      "freq": 26,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "שִׁמְךָ יְקָר יִתֵּנוּ, וִיקַבְּלוּ",
-        "after": "אֶת עֹל מַלְכוּתֶךָ, וְתִמְלֺךְ"
-      }
-    },
-    {
-      "id": "w:אֶת",
-      "type": "vocab",
-      "he": "אֶת",
-      "en": "(marks the direct object)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 117,
-      "freq": 284,
+      "order": 87,
+      "freq": 398,
+      "forms": [
+        "אֶת"
+      ],
+      "aliases": [
+        "w:אֶת",
+        "w:אֶתְכֶם",
+        "w:אֵת",
+        "v:et",
+        "w:וְאֶת",
+        "w:וְאֵת",
+        "w:אֹתוֹ",
+        "w:אוֹתוֹ",
+        "w:אוֹתָם",
+        "w:אֹתָהּ",
+        "w:אֹתָם",
+        "w:אוֹתָהּ",
+        "w:אוֹתָנוּ",
+        "w:אוֹתִי",
+        "w:אֹתְךָ",
+        "w:אֹתִי",
+        "w:אוֹתָךְ"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "יְקָר יִתֵּנוּ, וִיקַבְּלוּ כֻלָּם",
-        "after": "עֹל מַלְכוּתֶךָ, וְתִמְלֺךְ עֲלֵיהֶם"
+        "after": "עֹל מַלְכוּתֶךָ, וְתִמְלֺךְ עֲלֵיהֶם",
+        "word": "אֶת"
       }
     },
     {
-      "id": "w:עֹל",
+      "id": "l:עֹל",
       "type": "vocab",
       "he": "עֹל",
-      "en": "yoke (of)",
+      "en": "yoke",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 118,
-      "freq": 4,
+      "order": 88,
+      "freq": 5,
+      "forms": [
+        "עֹל"
+      ],
+      "aliases": [
+        "w:עֹל",
+        "w:עֻלֵּנוּ"
+      ],
+      "root": "ע-ל-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יִתֵּנוּ, וִיקַבְּלוּ כֻלָּם אֶת",
-        "after": "מַלְכוּתֶךָ, וְתִמְלֺךְ עֲלֵיהֶם מְהֵרָה"
+        "after": "מַלְכוּתֶךָ, וְתִמְלֺךְ עֲלֵיהֶם מְהֵרָה",
+        "word": "עֹל"
       }
     },
     {
-      "id": "w:מַלְכוּתֶךָ",
+      "id": "l:לִמְלֹךְ",
       "type": "vocab",
-      "he": "מַלְכוּתֶךָ",
-      "en": "Your kingship",
+      "he": "לִמְלֹךְ",
+      "en": "to reign; to be king",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 119,
-      "freq": 3,
+      "order": 89,
+      "freq": 43,
+      "forms": [
+        "וְתִמְלֺךְ",
+        "תִּמְלוֹךְ",
+        "יִמְלֹךְ"
+      ],
+      "aliases": [
+        "w:מָלַךְ",
+        "w:יִמְלֹךְ",
+        "w:מָלָךְ",
+        "w:וּמְלוֹךְ",
+        "w:וְתִמְלֹךְ",
+        "w:תִמְלוֹךְ",
+        "w:וּמְלֹךְ",
+        "w:תִמְלֹךְ",
+        "w:יִמְלוֹךְ"
+      ],
       "root": "מ-ל-ך",
-      "ctx": {
-        "before": "וִיקַבְּלוּ כֻלָּם אֶת עֹל",
-        "after": "וְתִמְלֺךְ עֲלֵיהֶם מְהֵרָה לְעוֹלָם"
-      }
-    },
-    {
-      "id": "w:וְתִמְלֹךְ",
-      "type": "vocab",
-      "he": "וְתִמְלֺךְ",
-      "en": "and may You reign",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 120,
-      "freq": 3,
-      "root": "מ-ל-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "כֻלָּם אֶת עֹל מַלְכוּתֶךָ,",
-        "after": "עֲלֵיהֶם מְהֵרָה לְעוֹלָם וָעֶד,"
+        "after": "עֲלֵיהֶם מְהֵרָה לְעוֹלָם וָעֶד,",
+        "word": "וְתִמְלֺךְ"
       }
     },
     {
-      "id": "w:עֲלֵיהֶם",
-      "type": "vocab",
-      "he": "עֲלֵיהֶם",
-      "en": "over them",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 121,
-      "freq": 19,
-      "ctx": {
-        "before": "אֶת עֹל מַלְכוּתֶךָ, וְתִמְלֺךְ",
-        "after": "מְהֵרָה לְעוֹלָם וָעֶד, כִּי"
-      }
-    },
-    {
-      "id": "w:לְעוֹלָם",
-      "type": "vocab",
-      "he": "לְעוֹלָם",
-      "en": "forever; to eternity",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 122,
-      "freq": 89,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "מַלְכוּתֶךָ, וְתִמְלֺךְ עֲלֵיהֶם מְהֵרָה",
-        "after": "וָעֶד, כִּי הַמַּלְכוּת שֶׁלְּךָ"
-      }
-    },
-    {
-      "id": "w:וָעֶד",
-      "type": "vocab",
-      "he": "וָעֶד",
-      "en": "and ever",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 123,
-      "freq": 57,
-      "root": "ע-ד-ה",
-      "ctx": {
-        "before": "וְתִמְלֺךְ עֲלֵיהֶם מְהֵרָה לְעוֹלָם",
-        "after": "כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא"
-      }
-    },
-    {
-      "id": "w:הַמַּלְכוּת",
-      "type": "vocab",
-      "he": "הַמַּלְכוּת",
-      "en": "the kingship; the kingdom",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 124,
-      "freq": 5,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "מְהֵרָה לְעוֹלָם וָעֶד, כִּי",
-        "after": "שֶׁלְּךָ הִיא וּלְעוֹלְמֵי עַד"
-      }
-    },
-    {
-      "id": "w:שֶׁלְּךָ",
-      "type": "vocab",
-      "he": "שֶׁלְּךָ",
-      "en": "is Yours",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 125,
-      "freq": 5,
-      "ctx": {
-        "before": "לְעוֹלָם וָעֶד, כִּי הַמַּלְכוּת",
-        "after": "הִיא וּלְעוֹלְמֵי עַד תִּמְלוֹךְ"
-      }
-    },
-    {
-      "id": "w:הִיא",
-      "type": "vocab",
-      "he": "הִיא",
-      "en": "she; it (fem.)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 126,
-      "freq": 14,
-      "ctx": {
-        "before": "וָעֶד, כִּי הַמַּלְכוּת שֶׁלְּךָ",
-        "after": "וּלְעוֹלְמֵי עַד תִּמְלוֹךְ בְּכָבוֹד,"
-      }
-    },
-    {
-      "id": "w:וּלְעוֹלְמֵי",
-      "type": "vocab",
-      "he": "וּלְעוֹלְמֵי",
-      "en": "and to all eternities of",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 127,
-      "freq": 7,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא",
-        "after": "עַד תִּמְלוֹךְ בְּכָבוֹד, כַּכָּתוּב"
-      }
-    },
-    {
-      "id": "w:עַד",
+      "id": "l:עַד",
       "type": "vocab",
       "he": "עַד",
-      "en": "until; forever",
+      "en": "until; up to; forever",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 128,
-      "freq": 43,
+      "order": 90,
+      "freq": 141,
+      "forms": [
+        "וָעֶד",
+        "עַד"
+      ],
+      "aliases": [
+        "w:לָעַד",
+        "w:וָעֶד",
+        "w:וְעַד",
+        "w:עֲדֵי",
+        "w:עַד"
+      ],
       "root": "ע-ד-ה",
+      "partOfSpeech": "particle/preposition",
       "ctx": {
-        "before": "הַמַּלְכוּת שֶׁלְּךָ הִיא וּלְעוֹלְמֵי",
-        "after": "תִּמְלוֹךְ בְּכָבוֹד, כַּכָּתוּב בְּתוֹרָתֶךָ"
+        "before": "וְתִמְלֺךְ עֲלֵיהֶם מְהֵרָה לְעוֹלָם",
+        "after": "כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא",
+        "word": "וָעֶד"
       }
     },
     {
-      "id": "w:תִמְלוֹךְ",
+      "id": "l:שֶׁל",
       "type": "vocab",
-      "he": "תִּמְלוֹךְ",
-      "en": "You will reign",
+      "he": "שֶׁל",
+      "en": "of; belonging to",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 129,
-      "freq": 4,
-      "root": "מ-ל-ך",
+      "order": 91,
+      "freq": 25,
+      "forms": [
+        "שֶׁלְּךָ"
+      ],
+      "aliases": [
+        "w:שֶׁל",
+        "w:וְשֶׁל",
+        "w:שֶׁלְּךָ",
+        "w:מִשֶּׁלּוֹ"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
-        "before": "שֶׁלְּךָ הִיא וּלְעוֹלְמֵי עַד",
-        "after": "בְּכָבוֹד, כַּכָּתוּב בְּתוֹרָתֶךָ יְהֹוָה"
+        "before": "לְעוֹלָם וָעֶד, כִּי הַמַּלְכוּת",
+        "after": "הִיא וּלְעוֹלְמֵי עַד תִּמְלוֹךְ",
+        "word": "שֶׁלְּךָ"
       }
     },
     {
-      "id": "w:בְכָבוֹד",
+      "id": "l:הִיא",
       "type": "vocab",
-      "he": "בְּכָבוֹד",
-      "en": "in glory; with honor",
+      "he": "הִיא",
+      "en": "she; it",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 130,
-      "freq": 7,
-      "root": "כ-ב-ד",
+      "order": 92,
+      "freq": 17,
+      "forms": [
+        "הִיא"
+      ],
+      "aliases": [
+        "w:הִיא",
+        "w:וְשֶׁהִיא",
+        "w:הַהִיא",
+        "w:הִוא"
+      ],
+      "partOfSpeech": "pronoun",
       "ctx": {
-        "before": "הִיא וּלְעוֹלְמֵי עַד תִּמְלוֹךְ",
-        "after": "כַּכָּתוּב בְּתוֹרָתֶךָ יְהֹוָה יִמְלֺךְ"
+        "before": "וָעֶד, כִּי הַמַּלְכוּת שֶׁלְּךָ",
+        "after": "וּלְעוֹלְמֵי עַד תִּמְלוֹךְ בְּכָבוֹד,",
+        "word": "הִיא"
       }
     },
     {
-      "id": "w:בְתוֹרָתֶךָ",
+      "id": "l:לְהֵאָמֵר",
       "type": "vocab",
-      "he": "בְּתוֹרָתֶךָ",
-      "en": "in Your Torah",
+      "he": "לְהֵאָמֵר",
+      "en": "to be said",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 131,
-      "freq": 16,
-      "root": "י-ר-ה",
-      "ctx": {
-        "before": "עַד תִּמְלוֹךְ בְּכָבוֹד, כַּכָּתוּב",
-        "after": "יְהֹוָה יִמְלֺךְ לְעֹלָם וָעֶד:"
-      }
-    },
-    {
-      "id": "w:יִמְלֹךְ",
-      "type": "vocab",
-      "he": "יִמְלֹךְ",
-      "en": "will reign",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 132,
-      "freq": 18,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "בְּכָבוֹד, כַּכָּתוּב בְּתוֹרָתֶךָ יְהֹוָה",
-        "after": "לְעֹלָם וָעֶד: וְנֶאֱמַר וְהָיָה"
-      }
-    },
-    {
-      "id": "w:לְעֹלָם",
-      "type": "vocab",
-      "he": "לְעֹלָם",
-      "en": "forever",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 133,
-      "freq": 9,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "כַּכָּתוּב בְּתוֹרָתֶךָ יְהֹוָה יִמְלֺךְ",
-        "after": "וָעֶד: וְנֶאֱמַר וְהָיָה יְהֹוָה"
-      }
-    },
-    {
-      "id": "w:וְנֶאֱמַר",
-      "type": "vocab",
-      "he": "וְנֶאֱמַר",
-      "en": "and it is said",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 134,
-      "freq": 5,
+      "order": 93,
+      "freq": 17,
+      "forms": [
+        "וְנֶאֱמַר"
+      ],
+      "aliases": [
+        "w:יֵאָמֵר",
+        "w:כָאָמוּר",
+        "w:וְנֶאֱמַר",
+        "w:שֶׁנֶּאֱמַר",
+        "w:הָאֲמוּרָה",
+        "w:נֶאֱמַר"
+      ],
       "root": "א-מ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יְהֹוָה יִמְלֺךְ לְעֹלָם וָעֶד:",
-        "after": "וְהָיָה יְהֹוָה לְמֶלֶךְ עַל"
+        "after": "וְהָיָה יְהֹוָה לְמֶלֶךְ עַל",
+        "word": "וְנֶאֱמַר"
       }
     },
     {
-      "id": "w:וְהָיָה",
+      "id": "l:לִהְיוֹת",
       "type": "vocab",
-      "he": "וְהָיָה",
-      "en": "and it will be; and it shall come to pass",
+      "he": "לִהְיוֹת",
+      "en": "to be; to become; to happen",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 135,
-      "freq": 24,
+      "order": 94,
+      "freq": 237,
+      "forms": [
+        "וְהָיָה",
+        "יִהְיֶה",
+        "יְהֵא"
+      ],
+      "aliases": [
+        "w:יְהִי",
+        "w:שֶׁתְּהֵא",
+        "w:וְנִהְיֶה",
+        "w:וּתְהֵא",
+        "w:וְהָיוּ",
+        "v:vehayu",
+        "w:וְהָיָה",
+        "w:יִהְיוּ",
+        "w:לִהְיוֹת",
+        "w:וִיהִי",
+        "w:תִהְיֶה",
+        "w:יִהְיֶה",
+        "w:וַיְהִי",
+        "w:הָיָה",
+        "w:הֹוֶה",
+        "w:יְהֵא",
+        "w:הָיוּ",
+        "w:וְהָיְתָה",
+        "w:הָיְתָה",
+        "w:וְלִהְיוֹת",
+        "w:שֶׁיְּהֵא",
+        "w:שֶׁהָיָה",
+        "w:הָיִיתִי",
+        "w:הֱיֵה",
+        "w:בִהְיוֹתְכֶם",
+        "w:וַיֶּהִי",
+        "w:תִהְיֶינָה",
+        "w:וִהְיִיתֶם",
+        "w:תְהִי",
+        "w:וּתְהִי",
+        "w:תְהֵא",
+        "w:הָיִינוּ",
+        "w:הָיִיתָ",
+        "w:וְיִהְיֶה",
+        "w:שֶׁתִּהְיֶה",
+        "w:הֱוֵה",
+        "w:וְהָיִיתָ",
+        "w:תִהְיֶיןָ",
+        "w:וִיְהִי",
+        "w:שֶׁהָיְתָה",
+        "w:וְיִהְיוּ",
+        "w:נִהְיָה"
+      ],
       "root": "ה-י-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִמְלֺךְ לְעֹלָם וָעֶד: וְנֶאֱמַר",
-        "after": "יְהֹוָה לְמֶלֶךְ עַל כָּל"
+        "after": "יְהֹוָה לְמֶלֶךְ עַל כָּל",
+        "word": "וְהָיָה"
       }
     },
     {
-      "id": "w:לְמֶלֶךְ",
-      "type": "vocab",
-      "he": "לְמֶלֶךְ",
-      "en": "as King",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 136,
-      "freq": 7,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "וָעֶד: וְנֶאֱמַר וְהָיָה יְהֹוָה",
-        "after": "עַל כָּל הָאָרֶץ בַּיּוֹם"
-      }
-    },
-    {
-      "id": "w:בַיּוֹם",
-      "type": "vocab",
-      "he": "בַּיּוֹם",
-      "en": "on the day",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 137,
-      "freq": 14,
-      "root": "י-ו-ם",
-      "ctx": {
-        "before": "לְמֶלֶךְ עַל כָּל הָאָרֶץ",
-        "after": "הַהוּא יִהְיֶה יְהֹוָה אֶחָד"
-      }
-    },
-    {
-      "id": "w:הַהוּא",
-      "type": "vocab",
-      "he": "הַהוּא",
-      "en": "that (one)",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 138,
-      "freq": 13,
-      "ctx": {
-        "before": "עַל כָּל הָאָרֶץ בַּיּוֹם",
-        "after": "יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ"
-      }
-    },
-    {
-      "id": "w:יִהְיֶה",
-      "type": "vocab",
-      "he": "יִהְיֶה",
-      "en": "will be",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 139,
-      "freq": 17,
-      "root": "ה-י-ה",
-      "ctx": {
-        "before": "כָּל הָאָרֶץ בַּיּוֹם הַהוּא",
-        "after": "יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:"
-      }
-    },
-    {
-      "id": "v:echad",
+      "id": "l:אֶחָד",
       "type": "vocab",
       "he": "אֶחָד",
-      "en": "one; unique; alone",
+      "en": "one",
       "prayer": "Aleinu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 140,
-      "freq": 58,
+      "order": 95,
+      "freq": 79,
+      "forms": [
+        "אֶחָד"
+      ],
+      "aliases": [
+        "w:אֶחָד",
+        "v:echad",
+        "w:אֶחָת",
+        "w:אַחַד",
+        "w:הָאֶחָד",
+        "w:וְאַחַד",
+        "w:אַחַת",
+        "w:כְאֶחָד",
+        "w:וּכְאַחַד"
+      ],
       "root": "א-ח-ד",
       "partOfSpeech": "number",
       "ctx": {
         "before": "בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה",
-        "after": "וּשְׁמוֹ אֶחָד:"
+        "after": "וּשְׁמוֹ אֶחָד:",
+        "word": "אֶחָד"
       }
     },
     {
-      "id": "w:וּשְׁמוֹ",
+      "id": "l:לְהִתְגַּדֵּל",
       "type": "vocab",
-      "he": "וּשְׁמוֹ",
-      "en": "and His name",
-      "prayer": "Aleinu",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Alenu:2",
-      "order": 141,
-      "freq": 6,
-      "ctx": {
-        "before": "הַהוּא יִהְיֶה יְהֹוָה אֶחָד",
-        "after": "אֶחָד:"
-      }
-    },
-    {
-      "id": "w:יִתְגַּדַּל",
-      "type": "vocab",
-      "he": "יִתְגַּדַּל",
-      "en": "may (it) be magnified; grow great",
+      "he": "לְהִתְגַּדֵּל",
+      "en": "to be magnified; to be exalted",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:1",
-      "order": 142,
+      "order": 96,
       "freq": 16,
+      "forms": [
+        "יִתְגַּדַּל"
+      ],
+      "aliases": [
+        "w:יִתְגַּדַּל"
+      ],
       "root": "ג-ד-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "",
         "after": "וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (אָמֵן)",
+        "word": "יִתְגַּדַּל",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:וְיִתְקַדַּשׁ",
+      "id": "l:לְהִתְקַדֵּשׁ",
       "type": "vocab",
-      "he": "וְיִתְקַדַּשׁ",
-      "en": "and be sanctified",
+      "he": "לְהִתְקַדֵּשׁ",
+      "en": "to be sanctified",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:1",
-      "order": 143,
-      "freq": 16,
+      "order": 97,
+      "freq": 17,
+      "forms": [
+        "וְיִתְקַדַּשׁ"
+      ],
+      "aliases": [
+        "w:וְיִתְקַדַּשׁ",
+        "w:וְאֶתְקַדֵּשׁ"
+      ],
       "root": "ק-ד-ש",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְגַּדַּל",
         "after": "שְׁמֵהּ רַבָּא (אָמֵן)",
+        "word": "וְיִתְקַדַּשׁ",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:שְׁמֵהּ",
+      "id": "l:רַבָּא",
       "type": "vocab",
-      "he": "שְׁמֵהּ",
-      "en": "His name (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:1",
-      "order": 144,
-      "freq": 49,
-      "ctx": {
-        "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ",
-        "after": "רַבָּא (אָמֵן)",
-        "en": "Exalted and sanctified be His great Name"
-      }
-    },
-    {
-      "id": "w:רַבָּא",
-      "type": "vocab",
-      "he": "רַבָּא",
+      "he": "רַבָּא",
       "en": "great (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:1",
-      "order": 145,
+      "order": 98,
       "freq": 45,
+      "forms": [
+        "רַבָּא"
+      ],
+      "aliases": [
+        "w:רַבָּא"
+      ],
       "root": "ר-ב-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ",
         "after": "(אָמֵן)",
+        "word": "רַבָּא",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:אָמֵן",
+      "id": "l:אָמֵן",
       "type": "vocab",
       "he": "אָמֵן",
-      "en": "amen; so be it; truly",
+      "en": "amen; so be it",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:1",
-      "order": 146,
-      "freq": 99,
+      "order": 99,
+      "freq": 103,
+      "forms": [
+        "אָמֵן"
+      ],
+      "aliases": [
+        "w:אָמֵן",
+        "w:וְאָמֵן"
+      ],
       "root": "א-מ-ן",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא",
         "after": "",
+        "word": "אָמֵן",
         "en": "Exalted and sanctified be His great Name"
       }
     },
     {
-      "id": "w:בְעָלְמָא",
+      "id": "l:עָלְמָא",
       "type": "vocab",
-      "he": "בְּעָלְמָא",
-      "en": "in the world (Aramaic)",
+      "he": "עָלְמָא",
+      "en": "world; eternity (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 147,
-      "freq": 32,
+      "order": 100,
+      "freq": 97,
+      "forms": [
+        "בְּעָלְמָא",
+        "לְעָלַם",
+        "וּלְעָלְמֵי",
+        "עָלְמַיָּא"
+      ],
+      "aliases": [
+        "w:בְעָלְמָא",
+        "w:לְעָלַם",
+        "w:וּלְעָלְמֵי",
+        "w:עָלְמַיָּא",
+        "w:עָלְמָא"
+      ],
       "root": "ע-ל-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "",
-        "after": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ"
+        "after": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ",
+        "word": "בְּעָלְמָא"
       }
     },
     {
-      "id": "w:דִי",
+      "id": "l:דִי",
       "type": "vocab",
-      "he": "דִּי",
-      "en": "which; that (Aramaic)",
+      "he": "דִּי",
+      "en": "which; that; who (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 148,
-      "freq": 22,
+      "order": 101,
+      "freq": 25,
+      "forms": [
+        "דִּי"
+      ],
+      "aliases": [
+        "w:דִי",
+        "w:וְדִי"
+      ],
+      "partOfSpeech": "particle/preposition",
       "ctx": {
         "before": "בְּעָלְמָא",
-        "after": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ"
+        "after": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ",
+        "word": "דִּי"
       }
     },
     {
-      "id": "w:בְרָא",
+      "id": "l:לִבְרֹא",
       "type": "vocab",
-      "he": "בְרָא",
-      "en": "(He) created (Aramaic)",
+      "he": "לִבְרֹא",
+      "en": "to create",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 149,
-      "freq": 16,
+      "order": 102,
+      "freq": 26,
+      "forms": [
+        "בְרָא"
+      ],
+      "aliases": [
+        "w:וּבָרָא",
+        "w:בְרָאתָהּ",
+        "w:בְרָא",
+        "w:וּבוֹרֵא",
+        "w:שֶׁבְּרָאָנוּ",
+        "w:בָרָא",
+        "w:שֶׁבָּרָאתָּ"
+      ],
       "root": "ב-ר-א",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "בְּעָלְמָא דִּי־",
-        "after": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן"
+        "after": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן",
+        "word": "בְרָא"
       }
     },
     {
-      "id": "w:כִרְעוּתֵהּ",
+      "id": "l:רְעוּת",
       "type": "vocab",
-      "he": "כִרְעוּתֵהּ",
-      "en": "according to His will (Aramaic)",
+      "he": "רְעוּת",
+      "en": "will; desire (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 150,
-      "freq": 16,
+      "order": 103,
+      "freq": 19,
+      "forms": [
+        "כִרְעוּתֵהּ"
+      ],
+      "aliases": [
+        "w:כִרְעוּתֵהּ",
+        "w:רְעוּתָךְ",
+        "w:רַעֲוָא"
+      ],
       "root": "ר-ע-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "בְּעָלְמָא דִּי־בְרָא",
-        "after": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן"
+        "after": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
+        "word": "כִרְעוּתֵהּ"
       }
     },
     {
-      "id": "w:וְיַמְלִיךְ",
+      "id": "l:לְהַמְלִיךְ",
       "type": "vocab",
-      "he": "וְיַמְלִיךְ",
-      "en": "and may (He) establish (His kingdom); cause to reign",
+      "he": "לְהַמְלִיךְ",
+      "en": "to proclaim king; to crown",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 151,
-      "freq": 16,
+      "order": 104,
+      "freq": 19,
+      "forms": [
+        "וְיַמְלִיךְ"
+      ],
+      "aliases": [
+        "w:וְיַמְלִיךְ",
+        "w:וְנַמְלִיכְךָ",
+        "w:וּמַמְלִיכִים",
+        "w:וְהִמְלִיכוּ"
+      ],
       "root": "מ-ל-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "בְּעָלְמָא דִּי־בְרָא כִרְעוּתֵהּ",
-        "after": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי"
+        "after": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי",
+        "word": "וְיַמְלִיךְ"
       }
     },
     {
-      "id": "w:מַלְכוּתֵהּ",
+      "id": "l:חַיִּין",
       "type": "vocab",
-      "he": "מַלְכוּתֵהּ",
-      "en": "His kingdom (Aramaic)",
+      "he": "חַיִּין",
+      "en": "life (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 152,
-      "freq": 19,
-      "root": "מ-ל-ך",
-      "ctx": {
-        "before": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ",
-        "after": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־"
-      }
-    },
-    {
-      "id": "w:בְחַיֵּיכוֹן",
-      "type": "vocab",
-      "he": "בְּחַיֵּיכוֹן",
-      "en": "in your lifetime (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 153,
-      "freq": 16,
+      "order": 105,
+      "freq": 20,
+      "forms": [
+        "בְּחַיֵּיכוֹן"
+      ],
+      "aliases": [
+        "w:בְחַיֵּיכוֹן",
+        "w:וְחַיִּין",
+        "w:חַיִּין",
+        "w:וּלְחַיִּין"
+      ],
       "root": "ח-י-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ",
-        "after": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית"
+        "after": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית",
+        "word": "בְּחַיֵּיכוֹן"
       }
     },
     {
-      "id": "w:וּבְיוֹמֵיכוֹן",
+      "id": "l:חַיִּים",
       "type": "vocab",
-      "he": "וּבְיוֹמֵיכוֹן",
-      "en": "and in your days (Aramaic)",
+      "he": "חַיִּים",
+      "en": "life",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 154,
-      "freq": 16,
-      "root": "י-ו-ם",
-      "ctx": {
-        "before": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן",
-        "after": "וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל"
-      }
-    },
-    {
-      "id": "w:וּבְחַיֵּי",
-      "type": "vocab",
-      "he": "וּבְחַיֵּי",
-      "en": "and in the life of",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 155,
-      "freq": 16,
+      "order": 106,
+      "freq": 120,
+      "forms": [
+        "וּבְחַיֵּי",
+        "וְחַיִּים"
+      ],
+      "aliases": [
+        "w:חַיִּים",
+        "w:חַיֵּינוּ",
+        "w:חַיֵּיהֶם",
+        "w:וּבְחַיֵּי",
+        "w:וְחַיִּים",
+        "w:בְחַיָּי",
+        "w:לְחַיִּים",
+        "w:בַחַיִּים",
+        "w:הַחַיִּים",
+        "w:וְחַיֵּי",
+        "w:וּלְחַיֵּי",
+        "w:חַיַּי",
+        "w:חַיֶּיךָ",
+        "w:לֶחָי",
+        "w:לְחַיֵּי"
+      ],
       "root": "ח-י-ה",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
-        "after": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא"
+        "after": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא",
+        "word": "וּבְחַיֵּי"
       }
     },
     {
-      "id": "w:דְכָל",
+      "id": "l:כֹלָּא",
       "type": "vocab",
-      "he": "דְכָל",
-      "en": "of all (Aramaic)",
+      "he": "כֹּלָּא",
+      "en": "all (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 156,
-      "freq": 20,
+      "order": 107,
+      "freq": 23,
+      "forms": [
+        "דְכָל"
+      ],
+      "aliases": [
+        "w:דְכָל",
+        "w:לְכֹלָּא",
+        "w:כֹלָּא"
+      ],
       "root": "כ-ל-ל",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי",
-        "after": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן"
+        "after": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן",
+        "word": "דְכָל"
       }
     },
     {
-      "id": "w:בֵית",
+      "id": "l:בַיִת",
       "type": "vocab",
-      "he": "בֵּית",
-      "en": "house of",
+      "he": "בַּיִת",
+      "en": "house; home; Temple",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 157,
-      "freq": 52,
+      "order": 108,
+      "freq": 108,
+      "forms": [
+        "בֵּית"
+      ],
+      "aliases": [
+        "w:בֵית",
+        "w:בֵיתֶךָ",
+        "w:מִבֵּית",
+        "w:בֵיתוֹ",
+        "w:בְבֵיתֶךָ",
+        "v:beveitecha",
+        "w:שֶׁבֵּית",
+        "w:בְבֵית",
+        "w:הַבַּיִת",
+        "w:וּמִבֵּית",
+        "w:לְבֵיתְךָ",
+        "w:בֵיתָהּ",
+        "w:וּבֵיתְךָ",
+        "w:בַבַּיִת",
+        "w:בֵיתָם"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־",
-        "after": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב"
+        "after": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב",
+        "word": "בֵּית"
       }
     },
     {
-      "id": "v:yisrael",
+      "id": "l:יִשְׂרָאֵל",
       "type": "vocab",
-      "he": "יִשְׂרָאֵל",
+      "he": "יִשְׂרָאֵל",
       "en": "Israel",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 158,
-      "freq": 210,
+      "order": 109,
+      "freq": 225,
+      "forms": [
+        "יִשְׂרָאֵל"
+      ],
+      "aliases": [
+        "w:יִשְׂרָאֵל",
+        "v:yisrael",
+        "w:בְיִשְׂרָאֵל",
+        "w:וְיִשְׂרָאֵל",
+        "w:לְיִשְׂרָאֵל",
+        "w:וּבְיִשְׂרָאֵל"
+      ],
       "partOfSpeech": "proper noun",
       "ctx": {
         "before": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית",
-        "after": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ"
+        "after": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ",
+        "word": "יִשְׂרָאֵל"
       }
     },
     {
-      "id": "w:בַעֲגָלָא",
+      "id": "l:עֲגָלָא",
       "type": "vocab",
-      "he": "בַּעֲגָלָא",
-      "en": "swiftly; quickly (Aramaic)",
+      "he": "עֲגָלָא",
+      "en": "swiftly (Aramaic: בַּעֲגָלָא)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 159,
+      "order": 110,
       "freq": 17,
+      "forms": [
+        "בַּעֲגָלָא"
+      ],
+      "aliases": [
+        "w:בַעֲגָלָא"
+      ],
       "root": "ע-ג-ל",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל",
-        "after": "וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:"
+        "after": "וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
+        "word": "בַּעֲגָלָא"
       }
     },
     {
-      "id": "w:וּבִזְמַן",
+      "id": "l:זְמַן",
       "type": "vocab",
-      "he": "וּבִזְמַן",
-      "en": "and at a time (Aramaic)",
+      "he": "זְמַן",
+      "en": "time; season",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 160,
-      "freq": 17,
+      "order": 111,
+      "freq": 28,
+      "forms": [
+        "וּבִזְמַן"
+      ],
+      "aliases": [
+        "w:זְמַן",
+        "w:בִזְמַן",
+        "w:וּבִזְמַן",
+        "w:בַזְּמַן",
+        "w:בִזְּמַן",
+        "w:הַזְּמַנִּים",
+        "w:וּזְמַן",
+        "w:וְהַזְּמַנִּים"
+      ],
       "root": "ז-מ-ן",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא",
-        "after": "קָרִיב וְאִמְרוּ אָמֵן:"
+        "after": "קָרִיב וְאִמְרוּ אָמֵן:",
+        "word": "וּבִזְמַן"
       }
     },
     {
-      "id": "w:קָרִיב",
+      "id": "l:קָרִיב",
       "type": "vocab",
       "he": "קָרִיב",
-      "en": "soon; near (Aramaic)",
+      "en": "near; soon (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 161,
+      "order": 112,
       "freq": 17,
+      "forms": [
+        "קָרִיב"
+      ],
+      "aliases": [
+        "w:קָרִיב"
+      ],
       "root": "ק-ר-ב",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן",
-        "after": "וְאִמְרוּ אָמֵן:"
+        "after": "וְאִמְרוּ אָמֵן:",
+        "word": "קָרִיב"
       }
     },
     {
-      "id": "w:וְאִמְרוּ",
+      "id": "l:לְמֵימַר",
       "type": "vocab",
-      "he": "וְאִמְרוּ",
-      "en": "and say! (Aramaic)",
+      "he": "לְמֵימַר",
+      "en": "to say (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:2",
-      "order": 162,
-      "freq": 64,
+      "order": 113,
+      "freq": 86,
+      "forms": [
+        "וְאִמְרוּ",
+        "דַּאֲמִירָן"
+      ],
+      "aliases": [
+        "w:וְאִמְרוּ",
+        "w:דַאֲמִירָן",
+        "w:אֵמַר",
+        "w:וְאָמְרִין",
+        "w:לְמֵימְרָא"
+      ],
       "root": "א-מ-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב",
-        "after": "אָמֵן:"
+        "after": "אָמֵן:",
+        "word": "וְאִמְרוּ"
       }
     },
     {
-      "id": "w:יְהֵא",
+      "id": "l:מְבֹרָךְ",
       "type": "vocab",
-      "he": "יְהֵא",
-      "en": "should be; may (he) be (Aramaic-style)",
+      "he": "מְבֹרָךְ",
+      "en": "blessed (one who is blessed)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:3",
-      "order": 163,
-      "freq": 34,
-      "root": "ה-י-ה",
-      "ctx": {
-        "before": "",
-        "after": "שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:מְבָרַךְ",
-      "type": "vocab",
-      "he": "מְבָרַךְ",
-      "en": "blessed (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:3",
-      "order": 164,
-      "freq": 16,
+      "order": 114,
+      "freq": 30,
+      "forms": [
+        "מְבָרַךְ"
+      ],
+      "aliases": [
+        "w:מְבָרַךְ",
+        "w:מְבֹרָךְ",
+        "w:הַמְּבֹרָךְ",
+        "w:וּמְבֹרָךְ",
+        "w:הַמְבֹרָךְ",
+        "w:וּמְבוֹרָךְ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "יְהֵא שְׁמֵהּ רַבָּא",
         "after": "לְעָלַם וּלְעָלְמֵי עָלְמַיָּא",
+        "word": "מְבָרַךְ",
         "en": "May His great Name be blessed forever and for all eternity."
       }
     },
     {
-      "id": "w:לְעָלַם",
+      "id": "l:לְהִתְבָּרֵךְ",
       "type": "vocab",
-      "he": "לְעָלַם",
-      "en": "forever (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:3",
-      "order": 165,
-      "freq": 22,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ",
-        "after": "וּלְעָלְמֵי עָלְמַיָּא",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:וּלְעָלְמֵי",
-      "type": "vocab",
-      "he": "וּלְעָלְמֵי",
-      "en": "and to the eternities of (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:3",
-      "order": 166,
-      "freq": 21,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם",
-        "after": "עָלְמַיָּא",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:עָלְמַיָּא",
-      "type": "vocab",
-      "he": "עָלְמַיָּא",
-      "en": "eternities; all ages (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:3",
-      "order": 167,
-      "freq": 21,
-      "root": "ע-ל-ם",
-      "ctx": {
-        "before": "רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי",
-        "after": "",
-        "en": "May His great Name be blessed forever and for all eternity."
-      }
-    },
-    {
-      "id": "w:יִתְבָּרַךְ",
-      "type": "vocab",
-      "he": "יִתְבָּרַךְ",
-      "en": "may (it) be blessed",
+      "he": "לְהִתְבָּרֵךְ",
+      "en": "to be blessed; to bless oneself",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 168,
-      "freq": 33,
+      "order": 115,
+      "freq": 39,
+      "forms": [
+        "יִתְבָּרַךְ"
+      ],
+      "aliases": [
+        "w:יִתְבָּרַךְ",
+        "w:וְהִתְבָּרְכוּ",
+        "w:תִתְבָּרַךְ",
+        "w:יְבֹרַךְ",
+        "w:שֶׁנִּתְבָּרְכוּ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "",
         "after": "וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא",
+        "word": "יִתְבָּרַךְ",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִשְׁתַּבַּח",
+      "id": "l:לְהִשְׁתַּבֵּחַ",
       "type": "vocab",
-      "he": "וְיִשְׁתַּבַּח",
-      "en": "and praised",
+      "he": "לְהִשְׁתַּבֵּחַ",
+      "en": "to be praised; to take pride",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 169,
-      "freq": 17,
+      "order": 116,
+      "freq": 23,
+      "forms": [
+        "וְיִשְׁתַּבַּח"
+      ],
+      "aliases": [
+        "w:וְיִשְׁתַּבַּח",
+        "w:לְהִשְׁתַּבֵּחַ",
+        "w:יִשְׁתַּבַּח"
+      ],
       "root": "ש-ב-ח",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ",
         "after": "וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר",
+        "word": "וְיִשְׁתַּבַּח",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְפָּאַר",
+      "id": "l:לְהִתְפָּאֵר",
       "type": "vocab",
-      "he": "וְיִתְפָּאַר",
-      "en": "and be glorified",
+      "he": "לְהִתְפָּאֵר",
+      "en": "to be glorified; to glory",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 170,
-      "freq": 17,
+      "order": 117,
+      "freq": 18,
+      "forms": [
+        "וְיִתְפָּאַר"
+      ],
+      "aliases": [
+        "w:וְיִתְפָּאַר",
+        "w:יִתְפָּאָר"
+      ],
       "root": "פ-א-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח",
         "after": "וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה",
+        "word": "וְיִתְפָּאַר",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְרוֹמַם",
+      "id": "l:לְהִתְרוֹמֵם",
       "type": "vocab",
-      "he": "וְיִתְרוֹמַם",
-      "en": "and be exalted",
+      "he": "לְהִתְרוֹמֵם",
+      "en": "to be exalted",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 171,
+      "order": 118,
       "freq": 19,
+      "forms": [
+        "וְיִתְרוֹמַם"
+      ],
+      "aliases": [
+        "w:וְיִתְרוֹמַם"
+      ],
       "root": "ר-ו-ם",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר",
         "after": "וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל",
+        "word": "וְיִתְרוֹמַם",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְנַשֵּׂא",
+      "id": "l:לְהִתְנַשֵּׂא",
       "type": "vocab",
-      "he": "וְיִתְנַשֵּׂא",
-      "en": "and be uplifted",
+      "he": "לְהִתְנַשֵּׂא",
+      "en": "to be exalted; to rise up",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 172,
-      "freq": 16,
+      "order": 119,
+      "freq": 20,
+      "forms": [
+        "וְיִתְנַשֵּׂא"
+      ],
+      "aliases": [
+        "w:וְיִתְנַשֵּׂא",
+        "w:וְהַמִּתְנַשֵּׂא",
+        "w:מִתְנַשְּׂאִים"
+      ],
       "root": "נ-ש-א",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם",
         "after": "וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ",
+        "word": "וְיִתְנַשֵּׂא",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְהַדָּר",
+      "id": "l:לְהִתְהַדֵּר",
       "type": "vocab",
-      "he": "וְיִתְהַדָּר",
-      "en": "and be honored",
+      "he": "לְהִתְהַדֵּר",
+      "en": "to be glorified; to be honored",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 173,
-      "freq": 16,
+      "order": 120,
+      "freq": 17,
+      "forms": [
+        "וְיִתְהַדָּר"
+      ],
+      "aliases": [
+        "w:וְיִתְהַדָּר",
+        "w:וְיִתְהַדַּר"
+      ],
       "root": "ה-ד-ר",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא",
         "after": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
+        "word": "וְיִתְהַדָּר",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְעַלֶּה",
+      "id": "l:לְהִתְעַלּוֹת",
       "type": "vocab",
-      "he": "וְיִתְעַלֶּה",
-      "en": "and be elevated",
+      "he": "לְהִתְעַלּוֹת",
+      "en": "to be elevated; to be exalted",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 174,
+      "order": 121,
       "freq": 17,
+      "forms": [
+        "וְיִתְעַלֶּה"
+      ],
+      "aliases": [
+        "w:וְיִתְעַלֶּה"
+      ],
       "root": "ע-ל-ה",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר",
         "after": "וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ",
+        "word": "וְיִתְעַלֶּה",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:וְיִתְהַלָּל",
+      "id": "l:לְהִתְהַלֵּל",
       "type": "vocab",
-      "he": "וְיִתְהַלָּל",
-      "en": "and be praised",
+      "he": "לְהִתְהַלֵּל",
+      "en": "to glory; to take pride; to be praised",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 175,
-      "freq": 16,
+      "order": 122,
+      "freq": 17,
+      "forms": [
+        "וְיִתְהַלָּל"
+      ],
+      "aliases": [
+        "w:וְיִתְהַלָּל",
+        "w:הִתְהַלְּלוּ"
+      ],
       "root": "ה-ל-ל",
+      "partOfSpeech": "verb",
       "ctx": {
         "before": "וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה",
         "after": "שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא",
+        "word": "וְיִתְהַלָּל",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:דְקוּדְשָׁא",
+      "id": "l:קֻדְשָׁא",
       "type": "vocab",
-      "he": "דְקוּדְשָׁא",
-      "en": "of the Holy One (Aramaic)",
+      "he": "קֻדְשָׁא",
+      "en": "holiness; the Holy One (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 176,
-      "freq": 16,
+      "order": 123,
+      "freq": 21,
+      "forms": [
+        "דְקוּדְשָׁא"
+      ],
+      "aliases": [
+        "w:קוּדְשָׁא",
+        "w:דְקוּדְשָׁא",
+        "w:דְקֻדְשָׁא",
+        "w:קֻדְשָׁא"
+      ],
       "root": "ק-ד-ש",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ",
         "after": "בְּרִיךְ הוּא",
+        "word": "דְקוּדְשָׁא",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:בְרִיךְ",
+      "id": "l:בְרִיךְ",
       "type": "vocab",
-      "he": "בְּרִיךְ",
+      "he": "בְּרִיךְ",
       "en": "blessed (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:4",
-      "order": 177,
+      "order": 124,
       "freq": 25,
+      "forms": [
+        "בְּרִיךְ"
+      ],
+      "aliases": [
+        "w:בְרִיךְ"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "adjective",
       "ctx": {
         "before": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
         "after": "הוּא",
+        "word": "בְּרִיךְ",
         "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
-      "id": "w:לְעֵלָּא",
+      "id": "l:לְעֵלָּא",
       "type": "vocab",
-      "he": "לְעֵלָּא",
+      "he": "לְעֵלָּא",
       "en": "above; beyond (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 178,
+      "order": 125,
       "freq": 48,
+      "forms": [
+        "לְעֵלָּא"
+      ],
+      "aliases": [
+        "w:לְעֵלָּא"
+      ],
       "root": "ע-ל-ה",
+      "partOfSpeech": "expression",
       "ctx": {
         "before": "",
         "after": "מִן־כָּל־( לְעֵלָּא",
+        "word": "לְעֵלָּא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:מִכָּל",
+      "id": "l:בִרְכְתָא",
       "type": "vocab",
-      "he": "מִכָּל",
-      "en": "from all",
+      "he": "בִּרְכְתָא",
+      "en": "blessing (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 179,
-      "freq": 30,
-      "root": "כ-ל-ל",
-      "ctx": {
-        "before": "כָּל־( לְעֵלָּא לְעֵלָּא",
-        "after": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
-        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
-      }
-    },
-    {
-      "id": "w:בִרְכָתָא",
-      "type": "vocab",
-      "he": "בִּרְכָתָא",
-      "en": "blessings (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 180,
+      "order": 126,
       "freq": 16,
+      "forms": [
+        "בִּרְכָתָא"
+      ],
+      "aliases": [
+        "w:בִרְכָתָא"
+      ],
       "root": "ב-ר-ך",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "( לְעֵלָּא לְעֵלָּא מִכָּל)",
         "after": "וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא דַּאֲמִירָן",
+        "word": "בִּרְכָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:וְשִׁירָתָא",
+      "id": "l:שִׁירָתָא",
       "type": "vocab",
-      "he": "וְשִׁירָתָא",
-      "en": "and songs (Aramaic)",
+      "he": "שִׁירָתָא",
+      "en": "song (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 181,
+      "order": 127,
       "freq": 16,
+      "forms": [
+        "וְשִׁירָתָא"
+      ],
+      "aliases": [
+        "w:וְשִׁירָתָא"
+      ],
       "root": "ש-י-ר",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "לְעֵלָּא לְעֵלָּא מִכָּל) בִּרְכָתָא",
         "after": "תֻּשְׁבְּחָתָא וְנֶחָמָתָא דַּאֲמִירָן בְּעָלְמָא",
+        "word": "וְשִׁירָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:תֻשְׁבְּחָתָא",
+      "id": "l:תִשְׁבָּחָה",
       "type": "vocab",
-      "he": "תֻּשְׁבְּחָתָא",
-      "en": "praises (Aramaic)",
+      "he": "תִּשְׁבָּחָה",
+      "en": "praise; song of praise",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 182,
-      "freq": 16,
+      "order": 128,
+      "freq": 21,
+      "forms": [
+        "תֻּשְׁבְּחָתָא"
+      ],
+      "aliases": [
+        "w:תֻשְׁבְּחָתָא",
+        "w:בַתִּשְׁבָּחוֹת",
+        "w:וְתִשְׁבָּחוֹת",
+        "w:תֻשְׁבְּחָן"
+      ],
       "root": "ש-ב-ח",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "לְעֵלָּא מִכָּל) בִּרְכָתָא וְשִׁירָתָא",
         "after": "וְנֶחָמָתָא דַּאֲמִירָן בְּעָלְמָא וְאִמְרוּ",
+        "word": "תֻּשְׁבְּחָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:וְנֶחָמָתָא",
+      "id": "l:נֶחָמָה",
       "type": "vocab",
-      "he": "וְנֶחָמָתָא",
-      "en": "and consolations (Aramaic)",
+      "he": "נֶחָמָה",
+      "en": "consolation; comfort",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 183,
-      "freq": 16,
+      "order": 129,
+      "freq": 21,
+      "forms": [
+        "וְנֶחָמָתָא"
+      ],
+      "aliases": [
+        "w:וְנֶחָמָתָא",
+        "w:וְנֶחָמוֹת",
+        "w:בְנֶחָמַת",
+        "w:הַנֶּחָמוֹת",
+        "w:נֶחָמָה"
+      ],
       "root": "נ-ח-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "מִכָּל) בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא",
         "after": "דַּאֲמִירָן בְּעָלְמָא וְאִמְרוּ אָמֵן:",
+        "word": "וְנֶחָמָתָא",
         "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
       }
     },
     {
-      "id": "w:דַאֲמִירָן",
+      "id": "l:שְׁלָמָא",
       "type": "vocab",
-      "he": "דַּאֲמִירָן",
-      "en": "that are uttered (Aramaic)",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:5",
-      "order": 184,
-      "freq": 16,
-      "root": "א-מ-ר",
-      "ctx": {
-        "before": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
-        "after": "בְּעָלְמָא וְאִמְרוּ אָמֵן:",
-        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
-      }
-    },
-    {
-      "id": "w:שְׁלָמָא",
-      "type": "vocab",
-      "he": "שְׁלָמָא",
+      "he": "שְׁלָמָא",
       "en": "peace (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:6",
-      "order": 185,
-      "freq": 13,
+      "order": 130,
+      "freq": 14,
+      "forms": [
+        "שְׁלָמָא"
+      ],
+      "aliases": [
+        "w:שְׁלָמָא",
+        "w:וְלִשְׁלָם"
+      ],
       "root": "ש-ל-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יְהֵא",
         "after": "רַבָּא מִן־שְׁמַיָּא וְחַיִּים",
+        "word": "שְׁלָמָא",
         "en": "May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein."
       }
     },
     {
-      "id": "w:שְׁמַיָּא",
+      "id": "l:שְׁמַיָּא",
       "type": "vocab",
-      "he": "שְׁמַיָּא",
+      "he": "שְׁמַיָּא",
       "en": "heaven (Aramaic)",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:6",
-      "order": 186,
-      "freq": 11,
+      "order": 131,
+      "freq": 17,
+      "forms": [
+        "שְׁמַיָּא"
+      ],
+      "aliases": [
+        "w:דְבִשְׁמַיָּא",
+        "w:שְׁמַיָּא",
+        "w:דִשְׁמַיָּא",
+        "w:בִשְׁמַיָּא"
+      ],
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "יְהֵא שְׁלָמָא רַבָּא מִן־",
         "after": "וְחַיִּים עָלֵינוּ וְעַל־כָּל־",
+        "word": "שְׁמַיָּא",
         "en": "May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein."
       }
     },
     {
-      "id": "w:וְחַיִּים",
+      "id": "l:שָׁלוֹם",
       "type": "vocab",
-      "he": "וְחַיִּים",
-      "en": "and life",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:6",
-      "order": 187,
-      "freq": 13,
-      "root": "ח-י-ה",
-      "ctx": {
-        "before": "שְׁלָמָא רַבָּא מִן־שְׁמַיָּא",
-        "after": "עָלֵינוּ וְעַל־כָּל־יִשְׂרָאֵל",
-        "en": "May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein."
-      }
-    },
-    {
-      "id": "w:עוֹשֶׂה",
-      "type": "vocab",
-      "he": "עוֹשֶׂה",
-      "en": "makes; who makes",
+      "he": "שָׁלוֹם",
+      "en": "peace; wholeness; well-being",
       "prayer": "Kaddish Yatom",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:7",
-      "order": 188,
-      "freq": 13,
-      "root": "ע-ש-ה",
-      "ctx": {
-        "before": "",
-        "after": "שָׁלוֹם ( הַשָּׁלוֹם) בִּמְרוֹמָיו",
-        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein."
-      }
-    },
-    {
-      "id": "w:שָׁלוֹם",
-      "type": "vocab",
-      "he": "שָׁלוֹם",
-      "en": "peace; wholeness",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:7",
-      "order": 189,
-      "freq": 58,
+      "order": 132,
+      "freq": 117,
+      "forms": [
+        "שָׁלוֹם",
+        "הַשָּׁלוֹם"
+      ],
+      "aliases": [
+        "w:שָׁלוֹם",
+        "w:הַשָּׁלוֹם",
+        "w:לְשָׁלוֹם",
+        "w:וּלְשָׁלוֹם",
+        "w:וְשָׁלוֹם",
+        "w:בִשְׁלוֹמֶךָ",
+        "w:בַשָּׁלוֹם",
+        "w:שְׁלוֹם",
+        "w:שְׁלוֹמֶךָ",
+        "w:וּבְשָׁלוֹם",
+        "w:בְשָׁלוֹם"
+      ],
       "root": "ש-ל-ם",
+      "partOfSpeech": "noun",
       "ctx": {
         "before": "עוֹשֶׂה",
         "after": "( הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא",
-        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein."
-      }
-    },
-    {
-      "id": "w:הַשָּׁלוֹם",
-      "type": "vocab",
-      "he": "הַשָּׁלוֹם",
-      "en": "the peace",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:7",
-      "order": 190,
-      "freq": 19,
-      "root": "ש-ל-ם",
-      "ctx": {
-        "before": "עוֹשֶׂה שָׁלוֹם (",
-        "after": "בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם",
-        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein."
-      }
-    },
-    {
-      "id": "w:בִמְרוֹמָיו",
-      "type": "vocab",
-      "he": "בִּמְרוֹמָיו",
-      "en": "in His heights; in His high heavens",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:7",
-      "order": 191,
-      "freq": 15,
-      "root": "ר-ו-ם",
-      "ctx": {
-        "before": "עוֹשֶׂה שָׁלוֹם ( הַשָּׁלוֹם)",
-        "after": "הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ",
-        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein."
-      }
-    },
-    {
-      "id": "w:יַעֲשֶׂה",
-      "type": "vocab",
-      "he": "יַעֲשֶׂה",
-      "en": "will make; may He make",
-      "prayer": "Kaddish Yatom",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish:7",
-      "order": 192,
-      "freq": 18,
-      "root": "ע-ש-ה",
-      "ctx": {
-        "before": "( הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא",
-        "after": "שָׁלוֹם עָלֵינוּ וְעַל כָּל",
+        "word": "שָׁלוֹם",
         "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein."
       }
     }
