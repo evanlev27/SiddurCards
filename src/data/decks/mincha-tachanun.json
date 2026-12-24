@@ -10,13 +10,61 @@
   ],
   "cards": [
     {
+      "id": "w:אָבִינוּ",
+      "type": "vocab",
+      "he": "אָבִינוּ",
+      "en": "our father",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:2",
+      "order": 0,
+      "freq": 131,
+      "root": "א-ב-ה",
+      "ctx": {
+        "before": "",
+        "after": "מַלְכֵּנוּ חָטָאנוּ לְפָנֶיךָ:",
+        "en": "Our Father, our King! we have sinned before You."
+      }
+    },
+    {
+      "id": "w:מַלְכֵּנוּ",
+      "type": "vocab",
+      "he": "מַלְכֵּנוּ",
+      "en": "our King",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:2",
+      "order": 1,
+      "freq": 140,
+      "root": "מ-ל-ך",
+      "ctx": {
+        "before": "אָבִינוּ",
+        "after": "חָטָאנוּ לְפָנֶיךָ:",
+        "en": "Our Father, our King! we have sinned before You."
+      }
+    },
+    {
+      "id": "w:חָטָאנוּ",
+      "type": "vocab",
+      "he": "חָטָאנוּ",
+      "en": "we have sinned",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:2",
+      "order": 2,
+      "freq": 11,
+      "root": "ח-ט-א",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "לְפָנֶיךָ:",
+        "en": "Our Father, our King! we have sinned before You."
+      }
+    },
+    {
       "id": "v:lefanecha",
       "type": "vocab",
       "he": "לְפָנֶיךָ",
       "en": "before You; in Your presence",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:2",
-      "order": 0,
+      "order": 3,
       "freq": 53,
       "root": "פ-נ-ה",
       "partOfSpeech": "preposition + suffix",
@@ -28,13 +76,28 @@
       }
     },
     {
+      "id": "w:אֵין",
+      "type": "vocab",
+      "he": "אֵין",
+      "en": "there is no; without",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:3",
+      "order": 4,
+      "freq": 49,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "לָנוּ מֶלֶךְ אֶלָּא אָתָּה:",
+        "en": "Our Father our King! we have no King except You."
+      }
+    },
+    {
       "id": "w:לָנוּ",
       "type": "vocab",
       "he": "לָנוּ",
       "en": "to us",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:3",
-      "order": 1,
+      "order": 5,
       "freq": 60,
       "ctx": {
         "before": "אָבִינוּ מַלְכֵּנוּ אֵין",
@@ -49,7 +112,7 @@
       "en": "king",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:3",
-      "order": 2,
+      "order": 6,
       "freq": 127,
       "root": "מ-ל-ך",
       "partOfSpeech": "noun",
@@ -60,13 +123,74 @@
       }
     },
     {
+      "id": "w:אֶלָּא",
+      "type": "vocab",
+      "he": "אֶלָּא",
+      "en": "but; only; rather",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:3",
+      "order": 7,
+      "freq": 20,
+      "ctx": {
+        "before": "מַלְכֵּנוּ אֵין לָנוּ מֶלֶךְ",
+        "after": "אָתָּה:",
+        "en": "Our Father our King! we have no King except You."
+      }
+    },
+    {
+      "id": "w:אָתָּה",
+      "type": "vocab",
+      "he": "אָתָּה",
+      "en": "You (pausal)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:3",
+      "order": 8,
+      "freq": 37,
+      "ctx": {
+        "before": "אֵין לָנוּ מֶלֶךְ אֶלָּא",
+        "after": "",
+        "en": "Our Father our King! we have no King except You."
+      }
+    },
+    {
+      "id": "w:עֲשֵׂה",
+      "type": "vocab",
+      "he": "עֲשֵׂה",
+      "en": "do!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:4",
+      "order": 9,
+      "freq": 40,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "עִמָּנוּ לְמַעַן שְׁמֶךָ:",
+        "en": "Our Father, our King! deal with us [kindly] for the sake of Your Name."
+      }
+    },
+    {
+      "id": "w:עִמָּנוּ",
+      "type": "vocab",
+      "he": "עִמָּנוּ",
+      "en": "with us",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:4",
+      "order": 10,
+      "freq": 24,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה",
+        "after": "לְמַעַן שְׁמֶךָ:",
+        "en": "Our Father, our King! deal with us [kindly] for the sake of Your Name."
+      }
+    },
+    {
       "id": "v:lemaan",
       "type": "vocab",
       "he": "לְמַעַן",
       "en": "for the sake of",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:4",
-      "order": 3,
+      "order": 11,
       "freq": 80,
       "partOfSpeech": "preposition",
       "ctx": {
@@ -82,12 +206,122 @@
       "en": "Your name",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:4",
-      "order": 4,
+      "order": 12,
       "freq": 34,
       "ctx": {
         "before": "מַלְכֵּנוּ עֲשֵׂה עִמָּנוּ לְמַעַן",
         "after": "",
         "en": "Our Father, our King! deal with us [kindly] for the sake of Your Name."
+      }
+    },
+    {
+      "id": "w:חַדֵּשׁ",
+      "type": "vocab",
+      "he": "חַדֵּשׁ",
+      "en": "renew!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:5",
+      "order": 13,
+      "freq": 3,
+      "root": "ח-ד-ש",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "עָלֵינוּ שָׁנָה טוֹבָה:",
+        "en": "During the Ten Days of Penitence, say: Our Father, our King! renew for us a good year."
+      }
+    },
+    {
+      "id": "w:עָלֵינוּ",
+      "type": "vocab",
+      "he": "עָלֵינוּ",
+      "en": "upon us; on us",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:5",
+      "order": 14,
+      "freq": 95,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ חַדֵּשׁ",
+        "after": "שָׁנָה טוֹבָה:",
+        "en": "During the Ten Days of Penitence, say: Our Father, our King! renew for us a good year."
+      }
+    },
+    {
+      "id": "w:שָׁנָה",
+      "type": "vocab",
+      "he": "שָׁנָה",
+      "en": "year (בְּנֵי שָׁנָה = yearling)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:5",
+      "order": 15,
+      "freq": 7,
+      "root": "ש-נ-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ חַדֵּשׁ עָלֵינוּ",
+        "after": "טוֹבָה:",
+        "en": "During the Ten Days of Penitence, say: Our Father, our King! renew for us a good year."
+      }
+    },
+    {
+      "id": "w:טוֹבָה",
+      "type": "vocab",
+      "he": "טוֹבָה",
+      "en": "goodness; good",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:5",
+      "order": 16,
+      "freq": 15,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "מַלְכֵּנוּ חַדֵּשׁ עָלֵינוּ שָׁנָה",
+        "after": "",
+        "en": "During the Ten Days of Penitence, say: Our Father, our King! renew for us a good year."
+      }
+    },
+    {
+      "id": "w:בָרֵךְ",
+      "type": "vocab",
+      "he": "בָּרֵךְ",
+      "en": "blessing (בָּרֵךְ אֲבָרֶכְךָ = I will surely bless you)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:6",
+      "order": 17,
+      "freq": 6,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "עָלֵינוּ שָׁנָה טוֹבָה:",
+        "en": "On public fast-days, say: Our Father, our King! bless us with a good year."
+      }
+    },
+    {
+      "id": "w:בַטֵּל",
+      "type": "vocab",
+      "he": "בַּטֵּל",
+      "en": "annul! nullify!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:7",
+      "order": 18,
+      "freq": 4,
+      "root": "ב-ט-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "מֵעָלֵינוּ כָּל גְּזֵרוֹת קָשׁוֹת:",
+        "en": "Our Father, our King! annul all harsh decrees concerning us."
+      }
+    },
+    {
+      "id": "w:מֵעָלֵינוּ",
+      "type": "vocab",
+      "he": "מֵעָלֵינוּ",
+      "en": "from upon us",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:7",
+      "order": 19,
+      "freq": 9,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ בַּטֵּל",
+        "after": "כָּל גְּזֵרוֹת קָשׁוֹת:",
+        "en": "Our Father, our King! annul all harsh decrees concerning us."
       }
     },
     {
@@ -97,7 +331,7 @@
       "en": "all; every",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:7",
-      "order": 5,
+      "order": 20,
       "freq": 245,
       "root": "כ-ל-ל",
       "ctx": {
@@ -107,13 +341,460 @@
       }
     },
     {
+      "id": "w:גְזֵרוֹת",
+      "type": "vocab",
+      "he": "גְּזֵרוֹת",
+      "en": "decrees",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:7",
+      "order": 21,
+      "freq": 2,
+      "root": "ג-ז-ר",
+      "ctx": {
+        "before": "מַלְכֵּנוּ בַּטֵּל מֵעָלֵינוּ כָּל",
+        "after": "קָשׁוֹת:",
+        "en": "Our Father, our King! annul all harsh decrees concerning us."
+      }
+    },
+    {
+      "id": "w:קָשׁוֹת",
+      "type": "vocab",
+      "he": "קָשׁוֹת",
+      "en": "harsh; hard (fem. pl.)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:7",
+      "order": 22,
+      "freq": 2,
+      "root": "ק-ש-ה",
+      "ctx": {
+        "before": "בַּטֵּל מֵעָלֵינוּ כָּל גְּזֵרוֹת",
+        "after": "",
+        "en": "Our Father, our King! annul all harsh decrees concerning us."
+      }
+    },
+    {
+      "id": "w:מַחְשְׁבוֹת",
+      "type": "vocab",
+      "he": "מַחְשְׁבוֹת",
+      "en": "the thoughts of; plans of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:8",
+      "order": 23,
+      "freq": 7,
+      "root": "ח-ש-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ בַּטֵּל",
+        "after": "שׂוֹנְאֵינוּ:",
+        "en": "Our Father, our King! annul the designs of those who hate us."
+      }
+    },
+    {
+      "id": "w:שׂוֹנְאֵינוּ",
+      "type": "vocab",
+      "he": "שׂוֹנְאֵינוּ",
+      "en": "our haters; those who hate us",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:8",
+      "order": 24,
+      "freq": 3,
+      "root": "ש-נ-א",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ בַּטֵּל מַחְשְׁבוֹת",
+        "after": "",
+        "en": "Our Father, our King! annul the designs of those who hate us."
+      }
+    },
+    {
+      "id": "w:הָפֵר",
+      "type": "vocab",
+      "he": "הָפֵר",
+      "en": "annul! frustrate!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:9",
+      "order": 25,
+      "freq": 5,
+      "root": "פ-ר-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "עֲצַת אוֹיְבֵינוּ:",
+        "en": "Our Father, our King! thwart the plans of our enemies."
+      }
+    },
+    {
+      "id": "w:עֲצַת",
+      "type": "vocab",
+      "he": "עֲצַת",
+      "en": "the counsel of; the plans of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:9",
+      "order": 26,
+      "freq": 4,
+      "root": "י-ע-ץ",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הָפֵר",
+        "after": "אוֹיְבֵינוּ:",
+        "en": "Our Father, our King! thwart the plans of our enemies."
+      }
+    },
+    {
+      "id": "w:אוֹיְבֵינוּ",
+      "type": "vocab",
+      "he": "אוֹיְבֵינוּ",
+      "en": "our enemies",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:9",
+      "order": 27,
+      "freq": 3,
+      "root": "א-י-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הָפֵר עֲצַת",
+        "after": "",
+        "en": "Our Father, our King! thwart the plans of our enemies."
+      }
+    },
+    {
+      "id": "w:כַלֵּה",
+      "type": "vocab",
+      "he": "כַּלֵּה",
+      "en": "bring to an end! destroy!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:10",
+      "order": 28,
+      "freq": 4,
+      "root": "כ-ל-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "כָּל צַר וּמַשְׂטִין מֵעָלֵינוּ:",
+        "en": "Our Father, Our King! rid us of every oppressor and adversary."
+      }
+    },
+    {
+      "id": "w:צַר",
+      "type": "vocab",
+      "he": "צַר",
+      "en": "oppressor; adversary",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:10",
+      "order": 29,
+      "freq": 4,
+      "root": "צ-ר-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כַּלֵּה כָּל",
+        "after": "וּמַשְׂטִין מֵעָלֵינוּ:",
+        "en": "Our Father, Our King! rid us of every oppressor and adversary."
+      }
+    },
+    {
+      "id": "w:וּמַשְׂטִין",
+      "type": "vocab",
+      "he": "וּמַשְׂטִין",
+      "en": "and accuser; adversary",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:10",
+      "order": 30,
+      "freq": 2,
+      "root": "ש-ט-ן",
+      "ctx": {
+        "before": "מַלְכֵּנוּ כַּלֵּה כָּל צַר",
+        "after": "מֵעָלֵינוּ:",
+        "en": "Our Father, Our King! rid us of every oppressor and adversary."
+      }
+    },
+    {
+      "id": "w:סְתוֹם",
+      "type": "vocab",
+      "he": "סְתוֹם",
+      "en": "stop up! seal!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:11",
+      "order": 31,
+      "freq": 2,
+      "root": "ס-ת-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "פִּיּוֹת מַשְׂטִינֵנוּ וּמְקַטְרְגֵנוּ:",
+        "en": "Our Father, Our King! seal the mouths of our adversaries and accusers."
+      }
+    },
+    {
+      "id": "w:פִיּוֹת",
+      "type": "vocab",
+      "he": "פִּיּוֹת",
+      "en": "mouths of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:11",
+      "order": 32,
+      "freq": 2,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ סְתוֹם",
+        "after": "מַשְׂטִינֵנוּ וּמְקַטְרְגֵנוּ:",
+        "en": "Our Father, Our King! seal the mouths of our adversaries and accusers."
+      }
+    },
+    {
+      "id": "w:מַשְׂטִינֵנוּ",
+      "type": "vocab",
+      "he": "מַשְׂטִינֵנוּ",
+      "en": "our accusers; our adversaries",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:11",
+      "order": 33,
+      "freq": 2,
+      "root": "ש-ט-ן",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ סְתוֹם פִּיּוֹת",
+        "after": "וּמְקַטְרְגֵנוּ:",
+        "en": "Our Father, Our King! seal the mouths of our adversaries and accusers."
+      }
+    },
+    {
+      "id": "w:וּמְקַטְרְגֵנוּ",
+      "type": "vocab",
+      "he": "וּמְקַטְרְגֵנוּ",
+      "en": "and our prosecutors; our denouncers",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:11",
+      "order": 34,
+      "freq": 2,
+      "root": "ק-ט-ר-ג",
+      "ctx": {
+        "before": "מַלְכֵּנוּ סְתוֹם פִּיּוֹת מַשְׂטִינֵנוּ",
+        "after": "",
+        "en": "Our Father, Our King! seal the mouths of our adversaries and accusers."
+      }
+    },
+    {
+      "id": "w:דֶבֶר",
+      "type": "vocab",
+      "he": "דֶּבֶר",
+      "en": "pestilence; plague",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 35,
+      "freq": 4,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כַּלֵּה",
+        "after": "וְחֶרֶב וְרָעָב וּשְׁבִי וּמַשְׁחִית",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:וְחֶרֶב",
+      "type": "vocab",
+      "he": "וְחֶרֶב",
+      "en": "and a sword",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 36,
+      "freq": 5,
+      "root": "ח-ר-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כַּלֵּה דֶּבֶר",
+        "after": "וְרָעָב וּשְׁבִי וּמַשְׁחִית וְעָוֹן",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:וְרָעָב",
+      "type": "vocab",
+      "he": "וְרָעָב",
+      "en": "and famine; hunger",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 37,
+      "freq": 4,
+      "root": "ר-ע-ב",
+      "ctx": {
+        "before": "מַלְכֵּנוּ כַּלֵּה דֶּבֶר וְחֶרֶב",
+        "after": "וּשְׁבִי וּמַשְׁחִית וְעָוֹן וּשְׁמַד",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:וּשְׁבִי",
+      "type": "vocab",
+      "he": "וּשְׁבִי",
+      "en": "and captivity",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 38,
+      "freq": 2,
+      "root": "ש-ב-ה",
+      "ctx": {
+        "before": "כַּלֵּה דֶּבֶר וְחֶרֶב וְרָעָב",
+        "after": "וּמַשְׁחִית וְעָוֹן וּשְׁמַד מִבְּנֵי",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:וּמַשְׁחִית",
+      "type": "vocab",
+      "he": "וּמַשְׁחִית",
+      "en": "and destruction; destroyer",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 39,
+      "freq": 2,
+      "root": "ש-ח-ת",
+      "ctx": {
+        "before": "דֶּבֶר וְחֶרֶב וְרָעָב וּשְׁבִי",
+        "after": "וְעָוֹן וּשְׁמַד מִבְּנֵי בְרִיתֶךָ:",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:וְעָוֹן",
+      "type": "vocab",
+      "he": "וְעָוֹן",
+      "en": "and iniquity",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 40,
+      "freq": 4,
+      "root": "ע-ו-ה",
+      "ctx": {
+        "before": "וְחֶרֶב וְרָעָב וּשְׁבִי וּמַשְׁחִית",
+        "after": "וּשְׁמַד מִבְּנֵי בְרִיתֶךָ:",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:וּשְׁמַד",
+      "type": "vocab",
+      "he": "וּשְׁמַד",
+      "en": "and religious persecution; annihilation",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 41,
+      "freq": 2,
+      "root": "ש-מ-ד",
+      "ctx": {
+        "before": "וְרָעָב וּשְׁבִי וּמַשְׁחִית וְעָוֹן",
+        "after": "מִבְּנֵי בְרִיתֶךָ:",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:מִבְּנֵי",
+      "type": "vocab",
+      "he": "מִבְּנֵי",
+      "en": "from the children of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 42,
+      "freq": 2,
+      "root": "ב-נ-ה",
+      "ctx": {
+        "before": "וּשְׁבִי וּמַשְׁחִית וְעָוֹן וּשְׁמַד",
+        "after": "בְרִיתֶךָ:",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:בְרִיתֶךָ",
+      "type": "vocab",
+      "he": "בְרִיתֶךָ",
+      "en": "Your covenant",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:12",
+      "order": 43,
+      "freq": 8,
+      "root": "ב-ר-ת",
+      "ctx": {
+        "before": "וּמַשְׁחִית וְעָוֹן וּשְׁמַד מִבְּנֵי",
+        "after": "",
+        "en": "Our Father, Our King! remove pestilence, sword, famine, captivity, destruction, [the burden of] iniquity and religious persecution from the members of Your covenant."
+      }
+    },
+    {
+      "id": "w:מְנַע",
+      "type": "vocab",
+      "he": "מְנַע",
+      "en": "withhold! prevent!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:13",
+      "order": 44,
+      "freq": 2,
+      "root": "מ-נ-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "מַגֵּפָה מִנַּחֲלָתֶךָ:",
+        "en": "Our Father, Our King! withhold the plague from Your inheritance."
+      }
+    },
+    {
+      "id": "w:מַגֵּפָה",
+      "type": "vocab",
+      "he": "מַגֵּפָה",
+      "en": "plague; epidemic",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:13",
+      "order": 45,
+      "freq": 2,
+      "root": "נ-ג-ף",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מְנַע",
+        "after": "מִנַּחֲלָתֶךָ:",
+        "en": "Our Father, Our King! withhold the plague from Your inheritance."
+      }
+    },
+    {
+      "id": "w:מִנַּחֲלָתֶךָ",
+      "type": "vocab",
+      "he": "מִנַּחֲלָתֶךָ",
+      "en": "from Your inheritance",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:13",
+      "order": 46,
+      "freq": 2,
+      "root": "נ-ח-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מְנַע מַגֵּפָה",
+        "after": "",
+        "en": "Our Father, Our King! withhold the plague from Your inheritance."
+      }
+    },
+    {
+      "id": "w:סְלַח",
+      "type": "vocab",
+      "he": "סְלַח",
+      "en": "forgive! pardon!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:14",
+      "order": 47,
+      "freq": 8,
+      "root": "ס-ל-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "וּמְחַל לְכָל עֲוֹנוֹתֵינוּ:",
+        "en": "Our Father, Our King! forgive and pardon all our iniquities."
+      }
+    },
+    {
+      "id": "w:וּמְחַל",
+      "type": "vocab",
+      "he": "וּמְחַל",
+      "en": "and pardon!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:14",
+      "order": 48,
+      "freq": 2,
+      "root": "מ-ח-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ סְלַח",
+        "after": "לְכָל עֲוֹנוֹתֵינוּ:",
+        "en": "Our Father, Our King! forgive and pardon all our iniquities."
+      }
+    },
+    {
       "id": "w:לְכָל",
       "type": "vocab",
       "he": "לְכָל",
       "en": "to all; for all",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:14",
-      "order": 6,
+      "order": 49,
       "freq": 47,
       "root": "כ-ל-ל",
       "ctx": {
@@ -123,13 +804,109 @@
       }
     },
     {
+      "id": "w:עֲוֹנוֹתֵינוּ",
+      "type": "vocab",
+      "he": "עֲוֹנוֹתֵינוּ",
+      "en": "our iniquities",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:14",
+      "order": 50,
+      "freq": 3,
+      "root": "ע-ו-ה",
+      "ctx": {
+        "before": "מַלְכֵּנוּ סְלַח וּמְחַל לְכָל",
+        "after": "",
+        "en": "Our Father, Our King! forgive and pardon all our iniquities."
+      }
+    },
+    {
+      "id": "w:מְחֵה",
+      "type": "vocab",
+      "he": "מְחֵה",
+      "en": "erase! blot out!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:15",
+      "order": 51,
+      "freq": 2,
+      "root": "מ-ח-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "וְהַעֲבֵר פְּשָׁעֵינוּ וְחַטֹּאתֵינוּ מִנֶּגֶד",
+        "en": "Our Father, Our King! blot out and remove our transgressions and sins from before Your eyes."
+      }
+    },
+    {
+      "id": "w:וְהַעֲבֵר",
+      "type": "vocab",
+      "he": "וְהַעֲבֵר",
+      "en": "and remove!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:15",
+      "order": 52,
+      "freq": 2,
+      "root": "ע-ב-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מְחֵה",
+        "after": "פְּשָׁעֵינוּ וְחַטֹּאתֵינוּ מִנֶּגֶד עֵינֶיךָ:",
+        "en": "Our Father, Our King! blot out and remove our transgressions and sins from before Your eyes."
+      }
+    },
+    {
+      "id": "w:פְשָׁעֵינוּ",
+      "type": "vocab",
+      "he": "פְּשָׁעֵינוּ",
+      "en": "our transgressions; rebellions",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:15",
+      "order": 53,
+      "freq": 4,
+      "root": "פ-ש-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מְחֵה וְהַעֲבֵר",
+        "after": "וְחַטֹּאתֵינוּ מִנֶּגֶד עֵינֶיךָ:",
+        "en": "Our Father, Our King! blot out and remove our transgressions and sins from before Your eyes."
+      }
+    },
+    {
+      "id": "w:וְחַטֹּאתֵינוּ",
+      "type": "vocab",
+      "he": "וְחַטֹּאתֵינוּ",
+      "en": "and our sins",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:15",
+      "order": 54,
+      "freq": 2,
+      "root": "ח-ט-א",
+      "ctx": {
+        "before": "מַלְכֵּנוּ מְחֵה וְהַעֲבֵר פְּשָׁעֵינוּ",
+        "after": "מִנֶּגֶד עֵינֶיךָ:",
+        "en": "Our Father, Our King! blot out and remove our transgressions and sins from before Your eyes."
+      }
+    },
+    {
+      "id": "w:מִנֶּגֶד",
+      "type": "vocab",
+      "he": "מִנֶּגֶד",
+      "en": "from before; from opposite",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:15",
+      "order": 55,
+      "freq": 2,
+      "root": "נ-ג-ד",
+      "ctx": {
+        "before": "מְחֵה וְהַעֲבֵר פְּשָׁעֵינוּ וְחַטֹּאתֵינוּ",
+        "after": "עֵינֶיךָ:",
+        "en": "Our Father, Our King! blot out and remove our transgressions and sins from before Your eyes."
+      }
+    },
+    {
       "id": "v:einecha",
       "type": "vocab",
       "he": "עֵינֶיךָ",
       "en": "your eyes",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:15",
-      "order": 7,
+      "order": 56,
       "freq": 11,
       "partOfSpeech": "noun (dual) + suffix",
       "notes": "From עַיִן (eye).",
@@ -140,13 +917,301 @@
       }
     },
     {
+      "id": "w:מְחוֹק",
+      "type": "vocab",
+      "he": "מְחוֹק",
+      "en": "erase! wipe out!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:16",
+      "order": 57,
+      "freq": 3,
+      "root": "מ-ח-ק",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "בְּרַחֲמֶיךָ הָרַבִּים כָּל שִׁטְרֵי",
+        "en": "Our Father, Our King! erase in Your abundant mercy all records of our liabilities."
+      }
+    },
+    {
+      "id": "w:בְרַחֲמֶיךָ",
+      "type": "vocab",
+      "he": "בְּרַחֲמֶיךָ",
+      "en": "in Your mercy",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:16",
+      "order": 58,
+      "freq": 15,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מְחוֹק",
+        "after": "הָרַבִּים כָּל שִׁטְרֵי חוֹבוֹתֵינוּ:",
+        "en": "Our Father, Our King! erase in Your abundant mercy all records of our liabilities."
+      }
+    },
+    {
+      "id": "w:הָרַבִּים",
+      "type": "vocab",
+      "he": "הָרַבִּים",
+      "en": "the abundant; the great (pl.)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:16",
+      "order": 59,
+      "freq": 18,
+      "root": "ר-ב-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מְחוֹק בְּרַחֲמֶיךָ",
+        "after": "כָּל שִׁטְרֵי חוֹבוֹתֵינוּ:",
+        "en": "Our Father, Our King! erase in Your abundant mercy all records of our liabilities."
+      }
+    },
+    {
+      "id": "w:שִׁטְרֵי",
+      "type": "vocab",
+      "he": "שִׁטְרֵי",
+      "en": "records of; documents of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:16",
+      "order": 60,
+      "freq": 2,
+      "root": "ש-ט-ר",
+      "ctx": {
+        "before": "מְחוֹק בְּרַחֲמֶיךָ הָרַבִּים כָּל",
+        "after": "חוֹבוֹתֵינוּ:",
+        "en": "Our Father, Our King! erase in Your abundant mercy all records of our liabilities."
+      }
+    },
+    {
+      "id": "w:חוֹבוֹתֵינוּ",
+      "type": "vocab",
+      "he": "חוֹבוֹתֵינוּ",
+      "en": "our debts; our guilt",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:16",
+      "order": 61,
+      "freq": 2,
+      "root": "ח-ו-ב",
+      "ctx": {
+        "before": "בְּרַחֲמֶיךָ הָרַבִּים כָּל שִׁטְרֵי",
+        "after": "",
+        "en": "Our Father, Our King! erase in Your abundant mercy all records of our liabilities."
+      }
+    },
+    {
+      "id": "w:הַחֲזִירֵנוּ",
+      "type": "vocab",
+      "he": "הַחֲזִירֵנוּ",
+      "en": "bring us back!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:17",
+      "order": 62,
+      "freq": 2,
+      "root": "ח-ז-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶיךָ:",
+        "en": "Our Father, Our King! bring us back in wholehearted repentance before You."
+      }
+    },
+    {
+      "id": "w:בִתְשׁוּבָה",
+      "type": "vocab",
+      "he": "בִּתְשׁוּבָה",
+      "en": "in repentance; with teshuvah",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:17",
+      "order": 63,
+      "freq": 9,
+      "root": "ש-ו-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הַחֲזִירֵנוּ",
+        "after": "שְׁלֵמָה לְפָנֶיךָ:",
+        "en": "Our Father, Our King! bring us back in wholehearted repentance before You."
+      }
+    },
+    {
+      "id": "w:שְׁלֵמָה",
+      "type": "vocab",
+      "he": "שְׁלֵמָה",
+      "en": "complete; whole (fem.)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:17",
+      "order": 64,
+      "freq": 25,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הַחֲזִירֵנוּ בִּתְשׁוּבָה",
+        "after": "לְפָנֶיךָ:",
+        "en": "Our Father, Our King! bring us back in wholehearted repentance before You."
+      }
+    },
+    {
+      "id": "w:שְׁלַח",
+      "type": "vocab",
+      "he": "שְׁלַח",
+      "en": "send!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:18",
+      "order": 65,
+      "freq": 2,
+      "root": "ש-ל-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "רְפוּאָה שְׁלֵמָה לְחוֹלֵי עַמֶּךָ:",
+        "en": "Our Father, Our King! send complete healing to the sick among Your people."
+      }
+    },
+    {
+      "id": "w:רְפוּאָה",
+      "type": "vocab",
+      "he": "רְפוּאָה",
+      "en": "healing; cure",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:18",
+      "order": 66,
+      "freq": 5,
+      "root": "ר-פ-א",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ שְׁלַח",
+        "after": "שְׁלֵמָה לְחוֹלֵי עַמֶּךָ:",
+        "en": "Our Father, Our King! send complete healing to the sick among Your people."
+      }
+    },
+    {
+      "id": "w:לְחוֹלֵי",
+      "type": "vocab",
+      "he": "לְחוֹלֵי",
+      "en": "to the sick of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:18",
+      "order": 67,
+      "freq": 2,
+      "root": "ח-ל-ה",
+      "ctx": {
+        "before": "מַלְכֵּנוּ שְׁלַח רְפוּאָה שְׁלֵמָה",
+        "after": "עַמֶּךָ:",
+        "en": "Our Father, Our King! send complete healing to the sick among Your people."
+      }
+    },
+    {
+      "id": "w:עַמֶּךָ",
+      "type": "vocab",
+      "he": "עַמֶּךָ",
+      "en": "Your people",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:18",
+      "order": 68,
+      "freq": 18,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "שְׁלַח רְפוּאָה שְׁלֵמָה לְחוֹלֵי",
+        "after": "",
+        "en": "Our Father, Our King! send complete healing to the sick among Your people."
+      }
+    },
+    {
+      "id": "w:קְרַע",
+      "type": "vocab",
+      "he": "קְרַע",
+      "en": "tear up!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:19",
+      "order": 69,
+      "freq": 2,
+      "root": "ק-ר-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "רֹעַ גְּזַר דִּינֵנוּ:",
+        "en": "Our Father, Our King! tear up the evil [parts] of our sentence."
+      }
+    },
+    {
+      "id": "w:רֹעַ",
+      "type": "vocab",
+      "he": "רֹעַ",
+      "en": "the evil of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:19",
+      "order": 70,
+      "freq": 2,
+      "root": "ר-ע-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ קְרַע",
+        "after": "גְּזַר דִּינֵנוּ:",
+        "en": "Our Father, Our King! tear up the evil [parts] of our sentence."
+      }
+    },
+    {
+      "id": "w:גְזַר",
+      "type": "vocab",
+      "he": "גְּזַר",
+      "en": "the decree of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:19",
+      "order": 71,
+      "freq": 2,
+      "root": "ג-ז-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ קְרַע רֹעַ",
+        "after": "דִּינֵנוּ:",
+        "en": "Our Father, Our King! tear up the evil [parts] of our sentence."
+      }
+    },
+    {
+      "id": "w:דִינֵנוּ",
+      "type": "vocab",
+      "he": "דִּינֵנוּ",
+      "en": "our judgment; our sentence",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:19",
+      "order": 72,
+      "freq": 2,
+      "root": "ד-י-ן",
+      "ctx": {
+        "before": "מַלְכֵּנוּ קְרַע רֹעַ גְּזַר",
+        "after": "",
+        "en": "Our Father, Our King! tear up the evil [parts] of our sentence."
+      }
+    },
+    {
+      "id": "w:זָכְרֵנוּ",
+      "type": "vocab",
+      "he": "זָכְרֵנוּ",
+      "en": "remember us!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:20",
+      "order": 73,
+      "freq": 20,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "בְּזִכָּרוֹן טוֹב לְפָנֶיךָ:",
+        "en": "Our Father, Our King! remember us favorably before You."
+      }
+    },
+    {
+      "id": "w:בְזִכָּרוֹן",
+      "type": "vocab",
+      "he": "בְּזִכָּרוֹן",
+      "en": "with a remembrance",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:20",
+      "order": 74,
+      "freq": 3,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכְרֵנוּ",
+        "after": "טוֹב לְפָנֶיךָ:",
+        "en": "Our Father, Our King! remember us favorably before You."
+      }
+    },
+    {
       "id": "w:טוֹב",
       "type": "vocab",
       "he": "טוֹב",
       "en": "good",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:20",
-      "order": 8,
+      "order": 75,
       "freq": 36,
       "root": "ט-ו-ב",
       "ctx": {
@@ -156,13 +1221,61 @@
       }
     },
     {
+      "id": "w:כָתְבֵנוּ",
+      "type": "vocab",
+      "he": "כָּתְבֵנוּ",
+      "en": "inscribe us!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:22",
+      "order": 76,
+      "freq": 10,
+      "root": "כ-ת-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "בְּסֵפֶר חַיִּים טוֹבִים:",
+        "en": "Our Father, Our King! inscribe us in the Book of the Good Life."
+      }
+    },
+    {
+      "id": "w:בְסֵפֶר",
+      "type": "vocab",
+      "he": "בְּסֵפֶר",
+      "en": "in the book of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:22",
+      "order": 77,
+      "freq": 16,
+      "root": "ס-פ-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ",
+        "after": "חַיִּים טוֹבִים:",
+        "en": "Our Father, Our King! inscribe us in the Book of the Good Life."
+      }
+    },
+    {
+      "id": "w:חַיִּים",
+      "type": "vocab",
+      "he": "חַיִּים",
+      "en": "life",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:22",
+      "order": 78,
+      "freq": 24,
+      "root": "ח-י-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר",
+        "after": "טוֹבִים:",
+        "en": "Our Father, Our King! inscribe us in the Book of the Good Life."
+      }
+    },
+    {
       "id": "v:tovim",
       "type": "vocab",
       "he": "טוֹבִים",
       "en": "good (pl.)",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:22",
-      "order": 9,
+      "order": 79,
       "freq": 21,
       "root": "ט-ו-ב",
       "partOfSpeech": "adjective (pl.)",
@@ -173,13 +1286,285 @@
       }
     },
     {
+      "id": "w:גְאֻלָּה",
+      "type": "vocab",
+      "he": "גְּאֻלָּה",
+      "en": "redemption",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:23",
+      "order": 80,
+      "freq": 2,
+      "root": "ג-א-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר",
+        "after": "וִישׁוּעָה:",
+        "en": "Our Father, Our King! inscribe us in the Book of Redemption and Deliverance."
+      }
+    },
+    {
+      "id": "w:וִישׁוּעָה",
+      "type": "vocab",
+      "he": "וִישׁוּעָה",
+      "en": "and salvation",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:23",
+      "order": 81,
+      "freq": 5,
+      "root": "י-ש-ע",
+      "ctx": {
+        "before": "מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר גְּאֻלָּה",
+        "after": "",
+        "en": "Our Father, Our King! inscribe us in the Book of Redemption and Deliverance."
+      }
+    },
+    {
+      "id": "w:פַרְנָסָה",
+      "type": "vocab",
+      "he": "פַּרְנָסָה",
+      "en": "livelihood; sustenance",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:24",
+      "order": 82,
+      "freq": 3,
+      "root": "פ-ר-נ-ס",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר",
+        "after": "וְכַלְכָּלָה:",
+        "en": "Our Father, Our King! inscribe us in the Book of Maintenance and Sustenance."
+      }
+    },
+    {
+      "id": "w:וְכַלְכָּלָה",
+      "type": "vocab",
+      "he": "וְכַלְכָּלָה",
+      "en": "and maintenance; provision",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:24",
+      "order": 83,
+      "freq": 5,
+      "root": "כ-ו-ל",
+      "ctx": {
+        "before": "מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר פַּרְנָסָה",
+        "after": "",
+        "en": "Our Father, Our King! inscribe us in the Book of Maintenance and Sustenance."
+      }
+    },
+    {
+      "id": "w:זְכֻיּוֹת",
+      "type": "vocab",
+      "he": "זְכֻיּוֹת",
+      "en": "merits",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:25",
+      "order": 84,
+      "freq": 2,
+      "root": "ז-כ-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר",
+        "after": "",
+        "en": "Our Father, Our King! inscribe us in the Book of Merits."
+      }
+    },
+    {
+      "id": "w:סְלִיחָה",
+      "type": "vocab",
+      "he": "סְלִיחָה",
+      "en": "forgiveness",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:26",
+      "order": 85,
+      "freq": 2,
+      "root": "ס-ל-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר",
+        "after": "וּמְחִילָה:",
+        "en": "Our Father, Our King! inscribe us in the Book of Pardon and Forgiveness."
+      }
+    },
+    {
+      "id": "w:וּמְחִילָה",
+      "type": "vocab",
+      "he": "וּמְחִילָה",
+      "en": "and pardon",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:26",
+      "order": 86,
+      "freq": 4,
+      "root": "מ-ח-ל",
+      "ctx": {
+        "before": "מַלְכֵּנוּ כָּתְבֵנוּ בְּסֵפֶר סְלִיחָה",
+        "after": "",
+        "en": "Our Father, Our King! inscribe us in the Book of Pardon and Forgiveness."
+      }
+    },
+    {
+      "id": "w:לְחַיִּים",
+      "type": "vocab",
+      "he": "לְחַיִּים",
+      "en": "for life; to life",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:28",
+      "order": 87,
+      "freq": 27,
+      "root": "ח-י-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכְרֵנוּ",
+        "after": "טוֹבִים:",
+        "en": "Our Father, Our King! remember us for a good life."
+      }
+    },
+    {
+      "id": "w:לִגְאֻלָּה",
+      "type": "vocab",
+      "he": "לִגְאֻלָּה",
+      "en": "for redemption",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:29",
+      "order": 88,
+      "freq": 3,
+      "root": "ג-א-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכְרֵנוּ",
+        "after": "וִישׁוּעָה:",
+        "en": "Our Father, Our King! remember us for redemption and deliverance."
+      }
+    },
+    {
+      "id": "w:לְפַרְנָסָה",
+      "type": "vocab",
+      "he": "לְפַרְנָסָה",
+      "en": "for livelihood",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:30",
+      "order": 89,
+      "freq": 2,
+      "root": "פ-ר-נ-ס",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכְרֵנוּ",
+        "after": "וְכַלְכָּלָה:",
+        "en": "Our Father, Our King! remember us for maintenance and sustenance."
+      }
+    },
+    {
+      "id": "w:לִזְכֻיּוֹת",
+      "type": "vocab",
+      "he": "לִזְכֻיּוֹת",
+      "en": "for merits",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:31",
+      "order": 90,
+      "freq": 2,
+      "root": "ז-כ-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכְרֵנוּ",
+        "after": "",
+        "en": "Our Father, Our King! remember us for merit."
+      }
+    },
+    {
+      "id": "w:לִסְלִיחָה",
+      "type": "vocab",
+      "he": "לִסְלִיחָה",
+      "en": "for forgiveness",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:32",
+      "order": 91,
+      "freq": 2,
+      "root": "ס-ל-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכְרֵנוּ",
+        "after": "וּמְחִילָה:",
+        "en": "Our Father, Our King! remember us for pardon and forgiveness."
+      }
+    },
+    {
+      "id": "w:הַצְמַח",
+      "type": "vocab",
+      "he": "הַצְמַח",
+      "en": "make sprout! cause to flourish!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:33",
+      "order": 92,
+      "freq": 2,
+      "root": "צ-מ-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "לָנוּ יְשׁוּעָה בְּקָרוֹב:",
+        "en": "Our Father, Our King! cause deliverance to spring forth for us soon."
+      }
+    },
+    {
+      "id": "w:יְשׁוּעָה",
+      "type": "vocab",
+      "he": "יְשׁוּעָה",
+      "en": "salvation; deliverance",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:33",
+      "order": 93,
+      "freq": 14,
+      "root": "י-ש-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הַצְמַח לָנוּ",
+        "after": "בְּקָרוֹב:",
+        "en": "Our Father, Our King! cause deliverance to spring forth for us soon."
+      }
+    },
+    {
+      "id": "w:בְקָרוֹב",
+      "type": "vocab",
+      "he": "בְּקָרוֹב",
+      "en": "soon",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:33",
+      "order": 94,
+      "freq": 5,
+      "root": "ק-ר-ב",
+      "ctx": {
+        "before": "מַלְכֵּנוּ הַצְמַח לָנוּ יְשׁוּעָה",
+        "after": "",
+        "en": "Our Father, Our King! cause deliverance to spring forth for us soon."
+      }
+    },
+    {
+      "id": "w:הָרֵם",
+      "type": "vocab",
+      "he": "הָרֵם",
+      "en": "raise up! exalt!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:34",
+      "order": 95,
+      "freq": 4,
+      "root": "ר-ו-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "קֶרֶן יִשְׂרָאֵל עַמֶּךָ:",
+        "en": "Our Father, Our King! raise up the might of Your people Israel."
+      }
+    },
+    {
+      "id": "w:קֶרֶן",
+      "type": "vocab",
+      "he": "קֶרֶן",
+      "en": "horn; pride; strength",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:34",
+      "order": 96,
+      "freq": 10,
+      "root": "ק-ר-ן",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הָרֵם",
+        "after": "יִשְׂרָאֵל עַמֶּךָ:",
+        "en": "Our Father, Our King! raise up the might of Your people Israel."
+      }
+    },
+    {
       "id": "v:yisrael",
       "type": "vocab",
       "he": "יִשְׂרָאֵל",
       "en": "Israel",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:34",
-      "order": 10,
+      "order": 97,
       "freq": 210,
       "partOfSpeech": "proper noun",
       "ctx": {
@@ -189,13 +1574,108 @@
       }
     },
     {
+      "id": "w:מְשִׁיחֶךָ",
+      "type": "vocab",
+      "he": "מְשִׁיחֶךָ",
+      "en": "Your anointed one",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:35",
+      "order": 98,
+      "freq": 5,
+      "root": "מ-ש-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ הָרֵם קֶרֶן",
+        "after": "",
+        "en": "Our Father, Our King! raise up the might of Your anointed."
+      }
+    },
+    {
+      "id": "w:מַלֵּא",
+      "type": "vocab",
+      "he": "מַלֵּא",
+      "en": "fill!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:36",
+      "order": 99,
+      "freq": 4,
+      "root": "מ-ל-א",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "יָדֵינוּ מִבִּרְכוֹתֶיךָ:",
+        "en": "Our Father, Our King! fill our hands with Your blessings."
+      }
+    },
+    {
+      "id": "w:יָדֵינוּ",
+      "type": "vocab",
+      "he": "יָדֵינוּ",
+      "en": "our hands",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:36",
+      "order": 100,
+      "freq": 10,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מַלֵּא",
+        "after": "מִבִּרְכוֹתֶיךָ:",
+        "en": "Our Father, Our King! fill our hands with Your blessings."
+      }
+    },
+    {
+      "id": "w:מִבִּרְכוֹתֶיךָ",
+      "type": "vocab",
+      "he": "מִבִּרְכוֹתֶיךָ",
+      "en": "from Your blessings",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:36",
+      "order": 101,
+      "freq": 2,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מַלֵּא יָדֵינוּ",
+        "after": "",
+        "en": "Our Father, Our King! fill our hands with Your blessings."
+      }
+    },
+    {
+      "id": "w:אֲסָמֵינוּ",
+      "type": "vocab",
+      "he": "אֲסָמֵינוּ",
+      "en": "our storehouses; our granaries",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:37",
+      "order": 102,
+      "freq": 2,
+      "root": "א-ס-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מַלֵּא",
+        "after": "שָׂבָע:",
+        "en": "Our Father, Our King! fill our storehouses with abundance."
+      }
+    },
+    {
+      "id": "w:שָׂבָע",
+      "type": "vocab",
+      "he": "שָׂבָע",
+      "en": "plenty; abundance",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:37",
+      "order": 103,
+      "freq": 2,
+      "root": "ש-ב-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ מַלֵּא אֲסָמֵינוּ",
+        "after": "",
+        "en": "Our Father, Our King! fill our storehouses with abundance."
+      }
+    },
+    {
       "id": "v:shema",
       "type": "vocab",
       "he": "שְׁמַע",
       "en": "hear! listen! (command)",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:38",
-      "order": 11,
+      "order": 104,
       "freq": 21,
       "root": "ש-מ-ע",
       "partOfSpeech": "verb (imperative)",
@@ -206,18 +1686,146 @@
       }
     },
     {
+      "id": "w:קוֹלֵנוּ",
+      "type": "vocab",
+      "he": "קוֹלֵנוּ",
+      "en": "our voice",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:38",
+      "order": 105,
+      "freq": 6,
+      "root": "ק-ו-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ שְׁמַע",
+        "after": "חוּס וְרַחֵם עָלֵינוּ:",
+        "en": "Our Father, Our King! hear our voice, spare us and have compassion upon us."
+      }
+    },
+    {
+      "id": "w:וְרַחֵם",
+      "type": "vocab",
+      "he": "וְרַחֵם",
+      "en": "and have mercy!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:38",
+      "order": 106,
+      "freq": 12,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "מַלְכֵּנוּ שְׁמַע קוֹלֵנוּ חוּס",
+        "after": "עָלֵינוּ:",
+        "en": "Our Father, Our King! hear our voice, spare us and have compassion upon us."
+      }
+    },
+    {
+      "id": "w:קַבֵּל",
+      "type": "vocab",
+      "he": "קַבֵּל",
+      "en": "accept!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:39",
+      "order": 107,
+      "freq": 6,
+      "root": "ק-ב-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "בְּרַחֲמִים וּבְרָצוֹן אֶת תְּפִלָּתֵנוּ:",
+        "en": "Our Father, Our King! accept our prayer with compassion and favor."
+      }
+    },
+    {
+      "id": "w:בְרַחֲמִים",
+      "type": "vocab",
+      "he": "בְּרַחֲמִים",
+      "en": "with mercy; compassionately",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:39",
+      "order": 108,
+      "freq": 24,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ קַבֵּל",
+        "after": "וּבְרָצוֹן אֶת תְּפִלָּתֵנוּ:",
+        "en": "Our Father, Our King! accept our prayer with compassion and favor."
+      }
+    },
+    {
+      "id": "w:וּבְרָצוֹן",
+      "type": "vocab",
+      "he": "וּבְרָצוֹן",
+      "en": "and with favor; willingly",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:39",
+      "order": 109,
+      "freq": 5,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ קַבֵּל בְּרַחֲמִים",
+        "after": "אֶת תְּפִלָּתֵנוּ:",
+        "en": "Our Father, Our King! accept our prayer with compassion and favor."
+      }
+    },
+    {
       "id": "w:אֶת",
       "type": "vocab",
       "he": "אֶת",
       "en": "(marks the direct object)",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:39",
-      "order": 12,
+      "order": 110,
       "freq": 284,
       "ctx": {
         "before": "מַלְכֵּנוּ קַבֵּל בְּרַחֲמִים וּבְרָצוֹן",
         "after": "תְּפִלָּתֵנוּ:",
         "en": "Our Father, Our King! accept our prayer with compassion and favor."
+      }
+    },
+    {
+      "id": "w:תְפִלָּתֵנוּ",
+      "type": "vocab",
+      "he": "תְּפִלָּתֵנוּ",
+      "en": "our prayer",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:39",
+      "order": 111,
+      "freq": 8,
+      "root": "פ-ל-ל",
+      "ctx": {
+        "before": "קַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת",
+        "after": "",
+        "en": "Our Father, Our King! accept our prayer with compassion and favor."
+      }
+    },
+    {
+      "id": "w:פְתַח",
+      "type": "vocab",
+      "he": "פְּתַח",
+      "en": "open!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:40",
+      "order": 112,
+      "freq": 5,
+      "root": "פ-ת-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "שַׁעֲרֵי שָׁמַיִם לִתְפִלָּתֵנוּ:",
+        "en": "Our Father, Our King! open the gates of heaven to our prayer."
+      }
+    },
+    {
+      "id": "w:שַׁעֲרֵי",
+      "type": "vocab",
+      "he": "שַׁעֲרֵי",
+      "en": "gates of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:40",
+      "order": 113,
+      "freq": 2,
+      "root": "ש-ע-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ פְּתַח",
+        "after": "שָׁמַיִם לִתְפִלָּתֵנוּ:",
+        "en": "Our Father, Our King! open the gates of heaven to our prayer."
       }
     },
     {
@@ -227,12 +1835,89 @@
       "en": "heavens; sky",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:40",
-      "order": 13,
+      "order": 114,
       "freq": 15,
       "ctx": {
         "before": "אָבִינוּ מַלְכֵּנוּ פְּתַח שַׁעֲרֵי",
         "after": "לִתְפִלָּתֵנוּ:",
         "en": "Our Father, Our King! open the gates of heaven to our prayer."
+      }
+    },
+    {
+      "id": "w:לִתְפִלָּתֵנוּ",
+      "type": "vocab",
+      "he": "לִתְפִלָּתֵנוּ",
+      "en": "to our prayer",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:40",
+      "order": 115,
+      "freq": 2,
+      "root": "פ-ל-ל",
+      "ctx": {
+        "before": "מַלְכֵּנוּ פְּתַח שַׁעֲרֵי שָׁמַיִם",
+        "after": "",
+        "en": "Our Father, Our King! open the gates of heaven to our prayer."
+      }
+    },
+    {
+      "id": "w:זָכוֹר",
+      "type": "vocab",
+      "he": "זָכוֹר",
+      "en": "remember!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:41",
+      "order": 116,
+      "freq": 7,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "כִּי עָפָר אֲנָחְנוּ:",
+        "en": "Our Father, Our King! remember, that we are dust."
+      }
+    },
+    {
+      "id": "w:כִי",
+      "type": "vocab",
+      "he": "כִּי",
+      "en": "for; because; that; when",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:41",
+      "order": 117,
+      "freq": 282,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכוֹר",
+        "after": "עָפָר אֲנָחְנוּ:",
+        "en": "Our Father, Our King! remember, that we are dust."
+      }
+    },
+    {
+      "id": "w:עָפָר",
+      "type": "vocab",
+      "he": "עָפָר",
+      "en": "dust",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:41",
+      "order": 118,
+      "freq": 8,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ זָכוֹר כִּי",
+        "after": "אֲנָחְנוּ:",
+        "en": "Our Father, Our King! remember, that we are dust."
+      }
+    },
+    {
+      "id": "w:אֲנָחְנוּ",
+      "type": "vocab",
+      "he": "אֲנָחְנוּ",
+      "en": "we (pausal)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:41",
+      "order": 119,
+      "freq": 4,
+      "ctx": {
+        "before": "מַלְכֵּנוּ זָכוֹר כִּי עָפָר",
+        "after": "",
+        "en": "Our Father, Our King! remember, that we are dust."
       }
     },
     {
@@ -242,11 +1927,58 @@
       "en": "please; now",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:42",
-      "order": 14,
+      "order": 120,
       "freq": 19,
       "ctx": {
         "before": "אָבִינוּ מַלְכֵּנוּ",
         "after": "אַל תְּשִׁיבֵנוּ רֵיקָם מִלְּפָנֶיךָ:",
+        "en": "Our Father, Our King! Please do not turn us away empty-handed from You."
+      }
+    },
+    {
+      "id": "w:אַל",
+      "type": "vocab",
+      "he": "אַל",
+      "en": "do not",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:42",
+      "order": 121,
+      "freq": 49,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ נָא",
+        "after": "תְּשִׁיבֵנוּ רֵיקָם מִלְּפָנֶיךָ:",
+        "en": "Our Father, Our King! Please do not turn us away empty-handed from You."
+      }
+    },
+    {
+      "id": "w:תְשִׁיבֵנוּ",
+      "type": "vocab",
+      "he": "תְּשִׁיבֵנוּ",
+      "en": "turn us away (do not turn us away)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:42",
+      "order": 122,
+      "freq": 5,
+      "root": "ש-ו-ב",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ נָא אַל",
+        "after": "רֵיקָם מִלְּפָנֶיךָ:",
+        "en": "Our Father, Our King! Please do not turn us away empty-handed from You."
+      }
+    },
+    {
+      "id": "w:רֵיקָם",
+      "type": "vocab",
+      "he": "רֵיקָם",
+      "en": "empty-handed",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:42",
+      "order": 123,
+      "freq": 5,
+      "root": "ר-י-ק",
+      "ctx": {
+        "before": "מַלְכֵּנוּ נָא אַל תְּשִׁיבֵנוּ",
+        "after": "מִלְּפָנֶיךָ:",
         "en": "Our Father, Our King! Please do not turn us away empty-handed from You."
       }
     },
@@ -257,7 +1989,7 @@
       "en": "from before You; (it be Your will)",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:42",
-      "order": 15,
+      "order": 124,
       "freq": 24,
       "root": "פ-נ-ה",
       "ctx": {
@@ -267,13 +1999,107 @@
       }
     },
     {
+      "id": "w:תְהֵא",
+      "type": "vocab",
+      "he": "תְהֵא",
+      "en": "may (it) be",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
+      "order": 125,
+      "freq": 5,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "הַשָּׁעָה הַזֹּאת שְׁעַת רַחֲמִים",
+        "en": "Our Father, Our King! let this hour be an hour of compassion and a time of favor before You."
+      }
+    },
+    {
+      "id": "w:הַשָּׁעָה",
+      "type": "vocab",
+      "he": "הַשָּׁעָה",
+      "en": "the hour",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
+      "order": 126,
+      "freq": 2,
+      "root": "ש-ע-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ תְּהֵא",
+        "after": "הַזֹּאת שְׁעַת רַחֲמִים וְעֵת",
+        "en": "Our Father, Our King! let this hour be an hour of compassion and a time of favor before You."
+      }
+    },
+    {
+      "id": "w:הַזֹּאת",
+      "type": "vocab",
+      "he": "הַזֹּאת",
+      "en": "this (fem.)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
+      "order": 127,
+      "freq": 10,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ תְּהֵא הַשָּׁעָה",
+        "after": "שְׁעַת רַחֲמִים וְעֵת רָצוֹן",
+        "en": "Our Father, Our King! let this hour be an hour of compassion and a time of favor before You."
+      }
+    },
+    {
+      "id": "w:שְׁעַת",
+      "type": "vocab",
+      "he": "שְׁעַת",
+      "en": "hour of; time of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
+      "order": 128,
+      "freq": 2,
+      "root": "ש-ע-ה",
+      "ctx": {
+        "before": "מַלְכֵּנוּ תְּהֵא הַשָּׁעָה הַזֹּאת",
+        "after": "רַחֲמִים וְעֵת רָצוֹן מִלְּפָנֶיךָ:",
+        "en": "Our Father, Our King! let this hour be an hour of compassion and a time of favor before You."
+      }
+    },
+    {
+      "id": "w:רַחֲמִים",
+      "type": "vocab",
+      "he": "רַחֲמִים",
+      "en": "mercy; compassion",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
+      "order": 129,
+      "freq": 5,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "תְּהֵא הַשָּׁעָה הַזֹּאת שְׁעַת",
+        "after": "וְעֵת רָצוֹן מִלְּפָנֶיךָ:",
+        "en": "Our Father, Our King! let this hour be an hour of compassion and a time of favor before You."
+      }
+    },
+    {
+      "id": "w:וְעֵת",
+      "type": "vocab",
+      "he": "וְעֵת",
+      "en": "and a time (of)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
+      "order": 130,
+      "freq": 2,
+      "ctx": {
+        "before": "הַשָּׁעָה הַזֹּאת שְׁעַת רַחֲמִים",
+        "after": "רָצוֹן מִלְּפָנֶיךָ:",
+        "en": "Our Father, Our King! let this hour be an hour of compassion and a time of favor before You."
+      }
+    },
+    {
       "id": "w:רָצוֹן",
       "type": "vocab",
       "he": "רָצוֹן",
       "en": "will; desire; favor",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:43",
-      "order": 16,
+      "order": 131,
       "freq": 33,
       "root": "ר-צ-ה",
       "ctx": {
@@ -283,18 +2109,82 @@
       }
     },
     {
+      "id": "w:חֲמוֹל",
+      "type": "vocab",
+      "he": "חֲמוֹל",
+      "en": "have compassion!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:44",
+      "order": 132,
+      "freq": 3,
+      "root": "ח-מ-ל",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "עָלֵינוּ וְעַל עוֹלָלֵינוּ וְטַפֵּנוּ:",
+        "en": "Our Father, Our King! have compassion upon us, and upon our children and infants."
+      }
+    },
+    {
       "id": "w:וְעַל",
       "type": "vocab",
       "he": "וְעַל",
       "en": "and on; and through",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:44",
-      "order": 17,
+      "order": 133,
       "freq": 137,
       "ctx": {
         "before": "אָבִינוּ מַלְכֵּנוּ חֲמוֹל עָלֵינוּ",
         "after": "עוֹלָלֵינוּ וְטַפֵּנוּ:",
         "en": "Our Father, Our King! have compassion upon us, and upon our children and infants."
+      }
+    },
+    {
+      "id": "w:עוֹלָלֵינוּ",
+      "type": "vocab",
+      "he": "עוֹלָלֵינוּ",
+      "en": "our infants; our children",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:44",
+      "order": 134,
+      "freq": 2,
+      "root": "ע-ל-ל",
+      "ctx": {
+        "before": "מַלְכֵּנוּ חֲמוֹל עָלֵינוּ וְעַל",
+        "after": "וְטַפֵּנוּ:",
+        "en": "Our Father, Our King! have compassion upon us, and upon our children and infants."
+      }
+    },
+    {
+      "id": "w:וְטַפֵּנוּ",
+      "type": "vocab",
+      "he": "וְטַפֵּנוּ",
+      "en": "and our little ones",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:44",
+      "order": 135,
+      "freq": 2,
+      "root": "ט-פ-ף",
+      "ctx": {
+        "before": "חֲמוֹל עָלֵינוּ וְעַל עוֹלָלֵינוּ",
+        "after": "",
+        "en": "Our Father, Our King! have compassion upon us, and upon our children and infants."
+      }
+    },
+    {
+      "id": "w:הֲרוּגִים",
+      "type": "vocab",
+      "he": "הֲרוּגִים",
+      "en": "those who were killed; the slain",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:45",
+      "order": 136,
+      "freq": 2,
+      "root": "ה-ר-ג",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַן",
+        "after": "עַל שֵׁם קָדְשֶׁךָ:",
+        "en": "Our Father, Our King! do it for the sake of those who were slain for Your holy Name."
       }
     },
     {
@@ -304,7 +2194,7 @@
       "en": "on; upon; about",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:45",
-      "order": 18,
+      "order": 137,
       "freq": 249,
       "partOfSpeech": "preposition",
       "ctx": {
@@ -320,7 +2210,7 @@
       "en": "name",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:45",
-      "order": 19,
+      "order": 138,
       "freq": 40,
       "partOfSpeech": "noun",
       "ctx": {
@@ -330,13 +2220,326 @@
       }
     },
     {
+      "id": "w:קָדְשֶׁךָ",
+      "type": "vocab",
+      "he": "קָדְשֶׁךָ",
+      "en": "Your holiness",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:45",
+      "order": 139,
+      "freq": 16,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "לְמַעַן הֲרוּגִים עַל שֵׁם",
+        "after": "",
+        "en": "Our Father, Our King! do it for the sake of those who were slain for Your holy Name."
+      }
+    },
+    {
+      "id": "w:טְבוּחִים",
+      "type": "vocab",
+      "he": "טְבוּחִים",
+      "en": "those who were slaughtered",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:46",
+      "order": 140,
+      "freq": 2,
+      "root": "ט-ב-ח",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַן",
+        "after": "עַל יִחוּדֶךָ:",
+        "en": "Our Father, Our King! do it for the sake of those who were slaughtered for [proclaiming] Your Unity."
+      }
+    },
+    {
+      "id": "w:יִחוּדֶךָ",
+      "type": "vocab",
+      "he": "יִחוּדֶךָ",
+      "en": "Your unity",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:46",
+      "order": 141,
+      "freq": 2,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "עֲשֵׂה לְמַעַן טְבוּחִים עַל",
+        "after": "",
+        "en": "Our Father, Our King! do it for the sake of those who were slaughtered for [proclaiming] Your Unity."
+      }
+    },
+    {
+      "id": "w:בָאֵי",
+      "type": "vocab",
+      "he": "בָּאֵי",
+      "en": "those who come into (בָּאֵי עוֹלָם = all who live)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:47",
+      "order": 142,
+      "freq": 3,
+      "root": "ב-ו-א",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַן",
+        "after": "בָאֵשׁ וּבַמַּיִם עַל קִדּוּשׁ",
+        "en": "Our Father, Our King! do it for the sake of those who went through fire and water for the sanctification of Your Name."
+      }
+    },
+    {
+      "id": "w:בָאֵשׁ",
+      "type": "vocab",
+      "he": "בָאֵשׁ",
+      "en": "into fire",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:47",
+      "order": 143,
+      "freq": 2,
+      "root": "א-ש-ש",
+      "ctx": {
+        "before": "מַלְכֵּנוּ עֲשֵׂה לְמַעַן בָּאֵי",
+        "after": "וּבַמַּיִם עַל קִדּוּשׁ שְׁמֶךָ:",
+        "en": "Our Father, Our King! do it for the sake of those who went through fire and water for the sanctification of Your Name."
+      }
+    },
+    {
+      "id": "w:וּבַמַּיִם",
+      "type": "vocab",
+      "he": "וּבַמַּיִם",
+      "en": "and into water",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:47",
+      "order": 144,
+      "freq": 2,
+      "ctx": {
+        "before": "עֲשֵׂה לְמַעַן בָּאֵי בָאֵשׁ",
+        "after": "עַל קִדּוּשׁ שְׁמֶךָ:",
+        "en": "Our Father, Our King! do it for the sake of those who went through fire and water for the sanctification of Your Name."
+      }
+    },
+    {
+      "id": "w:קִדּוּשׁ",
+      "type": "vocab",
+      "he": "קִדּוּשׁ",
+      "en": "the sanctification of (קִדּוּשׁ שְׁמֶךָ = martyrdom)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:47",
+      "order": 145,
+      "freq": 2,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "בָּאֵי בָאֵשׁ וּבַמַּיִם עַל",
+        "after": "שְׁמֶךָ:",
+        "en": "Our Father, Our King! do it for the sake of those who went through fire and water for the sanctification of Your Name."
+      }
+    },
+    {
+      "id": "w:נְקוֹם",
+      "type": "vocab",
+      "he": "נְקוֹם",
+      "en": "avenge!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:48",
+      "order": 146,
+      "freq": 2,
+      "root": "נ-ק-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "לְעֵינֵינוּ נִקְמַת דַּם־עֲבָדֶיךָ",
+        "en": "Our Father, Our King! avenge before our eyes the spilled blood of Your servants."
+      }
+    },
+    {
+      "id": "w:לְעֵינֵינוּ",
+      "type": "vocab",
+      "he": "לְעֵינֵינוּ",
+      "en": "before our eyes",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:48",
+      "order": 147,
+      "freq": 2,
+      "root": "ע-י-ן",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ נְקוֹם",
+        "after": "נִקְמַת דַּם־עֲבָדֶיךָ הַשָּׁפוּךְ:",
+        "en": "Our Father, Our King! avenge before our eyes the spilled blood of Your servants."
+      }
+    },
+    {
+      "id": "w:נִקְמַת",
+      "type": "vocab",
+      "he": "נִקְמַת",
+      "en": "the vengeance of",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:48",
+      "order": 148,
+      "freq": 2,
+      "root": "נ-ק-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ נְקוֹם לְעֵינֵינוּ",
+        "after": "דַּם־עֲבָדֶיךָ הַשָּׁפוּךְ:",
+        "en": "Our Father, Our King! avenge before our eyes the spilled blood of Your servants."
+      }
+    },
+    {
+      "id": "w:דַם",
+      "type": "vocab",
+      "he": "דַּם",
+      "en": "blood (of)",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:48",
+      "order": 149,
+      "freq": 2,
+      "ctx": {
+        "before": "מַלְכֵּנוּ נְקוֹם לְעֵינֵינוּ נִקְמַת",
+        "after": "עֲבָדֶיךָ הַשָּׁפוּךְ:",
+        "en": "Our Father, Our King! avenge before our eyes the spilled blood of Your servants."
+      }
+    },
+    {
+      "id": "w:עֲבָדֶיךָ",
+      "type": "vocab",
+      "he": "עֲבָדֶיךָ",
+      "en": "Your servants",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:48",
+      "order": 150,
+      "freq": 4,
+      "root": "ע-ב-ד",
+      "ctx": {
+        "before": "נְקוֹם לְעֵינֵינוּ נִקְמַת דַּם־",
+        "after": "הַשָּׁפוּךְ:",
+        "en": "Our Father, Our King! avenge before our eyes the spilled blood of Your servants."
+      }
+    },
+    {
+      "id": "w:הַשָּׁפוּךְ",
+      "type": "vocab",
+      "he": "הַשָּׁפוּךְ",
+      "en": "that was spilled; shed",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:48",
+      "order": 151,
+      "freq": 2,
+      "root": "ש-פ-ך",
+      "ctx": {
+        "before": "לְעֵינֵינוּ נִקְמַת דַּם־עֲבָדֶיךָ",
+        "after": "",
+        "en": "Our Father, Our King! avenge before our eyes the spilled blood of Your servants."
+      }
+    },
+    {
+      "id": "w:לְמַעַנְךָ",
+      "type": "vocab",
+      "he": "לְמַעַנְךָ",
+      "en": "for Your sake",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:49",
+      "order": 152,
+      "freq": 10,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה",
+        "after": "אִם לֺא לְמַעֲנֵנוּ:",
+        "en": "Our Father, Our King! do it for Your sake if not for ours."
+      }
+    },
+    {
+      "id": "w:אִם",
+      "type": "vocab",
+      "he": "אִם",
+      "en": "if",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:49",
+      "order": 153,
+      "freq": 26,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַנְךָ",
+        "after": "לֺא לְמַעֲנֵנוּ:",
+        "en": "Our Father, Our King! do it for Your sake if not for ours."
+      }
+    },
+    {
+      "id": "w:לֹא",
+      "type": "vocab",
+      "he": "לֹא",
+      "en": "no; not",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:49",
+      "order": 154,
+      "freq": 107,
+      "ctx": {
+        "before": "מַלְכֵּנוּ עֲשֵׂה לְמַעַנְךָ אִם",
+        "after": "לְמַעֲנֵנוּ:",
+        "en": "Our Father, Our King! do it for Your sake if not for ours."
+      }
+    },
+    {
+      "id": "w:לְמַעֲנֵנוּ",
+      "type": "vocab",
+      "he": "לְמַעֲנֵנוּ",
+      "en": "for our sake",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:49",
+      "order": 155,
+      "freq": 3,
+      "ctx": {
+        "before": "עֲשֵׂה לְמַעַנְךָ אִם לֺא",
+        "after": "",
+        "en": "Our Father, Our King! do it for Your sake if not for ours."
+      }
+    },
+    {
+      "id": "w:וְהוֹשִׁיעֵנוּ",
+      "type": "vocab",
+      "he": "וְהוֹשִׁיעֵנוּ",
+      "en": "and save us",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:50",
+      "order": 156,
+      "freq": 21,
+      "root": "י-ש-ע",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַנְךָ",
+        "after": "",
+        "en": "Our Father, Our King! do it for Your sake and deliver us."
+      }
+    },
+    {
+      "id": "w:רַחֲמֶיךָ",
+      "type": "vocab",
+      "he": "רַחֲמֶיךָ",
+      "en": "Your mercies; Your compassion",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:51",
+      "order": 157,
+      "freq": 27,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַן",
+        "after": "הָרַבִּים:",
+        "en": "Our Father, Our King! do it for the sake of Your great mercy."
+      }
+    },
+    {
+      "id": "w:שִׁמְךָ",
+      "type": "vocab",
+      "he": "שִׁמְךָ",
+      "en": "Your name",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:52",
+      "order": 158,
+      "freq": 43,
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ עֲשֵׂה לְמַעַן",
+        "after": "הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא שֶׁנִּקְרָא",
+        "en": "Our Father, Our King! do it for the sake of Your great, mighty, and awesome Name which is proclaimed upon us."
+      }
+    },
+    {
       "id": "v:hagadol",
       "type": "vocab",
       "he": "הַגָּדוֹל",
       "en": "the great",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:52",
-      "order": 20,
+      "order": 159,
       "freq": 24,
       "root": "ג-ד-ל",
       "partOfSpeech": "adjective with article",
@@ -353,7 +2556,7 @@
       "en": "the mighty; the powerful",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:52",
-      "order": 21,
+      "order": 160,
       "freq": 6,
       "root": "ג-ב-ר",
       "partOfSpeech": "adjective with article",
@@ -370,7 +2573,7 @@
       "en": "and the awesome; the awe-inspiring",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:52",
-      "order": 22,
+      "order": 161,
       "freq": 8,
       "root": "י-ר-א",
       "partOfSpeech": "adjective with article",
@@ -381,18 +2584,190 @@
       }
     },
     {
+      "id": "w:שֶׁנִּקְרָא",
+      "type": "vocab",
+      "he": "שֶׁנִּקְרָא",
+      "en": "which is called; which was proclaimed",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:52",
+      "order": 162,
+      "freq": 4,
+      "root": "ק-ר-א",
+      "ctx": {
+        "before": "שִׁמְךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא",
+        "after": "עָלֵינוּ:",
+        "en": "Our Father, Our King! do it for the sake of Your great, mighty, and awesome Name which is proclaimed upon us."
+      }
+    },
+    {
+      "id": "w:חָנֵּנוּ",
+      "type": "vocab",
+      "he": "חָנֵּנוּ",
+      "en": "grant us! be gracious to us!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:53",
+      "order": 163,
+      "freq": 14,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ",
+        "after": "וַעֲנֵנוּ כִּי אֵין בָּנוּ",
+        "en": "Our Father, Our King! favor us and answer us for we have no accomplishments; deal with us charitably and kindly with us and deliver us."
+      }
+    },
+    {
+      "id": "w:וַעֲנֵנוּ",
+      "type": "vocab",
+      "he": "וַעֲנֵנוּ",
+      "en": "and answer us!",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:53",
+      "order": 164,
+      "freq": 9,
+      "root": "ע-נ-ה",
+      "ctx": {
+        "before": "אָבִינוּ מַלְכֵּנוּ חָנֵּנוּ",
+        "after": "כִּי אֵין בָּנוּ מַעֲשִׂים",
+        "en": "Our Father, Our King! favor us and answer us for we have no accomplishments; deal with us charitably and kindly with us and deliver us."
+      }
+    },
+    {
       "id": "w:בָנוּ",
       "type": "vocab",
       "he": "בָּנוּ",
       "en": "us (chose us)",
       "prayer": "Avinu Malkenu",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:53",
-      "order": 23,
+      "order": 165,
       "freq": 18,
       "ctx": {
         "before": "חָנֵּנוּ וַעֲנֵנוּ כִּי אֵין",
         "after": "מַעֲשִׂים עֲשֵׂה עִמָּנוּ צְדָקָה",
         "en": "Our Father, Our King! favor us and answer us for we have no accomplishments; deal with us charitably and kindly with us and deliver us."
+      }
+    },
+    {
+      "id": "w:מַעֲשִׂים",
+      "type": "vocab",
+      "he": "מַעֲשִׂים",
+      "en": "deeds; (good) works",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:53",
+      "order": 166,
+      "freq": 6,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "וַעֲנֵנוּ כִּי אֵין בָּנוּ",
+        "after": "עֲשֵׂה עִמָּנוּ צְדָקָה וָחֶסֶד",
+        "en": "Our Father, Our King! favor us and answer us for we have no accomplishments; deal with us charitably and kindly with us and deliver us."
+      }
+    },
+    {
+      "id": "w:צְדָקָה",
+      "type": "vocab",
+      "he": "צְדָקָה",
+      "en": "righteousness; charity",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:53",
+      "order": 167,
+      "freq": 10,
+      "root": "צ-ד-ק",
+      "ctx": {
+        "before": "בָּנוּ מַעֲשִׂים עֲשֵׂה עִמָּנוּ",
+        "after": "וָחֶסֶד וְהוֹשִׁיעֵנוּ:",
+        "en": "Our Father, Our King! favor us and answer us for we have no accomplishments; deal with us charitably and kindly with us and deliver us."
+      }
+    },
+    {
+      "id": "w:וָחֶסֶד",
+      "type": "vocab",
+      "he": "וָחֶסֶד",
+      "en": "and kindness",
+      "prayer": "Avinu Malkenu",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Avinu Malkenu:53",
+      "order": 168,
+      "freq": 6,
+      "root": "ח-ס-ד",
+      "ctx": {
+        "before": "מַעֲשִׂים עֲשֵׂה עִמָּנוּ צְדָקָה",
+        "after": "וְהוֹשִׁיעֵנוּ:",
+        "en": "Our Father, Our King! favor us and answer us for we have no accomplishments; deal with us charitably and kindly with us and deliver us."
+      }
+    },
+    {
+      "id": "w:וַיֹּאמֶר",
+      "type": "vocab",
+      "he": "וַיֹּאמֶר",
+      "en": "and (he) said",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 169,
+      "freq": 25,
+      "root": "א-מ-ר",
+      "ctx": {
+        "before": "",
+        "after": "דָּוִד אֶל־גָּד צַר־",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:דָוִד",
+      "type": "vocab",
+      "he": "דָּוִד",
+      "en": "David",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 170,
+      "freq": 18,
+      "ctx": {
+        "before": "וַיֹּאמֶר",
+        "after": "אֶל־גָּד צַר־לִי",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:אֶל",
+      "type": "vocab",
+      "he": "אֶל",
+      "en": "to; toward",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 171,
+      "freq": 67,
+      "ctx": {
+        "before": "וַיֹּאמֶר דָּוִד",
+        "after": "גָּד צַר־לִי מְאֹד",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:גָד",
+      "type": "vocab",
+      "he": "גָּד",
+      "en": "Gad (the prophet)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 172,
+      "freq": 2,
+      "ctx": {
+        "before": "וַיֹּאמֶר דָּוִד אֶל־",
+        "after": "צַר־לִי מְאֹד נִפְּלָה־",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:לִי",
+      "type": "vocab",
+      "he": "לִי",
+      "en": "to me; for me",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 173,
+      "freq": 35,
+      "ctx": {
+        "before": "דָּוִד אֶל־גָּד צַר־",
+        "after": "מְאֹד נִפְּלָה־נָּא בְיַד־",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
       }
     },
     {
@@ -402,11 +2777,57 @@
       "en": "very; greatly",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
-      "order": 24,
+      "order": 174,
       "freq": 17,
       "ctx": {
         "before": "אֶל־גָּד צַר־לִי",
         "after": "נִפְּלָה־נָּא בְיַד־יְהֹוָה",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:נִפְּלָה",
+      "type": "vocab",
+      "he": "נִפְּלָה",
+      "en": "let us fall",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 175,
+      "freq": 2,
+      "root": "נ-פ-ל",
+      "ctx": {
+        "before": "גָּד צַר־לִי מְאֹד",
+        "after": "נָּא בְיַד־יְהֹוָה כִּי־",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:נָּא",
+      "type": "vocab",
+      "he": "נָּא",
+      "en": "please",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 176,
+      "freq": 4,
+      "ctx": {
+        "before": "צַר־לִי מְאֹד נִפְּלָה־",
+        "after": "בְיַד־יְהֹוָה כִּי־רַבִּים",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:בְיַד",
+      "type": "vocab",
+      "he": "בְּיַד",
+      "en": "into the hand of",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 177,
+      "freq": 25,
+      "ctx": {
+        "before": "לִי מְאֹד נִפְּלָה־נָּא",
+        "after": "יְהֹוָה כִּי־רַבִּים רַחֲמָיו",
         "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
       }
     },
@@ -417,7 +2838,7 @@
       "en": "the LORD (the Divine Name)",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
-      "order": 25,
+      "order": 178,
       "freq": 759,
       "partOfSpeech": "proper noun",
       "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
@@ -428,13 +2849,60 @@
       }
     },
     {
+      "id": "w:רַבִּים",
+      "type": "vocab",
+      "he": "רַבִּים",
+      "en": "great; abundant (pl.)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 179,
+      "freq": 11,
+      "root": "ר-ב-ב",
+      "ctx": {
+        "before": "נָּא בְיַד־יְהֹוָה כִּי־",
+        "after": "רַחֲמָיו וּבְיַד־אָדָם אַל־",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:רַחֲמָיו",
+      "type": "vocab",
+      "he": "רַחֲמָיו",
+      "en": "his compassion; his mercy",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 180,
+      "freq": 3,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "בְיַד־יְהֹוָה כִּי־רַבִּים",
+        "after": "וּבְיַד־אָדָם אַל־אֶפֹּלָה:",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:וּבְיַד",
+      "type": "vocab",
+      "he": "וּבְיַד",
+      "en": "and into the hand of",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 181,
+      "freq": 2,
+      "ctx": {
+        "before": "יְהֹוָה כִּי־רַבִּים רַחֲמָיו",
+        "after": "אָדָם אַל־אֶפֹּלָה:",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
       "id": "w:אָדָם",
       "type": "vocab",
       "he": "אָדָם",
       "en": "person; man",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
-      "order": 26,
+      "order": 182,
       "freq": 22,
       "root": "א-ד-ם",
       "ctx": {
@@ -444,18 +2912,430 @@
       }
     },
     {
+      "id": "w:אֶפֹּלָה",
+      "type": "vocab",
+      "he": "אֶפֹּלָה",
+      "en": "let me (not) fall",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:1",
+      "order": 183,
+      "freq": 2,
+      "root": "נ-פ-ל",
+      "ctx": {
+        "before": "רַחֲמָיו וּבְיַד־אָדָם אַל־",
+        "after": "",
+        "en": "David said to Gad, “I am in great distress. Let us fall into the hands of Adonoy, for His compassion is great; and let me not fall into the hands of men.”"
+      }
+    },
+    {
+      "id": "w:רַחוּם",
+      "type": "vocab",
+      "he": "רַחוּם",
+      "en": "merciful; compassionate",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 184,
+      "freq": 11,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "",
+        "after": "וְחַנּוּן חָטָאתִי לְפָנֶיךָ יְהֹוָה",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:וְחַנּוּן",
+      "type": "vocab",
+      "he": "וְחַנּוּן",
+      "en": "and gracious",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 185,
+      "freq": 4,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "רַחוּם",
+        "after": "חָטָאתִי לְפָנֶיךָ יְהֹוָה מָלֵא",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:חָטָאתִי",
+      "type": "vocab",
+      "he": "חָטָאתִי",
+      "en": "I have sinned",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 186,
+      "freq": 2,
+      "root": "ח-ט-א",
+      "ctx": {
+        "before": "רַחוּם וְחַנּוּן",
+        "after": "לְפָנֶיךָ יְהֹוָה מָלֵא רַחֲמִים",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:מָלֵא",
+      "type": "vocab",
+      "he": "מָלֵא",
+      "en": "full (of)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 187,
+      "freq": 4,
+      "root": "מ-ל-א",
+      "ctx": {
+        "before": "וְחַנּוּן חָטָאתִי לְפָנֶיךָ יְהֹוָה",
+        "after": "רַחֲמִים רַחֵם עָלַי וְקַבֵּל",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:רַחֵם",
+      "type": "vocab",
+      "he": "רַחֵם",
+      "en": "have mercy!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 188,
+      "freq": 11,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "לְפָנֶיךָ יְהֹוָה מָלֵא רַחֲמִים",
+        "after": "עָלַי וְקַבֵּל תַּחֲנוּנָי: יְהֹוָה",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:עָלַי",
+      "type": "vocab",
+      "he": "עָלַי",
+      "en": "upon me; onto me",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 189,
+      "freq": 15,
+      "ctx": {
+        "before": "יְהֹוָה מָלֵא רַחֲמִים רַחֵם",
+        "after": "וְקַבֵּל תַּחֲנוּנָי: יְהֹוָה אַל־",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:וְקַבֵּל",
+      "type": "vocab",
+      "he": "וְקַבֵּל",
+      "en": "and accept!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 190,
+      "freq": 5,
+      "root": "ק-ב-ל",
+      "ctx": {
+        "before": "מָלֵא רַחֲמִים רַחֵם עָלַי",
+        "after": "תַּחֲנוּנָי: יְהֹוָה אַל־בְּאַפְּךָ",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:תַחֲנוּנָי",
+      "type": "vocab",
+      "he": "תַּחֲנוּנָי",
+      "en": "my supplications",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 191,
+      "freq": 3,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "רַחֲמִים רַחֵם עָלַי וְקַבֵּל",
+        "after": "יְהֹוָה אַל־בְּאַפְּךָ תוֹכִיחֵנִי",
+        "en": "Merciful and Gracious One, I have sinned before You;"
+      }
+    },
+    {
+      "id": "w:בְאַפְּךָ",
+      "type": "vocab",
+      "he": "בְּאַפְּךָ",
+      "en": "in Your anger",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 192,
+      "freq": 3,
+      "root": "א-נ-ף",
+      "ctx": {
+        "before": "וְקַבֵּל תַּחֲנוּנָי: יְהֹוָה אַל־",
+        "after": "תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי:",
+        "en": "Adonoy, full of mercy, have compassion upon me and accept my supplications: Adonoy, do not punish me in anger, do not chastise me in fury."
+      }
+    },
+    {
+      "id": "w:תוֹכִיחֵנִי",
+      "type": "vocab",
+      "he": "תוֹכִיחֵנִי",
+      "en": "rebuke me",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 193,
+      "freq": 2,
+      "root": "י-כ-ח",
+      "ctx": {
+        "before": "תַּחֲנוּנָי: יְהֹוָה אַל־בְּאַפְּךָ",
+        "after": "וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי: חָנֵּנִי",
+        "en": "Adonoy, full of mercy, have compassion upon me and accept my supplications: Adonoy, do not punish me in anger, do not chastise me in fury."
+      }
+    },
+    {
+      "id": "w:וְאַל",
+      "type": "vocab",
+      "he": "וְאַל",
+      "en": "and do not; and let not",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 194,
+      "freq": 30,
+      "ctx": {
+        "before": "יְהֹוָה אַל־בְּאַפְּךָ תוֹכִיחֵנִי",
+        "after": "בַּחֲמָתְךָ תְיַסְּרֵנִי: חָנֵּנִי יְהֹוָה",
+        "en": "Adonoy, full of mercy, have compassion upon me and accept my supplications: Adonoy, do not punish me in anger, do not chastise me in fury."
+      }
+    },
+    {
+      "id": "w:בַחֲמָתְךָ",
+      "type": "vocab",
+      "he": "בַּחֲמָתְךָ",
+      "en": "in Your wrath",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 195,
+      "freq": 2,
+      "root": "ח-מ-ם",
+      "ctx": {
+        "before": "אַל־בְּאַפְּךָ תוֹכִיחֵנִי וְאַל־",
+        "after": "תְיַסְּרֵנִי: חָנֵּנִי יְהֹוָה כִּי",
+        "en": "Adonoy, full of mercy, have compassion upon me and accept my supplications: Adonoy, do not punish me in anger, do not chastise me in fury."
+      }
+    },
+    {
+      "id": "w:תְיַסְּרֵנִי",
+      "type": "vocab",
+      "he": "תְיַסְּרֵנִי",
+      "en": "chastise me; discipline me",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 196,
+      "freq": 2,
+      "root": "י-ס-ר",
+      "ctx": {
+        "before": "בְּאַפְּךָ תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ",
+        "after": "חָנֵּנִי יְהֹוָה כִּי אֻמְלַל",
+        "en": "Adonoy, full of mercy, have compassion upon me and accept my supplications: Adonoy, do not punish me in anger, do not chastise me in fury."
+      }
+    },
+    {
+      "id": "w:חָנֵּנִי",
+      "type": "vocab",
+      "he": "חָנֵּנִי",
+      "en": "be gracious to me!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 197,
+      "freq": 2,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "תוֹכִיחֵנִי וְאַל־בַּחֲמָתְךָ תְיַסְּרֵנִי:",
+        "after": "יְהֹוָה כִּי אֻמְלַל אָנִי",
+        "en": "Have mercy on me, Adonoy, for I languish; heal me, Adonoy, for my bones shake with terror."
+      }
+    },
+    {
+      "id": "w:אֻמְלַל",
+      "type": "vocab",
+      "he": "אֻמְלַל",
+      "en": "weak; languishing",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 198,
+      "freq": 2,
+      "root": "א-מ-ל",
+      "ctx": {
+        "before": "תְיַסְּרֵנִי: חָנֵּנִי יְהֹוָה כִּי",
+        "after": "אָנִי רְפָאֵנִי יְהֹוָה כִּי",
+        "en": "Have mercy on me, Adonoy, for I languish; heal me, Adonoy, for my bones shake with terror."
+      }
+    },
+    {
+      "id": "w:אָנִי",
+      "type": "vocab",
+      "he": "אָנִי",
+      "en": "I",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 199,
+      "freq": 3,
+      "ctx": {
+        "before": "חָנֵּנִי יְהֹוָה כִּי אֻמְלַל",
+        "after": "רְפָאֵנִי יְהֹוָה כִּי נִבְהֲלוּ",
+        "en": "Have mercy on me, Adonoy, for I languish; heal me, Adonoy, for my bones shake with terror."
+      }
+    },
+    {
+      "id": "w:רְפָאֵנִי",
+      "type": "vocab",
+      "he": "רְפָאֵנִי",
+      "en": "heal me!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 200,
+      "freq": 2,
+      "root": "ר-פ-א",
+      "ctx": {
+        "before": "יְהֹוָה כִּי אֻמְלַל אָנִי",
+        "after": "יְהֹוָה כִּי נִבְהֲלוּ עֲצָמָי:",
+        "en": "Have mercy on me, Adonoy, for I languish; heal me, Adonoy, for my bones shake with terror."
+      }
+    },
+    {
+      "id": "w:נִבְהֲלוּ",
+      "type": "vocab",
+      "he": "נִבְהֲלוּ",
+      "en": "were terrified; panicked",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 201,
+      "freq": 4,
+      "root": "ב-ה-ל",
+      "ctx": {
+        "before": "אָנִי רְפָאֵנִי יְהֹוָה כִּי",
+        "after": "עֲצָמָי: וְנַפְשִׁי נִבְהֲלָה מְאֹד",
+        "en": "Have mercy on me, Adonoy, for I languish; heal me, Adonoy, for my bones shake with terror."
+      }
+    },
+    {
+      "id": "w:עֲצָמָי",
+      "type": "vocab",
+      "he": "עֲצָמָי",
+      "en": "my bones",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 202,
+      "freq": 2,
+      "root": "ע-צ-ם",
+      "ctx": {
+        "before": "רְפָאֵנִי יְהֹוָה כִּי נִבְהֲלוּ",
+        "after": "וְנַפְשִׁי נִבְהֲלָה מְאֹד וְאַתָּה",
+        "en": "Have mercy on me, Adonoy, for I languish; heal me, Adonoy, for my bones shake with terror."
+      }
+    },
+    {
+      "id": "w:וְנַפְשִׁי",
+      "type": "vocab",
+      "he": "וְנַפְשִׁי",
+      "en": "and my soul",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 203,
+      "freq": 5,
+      "root": "נ-פ-ש",
+      "ctx": {
+        "before": "יְהֹוָה כִּי נִבְהֲלוּ עֲצָמָי:",
+        "after": "נִבְהֲלָה מְאֹד וְאַתָּה יְהֹוָה",
+        "en": "My whole being is stricken with terror, while You, Adonoy —O, how long! Adonoy, turn! Rescue me!"
+      }
+    },
+    {
+      "id": "w:נִבְהֲלָה",
+      "type": "vocab",
+      "he": "נִבְהֲלָה",
+      "en": "is terrified; is alarmed (fem.)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 204,
+      "freq": 3,
+      "root": "ב-ה-ל",
+      "ctx": {
+        "before": "כִּי נִבְהֲלוּ עֲצָמָי: וְנַפְשִׁי",
+        "after": "מְאֹד וְאַתָּה יְהֹוָה עַד־",
+        "en": "My whole being is stricken with terror, while You, Adonoy —O, how long! Adonoy, turn! Rescue me!"
+      }
+    },
+    {
       "id": "w:וְאַתָּה",
       "type": "vocab",
       "he": "וְאַתָּה",
       "en": "and You",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
-      "order": 27,
+      "order": 205,
       "freq": 31,
       "ctx": {
         "before": "עֲצָמָי: וְנַפְשִׁי נִבְהֲלָה מְאֹד",
         "after": "יְהֹוָה עַד־מָתָי: שׁוּבָה",
         "en": "My whole being is stricken with terror, while You, Adonoy —O, how long! Adonoy, turn! Rescue me!"
+      }
+    },
+    {
+      "id": "w:עַד",
+      "type": "vocab",
+      "he": "עַד",
+      "en": "until; forever",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 206,
+      "freq": 43,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "נִבְהֲלָה מְאֹד וְאַתָּה יְהֹוָה",
+        "after": "מָתָי: שׁוּבָה יְהֹוָה חַלְּצָה",
+        "en": "My whole being is stricken with terror, while You, Adonoy —O, how long! Adonoy, turn! Rescue me!"
+      }
+    },
+    {
+      "id": "w:מָתָי",
+      "type": "vocab",
+      "he": "מָתָי",
+      "en": "when? (עַד מָתָי = how long?)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 207,
+      "freq": 2,
+      "ctx": {
+        "before": "מְאֹד וְאַתָּה יְהֹוָה עַד־",
+        "after": "שׁוּבָה יְהֹוָה חַלְּצָה נַפְשִׁי",
+        "en": "My whole being is stricken with terror, while You, Adonoy —O, how long! Adonoy, turn! Rescue me!"
+      }
+    },
+    {
+      "id": "w:שׁוּבָה",
+      "type": "vocab",
+      "he": "שׁוּבָה",
+      "en": "return!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 208,
+      "freq": 5,
+      "root": "ש-ו-ב",
+      "ctx": {
+        "before": "וְאַתָּה יְהֹוָה עַד־מָתָי:",
+        "after": "יְהֹוָה חַלְּצָה נַפְשִׁי הוֹשִׁיעֵנִי",
+        "en": "Deliver me as befits Your faithfulness."
+      }
+    },
+    {
+      "id": "w:חַלְּצָה",
+      "type": "vocab",
+      "he": "חַלְּצָה",
+      "en": "release! rescue!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 209,
+      "freq": 2,
+      "root": "ח-ל-ץ",
+      "ctx": {
+        "before": "עַד־מָתָי: שׁוּבָה יְהֹוָה",
+        "after": "נַפְשִׁי הוֹשִׁיעֵנִי לְמַעַן חַסְדֶּךָ:",
+        "en": "Deliver me as befits Your faithfulness."
       }
     },
     {
@@ -465,7 +3345,7 @@
       "en": "my soul",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
-      "order": 28,
+      "order": 210,
       "freq": 22,
       "root": "נ-פ-ש",
       "ctx": {
@@ -475,13 +3355,186 @@
       }
     },
     {
+      "id": "w:הוֹשִׁיעֵנִי",
+      "type": "vocab",
+      "he": "הוֹשִׁיעֵנִי",
+      "en": "save me!",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 211,
+      "freq": 3,
+      "root": "י-ש-ע",
+      "ctx": {
+        "before": "שׁוּבָה יְהֹוָה חַלְּצָה נַפְשִׁי",
+        "after": "לְמַעַן חַסְדֶּךָ: כִּי אֵין",
+        "en": "Deliver me as befits Your faithfulness."
+      }
+    },
+    {
+      "id": "w:חַסְדֶּךָ",
+      "type": "vocab",
+      "he": "חַסְדֶּךָ",
+      "en": "Your kindness",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 212,
+      "freq": 6,
+      "root": "ח-ס-ד",
+      "ctx": {
+        "before": "חַלְּצָה נַפְשִׁי הוֹשִׁיעֵנִי לְמַעַן",
+        "after": "כִּי אֵין בַּמָּוֶת זִכְרֶךָ",
+        "en": "Deliver me as befits Your faithfulness."
+      }
+    },
+    {
+      "id": "w:בַמָּוֶת",
+      "type": "vocab",
+      "he": "בַּמָּוֶת",
+      "en": "in death",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 213,
+      "freq": 2,
+      "root": "מ-ו-ת",
+      "ctx": {
+        "before": "לְמַעַן חַסְדֶּךָ: כִּי אֵין",
+        "after": "זִכְרֶךָ בִּשְׁאוֹל מִי־יוֹדֶה",
+        "en": "For there is no praise of You among the dead; in Sheol, who can acclaim You?"
+      }
+    },
+    {
+      "id": "w:זִכְרֶךָ",
+      "type": "vocab",
+      "he": "זִכְרֶךָ",
+      "en": "mention of You; remembrance of You",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 214,
+      "freq": 2,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "חַסְדֶּךָ: כִּי אֵין בַּמָּוֶת",
+        "after": "בִּשְׁאוֹל מִי־יוֹדֶה לָּךְ:",
+        "en": "For there is no praise of You among the dead; in Sheol, who can acclaim You?"
+      }
+    },
+    {
+      "id": "w:בִשְׁאוֹל",
+      "type": "vocab",
+      "he": "בִּשְׁאוֹל",
+      "en": "in the grave (Sheol)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 215,
+      "freq": 2,
+      "ctx": {
+        "before": "כִּי אֵין בַּמָּוֶת זִכְרֶךָ",
+        "after": "מִי־יוֹדֶה לָּךְ: יָגַעְתִּי־",
+        "en": "For there is no praise of You among the dead; in Sheol, who can acclaim You?"
+      }
+    },
+    {
+      "id": "w:מִי",
+      "type": "vocab",
+      "he": "מִי",
+      "en": "who",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 216,
+      "freq": 35,
+      "ctx": {
+        "before": "אֵין בַּמָּוֶת זִכְרֶךָ בִּשְׁאוֹל",
+        "after": "יוֹדֶה לָּךְ: יָגַעְתִּי־בְּאַנְחָתִי",
+        "en": "For there is no praise of You among the dead; in Sheol, who can acclaim You?"
+      }
+    },
+    {
+      "id": "w:יוֹדֶה",
+      "type": "vocab",
+      "he": "יוֹדֶה",
+      "en": "will praise; will thank",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 217,
+      "freq": 2,
+      "root": "י-ד-ה",
+      "ctx": {
+        "before": "בַּמָּוֶת זִכְרֶךָ בִּשְׁאוֹל מִי־",
+        "after": "לָּךְ: יָגַעְתִּי־בְּאַנְחָתִי אַשְׂחֶה",
+        "en": "For there is no praise of You among the dead; in Sheol, who can acclaim You?"
+      }
+    },
+    {
+      "id": "w:לָּךְ",
+      "type": "vocab",
+      "he": "לָּךְ",
+      "en": "to You (pausal)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 218,
+      "freq": 7,
+      "ctx": {
+        "before": "זִכְרֶךָ בִּשְׁאוֹל מִי־יוֹדֶה",
+        "after": "יָגַעְתִּי־בְּאַנְחָתִי אַשְׂחֶה בְכָל־",
+        "en": "For there is no praise of You among the dead; in Sheol, who can acclaim You?"
+      }
+    },
+    {
+      "id": "w:יָגַעְתִּי",
+      "type": "vocab",
+      "he": "יָגַעְתִּי",
+      "en": "I am weary",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 219,
+      "freq": 2,
+      "root": "י-ג-ע",
+      "ctx": {
+        "before": "בִּשְׁאוֹל מִי־יוֹדֶה לָּךְ:",
+        "after": "בְּאַנְחָתִי אַשְׂחֶה בְכָל־לַיְלָה",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:בְאַנְחָתִי",
+      "type": "vocab",
+      "he": "בְּאַנְחָתִי",
+      "en": "with my sighing; my groaning",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 220,
+      "freq": 2,
+      "root": "א-נ-ח",
+      "ctx": {
+        "before": "מִי־יוֹדֶה לָּךְ: יָגַעְתִּי־",
+        "after": "אַשְׂחֶה בְכָל־לַיְלָה מִטָּתִי",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:אַשְׂחֶה",
+      "type": "vocab",
+      "he": "אַשְׂחֶה",
+      "en": "I make swim; I drench",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 221,
+      "freq": 2,
+      "root": "ש-ח-ה",
+      "ctx": {
+        "before": "יוֹדֶה לָּךְ: יָגַעְתִּי־בְּאַנְחָתִי",
+        "after": "בְכָל־לַיְלָה מִטָּתִי בְּדִמְעָתִי",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
       "id": "v:bechol",
       "type": "vocab",
       "he": "בְּכָל",
       "en": "with all; with every",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
-      "order": 29,
+      "order": 222,
       "freq": 76,
       "partOfSpeech": "preposition + noun",
       "ctx": {
@@ -491,18 +3544,478 @@
       }
     },
     {
+      "id": "w:לַיְלָה",
+      "type": "vocab",
+      "he": "לַיְלָה",
+      "en": "night",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 223,
+      "freq": 2,
+      "ctx": {
+        "before": "יָגַעְתִּי־בְּאַנְחָתִי אַשְׂחֶה בְכָל־",
+        "after": "מִטָּתִי בְּדִמְעָתִי עַרְשִׂי אַמְסֶה:",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:מִטָּתִי",
+      "type": "vocab",
+      "he": "מִטָּתִי",
+      "en": "my bed",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 224,
+      "freq": 3,
+      "root": "נ-ט-ה",
+      "ctx": {
+        "before": "בְּאַנְחָתִי אַשְׂחֶה בְכָל־לַיְלָה",
+        "after": "בְּדִמְעָתִי עַרְשִׂי אַמְסֶה: עָשְׁשָׁה",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:בְדִמְעָתִי",
+      "type": "vocab",
+      "he": "בְּדִמְעָתִי",
+      "en": "with my tears",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 225,
+      "freq": 2,
+      "root": "ד-מ-ע",
+      "ctx": {
+        "before": "אַשְׂחֶה בְכָל־לַיְלָה מִטָּתִי",
+        "after": "עַרְשִׂי אַמְסֶה: עָשְׁשָׁה מִכַּעַס",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:עַרְשִׂי",
+      "type": "vocab",
+      "he": "עַרְשִׂי",
+      "en": "my couch",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 226,
+      "freq": 2,
+      "ctx": {
+        "before": "בְכָל־לַיְלָה מִטָּתִי בְּדִמְעָתִי",
+        "after": "אַמְסֶה: עָשְׁשָׁה מִכַּעַס עֵינִי",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:אַמְסֶה",
+      "type": "vocab",
+      "he": "אַמְסֶה",
+      "en": "I melt; I soak",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 227,
+      "freq": 2,
+      "root": "מ-ס-ה",
+      "ctx": {
+        "before": "לַיְלָה מִטָּתִי בְּדִמְעָתִי עַרְשִׂי",
+        "after": "עָשְׁשָׁה מִכַּעַס עֵינִי עָתְקָה",
+        "en": "I am weary with groaning; every night I drench my bed, I melt my couch in tears."
+      }
+    },
+    {
+      "id": "w:עָשְׁשָׁה",
+      "type": "vocab",
+      "he": "עָשְׁשָׁה",
+      "en": "is dimmed; worn away (fem.)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 228,
+      "freq": 2,
+      "root": "ע-ש-ש",
+      "ctx": {
+        "before": "מִטָּתִי בְּדִמְעָתִי עַרְשִׂי אַמְסֶה:",
+        "after": "מִכַּעַס עֵינִי עָתְקָה בְּכָל־",
+        "en": "My eyes are wasted by vexation, worn out because of all my foes."
+      }
+    },
+    {
+      "id": "w:מִכַּעַס",
+      "type": "vocab",
+      "he": "מִכַּעַס",
+      "en": "from vexation; from grief",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 229,
+      "freq": 2,
+      "root": "כ-ע-ס",
+      "ctx": {
+        "before": "בְּדִמְעָתִי עַרְשִׂי אַמְסֶה: עָשְׁשָׁה",
+        "after": "עֵינִי עָתְקָה בְּכָל־צוֹרְרָי:",
+        "en": "My eyes are wasted by vexation, worn out because of all my foes."
+      }
+    },
+    {
+      "id": "w:עֵינִי",
+      "type": "vocab",
+      "he": "עֵינִי",
+      "en": "my eye",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 230,
+      "freq": 2,
+      "root": "ע-י-ן",
+      "ctx": {
+        "before": "עַרְשִׂי אַמְסֶה: עָשְׁשָׁה מִכַּעַס",
+        "after": "עָתְקָה בְּכָל־צוֹרְרָי: סוּרוּ",
+        "en": "My eyes are wasted by vexation, worn out because of all my foes."
+      }
+    },
+    {
+      "id": "w:עָתְקָה",
+      "type": "vocab",
+      "he": "עָתְקָה",
+      "en": "is grown old; aged (fem.)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 231,
+      "freq": 2,
+      "root": "ע-ת-ק",
+      "ctx": {
+        "before": "אַמְסֶה: עָשְׁשָׁה מִכַּעַס עֵינִי",
+        "after": "בְּכָל־צוֹרְרָי: סוּרוּ מִמֶּנִּי",
+        "en": "My eyes are wasted by vexation, worn out because of all my foes."
+      }
+    },
+    {
+      "id": "w:צוֹרְרָי",
+      "type": "vocab",
+      "he": "צוֹרְרָי",
+      "en": "my foes; my oppressors",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 232,
+      "freq": 2,
+      "root": "צ-ר-ר",
+      "ctx": {
+        "before": "מִכַּעַס עֵינִי עָתְקָה בְּכָל־",
+        "after": "סוּרוּ מִמֶּנִּי כָּל־פֹּעֲלֵי",
+        "en": "My eyes are wasted by vexation, worn out because of all my foes."
+      }
+    },
+    {
       "id": "w:מִמֶּנִּי",
       "type": "vocab",
       "he": "מִמֶּנִּי",
       "en": "from me",
       "prayer": "Nefilat Appayim",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
-      "order": 30,
+      "order": 233,
       "freq": 7,
       "ctx": {
         "before": "עָתְקָה בְּכָל־צוֹרְרָי: סוּרוּ",
         "after": "כָּל־פֹּעֲלֵי אָוֶן כִּי־",
         "en": "Away from me, all you evildoers, for Adonoy heeds the sound of my weeping."
+      }
+    },
+    {
+      "id": "w:פֹעֲלֵי",
+      "type": "vocab",
+      "he": "פֹּעֲלֵי",
+      "en": "doers of",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 234,
+      "freq": 4,
+      "root": "פ-ע-ל",
+      "ctx": {
+        "before": "צוֹרְרָי: סוּרוּ מִמֶּנִּי כָּל־",
+        "after": "אָוֶן כִּי־שָׁמַע יְהֹוָה",
+        "en": "Away from me, all you evildoers, for Adonoy heeds the sound of my weeping."
+      }
+    },
+    {
+      "id": "w:אָוֶן",
+      "type": "vocab",
+      "he": "אָוֶן",
+      "en": "iniquity; wrongdoing",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 235,
+      "freq": 4,
+      "ctx": {
+        "before": "סוּרוּ מִמֶּנִּי כָּל־פֹּעֲלֵי",
+        "after": "כִּי־שָׁמַע יְהֹוָה קוֹל",
+        "en": "Away from me, all you evildoers, for Adonoy heeds the sound of my weeping."
+      }
+    },
+    {
+      "id": "w:שָׁמַע",
+      "type": "vocab",
+      "he": "שָׁמַע",
+      "en": "sound; hearing (loud-sounding)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 236,
+      "freq": 7,
+      "root": "ש-מ-ע",
+      "ctx": {
+        "before": "כָּל־פֹּעֲלֵי אָוֶן כִּי־",
+        "after": "יְהֹוָה קוֹל בִּכְיִי: שָׁמַע",
+        "en": "Away from me, all you evildoers, for Adonoy heeds the sound of my weeping."
+      }
+    },
+    {
+      "id": "w:קוֹל",
+      "type": "vocab",
+      "he": "קוֹל",
+      "en": "voice (of)",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 237,
+      "freq": 9,
+      "root": "ק-ו-ל",
+      "ctx": {
+        "before": "אָוֶן כִּי־שָׁמַע יְהֹוָה",
+        "after": "בִּכְיִי: שָׁמַע יְהֹוָה תְּחִנָּתִי",
+        "en": "Away from me, all you evildoers, for Adonoy heeds the sound of my weeping."
+      }
+    },
+    {
+      "id": "w:בִכְיִי",
+      "type": "vocab",
+      "he": "בִּכְיִי",
+      "en": "my weeping",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 238,
+      "freq": 2,
+      "root": "ב-כ-ה",
+      "ctx": {
+        "before": "כִּי־שָׁמַע יְהֹוָה קוֹל",
+        "after": "שָׁמַע יְהֹוָה תְּחִנָּתִי יְהֹוָה",
+        "en": "Away from me, all you evildoers, for Adonoy heeds the sound of my weeping."
+      }
+    },
+    {
+      "id": "w:תְחִנָּתִי",
+      "type": "vocab",
+      "he": "תְּחִנָּתִי",
+      "en": "my supplication",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 239,
+      "freq": 2,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "קוֹל בִּכְיִי: שָׁמַע יְהֹוָה",
+        "after": "יְהֹוָה תְּפִלָּתִי יִקָּח: יֵבשׁוּ",
+        "en": "Adonoy heeds my plea, Adonoy accepts my prayer."
+      }
+    },
+    {
+      "id": "w:תְפִלָּתִי",
+      "type": "vocab",
+      "he": "תְּפִלָּתִי",
+      "en": "my prayer",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 240,
+      "freq": 3,
+      "root": "פ-ל-ל",
+      "ctx": {
+        "before": "שָׁמַע יְהֹוָה תְּחִנָּתִי יְהֹוָה",
+        "after": "יִקָּח: יֵבשׁוּ וְיִבָּהֲלוּ מְאֹד",
+        "en": "Adonoy heeds my plea, Adonoy accepts my prayer."
+      }
+    },
+    {
+      "id": "w:יִקָּח",
+      "type": "vocab",
+      "he": "יִקָּח",
+      "en": "will take; accepts",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 241,
+      "freq": 2,
+      "root": "ל-ק-ח",
+      "ctx": {
+        "before": "יְהֹוָה תְּחִנָּתִי יְהֹוָה תְּפִלָּתִי",
+        "after": "יֵבשׁוּ וְיִבָּהֲלוּ מְאֹד כָּל־",
+        "en": "Adonoy heeds my plea, Adonoy accepts my prayer."
+      }
+    },
+    {
+      "id": "w:יֵבשׁוּ",
+      "type": "vocab",
+      "he": "יֵבשׁוּ",
+      "en": "(they) will be ashamed",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 242,
+      "freq": 5,
+      "root": "ב-ו-ש",
+      "ctx": {
+        "before": "תְּחִנָּתִי יְהֹוָה תְּפִלָּתִי יִקָּח:",
+        "after": "וְיִבָּהֲלוּ מְאֹד כָּל־אֹיְבָי",
+        "en": "All my enemies will be frustrated and stricken with terror; they will turn back in an instant, frustrated."
+      }
+    },
+    {
+      "id": "w:וְיִבָּהֲלוּ",
+      "type": "vocab",
+      "he": "וְיִבָּהֲלוּ",
+      "en": "and (they) will be terrified",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 243,
+      "freq": 2,
+      "root": "ב-ה-ל",
+      "ctx": {
+        "before": "יְהֹוָה תְּפִלָּתִי יִקָּח: יֵבשׁוּ",
+        "after": "מְאֹד כָּל־אֹיְבָי יָשֻׁבוּ",
+        "en": "All my enemies will be frustrated and stricken with terror; they will turn back in an instant, frustrated."
+      }
+    },
+    {
+      "id": "w:אֹיְבָי",
+      "type": "vocab",
+      "he": "אֹיְבָי",
+      "en": "my enemies",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 244,
+      "freq": 2,
+      "root": "א-י-ב",
+      "ctx": {
+        "before": "יֵבשׁוּ וְיִבָּהֲלוּ מְאֹד כָּל־",
+        "after": "יָשֻׁבוּ יֵבשׁוּ רָגַע:",
+        "en": "All my enemies will be frustrated and stricken with terror; they will turn back in an instant, frustrated."
+      }
+    },
+    {
+      "id": "w:יָשֻׁבוּ",
+      "type": "vocab",
+      "he": "יָשֻׁבוּ",
+      "en": "(they) will turn back",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 245,
+      "freq": 2,
+      "root": "ש-ו-ב",
+      "ctx": {
+        "before": "וְיִבָּהֲלוּ מְאֹד כָּל־אֹיְבָי",
+        "after": "יֵבשׁוּ רָגַע:",
+        "en": "All my enemies will be frustrated and stricken with terror; they will turn back in an instant, frustrated."
+      }
+    },
+    {
+      "id": "w:רָגַע",
+      "type": "vocab",
+      "he": "רָגַע",
+      "en": "in a moment; suddenly",
+      "prayer": "Nefilat Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Nefilat Appayim:2",
+      "order": 246,
+      "freq": 2,
+      "root": "ר-ג-ע",
+      "ctx": {
+        "before": "כָּל־אֹיְבָי יָשֻׁבוּ יֵבשׁוּ",
+        "after": "",
+        "en": "All my enemies will be frustrated and stricken with terror; they will turn back in an instant, frustrated."
+      }
+    },
+    {
+      "id": "w:שׁוֹמֵר",
+      "type": "vocab",
+      "he": "שׁוֹמֵר",
+      "en": "guards; watches over",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:1",
+      "order": 247,
+      "freq": 13,
+      "root": "ש-מ-ר",
+      "ctx": {
+        "before": "",
+        "after": "יִשְׂרָאֵל שְׁמוֹר שְׁאֵרִית יִשְׂרָאֵל",
+        "en": "Guardian of Israel, guard the remnant of Israel, and let not Israel perish, who say, “Hear Israel.”"
+      }
+    },
+    {
+      "id": "w:שְׁמוֹר",
+      "type": "vocab",
+      "he": "שְׁמוֹר",
+      "en": "guard!",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:1",
+      "order": 248,
+      "freq": 6,
+      "root": "ש-מ-ר",
+      "ctx": {
+        "before": "שׁוֹמֵר יִשְׂרָאֵל",
+        "after": "שְׁאֵרִית יִשְׂרָאֵל וְאַל יֹאבַד",
+        "en": "Guardian of Israel, guard the remnant of Israel, and let not Israel perish, who say, “Hear Israel.”"
+      }
+    },
+    {
+      "id": "w:שְׁאֵרִית",
+      "type": "vocab",
+      "he": "שְׁאֵרִית",
+      "en": "the remnant of",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:1",
+      "order": 249,
+      "freq": 6,
+      "root": "ש-א-ר",
+      "ctx": {
+        "before": "שׁוֹמֵר יִשְׂרָאֵל שְׁמוֹר",
+        "after": "יִשְׂרָאֵל וְאַל יֹאבַד יִשְׂרָאֵל",
+        "en": "Guardian of Israel, guard the remnant of Israel, and let not Israel perish, who say, “Hear Israel.”"
+      }
+    },
+    {
+      "id": "w:יֹאבַד",
+      "type": "vocab",
+      "he": "יֹאבַד",
+      "en": "will (not) perish",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:1",
+      "order": 250,
+      "freq": 6,
+      "root": "א-ב-ד",
+      "ctx": {
+        "before": "שְׁמוֹר שְׁאֵרִית יִשְׂרָאֵל וְאַל",
+        "after": "יִשְׂרָאֵל הָאֹמְרִים שְׁמַע יִשְׂרָאֵל:",
+        "en": "Guardian of Israel, guard the remnant of Israel, and let not Israel perish, who say, “Hear Israel.”"
+      }
+    },
+    {
+      "id": "w:הָאֹמְרִים",
+      "type": "vocab",
+      "he": "הָאֹמְרִים",
+      "en": "who say",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:1",
+      "order": 251,
+      "freq": 3,
+      "root": "א-מ-ר",
+      "ctx": {
+        "before": "יִשְׂרָאֵל וְאַל יֹאבַד יִשְׂרָאֵל",
+        "after": "שְׁמַע יִשְׂרָאֵל:",
+        "en": "Guardian of Israel, guard the remnant of Israel, and let not Israel perish, who say, “Hear Israel.”"
+      }
+    },
+    {
+      "id": "w:גוֹי",
+      "type": "vocab",
+      "he": "גּוֹי",
+      "en": "gentile; nation",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:2",
+      "order": 252,
+      "freq": 11,
+      "ctx": {
+        "before": "שׁוֹמֵר",
+        "after": "אֶחָד שְׁמוֹר שְׁאֵרִית עַם",
+        "en": "Guardian of the unique nation, guard the remnant of the unique people, and let not the unique nation perish, who proclaim the Oneness of Your Name, [saying:] Adonoy is our God, Adonoy is One."
       }
     },
     {
@@ -512,7 +4025,7 @@
       "en": "one; unique; alone",
       "prayer": "Shomer Yisrael",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:2",
-      "order": 31,
+      "order": 253,
       "freq": 58,
       "root": "א-ח-ד",
       "partOfSpeech": "number",
@@ -523,13 +4036,45 @@
       }
     },
     {
+      "id": "w:עַם",
+      "type": "vocab",
+      "he": "עַם",
+      "en": "people; nation",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:2",
+      "order": 254,
+      "freq": 14,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "גּוֹי אֶחָד שְׁמוֹר שְׁאֵרִית",
+        "after": "אֶחָד וְאַל יֹאבַד גּוֹי",
+        "en": "Guardian of the unique nation, guard the remnant of the unique people, and let not the unique nation perish, who proclaim the Oneness of Your Name, [saying:] Adonoy is our God, Adonoy is One."
+      }
+    },
+    {
+      "id": "w:הַמְיַחֲדִים",
+      "type": "vocab",
+      "he": "הַמְיַחֲדִים",
+      "en": "who proclaim the unity of; who unify",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:2",
+      "order": 255,
+      "freq": 3,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "וְאַל יֹאבַד גּוֹי אֶחָד",
+        "after": "שִׁמְךָ יְהֹוָה אֱלֺהֵינוּ יְהֹוָה",
+        "en": "Guardian of the unique nation, guard the remnant of the unique people, and let not the unique nation perish, who proclaim the Oneness of Your Name, [saying:] Adonoy is our God, Adonoy is One."
+      }
+    },
+    {
       "id": "v:eloheinu",
       "type": "vocab",
       "he": "אֱלֹהֵינוּ",
       "en": "our God",
       "prayer": "Shomer Yisrael",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:2",
-      "order": 32,
+      "order": 256,
       "freq": 203,
       "root": "א-ל-ה",
       "partOfSpeech": "noun + suffix",
@@ -540,13 +4085,205 @@
       }
     },
     {
+      "id": "w:קָדוֹשׁ",
+      "type": "vocab",
+      "he": "קָדוֹשׁ",
+      "en": "holy; Holy One",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:3",
+      "order": 257,
+      "freq": 37,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "שׁוֹמֵר גּוֹי",
+        "after": "שְׁמוֹר שְׁאֵרִית עַם קָדוֹשׁ",
+        "en": "Guardian of the holy nation, guard the remnant of the holy people and let not the holy nation perish who repeat the threefold sanctification to the Holy One."
+      }
+    },
+    {
+      "id": "w:הַמְשַׁלְּשִׁים",
+      "type": "vocab",
+      "he": "הַמְשַׁלְּשִׁים",
+      "en": "who triple; who say three times",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:3",
+      "order": 258,
+      "freq": 2,
+      "root": "ש-ל-ש",
+      "ctx": {
+        "before": "וְאַל יֹאבַד גּוֹי קָדוֹשׁ",
+        "after": "בְּשָׁלשׁ קְדֻשּׁוֹת לְקָדוֹשׁ:",
+        "en": "Guardian of the holy nation, guard the remnant of the holy people and let not the holy nation perish who repeat the threefold sanctification to the Holy One."
+      }
+    },
+    {
+      "id": "w:בְשָׁלשׁ",
+      "type": "vocab",
+      "he": "בְּשָׁלשׁ",
+      "en": "with three",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:3",
+      "order": 259,
+      "freq": 2,
+      "root": "ש-ל-ש",
+      "ctx": {
+        "before": "יֹאבַד גּוֹי קָדוֹשׁ הַמְשַׁלְּשִׁים",
+        "after": "קְדֻשּׁוֹת לְקָדוֹשׁ:",
+        "en": "Guardian of the holy nation, guard the remnant of the holy people and let not the holy nation perish who repeat the threefold sanctification to the Holy One."
+      }
+    },
+    {
+      "id": "w:קְדֻשּׁוֹת",
+      "type": "vocab",
+      "he": "קְדֻשּׁוֹת",
+      "en": "sanctifications; holinesses (\"Holy, holy, holy\")",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:3",
+      "order": 260,
+      "freq": 2,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "גּוֹי קָדוֹשׁ הַמְשַׁלְּשִׁים בְּשָׁלשׁ",
+        "after": "לְקָדוֹשׁ:",
+        "en": "Guardian of the holy nation, guard the remnant of the holy people and let not the holy nation perish who repeat the threefold sanctification to the Holy One."
+      }
+    },
+    {
+      "id": "w:לְקָדוֹשׁ",
+      "type": "vocab",
+      "he": "לְקָדוֹשׁ",
+      "en": "to the Holy One",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:3",
+      "order": 261,
+      "freq": 2,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "קָדוֹשׁ הַמְשַׁלְּשִׁים בְּשָׁלשׁ קְדֻשּׁוֹת",
+        "after": "",
+        "en": "Guardian of the holy nation, guard the remnant of the holy people and let not the holy nation perish who repeat the threefold sanctification to the Holy One."
+      }
+    },
+    {
+      "id": "w:מִתְרַצֶּה",
+      "type": "vocab",
+      "he": "מִתְרַצֶּה",
+      "en": "who is appeased; becomes favorable",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 262,
+      "freq": 2,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "",
+        "after": "בְּרַחֲמִים וּמִתְפַּיֵּס בְּתַחֲנוּנִים הִתְרַצֶּה",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
+      "id": "w:וּמִתְפַּיֵּס",
+      "type": "vocab",
+      "he": "וּמִתְפַּיֵּס",
+      "en": "and is conciliated; appeased",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 263,
+      "freq": 2,
+      "root": "פ-י-ס",
+      "ctx": {
+        "before": "מִתְרַצֶּה בְּרַחֲמִים",
+        "after": "בְּתַחֲנוּנִים הִתְרַצֶּה וְהִתְפַּיֵּס לְדוֹר",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
+      "id": "w:בְתַחֲנוּנִים",
+      "type": "vocab",
+      "he": "בְּתַחֲנוּנִים",
+      "en": "by supplications",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 264,
+      "freq": 2,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "מִתְרַצֶּה בְּרַחֲמִים וּמִתְפַּיֵּס",
+        "after": "הִתְרַצֶּה וְהִתְפַּיֵּס לְדוֹר עָנִי",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
+      "id": "w:הִתְרַצֶּה",
+      "type": "vocab",
+      "he": "הִתְרַצֶּה",
+      "en": "be appeased! be favorable!",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 265,
+      "freq": 2,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "מִתְרַצֶּה בְּרַחֲמִים וּמִתְפַּיֵּס בְּתַחֲנוּנִים",
+        "after": "וְהִתְפַּיֵּס לְדוֹר עָנִי כִּי",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
+      "id": "w:וְהִתְפַּיֵּס",
+      "type": "vocab",
+      "he": "וְהִתְפַּיֵּס",
+      "en": "and be conciliated!",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 266,
+      "freq": 2,
+      "root": "פ-י-ס",
+      "ctx": {
+        "before": "בְּרַחֲמִים וּמִתְפַּיֵּס בְּתַחֲנוּנִים הִתְרַצֶּה",
+        "after": "לְדוֹר עָנִי כִּי אֵין",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
+      "id": "w:לְדוֹר",
+      "type": "vocab",
+      "he": "לְדוֹר",
+      "en": "to generation",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 267,
+      "freq": 13,
+      "root": "ד-ו-ר",
+      "ctx": {
+        "before": "וּמִתְפַּיֵּס בְּתַחֲנוּנִים הִתְרַצֶּה וְהִתְפַּיֵּס",
+        "after": "עָנִי כִּי אֵין עוֹזֵר:",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
+      "id": "w:עָנִי",
+      "type": "vocab",
+      "he": "עָנִי",
+      "en": "poor; afflicted",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
+      "order": 268,
+      "freq": 3,
+      "root": "ע-נ-ה",
+      "ctx": {
+        "before": "בְּתַחֲנוּנִים הִתְרַצֶּה וְהִתְפַּיֵּס לְדוֹר",
+        "after": "כִּי אֵין עוֹזֵר: אָבִינוּ",
+        "en": "You Who are appeased by pleas for mercy, and conciliated by supplications, be appeased and conciliated to an afflicted generation, for there is none else to help."
+      }
+    },
+    {
       "id": "v:ozer",
       "type": "vocab",
       "he": "עוֹזֵר",
       "en": "helper; who helps",
       "prayer": "Shomer Yisrael",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:4",
-      "order": 33,
+      "order": 269,
       "freq": 5,
       "root": "ע-ז-ר",
       "partOfSpeech": "participle",
@@ -557,13 +4294,169 @@
       }
     },
     {
+      "id": "w:וַאֲנַחְנוּ",
+      "type": "vocab",
+      "he": "וַאֲנַחְנוּ",
+      "en": "and we",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 270,
+      "freq": 13,
+      "ctx": {
+        "before": "",
+        "after": "לֺא נֵדַע מַה נַּעֲשֶׂה",
+        "en": "As for us, we know not what to do; but our eyes are upon You."
+      }
+    },
+    {
+      "id": "w:נֵדַע",
+      "type": "vocab",
+      "he": "נֵדַע",
+      "en": "we (do not) know",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 271,
+      "freq": 2,
+      "root": "י-ד-ע",
+      "ctx": {
+        "before": "וַאֲנַחְנוּ לֺא",
+        "after": "מַה נַּעֲשֶׂה כִּי עָלֶיךָ",
+        "en": "As for us, we know not what to do; but our eyes are upon You."
+      }
+    },
+    {
+      "id": "w:מַה",
+      "type": "vocab",
+      "he": "מַה",
+      "en": "how; what",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 272,
+      "freq": 19,
+      "ctx": {
+        "before": "וַאֲנַחְנוּ לֺא נֵדַע",
+        "after": "נַּעֲשֶׂה כִּי עָלֶיךָ עֵינֵינוּ:",
+        "en": "As for us, we know not what to do; but our eyes are upon You."
+      }
+    },
+    {
+      "id": "w:נַּעֲשֶׂה",
+      "type": "vocab",
+      "he": "נַּעֲשֶׂה",
+      "en": "we should do; we will do",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 273,
+      "freq": 2,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "וַאֲנַחְנוּ לֺא נֵדַע מַה",
+        "after": "כִּי עָלֶיךָ עֵינֵינוּ: זְכֹר",
+        "en": "As for us, we know not what to do; but our eyes are upon You."
+      }
+    },
+    {
+      "id": "w:עָלֶיךָ",
+      "type": "vocab",
+      "he": "עָלֶיךָ",
+      "en": "on You; upon You",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 274,
+      "freq": 4,
+      "ctx": {
+        "before": "נֵדַע מַה נַּעֲשֶׂה כִּי",
+        "after": "עֵינֵינוּ: זְכֹר רַחֲמֶיךָ יְהֹוָה",
+        "en": "As for us, we know not what to do; but our eyes are upon You."
+      }
+    },
+    {
+      "id": "w:עֵינֵינוּ",
+      "type": "vocab",
+      "he": "עֵינֵינוּ",
+      "en": "our eyes",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 275,
+      "freq": 13,
+      "root": "ע-י-ן",
+      "ctx": {
+        "before": "מַה נַּעֲשֶׂה כִּי עָלֶיךָ",
+        "after": "זְכֹר רַחֲמֶיךָ יְהֹוָה וַחֲסָדֶיךָ",
+        "en": "As for us, we know not what to do; but our eyes are upon You."
+      }
+    },
+    {
+      "id": "w:זְכֹר",
+      "type": "vocab",
+      "he": "זְכֹר",
+      "en": "remember!",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 276,
+      "freq": 7,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "נַּעֲשֶׂה כִּי עָלֶיךָ עֵינֵינוּ:",
+        "after": "רַחֲמֶיךָ יְהֹוָה וַחֲסָדֶיךָ כִּי",
+        "en": "Remember Your mercies, Adonoy, and kindnesses for they are from the beginning of the world."
+      }
+    },
+    {
+      "id": "w:וַחֲסָדֶיךָ",
+      "type": "vocab",
+      "he": "וַחֲסָדֶיךָ",
+      "en": "and Your kindnesses",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 277,
+      "freq": 6,
+      "root": "ח-ס-ד",
+      "ctx": {
+        "before": "עֵינֵינוּ: זְכֹר רַחֲמֶיךָ יְהֹוָה",
+        "after": "כִּי מֵעוֹלָם הֵמָּה: יְהִי",
+        "en": "Remember Your mercies, Adonoy, and kindnesses for they are from the beginning of the world."
+      }
+    },
+    {
+      "id": "w:מֵעוֹלָם",
+      "type": "vocab",
+      "he": "מֵעוֹלָם",
+      "en": "from eternity; of old",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 278,
+      "freq": 11,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "רַחֲמֶיךָ יְהֹוָה וַחֲסָדֶיךָ כִּי",
+        "after": "הֵמָּה: יְהִי חַסְדְּךָ יְהֹוָה",
+        "en": "Remember Your mercies, Adonoy, and kindnesses for they are from the beginning of the world."
+      }
+    },
+    {
+      "id": "w:הֵמָּה",
+      "type": "vocab",
+      "he": "הֵמָּה",
+      "en": "they (are)",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 279,
+      "freq": 9,
+      "ctx": {
+        "before": "יְהֹוָה וַחֲסָדֶיךָ כִּי מֵעוֹלָם",
+        "after": "יְהִי חַסְדְּךָ יְהֹוָה עָלֵינוּ",
+        "en": "Remember Your mercies, Adonoy, and kindnesses for they are from the beginning of the world."
+      }
+    },
+    {
       "id": "w:יְהִי",
       "type": "vocab",
       "he": "יְהִי",
       "en": "may it be; let there be",
       "prayer": "Shomer Yisrael",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
-      "order": 34,
+      "order": 280,
       "freq": 33,
       "root": "ה-י-ה",
       "ctx": {
@@ -573,13 +4466,299 @@
       }
     },
     {
+      "id": "w:חַסְדְּךָ",
+      "type": "vocab",
+      "he": "חַסְדְּךָ",
+      "en": "Your kindness",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 281,
+      "freq": 10,
+      "root": "ח-ס-ד",
+      "ctx": {
+        "before": "כִּי מֵעוֹלָם הֵמָּה: יְהִי",
+        "after": "יְהֹוָה עָלֵינוּ כַּאֲשֶׁר יִחַלְנוּ",
+        "en": "Adonoy! may Your kindness be upon us, as we have waited for You."
+      }
+    },
+    {
+      "id": "w:כַאֲשֶׁר",
+      "type": "vocab",
+      "he": "כַּאֲשֶׁר",
+      "en": "as; just as",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 282,
+      "freq": 15,
+      "ctx": {
+        "before": "יְהִי חַסְדְּךָ יְהֹוָה עָלֵינוּ",
+        "after": "יִחַלְנוּ לָךְ: אַל תִּזְכָּר",
+        "en": "Adonoy! may Your kindness be upon us, as we have waited for You."
+      }
+    },
+    {
+      "id": "w:יִחַלְנוּ",
+      "type": "vocab",
+      "he": "יִחַלְנוּ",
+      "en": "we hoped; we waited",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 283,
+      "freq": 4,
+      "root": "י-ח-ל",
+      "ctx": {
+        "before": "חַסְדְּךָ יְהֹוָה עָלֵינוּ כַּאֲשֶׁר",
+        "after": "לָךְ: אַל תִּזְכָּר לָנוּ",
+        "en": "Adonoy! may Your kindness be upon us, as we have waited for You."
+      }
+    },
+    {
+      "id": "w:לָךְ",
+      "type": "vocab",
+      "he": "לָךְ",
+      "en": "to you (fem. form, pausal)",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 284,
+      "freq": 31,
+      "ctx": {
+        "before": "יְהֹוָה עָלֵינוּ כַּאֲשֶׁר יִחַלְנוּ",
+        "after": "אַל תִּזְכָּר לָנוּ עֲוֹנוֹת",
+        "en": "Adonoy! may Your kindness be upon us, as we have waited for You."
+      }
+    },
+    {
+      "id": "w:תִזְכָּר",
+      "type": "vocab",
+      "he": "תִּזְכָּר",
+      "en": "remember (do not remember)",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 285,
+      "freq": 2,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "כַּאֲשֶׁר יִחַלְנוּ לָךְ: אַל",
+        "after": "לָנוּ עֲוֹנוֹת רִאשׁוֹנִים מַהֵר",
+        "en": "Remember not the sins of our ancestors; let Your mercy come swiftly toward us, for we have been brought very low."
+      }
+    },
+    {
+      "id": "w:עֲוֹנוֹת",
+      "type": "vocab",
+      "he": "עֲוֹנוֹת",
+      "en": "iniquities",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 286,
+      "freq": 4,
+      "root": "ע-ו-ה",
+      "ctx": {
+        "before": "לָךְ: אַל תִּזְכָּר לָנוּ",
+        "after": "רִאשׁוֹנִים מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ",
+        "en": "Remember not the sins of our ancestors; let Your mercy come swiftly toward us, for we have been brought very low."
+      }
+    },
+    {
+      "id": "w:רִאשׁוֹנִים",
+      "type": "vocab",
+      "he": "רִאשׁוֹנִים",
+      "en": "former ones; of the ancestors",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 287,
+      "freq": 2,
+      "root": "ר-א-ש",
+      "ctx": {
+        "before": "אַל תִּזְכָּר לָנוּ עֲוֹנוֹת",
+        "after": "מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ כִּי",
+        "en": "Remember not the sins of our ancestors; let Your mercy come swiftly toward us, for we have been brought very low."
+      }
+    },
+    {
+      "id": "w:מַהֵר",
+      "type": "vocab",
+      "he": "מַהֵר",
+      "en": "quickly; hasten",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 288,
+      "freq": 3,
+      "root": "מ-ה-ר",
+      "ctx": {
+        "before": "תִּזְכָּר לָנוּ עֲוֹנוֹת רִאשׁוֹנִים",
+        "after": "יְקַדְּמוּנוּ רַחֲמֶיךָ כִּי דַלּוֹנוּ",
+        "en": "Remember not the sins of our ancestors; let Your mercy come swiftly toward us, for we have been brought very low."
+      }
+    },
+    {
+      "id": "w:יְקַדְּמוּנוּ",
+      "type": "vocab",
+      "he": "יְקַדְּמוּנוּ",
+      "en": "may (they) come to meet us; precede us",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 289,
+      "freq": 3,
+      "root": "ק-ד-ם",
+      "ctx": {
+        "before": "לָנוּ עֲוֹנוֹת רִאשׁוֹנִים מַהֵר",
+        "after": "רַחֲמֶיךָ כִּי דַלּוֹנוּ מְאֹד:",
+        "en": "Remember not the sins of our ancestors; let Your mercy come swiftly toward us, for we have been brought very low."
+      }
+    },
+    {
+      "id": "w:דַלּוֹנוּ",
+      "type": "vocab",
+      "he": "דַלּוֹנוּ",
+      "en": "we have been brought low",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 290,
+      "freq": 2,
+      "root": "ד-ל-ל",
+      "ctx": {
+        "before": "מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ כִּי",
+        "after": "מְאֹד: חָנֵּנוּ יְהֹוָה חָנֵּנוּ",
+        "en": "Remember not the sins of our ancestors; let Your mercy come swiftly toward us, for we have been brought very low."
+      }
+    },
+    {
+      "id": "w:רַב",
+      "type": "vocab",
+      "he": "רַב",
+      "en": "abundance of; much",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 291,
+      "freq": 9,
+      "root": "ר-ב-ב",
+      "ctx": {
+        "before": "חָנֵּנוּ יְהֹוָה חָנֵּנוּ כִּי־",
+        "after": "שָׂבַעְנוּ בוּז: בְּרֺגֶז רַחֵם",
+        "en": "Be gracious to us, Adonoy, be gracious to us for we are saturated with humiliation."
+      }
+    },
+    {
+      "id": "w:שָׂבַעְנוּ",
+      "type": "vocab",
+      "he": "שָׂבַעְנוּ",
+      "en": "we are sated; we have had our fill",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 292,
+      "freq": 2,
+      "root": "ש-ב-ע",
+      "ctx": {
+        "before": "יְהֹוָה חָנֵּנוּ כִּי־רַב",
+        "after": "בוּז: בְּרֺגֶז רַחֵם תִּזְכּוֹר:",
+        "en": "Be gracious to us, Adonoy, be gracious to us for we are saturated with humiliation."
+      }
+    },
+    {
+      "id": "w:בְרֹגֶז",
+      "type": "vocab",
+      "he": "בְּרֺגֶז",
+      "en": "in anger; in turmoil",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 293,
+      "freq": 2,
+      "root": "ר-ג-ז",
+      "ctx": {
+        "before": "כִּי־רַב שָׂבַעְנוּ בוּז:",
+        "after": "רַחֵם תִּזְכּוֹר: כִּי הוּא",
+        "en": "[Even] in anger remember to have compassion."
+      }
+    },
+    {
+      "id": "w:תִזְכּוֹר",
+      "type": "vocab",
+      "he": "תִּזְכּוֹר",
+      "en": "You will remember",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 294,
+      "freq": 2,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "שָׂבַעְנוּ בוּז: בְּרֺגֶז רַחֵם",
+        "after": "כִּי הוּא יָדַע יִצְרֵנוּ",
+        "en": "[Even] in anger remember to have compassion."
+      }
+    },
+    {
+      "id": "w:יָדַע",
+      "type": "vocab",
+      "he": "יָדַע",
+      "en": "knows",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 295,
+      "freq": 5,
+      "root": "י-ד-ע",
+      "ctx": {
+        "before": "רַחֵם תִּזְכּוֹר: כִּי הוּא",
+        "after": "יִצְרֵנוּ זָכוּר כִּי עָפָר",
+        "en": "For He knows of what we are made; He is mindful that we are but dust."
+      }
+    },
+    {
+      "id": "w:יִצְרֵנוּ",
+      "type": "vocab",
+      "he": "יִצְרֵנוּ",
+      "en": "our inclination",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 296,
+      "freq": 3,
+      "root": "י-צ-ר",
+      "ctx": {
+        "before": "תִּזְכּוֹר: כִּי הוּא יָדַע",
+        "after": "זָכוּר כִּי עָפָר אֲנָחְנוּ:",
+        "en": "For He knows of what we are made; He is mindful that we are but dust."
+      }
+    },
+    {
+      "id": "w:זָכוּר",
+      "type": "vocab",
+      "he": "זָכוּר",
+      "en": "remembers; is mindful",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 297,
+      "freq": 3,
+      "root": "ז-כ-ר",
+      "ctx": {
+        "before": "כִּי הוּא יָדַע יִצְרֵנוּ",
+        "after": "כִּי עָפָר אֲנָחְנוּ: עָזְרֵנוּ",
+        "en": "For He knows of what we are made; He is mindful that we are but dust."
+      }
+    },
+    {
+      "id": "w:עָזְרֵנוּ",
+      "type": "vocab",
+      "he": "עָזְרֵנוּ",
+      "en": "help us!",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 298,
+      "freq": 3,
+      "root": "ע-ז-ר",
+      "ctx": {
+        "before": "זָכוּר כִּי עָפָר אֲנָחְנוּ:",
+        "after": "אֱלֺהֵי יִשְׁעֵנוּ עַל־דְּבַר",
+        "en": "Help us, God of our deliverance, for the sake of the glory of Your Name; save us and atone our sins, for the sake of Your Name."
+      }
+    },
+    {
       "id": "v:elohei",
       "type": "vocab",
       "he": "אֱלֹהֵי",
       "en": "the God of",
       "prayer": "Shomer Yisrael",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
-      "order": 35,
+      "order": 299,
       "freq": 38,
       "root": "א-ל-ה",
       "partOfSpeech": "noun (construct)",
@@ -591,13 +4770,45 @@
       }
     },
     {
+      "id": "w:יִשְׁעֵנוּ",
+      "type": "vocab",
+      "he": "יִשְׁעֵנוּ",
+      "en": "our salvation; our deliverance",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 300,
+      "freq": 11,
+      "root": "י-ש-ע",
+      "ctx": {
+        "before": "עָפָר אֲנָחְנוּ: עָזְרֵנוּ אֱלֺהֵי",
+        "after": "עַל־דְּבַר כְּבוֹד־שְׁמֶךָ",
+        "en": "Help us, God of our deliverance, for the sake of the glory of Your Name; save us and atone our sins, for the sake of Your Name."
+      }
+    },
+    {
+      "id": "w:דְבַר",
+      "type": "vocab",
+      "he": "דְּבַר",
+      "en": "the matter of (עַל דְּבַר = for the sake of)",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 301,
+      "freq": 4,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "עָזְרֵנוּ אֱלֺהֵי יִשְׁעֵנוּ עַל־",
+        "after": "כְּבוֹד־שְׁמֶךָ וְהַצִּילֵנוּ וְכַפֵּר",
+        "en": "Help us, God of our deliverance, for the sake of the glory of Your Name; save us and atone our sins, for the sake of Your Name."
+      }
+    },
+    {
       "id": "v:kevod",
       "type": "vocab",
       "he": "כְּבוֹד",
       "en": "the glory of; the honor of",
       "prayer": "Shomer Yisrael",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
-      "order": 36,
+      "order": 302,
       "freq": 25,
       "root": "כ-ב-ד",
       "partOfSpeech": "noun (construct)",
@@ -608,13 +4819,124 @@
       }
     },
     {
+      "id": "w:וְהַצִּילֵנוּ",
+      "type": "vocab",
+      "he": "וְהַצִּילֵנוּ",
+      "en": "and rescue us",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 303,
+      "freq": 5,
+      "root": "נ-צ-ל",
+      "ctx": {
+        "before": "עַל־דְּבַר כְּבוֹד־שְׁמֶךָ",
+        "after": "וְכַפֵּר עַל־חַטֹּאתֵינוּ לְמַעַן",
+        "en": "Help us, God of our deliverance, for the sake of the glory of Your Name; save us and atone our sins, for the sake of Your Name."
+      }
+    },
+    {
+      "id": "w:וְכַפֵּר",
+      "type": "vocab",
+      "he": "וְכַפֵּר",
+      "en": "and atone! forgive!",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 304,
+      "freq": 3,
+      "root": "כ-פ-ר",
+      "ctx": {
+        "before": "דְּבַר כְּבוֹד־שְׁמֶךָ וְהַצִּילֵנוּ",
+        "after": "עַל־חַטֹּאתֵינוּ לְמַעַן שְׁמֶךָ:",
+        "en": "Help us, God of our deliverance, for the sake of the glory of Your Name; save us and atone our sins, for the sake of Your Name."
+      }
+    },
+    {
+      "id": "w:חַטֹּאתֵינוּ",
+      "type": "vocab",
+      "he": "חַטֹּאתֵינוּ",
+      "en": "our sins",
+      "prayer": "Shomer Yisrael",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Tachanun, Shomer Yisrael:5",
+      "order": 305,
+      "freq": 4,
+      "root": "ח-ט-א",
+      "ctx": {
+        "before": "שְׁמֶךָ וְהַצִּילֵנוּ וְכַפֵּר עַל־",
+        "after": "לְמַעַן שְׁמֶךָ:",
+        "en": "Help us, God of our deliverance, for the sake of the glory of Your Name; save us and atone our sins, for the sake of Your Name."
+      }
+    },
+    {
+      "id": "w:יִתְגַּדַּל",
+      "type": "vocab",
+      "he": "יִתְגַּדַּל",
+      "en": "may (it) be magnified; grow great",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:1",
+      "order": 306,
+      "freq": 16,
+      "root": "ג-ד-ל",
+      "ctx": {
+        "before": "",
+        "after": "וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (אָמֵן)",
+        "en": "Exalted and sanctified be His great Name"
+      }
+    },
+    {
+      "id": "w:וְיִתְקַדַּשׁ",
+      "type": "vocab",
+      "he": "וְיִתְקַדַּשׁ",
+      "en": "and be sanctified",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:1",
+      "order": 307,
+      "freq": 16,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "יִתְגַּדַּל",
+        "after": "שְׁמֵהּ רַבָּא (אָמֵן)",
+        "en": "Exalted and sanctified be His great Name"
+      }
+    },
+    {
+      "id": "w:שְׁמֵהּ",
+      "type": "vocab",
+      "he": "שְׁמֵהּ",
+      "en": "His name (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:1",
+      "order": 308,
+      "freq": 49,
+      "ctx": {
+        "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ",
+        "after": "רַבָּא (אָמֵן)",
+        "en": "Exalted and sanctified be His great Name"
+      }
+    },
+    {
+      "id": "w:רַבָּא",
+      "type": "vocab",
+      "he": "רַבָּא",
+      "en": "great (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:1",
+      "order": 309,
+      "freq": 45,
+      "root": "ר-ב-ב",
+      "ctx": {
+        "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ",
+        "after": "(אָמֵן)",
+        "en": "Exalted and sanctified be His great Name"
+      }
+    },
+    {
       "id": "w:אָמֵן",
       "type": "vocab",
       "he": "אָמֵן",
       "en": "amen; so be it; truly",
       "prayer": "Kaddish Shalem",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:1",
-      "order": 37,
+      "order": 310,
       "freq": 99,
       "root": "א-מ-ן",
       "ctx": {
@@ -624,17 +4946,450 @@
       }
     },
     {
+      "id": "w:בְעָלְמָא",
+      "type": "vocab",
+      "he": "בְּעָלְמָא",
+      "en": "in the world (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 311,
+      "freq": 32,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "",
+        "after": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ"
+      }
+    },
+    {
+      "id": "w:דִי",
+      "type": "vocab",
+      "he": "דִּי",
+      "en": "which; that (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 312,
+      "freq": 22,
+      "ctx": {
+        "before": "בְּעָלְמָא",
+        "after": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ"
+      }
+    },
+    {
+      "id": "w:בְרָא",
+      "type": "vocab",
+      "he": "בְרָא",
+      "en": "(He) created (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 313,
+      "freq": 16,
+      "root": "ב-ר-א",
+      "ctx": {
+        "before": "בְּעָלְמָא דִּי־",
+        "after": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן"
+      }
+    },
+    {
+      "id": "w:כִרְעוּתֵהּ",
+      "type": "vocab",
+      "he": "כִרְעוּתֵהּ",
+      "en": "according to His will (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 314,
+      "freq": 16,
+      "root": "ר-ע-ה",
+      "ctx": {
+        "before": "בְּעָלְמָא דִּי־בְרָא",
+        "after": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן"
+      }
+    },
+    {
+      "id": "w:וְיַמְלִיךְ",
+      "type": "vocab",
+      "he": "וְיַמְלִיךְ",
+      "en": "and may (He) establish (His kingdom); cause to reign",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 315,
+      "freq": 16,
+      "root": "מ-ל-ך",
+      "ctx": {
+        "before": "בְּעָלְמָא דִּי־בְרָא כִרְעוּתֵהּ",
+        "after": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי"
+      }
+    },
+    {
+      "id": "w:מַלְכוּתֵהּ",
+      "type": "vocab",
+      "he": "מַלְכוּתֵהּ",
+      "en": "His kingdom (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 316,
+      "freq": 19,
+      "root": "מ-ל-ך",
+      "ctx": {
+        "before": "דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ",
+        "after": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־"
+      }
+    },
+    {
+      "id": "w:בְחַיֵּיכוֹן",
+      "type": "vocab",
+      "he": "בְּחַיֵּיכוֹן",
+      "en": "in your lifetime (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 317,
+      "freq": 16,
+      "root": "ח-י-ה",
+      "ctx": {
+        "before": "בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ",
+        "after": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית"
+      }
+    },
+    {
+      "id": "w:וּבְיוֹמֵיכוֹן",
+      "type": "vocab",
+      "he": "וּבְיוֹמֵיכוֹן",
+      "en": "and in your days (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 318,
+      "freq": 16,
+      "root": "י-ו-ם",
+      "ctx": {
+        "before": "כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן",
+        "after": "וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל"
+      }
+    },
+    {
+      "id": "w:וּבְחַיֵּי",
+      "type": "vocab",
+      "he": "וּבְחַיֵּי",
+      "en": "and in the life of",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 319,
+      "freq": 16,
+      "root": "ח-י-ה",
+      "ctx": {
+        "before": "וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן",
+        "after": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא"
+      }
+    },
+    {
+      "id": "w:דְכָל",
+      "type": "vocab",
+      "he": "דְכָל",
+      "en": "of all (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 320,
+      "freq": 20,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי",
+        "after": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן"
+      }
+    },
+    {
       "id": "w:בֵית",
       "type": "vocab",
       "he": "בֵּית",
       "en": "house of",
       "prayer": "Kaddish Shalem",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
-      "order": 38,
+      "order": 321,
       "freq": 52,
       "ctx": {
         "before": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־",
         "after": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב"
+      }
+    },
+    {
+      "id": "w:בַעֲגָלָא",
+      "type": "vocab",
+      "he": "בַּעֲגָלָא",
+      "en": "swiftly; quickly (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 322,
+      "freq": 17,
+      "root": "ע-ג-ל",
+      "ctx": {
+        "before": "וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל",
+        "after": "וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:"
+      }
+    },
+    {
+      "id": "w:וּבִזְמַן",
+      "type": "vocab",
+      "he": "וּבִזְמַן",
+      "en": "and at a time (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 323,
+      "freq": 17,
+      "root": "ז-מ-ן",
+      "ctx": {
+        "before": "דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא",
+        "after": "קָרִיב וְאִמְרוּ אָמֵן:"
+      }
+    },
+    {
+      "id": "w:קָרִיב",
+      "type": "vocab",
+      "he": "קָרִיב",
+      "en": "soon; near (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 324,
+      "freq": 17,
+      "root": "ק-ר-ב",
+      "ctx": {
+        "before": "בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן",
+        "after": "וְאִמְרוּ אָמֵן:"
+      }
+    },
+    {
+      "id": "w:וְאִמְרוּ",
+      "type": "vocab",
+      "he": "וְאִמְרוּ",
+      "en": "and say! (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:2",
+      "order": 325,
+      "freq": 64,
+      "root": "א-מ-ר",
+      "ctx": {
+        "before": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב",
+        "after": "אָמֵן:"
+      }
+    },
+    {
+      "id": "w:יְהֵא",
+      "type": "vocab",
+      "he": "יְהֵא",
+      "en": "should be; may (he) be (Aramaic-style)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:3",
+      "order": 326,
+      "freq": 34,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "",
+        "after": "שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם",
+        "en": "May His great Name be blessed forever and for all eternity."
+      }
+    },
+    {
+      "id": "w:מְבָרַךְ",
+      "type": "vocab",
+      "he": "מְבָרַךְ",
+      "en": "blessed (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:3",
+      "order": 327,
+      "freq": 16,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "יְהֵא שְׁמֵהּ רַבָּא",
+        "after": "לְעָלַם וּלְעָלְמֵי עָלְמַיָּא",
+        "en": "May His great Name be blessed forever and for all eternity."
+      }
+    },
+    {
+      "id": "w:לְעָלַם",
+      "type": "vocab",
+      "he": "לְעָלַם",
+      "en": "forever (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:3",
+      "order": 328,
+      "freq": 22,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ",
+        "after": "וּלְעָלְמֵי עָלְמַיָּא",
+        "en": "May His great Name be blessed forever and for all eternity."
+      }
+    },
+    {
+      "id": "w:וּלְעָלְמֵי",
+      "type": "vocab",
+      "he": "וּלְעָלְמֵי",
+      "en": "and to the eternities of (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:3",
+      "order": 329,
+      "freq": 21,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם",
+        "after": "עָלְמַיָּא",
+        "en": "May His great Name be blessed forever and for all eternity."
+      }
+    },
+    {
+      "id": "w:עָלְמַיָּא",
+      "type": "vocab",
+      "he": "עָלְמַיָּא",
+      "en": "eternities; all ages (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:3",
+      "order": 330,
+      "freq": 21,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי",
+        "after": "",
+        "en": "May His great Name be blessed forever and for all eternity."
+      }
+    },
+    {
+      "id": "w:יִתְבָּרַךְ",
+      "type": "vocab",
+      "he": "יִתְבָּרַךְ",
+      "en": "may (it) be blessed",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 331,
+      "freq": 33,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "",
+        "after": "וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִשְׁתַּבַּח",
+      "type": "vocab",
+      "he": "וְיִשְׁתַּבַּח",
+      "en": "and praised",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 332,
+      "freq": 17,
+      "root": "ש-ב-ח",
+      "ctx": {
+        "before": "יִתְבָּרַךְ",
+        "after": "וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִתְפָּאַר",
+      "type": "vocab",
+      "he": "וְיִתְפָּאַר",
+      "en": "and be glorified",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 333,
+      "freq": 17,
+      "root": "פ-א-ר",
+      "ctx": {
+        "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח",
+        "after": "וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִתְרוֹמַם",
+      "type": "vocab",
+      "he": "וְיִתְרוֹמַם",
+      "en": "and be exalted",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 334,
+      "freq": 19,
+      "root": "ר-ו-ם",
+      "ctx": {
+        "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר",
+        "after": "וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִתְנַשֵּׂא",
+      "type": "vocab",
+      "he": "וְיִתְנַשֵּׂא",
+      "en": "and be uplifted",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 335,
+      "freq": 16,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם",
+        "after": "וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִתְהַדָּר",
+      "type": "vocab",
+      "he": "וְיִתְהַדָּר",
+      "en": "and be honored",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 336,
+      "freq": 16,
+      "root": "ה-ד-ר",
+      "ctx": {
+        "before": "וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא",
+        "after": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִתְעַלֶּה",
+      "type": "vocab",
+      "he": "וְיִתְעַלֶּה",
+      "en": "and be elevated",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 337,
+      "freq": 17,
+      "root": "ע-ל-ה",
+      "ctx": {
+        "before": "וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר",
+        "after": "וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:וְיִתְהַלָּל",
+      "type": "vocab",
+      "he": "וְיִתְהַלָּל",
+      "en": "and be praised",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 338,
+      "freq": 16,
+      "root": "ה-ל-ל",
+      "ctx": {
+        "before": "וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה",
+        "after": "שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:דְקוּדְשָׁא",
+      "type": "vocab",
+      "he": "דְקוּדְשָׁא",
+      "en": "of the Holy One (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
+      "order": 339,
+      "freq": 16,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ",
+        "after": "בְּרִיךְ הוּא",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
       }
     },
     {
@@ -644,7 +5399,7 @@
       "en": "blessed (Aramaic)",
       "prayer": "Kaddish Shalem",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:4",
-      "order": 39,
+      "order": 340,
       "freq": 25,
       "root": "ב-ר-ך",
       "ctx": {
@@ -654,13 +5409,29 @@
       }
     },
     {
+      "id": "w:לְעֵלָּא",
+      "type": "vocab",
+      "he": "לְעֵלָּא",
+      "en": "above; beyond (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
+      "order": 341,
+      "freq": 48,
+      "root": "ע-ל-ה",
+      "ctx": {
+        "before": "",
+        "after": "מִן־כָּל־( לְעֵלָּא",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
       "id": "w:מִן",
       "type": "vocab",
       "he": "מִן",
       "en": "from",
       "prayer": "Kaddish Shalem",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
-      "order": 40,
+      "order": 342,
       "freq": 62,
       "ctx": {
         "before": "לְעֵלָּא",
@@ -675,7 +5446,7 @@
       "en": "from all",
       "prayer": "Kaddish Shalem",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
-      "order": 41,
+      "order": 343,
       "freq": 30,
       "root": "כ-ל-ל",
       "ctx": {
@@ -685,18 +5456,304 @@
       }
     },
     {
+      "id": "w:בִרְכָתָא",
+      "type": "vocab",
+      "he": "בִּרְכָתָא",
+      "en": "blessings (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
+      "order": 344,
+      "freq": 16,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "( לְעֵלָּא לְעֵלָּא מִכָּל)",
+        "after": "וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא דַּאֲמִירָן",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
+      "id": "w:וְשִׁירָתָא",
+      "type": "vocab",
+      "he": "וְשִׁירָתָא",
+      "en": "and songs (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
+      "order": 345,
+      "freq": 16,
+      "root": "ש-י-ר",
+      "ctx": {
+        "before": "לְעֵלָּא לְעֵלָּא מִכָּל) בִּרְכָתָא",
+        "after": "תֻּשְׁבְּחָתָא וְנֶחָמָתָא דַּאֲמִירָן בְּעָלְמָא",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
+      "id": "w:תֻשְׁבְּחָתָא",
+      "type": "vocab",
+      "he": "תֻּשְׁבְּחָתָא",
+      "en": "praises (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
+      "order": 346,
+      "freq": 16,
+      "root": "ש-ב-ח",
+      "ctx": {
+        "before": "לְעֵלָּא מִכָּל) בִּרְכָתָא וְשִׁירָתָא",
+        "after": "וְנֶחָמָתָא דַּאֲמִירָן בְּעָלְמָא וְאִמְרוּ",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
+      "id": "w:וְנֶחָמָתָא",
+      "type": "vocab",
+      "he": "וְנֶחָמָתָא",
+      "en": "and consolations (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
+      "order": 347,
+      "freq": 16,
+      "root": "נ-ח-ם",
+      "ctx": {
+        "before": "מִכָּל) בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא",
+        "after": "דַּאֲמִירָן בְּעָלְמָא וְאִמְרוּ אָמֵן:",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
+      "id": "w:דַאֲמִירָן",
+      "type": "vocab",
+      "he": "דַּאֲמִירָן",
+      "en": "that are uttered (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:5",
+      "order": 348,
+      "freq": 16,
+      "root": "א-מ-ר",
+      "ctx": {
+        "before": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
+        "after": "בְּעָלְמָא וְאִמְרוּ אָמֵן:",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
+      "id": "w:תִתְקַבֵּל",
+      "type": "vocab",
+      "he": "תִּתְקַבֵּל",
+      "en": "may (it) be accepted (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:6",
+      "order": 349,
+      "freq": 3,
+      "root": "ק-ב-ל",
+      "ctx": {
+        "before": "",
+        "after": "צְלוֹתְהוֹן וּבָעוּתְהוֹן דְּכָל בֵּית",
+        "en": "May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven. And say, Amein."
+      }
+    },
+    {
+      "id": "w:צְלוֹתְהוֹן",
+      "type": "vocab",
+      "he": "צְלוֹתְהוֹן",
+      "en": "their prayers (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:6",
+      "order": 350,
+      "freq": 3,
+      "root": "צ-ל-ה",
+      "ctx": {
+        "before": "תִּתְקַבֵּל",
+        "after": "וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל",
+        "en": "May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven. And say, Amein."
+      }
+    },
+    {
+      "id": "w:וּבָעוּתְהוֹן",
+      "type": "vocab",
+      "he": "וּבָעוּתְהוֹן",
+      "en": "and their supplications (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:6",
+      "order": 351,
+      "freq": 3,
+      "root": "ב-ע-ה",
+      "ctx": {
+        "before": "תִּתְקַבֵּל צְלוֹתְהוֹן",
+        "after": "דְּכָל בֵּית יִשְׂרָאֵל קֳדָם",
+        "en": "May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven. And say, Amein."
+      }
+    },
+    {
+      "id": "w:קֳדָם",
+      "type": "vocab",
+      "he": "קֳדָם",
+      "en": "before (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:6",
+      "order": 352,
+      "freq": 5,
+      "root": "ק-ד-ם",
+      "ctx": {
+        "before": "וּבָעוּתְהוֹן דְּכָל בֵּית יִשְׂרָאֵל",
+        "after": "אֲבוּהוֹן דִּי בִשְׁמַיָּא וְאִמְרוּ",
+        "en": "May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven. And say, Amein."
+      }
+    },
+    {
+      "id": "w:אֲבוּהוֹן",
+      "type": "vocab",
+      "he": "אֲבוּהוֹן",
+      "en": "their Father (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:6",
+      "order": 353,
+      "freq": 5,
+      "root": "א-ב-ה",
+      "ctx": {
+        "before": "דְּכָל בֵּית יִשְׂרָאֵל קֳדָם",
+        "after": "דִּי בִשְׁמַיָּא וְאִמְרוּ אָמֵן:",
+        "en": "May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven. And say, Amein."
+      }
+    },
+    {
+      "id": "w:בִשְׁמַיָּא",
+      "type": "vocab",
+      "he": "בִשְׁמַיָּא",
+      "en": "in heaven (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:6",
+      "order": 354,
+      "freq": 3,
+      "ctx": {
+        "before": "יִשְׂרָאֵל קֳדָם אֲבוּהוֹן דִּי",
+        "after": "וְאִמְרוּ אָמֵן:",
+        "en": "May there be acceptance of the prayers and supplications of the entire House of Israel before their Father in heaven. And say, Amein."
+      }
+    },
+    {
+      "id": "w:שְׁלָמָא",
+      "type": "vocab",
+      "he": "שְׁלָמָא",
+      "en": "peace (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:7",
+      "order": 355,
+      "freq": 13,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "יְהֵא",
+        "after": "רַבָּא מִן־שְׁמַיָּא וְחַיִּים",
+        "en": "May there be abundant peace from heaven and life for us and for all Israel, —and say Amein."
+      }
+    },
+    {
+      "id": "w:שְׁמַיָּא",
+      "type": "vocab",
+      "he": "שְׁמַיָּא",
+      "en": "heaven (Aramaic)",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:7",
+      "order": 356,
+      "freq": 11,
+      "ctx": {
+        "before": "יְהֵא שְׁלָמָא רַבָּא מִן־",
+        "after": "וְחַיִּים עָלֵינוּ וְעַל־כָּל־",
+        "en": "May there be abundant peace from heaven and life for us and for all Israel, —and say Amein."
+      }
+    },
+    {
+      "id": "w:וְחַיִּים",
+      "type": "vocab",
+      "he": "וְחַיִּים",
+      "en": "and life",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:7",
+      "order": 357,
+      "freq": 13,
+      "root": "ח-י-ה",
+      "ctx": {
+        "before": "שְׁלָמָא רַבָּא מִן־שְׁמַיָּא",
+        "after": "עָלֵינוּ וְעַל־כָּל־יִשְׂרָאֵל",
+        "en": "May there be abundant peace from heaven and life for us and for all Israel, —and say Amein."
+      }
+    },
+    {
+      "id": "w:עוֹשֶׂה",
+      "type": "vocab",
+      "he": "עוֹשֶׂה",
+      "en": "makes; who makes",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:8",
+      "order": 358,
+      "freq": 13,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "",
+        "after": "שָׁלוֹם ( הַשָּׁלוֹם) בִּמְרוֹמָיו",
+        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen."
+      }
+    },
+    {
       "id": "w:שָׁלוֹם",
       "type": "vocab",
       "he": "שָׁלוֹם",
       "en": "peace; wholeness",
       "prayer": "Kaddish Shalem",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:8",
-      "order": 42,
+      "order": 359,
       "freq": 58,
       "root": "ש-ל-ם",
       "ctx": {
         "before": "עוֹשֶׂה",
         "after": "( הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא",
+        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen."
+      }
+    },
+    {
+      "id": "w:הַשָּׁלוֹם",
+      "type": "vocab",
+      "he": "הַשָּׁלוֹם",
+      "en": "the peace",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:8",
+      "order": 360,
+      "freq": 19,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "עוֹשֶׂה שָׁלוֹם (",
+        "after": "בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם",
+        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen."
+      }
+    },
+    {
+      "id": "w:בִמְרוֹמָיו",
+      "type": "vocab",
+      "he": "בִּמְרוֹמָיו",
+      "en": "in His heights; in His high heavens",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:8",
+      "order": 361,
+      "freq": 15,
+      "root": "ר-ו-ם",
+      "ctx": {
+        "before": "עוֹשֶׂה שָׁלוֹם ( הַשָּׁלוֹם)",
+        "after": "הוּא יַעֲשֶׂה שָׁלוֹם עָלֵינוּ",
+        "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen."
+      }
+    },
+    {
+      "id": "w:יַעֲשֶׂה",
+      "type": "vocab",
+      "he": "יַעֲשֶׂה",
+      "en": "will make; may He make",
+      "prayer": "Kaddish Shalem",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem:8",
+      "order": 362,
+      "freq": 18,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "( הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא",
+        "after": "שָׁלוֹם עָלֵינוּ וְעַל כָּל",
         "en": "He Who makes peace (Ten Days of Penitence: the peace) in His high heavens may He, make peace for us and for all Israel, and say, Amen."
       }
     }

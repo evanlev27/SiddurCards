@@ -189,6 +189,12 @@ async function run() {
     check('context block shows the highlighted word', ((await page.getByTestId('ctx-word').textContent()) ?? '').length > 0);
     await checkLayout(page, '04-word-flipped-context');
 
+    await page.goto(`${URL_BASE}/study/shacharit-pesukei?prayer=Az%20Yashir&all=1`);
+    await page.getByTestId('card-face').waitFor();
+    await page.getByTestId('flip').click();
+    await page.getByTestId('ctx-block').waitFor();
+    await checkLayout(page, '04-word-pesukei-flipped');
+
     // 5. streak + persistence
     await page.goto(`${URL_BASE}/study/shacharit-amidah`);
     await page.getByTestId('card-face').waitFor();

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T18:59:31.361Z",
+  "generatedAt": "2026-12-24T19:19:15.615Z",
   "source": "Sefaria — Siddur Ashkenaz (Metsudah siddur, 1981)",
-  "totalUniqueWords": 336,
+  "totalUniqueWords": 6059,
   "services": [
     {
       "id": "shacharit",
@@ -11,7 +11,7 @@
           "id": "shacharit-preparatory",
           "title": "Preparatory Prayers",
           "phraseCount": 0,
-          "vocabCount": 320,
+          "vocabCount": 1878,
           "prayers": [
             "Modeh Ani",
             "Netilat Yadayim",
@@ -28,14 +28,21 @@
             "Morning Blessings",
             "Akedah",
             "Sovereignty of Heaven",
-            "Ketoret"
+            "Kiyor",
+            "Terumat HaDeshen",
+            "Korban HaTamid",
+            "Ketoret",
+            "Order of the Temple Service",
+            "Laws of Sacrifices",
+            "Baraita of Rabbi Yishmael",
+            "Kaddish DeRabbanan"
           ]
         },
         {
           "id": "shacharit-pesukei",
           "title": "Pesukei D'Zimra",
           "phraseCount": 0,
-          "vocabCount": 89,
+          "vocabCount": 1168,
           "prayers": [
             "Introductory Psalm",
             "Kaddish Yatom",
@@ -48,17 +55,20 @@
             "Psalm 147",
             "Psalm 148",
             "Psalm 149",
+            "Psalm 150",
+            "Closing Verses",
             "Vayevarech David",
             "Ata Hu",
             "Az Yashir",
-            "Yishtabach"
+            "Yishtabach",
+            "Psalm 130"
           ]
         },
         {
           "id": "shacharit-shema",
           "title": "Blessings of Shema & Shema",
           "phraseCount": 0,
-          "vocabCount": 97,
+          "vocabCount": 603,
           "prayers": [
             "Barchu",
             "First Blessing before Shema",
@@ -71,17 +81,23 @@
           "id": "shacharit-amidah",
           "title": "Amidah (Shemoneh Esrei)",
           "phraseCount": 0,
-          "vocabCount": 93,
+          "vocabCount": 692,
           "prayers": [
             "Patriarchs",
             "Divine Might",
             "Holiness of God",
             "Kedushah",
+            "Knowledge",
             "Repentance",
             "Forgiveness",
             "Redemption",
             "Healing",
+            "Prosperity",
+            "Gathering the Exiles",
+            "Justice",
+            "Against Enemies",
             "The Righteous",
+            "Rebuilding Jerusalem",
             "Kingdom of David",
             "Response to Prayer",
             "Temple Service",
@@ -95,7 +111,7 @@
           "id": "shacharit-tachanun",
           "title": "Tachanun & Avinu Malkeinu",
           "phraseCount": 0,
-          "vocabCount": 69,
+          "vocabCount": 857,
           "prayers": [
             "Vidui and 13 Middot",
             "Avinu Malkenu",
@@ -110,7 +126,7 @@
           "id": "shacharit-torah",
           "title": "Torah Reading",
           "phraseCount": 0,
-          "vocabCount": 54,
+          "vocabCount": 484,
           "prayers": [
             "El Erech Appayim",
             "Vayehi Binsoa",
@@ -120,6 +136,7 @@
             "Vetigaleh Veteraeh",
             "Birkat HaTorah",
             "Birkat Hagomel",
+            "Chatzi Kaddish",
             "Raising the Torah",
             "Yehalelu",
             "LeDavid Mizmor",
@@ -130,7 +147,7 @@
           "id": "shacharit-concluding",
           "title": "Concluding Prayers",
           "phraseCount": 0,
-          "vocabCount": 109,
+          "vocabCount": 1376,
           "prayers": [
             "Ashrei",
             "Lamenatze'ach",
@@ -140,14 +157,17 @@
             "Song of the Day",
             "Barchi Nafshi",
             "LeDavid",
-            "Pitum HaKetoret"
+            "Ein Kelohenu",
+            "Pitum HaKetoret",
+            "Kaddish Yatom",
+            "Barchu"
           ]
         },
         {
           "id": "shacharit-post",
           "title": "After the Service",
           "phraseCount": 0,
-          "vocabCount": 43,
+          "vocabCount": 281,
           "prayers": [
             "Six Remembrances",
             "Ten Commandments",
@@ -164,7 +184,7 @@
           "id": "mincha-ashrei",
           "title": "Ashrei",
           "phraseCount": 0,
-          "vocabCount": 29,
+          "vocabCount": 181,
           "prayers": [
             "Ashrei"
           ]
@@ -173,17 +193,23 @@
           "id": "mincha-amidah",
           "title": "Amidah",
           "phraseCount": 0,
-          "vocabCount": 82,
+          "vocabCount": 664,
           "prayers": [
             "Patriarchs",
             "Divine Might",
             "Holiness of God",
             "Kedushah",
+            "Knowledge",
             "Repentance",
             "Forgiveness",
             "Redemption",
             "Healing",
+            "Prosperity",
+            "Gathering the Exiles",
+            "Justice",
+            "Against Enemies",
             "The Righteous",
+            "Rebuilding Jerusalem",
             "Kingdom of David",
             "Response to Prayer",
             "Temple Service",
@@ -196,7 +222,7 @@
           "id": "mincha-tachanun",
           "title": "Tachanun & Avinu Malkeinu",
           "phraseCount": 0,
-          "vocabCount": 43,
+          "vocabCount": 363,
           "prayers": [
             "Avinu Malkenu",
             "Nefilat Appayim",
@@ -208,7 +234,7 @@
           "id": "mincha-aleinu",
           "title": "Aleinu & Kaddish",
           "phraseCount": 0,
-          "vocabCount": 31,
+          "vocabCount": 193,
           "prayers": [
             "Aleinu",
             "Kaddish Yatom"
@@ -224,7 +250,7 @@
           "id": "maariv-shema",
           "title": "Blessings of Shema & Shema",
           "phraseCount": 0,
-          "vocabCount": 94,
+          "vocabCount": 554,
           "prayers": [
             "Vehu Rachum",
             "Barchu",
@@ -241,17 +267,22 @@
           "id": "maariv-amidah",
           "title": "Amidah",
           "phraseCount": 0,
-          "vocabCount": 83,
+          "vocabCount": 669,
           "prayers": [
             "Patriarchs",
             "Divine Might",
             "Holiness of God",
+            "Knowledge",
             "Repentance",
             "Forgiveness",
             "Redemption",
             "Healing",
             "Prosperity",
+            "Gathering the Exiles",
+            "Justice",
+            "Against Enemies",
             "The Righteous",
+            "Rebuilding Jerusalem",
             "Kingdom of David",
             "Response to Prayer",
             "Temple Service",
@@ -265,7 +296,7 @@
           "id": "maariv-aleinu",
           "title": "Aleinu & Kaddish",
           "phraseCount": 0,
-          "vocabCount": 31,
+          "vocabCount": 193,
           "prayers": [
             "Aleinu",
             "Kaddish Yatom"
@@ -275,7 +306,7 @@
           "id": "maariv-seasonal",
           "title": "Seasonal Additions",
           "phraseCount": 0,
-          "vocabCount": 113,
+          "vocabCount": 1327,
           "prayers": [
             "Viyehi Noam",
             "Veyiten Lekha",
@@ -288,7 +319,7 @@
           "id": "maariv-bedtime",
           "title": "Bedtime Shema",
           "phraseCount": 0,
-          "vocabCount": 99,
+          "vocabCount": 646,
           "prayers": [
             "Keri'at Shema al Hamita"
           ]
@@ -303,7 +334,7 @@
           "id": "berachot-birkat-hamazon",
           "title": "Birkat HaMazon",
           "phraseCount": 0,
-          "vocabCount": 70,
+          "vocabCount": 674,
           "prayers": [
             "Birkat HaMazon"
           ]
@@ -312,7 +343,7 @@
           "id": "berachot-common",
           "title": "Common Blessings",
           "phraseCount": 0,
-          "vocabCount": 48,
+          "vocabCount": 293,
           "prayers": [
             "Barachot Rishonot",
             "Al Hamichyah",

@@ -70,6 +70,15 @@ describe('generated decks', () => {
     for (const c of allCards) expect(he.get(c.id) ?? c.he, c.id).toBe(c.he), he.set(c.id, c.he);
   });
 
+  it('data is complete: 6059 unique words, every deck well populated', () => {
+    expect(manifest.totalUniqueWords).toBe(6059);
+    for (const [id, f] of decks) expect(f.cards.length, id).toBeGreaterThanOrEqual(id === 'berachot-common' ? 20 : 50);
+    for (const c of allCards) {
+      expect(c.en.trim(), c.id).not.toBe('');
+      expect(hasNiqqud(c.he), c.id).toBe(true);
+    }
+  });
+
   it('curated ids are present', () => {
     const ids = new Set(allCards.map((c) => c.id));
     for (const id of ['v:modeh', 'v:shema', 'v:baruch']) expect(ids.has(id), id).toBe(true);
