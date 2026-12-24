@@ -248,6 +248,9 @@ export default function SettingsPage() {
           Sefaria community versions. SiddurCards v{pkg.version}
         </p>,
       )}
+      <p data-testid="build-id" className="pb-2 text-center text-xs text-gray-400">
+        Version {__BUILD_ID__} · {__BUILD_DATE__}
+      </p>
     </div>
   );
 }

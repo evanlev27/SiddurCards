@@ -1,3 +1,4 @@
+import { ensurePlaybackAudio } from './audioSession';
 import { speechText } from './hebrew';
 
 export type Lang = 'he' | 'en';
@@ -58,6 +59,7 @@ export function resolveVoice<T extends VoiceLike>(voices: T[], voiceURI: string 
 }
 
 export function speak(text: string, lang: Lang, opts: { voiceURI?: string | null; rate?: number; pitch?: number } = {}): void {
+  ensurePlaybackAudio();
   if (!ttsSupported()) return;
   const synth = window.speechSynthesis;
   synth.cancel();

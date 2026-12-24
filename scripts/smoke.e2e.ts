@@ -240,6 +240,8 @@ async function run() {
     await page.getByTestId('import-preview').waitFor();
     const status = (await page.getByTestId('voice-status').textContent()) ?? '';
     check('speech status line renders', /voices|not supported/.test(status), status);
+    check('build id shown in Settings', /Version \S+ · \d{4}-\d{2}-\d{2}/.test((await page.getByTestId('build-id').textContent()) ?? ''));
+    check('ringer-off speech toggle present', (await page.getByRole('switch', { name: 'Play speech when the ringer is off' }).getAttribute('aria-checked')) === 'true');
     const allVoices = page.getByTestId('all-voices');
     await allVoices.check();
     await allVoices.uncheck();
@@ -296,6 +298,7 @@ async function run() {
   check('sw.js exists', existsSync(join(dist, 'sw.js')));
   const html = readFileSync(join(dist, 'index.html'), 'utf8');
   check('index.html has apple-touch-icon', html.includes('apple-touch-icon'));
+  check('index.html has no injected registerSW.js', !html.includes('registerSW.js'));
   check('index.html has viewport-fit=cover', html.includes('viewport-fit=cover'));
 }
 

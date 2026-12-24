@@ -99,6 +99,10 @@ export function SpeechSettings() {
           <span className="text-sm font-medium">Auto-play</span>
           <Toggle label="Auto-play" checked={s.tts.autoPlay} onChange={(v) => void updateSettings({ tts: { autoPlay: v } })} />
         </div>
+        <div className="flex items-center justify-between gap-3 py-2">
+          <span className="text-sm font-medium">Play speech when the ringer is off</span>
+          <Toggle label="Play speech when the ringer is off" checked={s.tts.playWhenMuted} onChange={(v) => void updateSettings({ tts: { playWhenMuted: v } })} />
+        </div>
         <div className="space-y-2 py-2">
           <p data-testid="voice-status" className="text-sm text-gray-700">
             {ttsSupported() ? `Safari reports ${voices.length} voices (${hebrew.length} Hebrew)` : 'Speech is not supported in this browser'}

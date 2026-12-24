@@ -23,7 +23,7 @@ export interface Settings {
   showNiqqud: boolean;
   direction: 'he-en' | 'en-he';
   deckModes: Record<string, DeckMode>;
-  tts: { heVoiceURI: string | null; enVoiceURI: string | null; rate: number; pitch: number; autoPlay: boolean };
+  tts: { heVoiceURI: string | null; enVoiceURI: string | null; rate: number; pitch: number; autoPlay: boolean; playWhenMuted: boolean };
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -33,7 +33,7 @@ export const DEFAULT_SETTINGS: Settings = {
   showNiqqud: true,
   direction: 'he-en',
   deckModes: {},
-  tts: { heVoiceURI: null, enVoiceURI: null, rate: 0.9, pitch: 1, autoPlay: false },
+  tts: { heVoiceURI: null, enVoiceURI: null, rate: 0.9, pitch: 1, autoPlay: false, playWhenMuted: true },
 };
 
 export interface CustomDeck {
