@@ -1,47 +1,56 @@
 import { speechText } from './hebrew';
 
 export type Lang = 'he' | 'en';
+export type VoiceLike = Pick<SpeechSynthesisVoice, 'name' | 'lang' | 'voiceURI' | 'localService'>;
 
 export const ttsSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window;
 
-export function getVoices(timeoutMs = 1500): Promise<SpeechSynthesisVoice[]> {
-  if (!ttsSupported()) return Promise.resolve([]);
-  const synth = window.speechSynthesis;
-  const now = synth.getVoices();
-  if (now.length) return Promise.resolve(now);
-  return new Promise((resolve) => {
-    const done = () => {
-      synth.removeEventListener('voiceschanged', done);
-      clearTimeout(timer);
-      resolve(synth.getVoices());
-    };
-    const timer = setTimeout(done, timeoutMs);
-    synth.addEventListener('voiceschanged', done);
-  });
-}
+const norm = (lang: string) => lang.toLowerCase().replace('_', '-');
 
-const langMatch = (v: SpeechSynthesisVoice, lang: Lang) => {
-  const l = v.lang.toLowerCase().replace('_', '-');
-  return lang === 'he' ? l.startsWith('he') || l.startsWith('iw') : l.startsWith('en');
+export const voiceLang = (v: VoiceLike): Lang | null => {
+  const l = norm(v.lang);
+  return l.startsWith('he') || l.startsWith('iw') ? 'he' : l.startsWith('en') ? 'en' : null;
 };
 
-export async function voicesFor(lang: Lang): Promise<SpeechSynthesisVoice[]> {
-  return (await getVoices()).filter((v) => langMatch(v, lang));
+const TAGS = [
+  { re: /premium/i, tag: 'Premium' },
+  { re: /enhanced/i, tag: 'Enhanced' },
+  { re: /siri/i, tag: 'Siri' },
+  { re: /compact/i, tag: 'Compact' },
+] as const;
+const RANK: Record<string, number> = { Premium: 0, Enhanced: 1, Siri: 2, Default: 3, Compact: 4 };
+
+export function voiceInfo(v: VoiceLike, withLang = false): { tag: string; rank: number; online: boolean; label: string } {
+  const hay = `${v.voiceURI} ${v.name}`;
+  const tag = TAGS.find((t) => t.re.test(hay))?.tag ?? 'Default';
+  const online = v.localService === false;
+  const label = `${v.name} · ${tag}${online ? ' (online)' : ''}${withLang ? ` · ${v.lang}` : ''}`;
+  return { tag, rank: RANK[tag], online, label };
 }
 
-export async function hasVoice(lang: Lang): Promise<boolean> {
-  return (await voicesFor(lang)).length > 0;
+export function sortVoices<T extends VoiceLike>(voices: T[]): T[] {
+  return [...voices].sort((a, b) => voiceInfo(a).rank - voiceInfo(b).rank || a.name.localeCompare(b.name));
 }
 
-export function speak(text: string, lang: Lang, opts: { voiceURI?: string | null; rate?: number } = {}): void {
+export const voicesForLang = <T extends VoiceLike>(voices: T[], lang: Lang): T[] =>
+  sortVoices(voices.filter((v) => voiceLang(v) === lang));
+
+export const automaticVoice = <T extends VoiceLike>(voices: T[], lang: Lang): T | undefined => voicesForLang(voices, lang)[0];
+
+/** Configured voice (any language) if present, otherwise the best voice for `lang`. */
+export function resolveVoice<T extends VoiceLike>(voices: T[], voiceURI: string | null | undefined, lang: Lang): T | undefined {
+  return (voiceURI ? voices.find((v) => v.voiceURI === voiceURI) : undefined) ?? automaticVoice(voices, lang);
+}
+
+export function speak(text: string, lang: Lang, opts: { voiceURI?: string | null; rate?: number; pitch?: number } = {}): void {
   if (!ttsSupported()) return;
   const synth = window.speechSynthesis;
   synth.cancel();
   const utter = new SpeechSynthesisUtterance(lang === 'he' ? speechText(text) : text.replace(/[[\]]/g, ''));
-  utter.lang = lang === 'he' ? 'he-IL' : 'en-US';
-  utter.rate = opts.rate ?? 0.9;
-  const voices = synth.getVoices().filter((v) => langMatch(v, lang));
-  const voice = voices.find((v) => v.voiceURI === opts.voiceURI) ?? voices[0];
+  const voice = resolveVoice(synth.getVoices(), opts.voiceURI, lang);
+  utter.lang = voice?.lang ?? (lang === 'he' ? 'he-IL' : 'en-US');
   if (voice) utter.voice = voice;
+  utter.rate = opts.rate ?? 0.9;
+  utter.pitch = opts.pitch ?? 1;
   synth.speak(utter);
 }

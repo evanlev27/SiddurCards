@@ -9,7 +9,7 @@ import { collectCards, type StudyCard } from '../data';
 import { db } from '../db/db';
 import { getMetDays, getProgressMap, getSettings, getTodayStat, recordReview, updateSettings, useSettings } from '../db/repo';
 import { useCatalog, useVoiceAvailability } from '../hooks';
-import { inMode } from '../lib/counts';
+import { deckMode, inMode } from '../lib/counts';
 import { dayKey } from '../lib/dates';
 import { answer, createSession, selectStudyCards, setOrder, type QueueOrder, type SessionState } from '../lib/queue';
 import { newProgress, previewIntervals, type Rating } from '../lib/sm2';
@@ -52,7 +52,8 @@ export default function StudyPage() {
   const start = useCallback(async () => {
     if (!cat || !settings) return;
     const decks = deckId ? [cat.decks.get(deckId)].filter((d) => d !== undefined) : [...cat.decks.values()];
-    const mode = deckId ? (settings.deckModes[deckId] ?? 'both') : 'both';
+    const only = decks[0];
+    const mode = deckId && only ? deckMode(only.cards, settings.deckModes[deckId]) : 'both';
     const pool = collectCards(cat, decks).filter((c) => inMode(c, mode) && (!prayer || c.prayer === prayer));
     const [progress, stat] = await Promise.all([getProgressMap(), getTodayStat()]);
     const newLimit = Math.max(0, settings.newPerDay - (stat?.newCards ?? 0));
@@ -88,7 +89,7 @@ export default function StudyPage() {
     (side: 'he' | 'en') => {
       if (!settings || !card) return;
       const { tts } = settings;
-      speak(side === 'he' ? card.he : card.en, side, { voiceURI: side === 'he' ? tts.heVoiceURI : tts.enVoiceURI, rate: tts.rate });
+      speak(side === 'he' ? card.he : card.en, side, { voiceURI: side === 'he' ? tts.heVoiceURI : tts.enVoiceURI, rate: tts.rate, pitch: tts.pitch });
     },
     [settings, card],
   );

@@ -17,7 +17,8 @@ export default function StatsPage() {
   const tomorrow = addDays(today, 1);
   const byDay = new Map(stats.map((s) => [s.dayKey, s]));
   const grid = Array.from({ length: 30 }, (_, i) => addDays(today, i - 29));
-  const rows = [...progress.values()];
+  const ids = new Set(collectCards(cat, [...cat.decks.values()]).map((c) => c.id));
+  const rows = [...progress.values()].filter((p) => ids.has(p.cardId));
   const tiles: [string, number][] = [
     ['Reviews all-time', reviewCount],
     ['Cards seen', rows.length],

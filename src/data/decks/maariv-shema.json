@@ -3,183 +3,457 @@
   "serviceId": "maariv",
   "title": "Blessings of Shema & Shema",
   "prayers": [
+    "Vehu Rachum",
     "Barchu",
     "First Blessing before Shema",
     "Second Blessing before Shema",
     "Shema",
     "First Blessing after Shema",
     "Second Blessing after Shema",
-    "Third Blessing after Shema"
+    "Third Blessing after Shema",
+    "Chatzi Kaddish"
   ],
   "cards": [
     {
-      "id": "maariv-shema:barchu:1",
-      "type": "phrase",
-      "he": "בָּרְכוּ אֶת יְהֹוָה הַמְבֹרָךְ:",
-      "en": "Bless Adonoy Who is blessed.",
-      "prayer": "Barchu",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu:2",
-      "order": 0
-    },
-    {
-      "id": "maariv-shema:barchu:3",
-      "type": "phrase",
-      "he": "בָּרוּךְ יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:",
-      "en": "Blessed is Adonoy, Who is blessed forever and ever.",
-      "prayer": "Barchu",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu:4",
-      "order": 1
-    },
-    {
-      "id": "maariv-shema:first-blessing-before-shema:0.0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים בְּחָכְמָה פּוֹתֵֽחַ שְׁעָרִים וּבִתְבוּנָה מְשַׁנֶּה עִתִּים וּמַחֲלִיף אֶת־הַזְּמַנִּים וּמְסַדֵּר אֶת־הַכּוֹכָבִים בְּמִשְׁמְרוֹתֵיהֶם בָּרָקִֽיעַ כִּרְצוֹנוֹ:",
-      "en": "Blessed are You, Adonoy, our God, King of the Universe, With His word He brings on evenings, with wisdom He opens the gates (of heaven); and with understanding changes the times and alternates the seasons, and arranges the stars in their watches, in the sky, according to His will.",
-      "prayer": "First Blessing before Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
-      "order": 2
-    },
-    {
-      "id": "maariv-shema:first-blessing-before-shema:0.1",
-      "type": "phrase",
-      "he": "בּוֹרֵא יוֹם וָלָֽיְלָה גּוֹלֵל אוֹר מִפְּנֵי חֽשֶׁךְ וְחֽשֶׁךְ מִפְּנֵי אוֹר וּמַעֲבִיר יוֹם וּמֵבִיא לָֽיְלָה וּמַבְדִּיל בֵּין יוֹם וּבֵין לָֽיְלָה יְהֹוָה צְבָאוֹת שְׁמוֹ:",
-      "en": "He creates day and night, He rolls the light away from before darkness, and darkness from before light; He causes day to pass and brings night, and separates between day and night; Adonoy of Hosts is His Name.",
-      "prayer": "First Blessing before Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
-      "order": 3
-    },
-    {
-      "id": "maariv-shema:first-blessing-before-shema:0.2",
-      "type": "phrase",
-      "he": "אֵל חַי וְקַיָּם תָּמִיד יִמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד:",
-      "en": "The Almighty, [Who is] living and enduring will always reign over us forever and ever.",
-      "prayer": "First Blessing before Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
-      "order": 4
-    },
-    {
-      "id": "maariv-shema:first-blessing-before-shema:0.3",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַמַּעֲרִיב עֲרָבִים:",
-      "en": "Blessed are You, Adonoy, Who brings on evening.",
-      "prayer": "First Blessing before Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
-      "order": 5
-    },
-    {
-      "id": "maariv-shema:second-blessing-before-shema:0",
-      "type": "phrase",
-      "he": "אַהֲבַת עוֹלָם בֵּית יִשְׂרָאֵל עַמְּךָ אָהָֽבְתָּ תּוֹרָה וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָֽנוּ לִמַּֽדְתָּ: עַל כֵּן יְהֹוָה אֱלֹהֵֽינוּ בְּשָׁכְבֵֽנוּ וּבְקוּמֵֽנוּ נָשִֽׂיחַ בְּחֻקֶּֽיךָ וְנִשְׂמַח בְּדִבְרֵי תוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ לְעוֹלָם וָעֶד: כִּי הֵם חַיֵּֽינוּ וְאֹֽרֶךְ יָמֵֽינוּ וּבָהֶם נֶהְגֶּה יוֹמָם וָלָֽיְלָה: וְאַהֲבָתְךָ אַל תָּסִיר מִמֶּֽנּוּ לְעוֹלָמִים: בָּרוּךְ אַתָּה יְהֹוָה אוֹהֵב עַמּוֹ יִשְׂרָאֵל:",
-      "en": "[With] An everlasting love You loved the House of Israel, Your people. You taught us Torah and commandments, statutes and laws. Therefore, Adonoy, our God, when we lie down and when we rise, we will discuss Your statutes, and rejoice in the words of Your Torah and in Your commandments forever. For they are our life and they lengthen our days, and on them we will meditate day and night. [May] Your love never be removed from us. Blessed are You, Adonoy, Who loves His people Israel.",
-      "prayer": "Second Blessing before Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
-      "order": 6,
-      "long": true
-    },
-    {
-      "id": "maariv-shema:shema:1",
-      "type": "phrase",
-      "he": "אֵל מֶֽלֶךְ נֶאֱמָן:",
-      "en": "(Almighty, faithful King)",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:2",
-      "order": 7
-    },
-    {
-      "id": "maariv-shema:shema:2",
-      "type": "phrase",
-      "he": "שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֹהֵֽינוּ יְהֹוָה אֶחָד:",
-      "en": "Hear, Israel: Adonoy is our God, Adonoy is One.",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:3",
-      "order": 8
-    },
-    {
-      "id": "maariv-shema:shema:5",
-      "type": "phrase",
-      "he": "וְאָהַבְתָּ אֵת יְהֹוָה אֱלֹהֶֽיךָ בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶֽךָ: וְהָיוּ הַדְּבָרִים הָאֵֽלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם עַל־לְבָבֶֽךָ: וְשִׁנַּנְתָּם לְבָנֶֽיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶֽךָ וּבְלֶכְתְּךָ בַדֶּֽרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶֽךָ: וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶֽךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶֽיךָ: וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶֽךָ וּבִשְׁעָרֶֽיךָ:",
-      "en": "And you shall love Adonoy your God with all your heart and with all your soul and with all your possessions. And these words which I command you today, shall be upon your heart. And you shall teach them sharply to your children. And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise. And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes. And you shall write them upon the doorposts of your house and upon your gateways.",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
-      "order": 9,
-      "long": true
-    },
-    {
-      "id": "maariv-shema:shema:6",
-      "type": "phrase",
-      "he": "וְהָיָה אִם־שָׁמֹֽעַ תִּשְׁמְעוּ אֶל־מִצְוֹתַי אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם לְאַהֲבָה אֶת־יְהֹוָה אֱלֹהֵיכֶם וּלְעָבְדוֹ בְּכָל־לְבַבְכֶם וּבְכָל־נַפְשְׁכֶם: וְנָתַתִּי מְטַר־אַרְצְכֶם בְּעִתּוֹ יוֹרֶה וּמַלְקוֹשׁ וְאָסַפְתָּ דְגָנֶֽךָ וְתִירשְׁךָ וְיִצְהָרֶֽךָ: וְנָתַתִּי עֵֽשֶׂב בְּשָׂדְךָ לִבְהֶמְתֶּֽךָ וְאָכַלְתָּ וְשָׂבָֽעְתָּ: הִשָּׁמְרוּ לָכֶם פֶּן־יִפְתֶּה לְבַבְכֶם וְסַרְתֶּם וַעֲבַדְתֶּם אֱלֹהִים אֲחֵרִים וְהִשְׁתַּחֲוִיתֶם לָהֶם: וְחָרָה אַף־יְהֹוָה בָּכֶם וְעָצַר אֶת־הַשָּׁמַֽיִם וְלֹא־יִהְיֶה מָטָר וְהָאֲדָמָה לֹא תִתֵּן אֶת־יְבוּלָהּ וַאֲבַדְתֶּם מְהֵרָה מֵעַל הָאָֽרֶץ הַטֹּבָה אֲשֶׁר יְהֹוָה נֹתֵן לָכֶם: וְשַׂמְתֶּם אֶת־דְּבָרַי אֵֽלֶּה עַל־לְבַבְכֶם וְעַל־נַפְשְׁכֶם וּקְשַׁרְתֶּם אֹתָם לְאוֹת עַל־יֶדְכֶם וְהָיוּ לְטוֹטָפֹת בֵּין עֵינֵיכֶם: וְלִמַּדְתֶּם אֹתָם אֶת־בְּנֵיכֶם לְדַבֵּר בָּם בְּשִׁבְתְּךָ בְּבֵיתֶֽךָ וּבְלֶכְתְּךָ בַדֶּֽרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶֽךָ: וּכְתַבְתָּם עַל־מְזוּזוֹת בֵּיתֶֽךָ וּבִשְׁעָרֶֽיךָ: לְמַֽעַן יִרְבּוּ יְמֵיכֶם וִימֵי בְנֵיכֶם עַל הָאֲדָמָה אֲשֶׁר נִשְׁבַּע יְהֹוָה לַאֲבֹתֵיכֶם לָתֵת לָהֶם כִּימֵי הַשָּׁמַֽיִם עַל־הָאָֽרֶץ:",
-      "en": "And it will be— if you vigilantly obey My commandments which I command you this day, to love Adonoy your God, and serve Him with your entire hearts and with your entire souls— that I will give rain for your land in its proper time, the early (autumn) rain and the late (spring) rain; and you will harvest your grain and your wine and your oil. And I will put grass in your fields for your cattle, and you will eat and be satisfied. Beware lest your hearts be swayed and you turn astray, and you worship alien gods and bow to them. And Adonoy’s fury will blaze among you, and He will close off the heavens and there will be no rain and the earth will not yield its produce; and you will perish swiftly from the good land which Adonoy gives you. Place these words of Mine upon your hearts and upon your souls,— and bind them for a sign upon your hands, and they shall be for totafos between your eyes. And you shall teach them to your sons, to speak them when you sit in your house, and when you travel on the road, and when you lie down and when you rise. And you shall write them upon the doorposts of your house and upon your gateways. In order that your days be prolonged, and the days of your children, upon the land which Adonoy swore to your fathers to give them [for as long] as the heavens are above the earth.",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:7",
-      "order": 10,
-      "long": true
-    },
-    {
-      "id": "maariv-shema:shema:7",
-      "type": "phrase",
-      "he": "וַֽיֹּאמֶר יְהֹוָה אֶל־משֶׁה לֵּאמֹר: דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם וְנָתְנוּ עַל־צִיצִת הַכָּנָף פְּתִיל תְּכֵֽלֶת: וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם אֹתוֹ וּזְכַרְתֶּם אֶת־כָּל־מִצְוֹת יְהֹוָה וַעֲשִׂיתֶם אֹתָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר־אַתֶּם זֹנִים אַחֲרֵיהֶם: לְמַֽעַן תִּזְכְּרוּ וַעֲשִׂיתֶם אֶת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם: אֲנִי יְהֹוָה אֱלֹהֵיכֶם אֲשֶׁר הוֹצֵֽאתִי אֶתְכֶם מֵאֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים אֲנִי יְהֹוָה אֱלֹהֵיכֶם:",
-      "en": "And Adonoy spoke to Moses saying: Speak to the children of Israel, and tell them to make for themselves fringes on the corners of their garments throughout their generations; and they will place with the fringes of each corner a thread of blue. And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy, and you will perform them; and you will not turn aside after your hearts and after your eyes which cause you to go astray. In order that you will remember and perform all My commandments; and you will be holy unto your God. I am Adonoy, your God, Who brought you out of the land of Egypt to be your God: I am Adonoy, your God—",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:8",
-      "order": 11,
-      "long": true
-    },
-    {
-      "id": "maariv-shema:shema:9",
-      "type": "phrase",
-      "he": "אֱמֶת",
-      "en": "—is true—",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:10",
-      "order": 12
-    },
-    {
-      "id": "maariv-shema:shema:11",
-      "type": "phrase",
-      "he": "יְהֹוָה אֱלֹהֵיכֶם אֱמֶת:",
-      "en": "Adonoy, your God, is true.",
-      "prayer": "Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:12",
-      "order": 13
-    },
-    {
-      "id": "v:shema",
+      "id": "w:יָעִיר",
       "type": "vocab",
-      "he": "שְׁמַע",
-      "en": "hear! listen! (command)",
-      "prayer": "Shema",
-      "order": 14,
-      "root": "ש-מ-ע",
-      "partOfSpeech": "verb (imperative)"
+      "he": "יָעִיר",
+      "en": "rouses; stirs up",
+      "prayer": "Vehu Rachum",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Vehu Rachum:2",
+      "order": 0,
+      "freq": 7,
+      "root": "ע-ו-ר",
+      "ctx": {
+        "before": "וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־",
+        "after": "כָּל־חֲמָתוֹ: יְהֹוָה הוֹשִׁיעָה",
+        "en": "And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage. Adonoy, deliver [us!] The King will answer us on the day we call."
+      }
     },
     {
-      "id": "v:yisrael",
+      "id": "w:כָל",
       "type": "vocab",
-      "he": "יִשְׂרָאֵל",
-      "en": "Israel",
-      "prayer": "Shema",
-      "order": 15,
-      "partOfSpeech": "proper noun"
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Vehu Rachum",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Vehu Rachum:2",
+      "order": 1,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר",
+        "after": "חֲמָתוֹ: יְהֹוָה הוֹשִׁיעָה הַמֶּלֶךְ",
+        "en": "And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage. Adonoy, deliver [us!] The King will answer us on the day we call."
+      }
     },
     {
       "id": "v:hashem",
       "type": "vocab",
       "he": "יְהֹוָה",
       "en": "the LORD (the Divine Name)",
-      "prayer": "Shema",
-      "order": 16,
+      "prayer": "Vehu Rachum",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Vehu Rachum:2",
+      "order": 2,
+      "freq": 759,
       "partOfSpeech": "proper noun",
-      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai)."
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "וְלֹא־יָעִיר כָּל־חֲמָתוֹ:",
+        "after": "הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם־",
+        "en": "And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage. Adonoy, deliver [us!] The King will answer us on the day we call."
+      }
+    },
+    {
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Barchu",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu:2",
+      "order": 3,
+      "freq": 284,
+      "ctx": {
+        "before": "בָּרְכוּ",
+        "after": "יְהֹוָה הַמְבֹרָךְ:",
+        "en": "Bless Adonoy Who is blessed."
+      }
+    },
+    {
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Barchu",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu:4",
+      "order": 4,
+      "freq": 246,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle",
+      "ctx": {
+        "before": "",
+        "after": "יְהֹוָה הַמְבֹרָךְ לְעוֹלָם וָעֶד:",
+        "en": "Blessed is Adonoy, Who is blessed forever and ever."
+      }
+    },
+    {
+      "id": "w:לְעוֹלָם",
+      "type": "vocab",
+      "he": "לְעוֹלָם",
+      "en": "forever; to eternity",
+      "prayer": "Barchu",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu:4",
+      "order": 5,
+      "freq": 89,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "בָּרוּךְ יְהֹוָה הַמְבֹרָךְ",
+        "after": "וָעֶד:",
+        "en": "Blessed is Adonoy, Who is blessed forever and ever."
+      }
+    },
+    {
+      "id": "w:וָעֶד",
+      "type": "vocab",
+      "he": "וָעֶד",
+      "en": "and ever",
+      "prayer": "Barchu",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Barchu:4",
+      "order": 6,
+      "freq": 57,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "בָּרוּךְ יְהֹוָה הַמְבֹרָךְ לְעוֹלָם",
+        "after": "",
+        "en": "Blessed is Adonoy, Who is blessed forever and ever."
+      }
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 7,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "בָּרוּךְ",
+        "after": "יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם"
+      }
     },
     {
       "id": "v:eloheinu",
       "type": "vocab",
       "he": "אֱלֹהֵינוּ",
       "en": "our God",
-      "prayer": "Shema",
-      "order": 17,
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 8,
+      "freq": 203,
       "root": "א-ל-ה",
-      "partOfSpeech": "noun + suffix"
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "מֶלֶךְ הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ"
+      }
+    },
+    {
+      "id": "v:melech",
+      "type": "vocab",
+      "he": "מֶלֶךְ",
+      "en": "king",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 9,
+      "freq": 127,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵינוּ",
+        "after": "הָעוֹלָם אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב"
+      }
+    },
+    {
+      "id": "w:הָעוֹלָם",
+      "type": "vocab",
+      "he": "הָעוֹלָם",
+      "en": "the world; the universe",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 10,
+      "freq": 73,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ",
+        "after": "אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים"
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 11,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם",
+        "after": "בִּדְבָרוֹ מַעֲרִיב עֲרָבִים בְּחָכְמָה"
+      }
+    },
+    {
+      "id": "w:בְחָכְמָה",
+      "type": "vocab",
+      "he": "בְּחָכְמָה",
+      "en": "with wisdom",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 12,
+      "freq": 4,
+      "root": "ח-כ-ם",
+      "ctx": {
+        "before": "אֲשֶׁר בִּדְבָרוֹ מַעֲרִיב עֲרָבִים",
+        "after": "פּוֹתֵחַ שְׁעָרִים וּבִתְבוּנָה מְשַׁנֶּה"
+      }
+    },
+    {
+      "id": "w:אוֹר",
+      "type": "vocab",
+      "he": "אוֹר",
+      "en": "light",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 13,
+      "freq": 11,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "בּוֹרֵא יוֹם וָלָיְלָה גּוֹלֵל",
+        "after": "מִפְּנֵי חשֶׁךְ וְחשֶׁךְ מִפְּנֵי",
+        "en": "He creates day and night, He rolls the light away from before darkness, and darkness from before light; He causes day to pass and brings night, and separates between day and night; Adonoy of Hosts is His Name."
+      }
+    },
+    {
+      "id": "v:umevi",
+      "type": "vocab",
+      "he": "וּמֵבִיא",
+      "en": "and brings",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 14,
+      "freq": 4,
+      "root": "ב-ו-א",
+      "partOfSpeech": "participle (hif'il)",
+      "ctx": {
+        "before": "מִפְּנֵי אוֹר וּמַעֲבִיר יוֹם",
+        "after": "לָיְלָה וּמַבְדִּיל בֵּין יוֹם",
+        "en": "He creates day and night, He rolls the light away from before darkness, and darkness from before light; He causes day to pass and brings night, and separates between day and night; Adonoy of Hosts is His Name."
+      }
+    },
+    {
+      "id": "v:bein",
+      "type": "vocab",
+      "he": "בֵּין",
+      "en": "between",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 15,
+      "freq": 39,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "יוֹם וּמֵבִיא לָיְלָה וּמַבְדִּיל",
+        "after": "יוֹם וּבֵין לָיְלָה יְהֹוָה",
+        "en": "He creates day and night, He rolls the light away from before darkness, and darkness from before light; He causes day to pass and brings night, and separates between day and night; Adonoy of Hosts is His Name."
+      }
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 16,
+      "freq": 40,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name).",
+      "ctx": {
+        "before": "וּבֵין לָיְלָה יְהֹוָה צְבָאוֹת",
+        "after": "אֵל חַי וְקַיָּם תָּמִיד",
+        "en": "He creates day and night, He rolls the light away from before darkness, and darkness from before light; He causes day to pass and brings night, and separates between day and night; Adonoy of Hosts is His Name."
+      }
+    },
+    {
+      "id": "v:chai",
+      "type": "vocab",
+      "he": "חַי",
+      "en": "living; alive",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 17,
+      "freq": 15,
+      "root": "ח-י-ה",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "יְהֹוָה צְבָאוֹת שְׁמוֹ: אֵל",
+        "after": "וְקַיָּם תָּמִיד יִמְלֹךְ עָלֵינוּ",
+        "en": "The Almighty, [Who is] living and enduring will always reign over us forever and ever."
+      }
+    },
+    {
+      "id": "v:vekayam",
+      "type": "vocab",
+      "he": "וְקַיָּם",
+      "en": "and enduring; everlasting; ever-existing",
+      "prayer": "First Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing before Shema:1",
+      "order": 18,
+      "freq": 12,
+      "root": "ק-ו-ם",
+      "partOfSpeech": "adjective",
+      "notes": "וְ = and.",
+      "ctx": {
+        "before": "צְבָאוֹת שְׁמוֹ: אֵל חַי",
+        "after": "תָּמִיד יִמְלֹךְ עָלֵינוּ לְעוֹלָם",
+        "en": "The Almighty, [Who is] living and enduring will always reign over us forever and ever."
+      }
+    },
+    {
+      "id": "w:בֵית",
+      "type": "vocab",
+      "he": "בֵּית",
+      "en": "house of",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 19,
+      "freq": 52,
+      "ctx": {
+        "before": "אַהֲבַת עוֹלָם",
+        "after": "יִשְׂרָאֵל עַמְּךָ אָהָבְתָּ תּוֹרָה"
+      }
+    },
+    {
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 20,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "אַהֲבַת עוֹלָם בֵּית",
+        "after": "עַמְּךָ אָהָבְתָּ תּוֹרָה וּמִצְוֹת"
+      }
+    },
+    {
+      "id": "w:עַמְּךָ",
+      "type": "vocab",
+      "he": "עַמְּךָ",
+      "en": "Your people",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 21,
+      "freq": 37,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "אַהֲבַת עוֹלָם בֵּית יִשְׂרָאֵל",
+        "after": "אָהָבְתָּ תּוֹרָה וּמִצְוֹת חֻקִּים"
+      }
+    },
+    {
+      "id": "w:תוֹרָה",
+      "type": "vocab",
+      "he": "תּוֹרָה",
+      "en": "Torah; teaching",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 22,
+      "freq": 13,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "בֵּית יִשְׂרָאֵל עַמְּךָ אָהָבְתָּ",
+        "after": "וּמִצְוֹת חֻקִּים וּמִשְׁפָּטִים אוֹתָנוּ"
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 23,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "חֻקִּים וּמִשְׁפָּטִים אוֹתָנוּ לִמַּדְתָּ:",
+        "after": "כֵּן יְהֹוָה אֱלֹהֵינוּ בְּשָׁכְבֵנוּ"
+      }
+    },
+    {
+      "id": "w:כֵן",
+      "type": "vocab",
+      "he": "כֵּן",
+      "en": "so; thus",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 24,
+      "freq": 21,
+      "ctx": {
+        "before": "וּמִשְׁפָּטִים אוֹתָנוּ לִמַּדְתָּ: עַל",
+        "after": "יְהֹוָה אֱלֹהֵינוּ בְּשָׁכְבֵנוּ וּבְקוּמֵנוּ"
+      }
+    },
+    {
+      "id": "w:בְדִבְרֵי",
+      "type": "vocab",
+      "he": "בְּדִבְרֵי",
+      "en": "in the words of",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 25,
+      "freq": 2,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "וּבְקוּמֵנוּ נָשִׂיחַ בְּחֻקֶּיךָ וְנִשְׂמַח",
+        "after": "תוֹרָתֶךָ וּבְמִצְוֹתֶיךָ לְעוֹלָם וָעֶד:"
+      }
+    },
+    {
+      "id": "w:תוֹרָתֶךָ",
+      "type": "vocab",
+      "he": "תּוֹרָתֶךָ",
+      "en": "Your Torah",
+      "prayer": "Second Blessing before Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing before Shema:1",
+      "order": 26,
+      "freq": 15,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "נָשִׂיחַ בְּחֻקֶּיךָ וְנִשְׂמַח בְּדִבְרֵי",
+        "after": "וּבְמִצְוֹתֶיךָ לְעוֹלָם וָעֶד: כִּי"
+      }
+    },
+    {
+      "id": "v:shema",
+      "type": "vocab",
+      "he": "שְׁמַע",
+      "en": "hear! listen! (command)",
+      "prayer": "Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:3",
+      "order": 27,
+      "freq": 21,
+      "root": "ש-מ-ע",
+      "partOfSpeech": "verb (imperative)",
+      "ctx": {
+        "before": "",
+        "after": "יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה",
+        "en": "Hear, Israel: Adonoy is our God, Adonoy is One."
+      }
     },
     {
       "id": "v:echad",
@@ -187,68 +461,32 @@
       "he": "אֶחָד",
       "en": "one; unique; alone",
       "prayer": "Shema",
-      "order": 18,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:3",
+      "order": 28,
+      "freq": 58,
       "root": "א-ח-ד",
-      "partOfSpeech": "number"
-    },
-    {
-      "id": "v:baruch",
-      "type": "vocab",
-      "he": "בָּרוּךְ",
-      "en": "blessed; praised; source of blessing",
-      "prayer": "Shema",
-      "order": 19,
-      "root": "ב-ר-ך",
-      "partOfSpeech": "passive participle"
-    },
-    {
-      "id": "v:shem",
-      "type": "vocab",
-      "he": "שֵׁם",
-      "en": "name",
-      "prayer": "Shema",
-      "order": 20,
-      "partOfSpeech": "noun"
-    },
-    {
-      "id": "v:kevod",
-      "type": "vocab",
-      "he": "כְּבוֹד",
-      "en": "the glory of; the honor of",
-      "prayer": "Shema",
-      "order": 21,
-      "root": "כ-ב-ד",
-      "partOfSpeech": "noun (construct)"
-    },
-    {
-      "id": "v:malchuto",
-      "type": "vocab",
-      "he": "מַלְכוּתוֹ",
-      "en": "His kingdom; His sovereignty",
-      "prayer": "Shema",
-      "order": 22,
-      "root": "מ-ל-ך",
-      "partOfSpeech": "noun + suffix"
-    },
-    {
-      "id": "v:leolam-vaed",
-      "type": "vocab",
-      "he": "לְעוֹלָם וָעֶד",
-      "en": "forever and ever",
-      "prayer": "Shema",
-      "order": 23,
-      "partOfSpeech": "phrase",
-      "notes": "עוֹלָם = world / eternity; עַד = until, ever."
+      "partOfSpeech": "number",
+      "ctx": {
+        "before": "יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה",
+        "after": "",
+        "en": "Hear, Israel: Adonoy is our God, Adonoy is One."
+      }
     },
     {
       "id": "v:veahavta",
       "type": "vocab",
-      "he": "וְאָהַבְתָּ",
+      "he": "וְאָהַבְתָּ",
       "en": "and you shall love",
       "prayer": "Shema",
-      "order": 24,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 29,
+      "freq": 4,
       "root": "א-ה-ב",
-      "partOfSpeech": "verb (vav-consecutive, 2nd m.s.)"
+      "partOfSpeech": "verb (vav-consecutive, 2nd m.s.)",
+      "ctx": {
+        "before": "",
+        "after": "אֵת יְהֹוָה אֱלֹהֶיךָ בְּכָל־"
+      }
     },
     {
       "id": "v:et",
@@ -256,8 +494,14 @@
       "he": "אֵת",
       "en": "(marks the definite direct object; not translated)",
       "prayer": "Shema",
-      "order": 25,
-      "partOfSpeech": "particle"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 30,
+      "freq": 12,
+      "partOfSpeech": "particle",
+      "ctx": {
+        "before": "וְאָהַבְתָּ",
+        "after": "יְהֹוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ"
+      }
     },
     {
       "id": "v:elohecha",
@@ -265,18 +509,30 @@
       "he": "אֱלֹהֶיךָ",
       "en": "your God",
       "prayer": "Shema",
-      "order": 26,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 31,
+      "freq": 24,
       "root": "א-ל-ה",
-      "partOfSpeech": "noun + suffix"
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "וְאָהַבְתָּ אֵת יְהֹוָה",
+        "after": "בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ"
+      }
     },
     {
       "id": "v:bechol",
       "type": "vocab",
-      "he": "בְּכָל",
+      "he": "בְּכָל",
       "en": "with all; with every",
       "prayer": "Shema",
-      "order": 27,
-      "partOfSpeech": "preposition + noun"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 32,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "וְאָהַבְתָּ אֵת יְהֹוָה אֱלֹהֶיךָ",
+        "after": "לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־"
+      }
     },
     {
       "id": "v:levavcha",
@@ -284,19 +540,31 @@
       "he": "לְבָבְךָ",
       "en": "your heart (mind, will and feelings)",
       "prayer": "Shema",
-      "order": 28,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 33,
+      "freq": 4,
       "root": "ל-ב-ב",
-      "partOfSpeech": "noun + suffix"
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֵת יְהֹוָה אֱלֹהֶיךָ בְּכָל־",
+        "after": "וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ:"
+      }
     },
     {
       "id": "v:nafshecha",
       "type": "vocab",
-      "he": "נַפְשְׁךָ",
+      "he": "נַפְשְׁךָ",
       "en": "your soul; your life; your whole being",
       "prayer": "Shema",
-      "order": 29,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 34,
+      "freq": 5,
       "root": "נ-פ-ש",
-      "partOfSpeech": "noun + suffix"
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֱלֹהֶיךָ בְּכָל־לְבָבְךָ וּבְכָל־",
+        "after": "וּבְכָל־מְאֹדֶךָ: וְהָיוּ הַדְּבָרִים"
+      }
     },
     {
       "id": "v:meodecha",
@@ -304,10 +572,16 @@
       "he": "מְאֹדֶךָ",
       "en": "your might; your resources (lit. your 'very much')",
       "prayer": "Shema",
-      "order": 30,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 35,
+      "freq": 4,
       "root": "מ-א-ד",
       "partOfSpeech": "noun + suffix",
-      "notes": "The Sages read it as 'your wealth'."
+      "notes": "The Sages read it as 'your wealth'.",
+      "ctx": {
+        "before": "לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־",
+        "after": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר"
+      }
     },
     {
       "id": "v:vehayu",
@@ -315,37 +589,46 @@
       "he": "וְהָיוּ",
       "en": "and (they) shall be",
       "prayer": "Shema",
-      "order": 31,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 36,
+      "freq": 12,
       "root": "ה-י-ה",
-      "partOfSpeech": "verb (vav-consecutive, 3rd pl.)"
+      "partOfSpeech": "verb (vav-consecutive, 3rd pl.)",
+      "ctx": {
+        "before": "וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ:",
+        "after": "הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי"
+      }
     },
     {
       "id": "v:hadevarim",
       "type": "vocab",
-      "he": "הַדְּבָרִים",
+      "he": "הַדְּבָרִים",
       "en": "the words; the things",
       "prayer": "Shema",
-      "order": 32,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 37,
+      "freq": 6,
       "root": "ד-ב-ר",
-      "partOfSpeech": "noun (pl.) with article"
+      "partOfSpeech": "noun (pl.) with article",
+      "ctx": {
+        "before": "נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ: וְהָיוּ",
+        "after": "הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ"
+      }
     },
     {
       "id": "v:haeleh",
       "type": "vocab",
-      "he": "הָאֵלֶּה",
+      "he": "הָאֵלֶּה",
       "en": "these",
       "prayer": "Shema",
-      "order": 33,
-      "partOfSpeech": "demonstrative"
-    },
-    {
-      "id": "v:asher",
-      "type": "vocab",
-      "he": "אֲשֶׁר",
-      "en": "that; which; who",
-      "prayer": "Shema",
-      "order": 34,
-      "partOfSpeech": "relative pronoun"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 38,
+      "freq": 5,
+      "partOfSpeech": "demonstrative",
+      "ctx": {
+        "before": "וּבְכָל־מְאֹדֶךָ: וְהָיוּ הַדְּבָרִים",
+        "after": "אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם"
+      }
     },
     {
       "id": "v:anochi",
@@ -353,19 +636,31 @@
       "he": "אָנֹכִי",
       "en": "I (emphatic, Biblical)",
       "prayer": "Shema",
-      "order": 35,
-      "partOfSpeech": "pronoun"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 39,
+      "freq": 14,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר",
+        "after": "מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ:"
+      }
     },
     {
       "id": "v:metzavcha",
       "type": "vocab",
-      "he": "מְצַוְּךָ",
+      "he": "מְצַוְּךָ",
       "en": "command you",
       "prayer": "Shema",
-      "order": 36,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 40,
+      "freq": 4,
       "root": "צ-ו-ה",
       "partOfSpeech": "verb (pi'el participle) + suffix",
-      "notes": "Same root as מִצְוָה (commandment)."
+      "notes": "Same root as מִצְוָה (commandment).",
+      "ctx": {
+        "before": "הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי",
+        "after": "הַיּוֹם עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם"
+      }
     },
     {
       "id": "v:hayom",
@@ -373,28 +668,31 @@
       "he": "הַיּוֹם",
       "en": "today; this day",
       "prayer": "Shema",
-      "order": 37,
-      "partOfSpeech": "noun with article"
-    },
-    {
-      "id": "v:al",
-      "type": "vocab",
-      "he": "עַל",
-      "en": "on; upon; about",
-      "prayer": "Shema",
-      "order": 38,
-      "partOfSpeech": "preposition"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 41,
+      "freq": 79,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ",
+        "after": "עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ"
+      }
     },
     {
       "id": "v:veshinantam",
       "type": "vocab",
-      "he": "וְשִׁנַּנְתָּם",
+      "he": "וְשִׁנַּנְתָּם",
       "en": "and you shall teach them diligently (repeat them sharply)",
       "prayer": "Shema",
-      "order": 39,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 42,
+      "freq": 4,
       "root": "ש-נ-ן",
       "partOfSpeech": "verb (pi'el) + suffix",
-      "notes": "Related to שֵׁן (tooth): to make sharp."
+      "notes": "Related to שֵׁן (tooth): to make sharp.",
+      "ctx": {
+        "before": "מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ:",
+        "after": "לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ"
+      }
     },
     {
       "id": "v:levanecha",
@@ -402,78 +700,126 @@
       "he": "לְבָנֶיךָ",
       "en": "to your children (lit. sons)",
       "prayer": "Shema",
-      "order": 40,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 43,
+      "freq": 7,
       "partOfSpeech": "noun + suffix",
-      "notes": "Singular: בֵּן (son)."
+      "notes": "Singular: בֵּן (son).",
+      "ctx": {
+        "before": "הַיּוֹם עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם",
+        "after": "וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ"
+      }
     },
     {
       "id": "v:vedibarta",
       "type": "vocab",
-      "he": "וְדִבַּרְתָּ",
+      "he": "וְדִבַּרְתָּ",
       "en": "and you shall speak",
       "prayer": "Shema",
-      "order": 41,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 44,
+      "freq": 4,
       "root": "ד-ב-ר",
-      "partOfSpeech": "verb (pi'el, vav-consecutive)"
+      "partOfSpeech": "verb (pi'el, vav-consecutive)",
+      "ctx": {
+        "before": "עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ",
+        "after": "בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ"
+      }
     },
     {
       "id": "v:bam",
       "type": "vocab",
-      "he": "בָּם",
+      "he": "בָּם",
       "en": "of them; in them",
       "prayer": "Shema",
-      "order": 42,
-      "partOfSpeech": "preposition + suffix"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 45,
+      "freq": 11,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ",
+        "after": "בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ"
+      }
     },
     {
       "id": "v:beshivtecha",
       "type": "vocab",
-      "he": "בְּשִׁבְתְּךָ",
+      "he": "בְּשִׁבְתְּךָ",
       "en": "when you sit",
       "prayer": "Shema",
-      "order": 43,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 46,
+      "freq": 7,
       "root": "י-ש-ב",
-      "partOfSpeech": "infinitive + suffix"
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם",
+        "after": "בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ"
+      }
     },
     {
       "id": "v:beveitecha",
       "type": "vocab",
-      "he": "בְּבֵיתֶךָ",
+      "he": "בְּבֵיתֶךָ",
       "en": "in your house",
       "prayer": "Shema",
-      "order": 44,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 47,
+      "freq": 7,
       "partOfSpeech": "noun + suffix",
-      "notes": "From בַּיִת (house)."
+      "notes": "From בַּיִת (house).",
+      "ctx": {
+        "before": "לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ",
+        "after": "וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ:"
+      }
     },
     {
       "id": "v:uvlechtecha",
       "type": "vocab",
-      "he": "וּבְלֶכְתְּךָ",
+      "he": "וּבְלֶכְתְּךָ",
       "en": "and when you walk / go",
       "prayer": "Shema",
-      "order": 45,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 48,
+      "freq": 7,
       "root": "ה-ל-ך",
-      "partOfSpeech": "infinitive + suffix"
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ",
+        "after": "בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם"
+      }
     },
     {
       "id": "v:vaderech",
       "type": "vocab",
-      "he": "בַדֶּרֶךְ",
+      "he": "בַדֶּרֶךְ",
       "en": "on the way; on the road",
       "prayer": "Shema",
-      "order": 46,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 49,
+      "freq": 11,
       "root": "ד-ר-ך",
-      "partOfSpeech": "noun with prefix"
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ",
+        "after": "וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת"
+      }
     },
     {
       "id": "v:uvshochbecha",
       "type": "vocab",
-      "he": "וּבְשָׁכְבְּךָ",
+      "he": "וּבְשָׁכְבְּךָ",
       "en": "and when you lie down",
       "prayer": "Shema",
-      "order": 47,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 50,
+      "freq": 7,
       "root": "ש-כ-ב",
-      "partOfSpeech": "infinitive + suffix"
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ",
+        "after": "וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת עַל־"
+      }
     },
     {
       "id": "v:uvkumecha",
@@ -481,19 +827,31 @@
       "he": "וּבְקוּמֶךָ",
       "en": "and when you rise up",
       "prayer": "Shema",
-      "order": 48,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 51,
+      "freq": 7,
       "root": "ק-ו-ם",
-      "partOfSpeech": "infinitive + suffix"
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ",
+        "after": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ"
+      }
     },
     {
       "id": "v:ukshartam",
       "type": "vocab",
-      "he": "וּקְשַׁרְתָּם",
+      "he": "וּקְשַׁרְתָּם",
       "en": "and you shall bind them",
       "prayer": "Shema",
-      "order": 49,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 52,
+      "freq": 5,
       "root": "ק-ש-ר",
-      "partOfSpeech": "verb + suffix"
+      "partOfSpeech": "verb + suffix",
+      "ctx": {
+        "before": "וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ:",
+        "after": "לְאוֹת עַל־יָדֶךָ וְהָיוּ"
+      }
     },
     {
       "id": "v:leot",
@@ -501,8 +859,14 @@
       "he": "לְאוֹת",
       "en": "as a sign",
       "prayer": "Shema",
-      "order": 50,
-      "partOfSpeech": "noun with prefix"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 53,
+      "freq": 13,
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם",
+        "after": "עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת"
+      }
     },
     {
       "id": "v:yadecha",
@@ -510,9 +874,15 @@
       "he": "יָדֶךָ",
       "en": "your hand; your arm",
       "prayer": "Shema",
-      "order": 51,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 54,
+      "freq": 13,
       "partOfSpeech": "noun + suffix",
-      "notes": "From יָד (hand)."
+      "notes": "From יָד (hand).",
+      "ctx": {
+        "before": "וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת עַל־",
+        "after": "וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ:"
+      }
     },
     {
       "id": "v:letotafot",
@@ -520,17 +890,14 @@
       "he": "לְטֹטָפֹת",
       "en": "as frontlets (the head tefillin)",
       "prayer": "Shema",
-      "order": 52,
-      "partOfSpeech": "noun (pl.) with prefix"
-    },
-    {
-      "id": "v:bein",
-      "type": "vocab",
-      "he": "בֵּין",
-      "en": "between",
-      "prayer": "Shema",
-      "order": 53,
-      "partOfSpeech": "preposition"
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 55,
+      "freq": 4,
+      "partOfSpeech": "noun (pl.) with prefix",
+      "ctx": {
+        "before": "לְאוֹת עַל־יָדֶךָ וְהָיוּ",
+        "after": "בֵּין עֵינֶיךָ: וּכְתַבְתָּם עַל־"
+      }
     },
     {
       "id": "v:einecha",
@@ -538,19 +905,31 @@
       "he": "עֵינֶיךָ",
       "en": "your eyes",
       "prayer": "Shema",
-      "order": 54,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 56,
+      "freq": 11,
       "partOfSpeech": "noun (dual) + suffix",
-      "notes": "From עַיִן (eye)."
+      "notes": "From עַיִן (eye).",
+      "ctx": {
+        "before": "יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין",
+        "after": "וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶךָ"
+      }
     },
     {
       "id": "v:uchtavtam",
       "type": "vocab",
-      "he": "וּכְתַבְתָּם",
+      "he": "וּכְתַבְתָּם",
       "en": "and you shall write them",
       "prayer": "Shema",
-      "order": 55,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 57,
+      "freq": 7,
       "root": "כ-ת-ב",
-      "partOfSpeech": "verb + suffix"
+      "partOfSpeech": "verb + suffix",
+      "ctx": {
+        "before": "וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ:",
+        "after": "עַל־מְזֻזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ:"
+      }
     },
     {
       "id": "v:mezuzot",
@@ -558,183 +937,552 @@
       "he": "מְזֻזוֹת",
       "en": "doorposts",
       "prayer": "Shema",
-      "order": 56,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 58,
+      "freq": 4,
       "partOfSpeech": "noun (pl.)",
-      "notes": "Singular: מְזוּזָה, also the name of the scroll on the doorpost."
+      "notes": "Singular: מְזוּזָה, also the name of the scroll on the doorpost.",
+      "ctx": {
+        "before": "בֵּין עֵינֶיךָ: וּכְתַבְתָּם עַל־",
+        "after": "בֵּיתֶךָ וּבִשְׁעָרֶיךָ:"
+      }
     },
     {
       "id": "v:uvisharecha",
       "type": "vocab",
-      "he": "וּבִשְׁעָרֶיךָ",
+      "he": "וּבִשְׁעָרֶיךָ",
       "en": "and on your gates",
       "prayer": "Shema",
-      "order": 57,
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:6",
+      "order": 59,
+      "freq": 7,
       "partOfSpeech": "noun (pl.) + suffix",
-      "notes": "From שַׁעַר (gate)."
+      "notes": "From שַׁעַר (gate).",
+      "ctx": {
+        "before": "וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶךָ",
+        "after": ""
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.0",
-      "type": "phrase",
-      "he": "וֶאֱמוּנָה כָּל־זֹאת וְקַיָּם עָלֵֽינוּ כִּי הוּא יְהֹוָה אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ:",
-      "en": "—and faithful is all this, and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people.",
+      "id": "w:לָהֶם",
+      "type": "vocab",
+      "he": "לָהֶם",
+      "en": "to them; for them",
+      "prayer": "Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:7",
+      "order": 60,
+      "freq": 24,
+      "ctx": {
+        "before": "וַעֲבַדְתֶּם אֱלֹהִים אֲחֵרִים וְהִשְׁתַּחֲוִיתֶם",
+        "after": "וְחָרָה אַף־יְהֹוָה בָּכֶם"
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:7",
+      "order": 61,
+      "freq": 137,
+      "ctx": {
+        "before": "דְּבָרַי אֵלֶּה עַל־לְבַבְכֶם",
+        "after": "נַפְשְׁכֶם וּקְשַׁרְתֶּם אֹתָם לְאוֹת"
+      }
+    },
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:7",
+      "order": 62,
+      "freq": 80,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "עַל־מְזוּזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ:",
+        "after": "יִרְבּוּ יְמֵיכֶם וִימֵי בְנֵיכֶם"
+      }
+    },
+    {
+      "id": "w:צִיצִת",
+      "type": "vocab",
+      "he": "צִיצִת",
+      "en": "tzitzit (fringes)",
+      "prayer": "Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:8",
+      "order": 63,
+      "freq": 7,
+      "ctx": {
+        "before": "וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם",
+        "after": "עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם"
+      }
+    },
+    {
+      "id": "v:ani",
+      "type": "vocab",
+      "he": "אֲנִי",
+      "en": "I",
+      "prayer": "Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Shema:8",
+      "order": 64,
+      "freq": 27,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם:",
+        "after": "יְהֹוָה אֱלֹהֵיכֶם אֲשֶׁר הוֹצֵאתִי"
+      }
+    },
+    {
+      "id": "v:hael",
+      "type": "vocab",
+      "he": "הָאֵל",
+      "en": "the God; the Mighty One",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 58
+      "order": 65,
+      "freq": 20,
+      "partOfSpeech": "noun with article",
+      "notes": "אֵל = God, mighty one.",
+      "ctx": {
+        "before": "הַגּוֹאֲלֵנוּ מִכַּף כָּל־הֶעָרִיצִים:",
+        "after": "הַנִּפְרָע לָנוּ מִצָּרֵינוּ וְהַמְשַׁלֵּם",
+        "en": "[He is] the Almighty Who exacts payment [punishment] from our oppressors, and brings retribution on all those who are enemies of our soul."
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.1",
-      "type": "phrase",
-      "he": "הַפּוֹדֵֽנוּ מִיַּד מְלָכִים מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ מִכַּף כָּל־הֶעָרִיצִים:",
-      "en": "[He] Who liberated us from the hand of kings, [is] our King, Who redeemed us from the grasp of all the tyrants.",
+      "id": "w:לָנוּ",
+      "type": "vocab",
+      "he": "לָנוּ",
+      "en": "to us",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 59
+      "order": 66,
+      "freq": 60,
+      "ctx": {
+        "before": "כָּל־הֶעָרִיצִים: הָאֵל הַנִּפְרָע",
+        "after": "מִצָּרֵינוּ וְהַמְשַׁלֵּם גְּמוּל לְכָל",
+        "en": "[He is] the Almighty Who exacts payment [punishment] from our oppressors, and brings retribution on all those who are enemies of our soul."
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.2",
-      "type": "phrase",
-      "he": "הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ וְהַמְשַׁלֵּם גְּמוּל לְכָל אֹיְבֵי נַפְשֵֽׁנוּ:",
-      "en": "[He is] the Almighty Who exacts payment [punishment] from our oppressors, and brings retribution on all those who are enemies of our soul.",
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 60
+      "order": 67,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "לָנוּ מִצָּרֵינוּ וְהַמְשַׁלֵּם גְּמוּל",
+        "after": "אֹיְבֵי נַפְשֵׁנוּ: הָעֹשֶׂה גְדוֹלוֹת",
+        "en": "[He is] the Almighty Who exacts payment [punishment] from our oppressors, and brings retribution on all those who are enemies of our soul."
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.3",
-      "type": "phrase",
-      "he": "הָעֹשֶׂה גְדוֹלוֹת עַד־אֵין חֵֽקֶר וְנִפְלָאוֹת עַד־אֵין מִסְפָּר:",
-      "en": "He does great things beyond comprehension, miracles and wonders without number.",
+      "id": "w:עֲלֵיהֶם",
+      "type": "vocab",
+      "he": "עֲלֵיהֶם",
+      "en": "over them",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 61
+      "order": 68,
+      "freq": 19,
+      "ctx": {
+        "before": "לִשְׁמוֹ: וּמַלְכוּתוֹ בְרָצוֹן קִבְּלוּ",
+        "after": "משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ",
+        "en": "And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:"
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.4",
-      "type": "phrase",
-      "he": "הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים וְלֹא־נָתַן לַמּוֹט רַגְלֵֽנוּ הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְבֵֽינוּ וַיָּֽרֶם קַרְנֵֽנוּ עַל כָּל־שׂוֹנְאֵֽינוּ:",
-      "en": "He sustains our soul in life and does not allow our feet to slip.",
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 62
+      "order": 69,
+      "freq": 62,
+      "ctx": {
+        "before": "עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל",
+        "after": "עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה",
+        "en": "And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:"
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.5",
-      "type": "phrase",
-      "he": "הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה אוֹתוֹת וּמוֹפְתִים בְּאַדְמַת בְּנֵי חָם:",
-      "en": "He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us.",
+      "id": "v:rabba",
+      "type": "vocab",
+      "he": "רַבָּה",
+      "en": "great; abundant",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 63
+      "order": 70,
+      "freq": 4,
+      "root": "ר-ב-ב",
+      "partOfSpeech": "adjective (fem.)",
+      "ctx": {
+        "before": "לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה",
+        "after": "וְאָמְרוּ כֻלָּם:",
+        "en": "And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:"
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.6",
-      "type": "phrase",
-      "he": "הַמַּכֶּה בְעֶבְרָתוֹ כָּל בְּכוֹרֵי מִצְרָֽיִם וַיּוֹצֵא אֶת־עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם:",
-      "en": "He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites.",
+      "id": "w:כֻלָּם",
+      "type": "vocab",
+      "he": "כֻּלָּם",
+      "en": "all of them",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 64
+      "order": 71,
+      "freq": 26,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְרוּ",
+        "after": "",
+        "en": "And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:"
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:1.7",
-      "type": "phrase",
-      "he": "הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף אֶת־רוֹדְפֵיהֶם וְאֶת־שׂוֹנְאֵיהֶם בִּתְהוֹמוֹת טִבַּע:",
-      "en": "He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting freedom.",
-      "prayer": "First Blessing after Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 65
-    },
-    {
-      "id": "maariv-shema:first-blessing-after-shema:1.8",
-      "type": "phrase",
-      "he": "וְרָאוּ בָנָיו גְּבוּרָתוֹ שִׁבְּחוּ וְהוֹדוּ לִשְׁמוֹ:",
-      "en": "He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths.",
-      "prayer": "First Blessing after Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 66
-    },
-    {
-      "id": "maariv-shema:first-blessing-after-shema:1.9",
-      "type": "phrase",
-      "he": "וּמַלְכוּתוֹ בְרָצוֹן קִבְּלוּ עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְרוּ כֻלָּם:",
-      "en": "And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:",
-      "prayer": "First Blessing after Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:2",
-      "order": 67
-    },
-    {
-      "id": "maariv-shema:first-blessing-after-shema:2",
-      "type": "phrase",
-      "he": "מִי כָמֹֽכָה בָּאֵלִם יְהֹוָה מִי כָּמֹֽכָה נֶאְדָּר בַּקֹּֽדֶשׁ נוֹרָא תְהִלֹּת עֹֽשֵׂה פֶֽלֶא: מַלְכוּתְךָ רָאוּ בָנֶֽיךָ בּוֹקֵֽעַ יָם לִפְנֵי משֶׁה זֶה אֵלִי עָנוּ וְאָמְרוּ:",
-      "en": "“Who is like You among the mighty, Adonoy! Who is like You? [You are] adorned in holiness, awesome in praise, performing wonders” Your children beheld Your sovereignty when You divided the sea before Moses. “This is my God,” they exclaimed, and declared,",
+      "id": "w:לִפְנֵי",
+      "type": "vocab",
+      "he": "לִפְנֵי",
+      "en": "before; in front of",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:3",
-      "order": 68
+      "order": 72,
+      "freq": 14,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "רָאוּ בָנֶיךָ בּוֹקֵעַ יָם",
+        "after": "משֶׁה זֶה אֵלִי עָנוּ"
+      }
     },
     {
-      "id": "maariv-shema:first-blessing-after-shema:3",
-      "type": "phrase",
-      "he": "יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: וְנֶאֱמַר כִּי־פָדָה יְהֹוָה אֶת יַעֲקֹב וּגְאָלוֹ מִיַּד חָזָק מִמֶּֽנּוּ. בָּרוּךְ אַתָּה יְהֹוָה גָּאַל יִשְׂרָאֵל:",
-      "en": "“Adonoy will reign forever and ever.” And it is said, “For Adonoy has liberated Jacob and redeemed him from a hand, mightier than his.” Blessed are You, Adonoy Who has redeemed Israel.",
+      "id": "v:yaakov",
+      "type": "vocab",
+      "he": "יַעֲקֹב",
+      "en": "Jacob",
       "prayer": "First Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, First Blessing after Shema:4",
-      "order": 69
+      "order": 73,
+      "freq": 25,
+      "partOfSpeech": "proper noun",
+      "notes": "Related to עָקֵב (heel).",
+      "ctx": {
+        "before": "כִּי־פָדָה יְהֹוָה אֶת",
+        "after": "וּגְאָלוֹ מִיַּד חָזָק מִמֶּנּוּ.",
+        "en": "“Adonoy will reign forever and ever.” And it is said, “For Adonoy has liberated Jacob and redeemed him from a hand, mightier than his.” Blessed are You, Adonoy Who has redeemed Israel."
+      }
     },
     {
-      "id": "maariv-shema:second-blessing-after-shema:1",
-      "type": "phrase",
-      "he": "הַשְׁכִּיבֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם וְהַעֲמִידֵֽנוּ מַלְכֵּֽנוּ לְחַיִּים וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ וְתַקְּנֵֽנוּ בְּעֵצָה טוֹבָה מִלְּפָנֶֽיךָ וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ וְהָגֵן בַּעֲדֵֽנוּ וְהָסֵר מֵעָלֵֽינוּ אוֹיֵב דֶּֽבֶר וְחֶֽרֶב וְרָעָב וְיָגוֹן וְהָסֵר שָׂטָן מִלְּפָנֵֽינוּ וּמֵאַחֲרֵֽינוּ וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ כִּי אֵל שׁוֹמְרֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה וּשְׁמוֹר צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם: בָּרוּךְ אַתָּה יְהֹוָה שׁוֹמֵר עַמּוֹ יִשְׂרָאֵל לָעַד:",
-      "en": "Adonoy our God; make us lie down in peace, our King, raise us again to life Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel; and deliver us for Your Name’s sake. Shield us, and remove from us enemies, pestilence, sword, famine and sorrow. Remove the adversary from before us and from behind us, and shelter us in the shadow of Your wings. For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King. Guard our going out and our coming in for life and peace for now forever. Blessed are You, Adonoy, Who guards His people Israel forever.",
+      "id": "w:מִלְּפָנֶיךָ",
+      "type": "vocab",
+      "he": "מִלְּפָנֶיךָ",
+      "en": "from before You; (it be Your will)",
       "prayer": "Second Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing after Shema:2",
-      "order": 70,
-      "long": true
+      "order": 74,
+      "freq": 24,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "שְׁלוֹמֶךָ וְתַקְּנֵנוּ בְּעֵצָה טוֹבָה",
+        "after": "וְהוֹשִׁיעֵנוּ לְמַעַן שְׁמֶךָ וְהָגֵן"
+      }
     },
     {
-      "id": "maariv-shema:third-blessing-after-shema:1",
-      "type": "phrase",
-      "he": "בָּרוּךְ יְהֹוָה לְעוֹלָם אָמֵן וְאָמֵן: בָּרוּךְ יְהֹוָה מִצִּיּוֹן שֹׁכֵן יְרוּשָׁלָֽםִ הַלְלוּיָהּ: בָּרוּךְ יְהֹוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ: וּבָרוּךְ שֵׁם כְּבוֹדוֹ לְעוֹלָם וְיִמָּלֵא כְבוֹדוֹ אֶת־כָּל־הָאָֽרֶץ אָמֵן וְאָמֵן: יְהִי כְבוֹד יְהֹוָה לְעוֹלָם יִשְׂמַח יְהֹוָה בְּמַעֲשָׂיו: יְהִי שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם: כִּי לֹא יִטּשׁ יְהֹוָה אֶת־עַמּוֹ בַּעֲבוּר שְׁמוֹ הַגָּדוֹל כִּי הוֹאִיל יְהֹוָה לַעֲשׂוֹת אֶתְכֶם לוֹ לְעָם: וַיַּרְא כָּל־הָעָם וַיִּפְּלוּ עַל פְּנֵיהֶם וַיֹּאמְרוּ יְהֹוָה הוּא הָאֱלֹהִים יְהֹוָה הוּא הָאֱלֹהִים: וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל כָּל־הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד: יְהִי־חַסְדְּךָ יְהֹוָה עָלֵֽינוּ כַּאֲשֶׁר יִחַֽלְנוּ לָךְ: הוֹשִׁיעֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ וְקַבְּצֵֽנוּ מִן־הַגּוֹיִם לְהוֹדוֹת לְשֵׁם קָדְשֶֽׁךָ לְהִשְׁתַּבֵּֽחַ בִּתְהִלָּתֶֽךָ: כָּל־גּוֹיִם אֲשֶׁר עָשִֽׂיתָ יָבֹֽאוּ וְיִשְׁתַּחֲווּ לְפָנֶֽיךָ אֲדֹנָי וִיכַבְּדוּ לִשְׁמֶֽךָ: כִּי־גָדוֹל אַתָּה וְעֹשֵׂה נִפְלָאוֹת אַתָּה אֱלֹהִים לְבַדֶּֽךָ: וַאֲנַֽחְנוּ עַמְּךָ וְצֹאן מַרְעִיתֶֽךָ נוֹדֶה לְּךָ לְעוֹלָם לְדוֹר וָדוֹר נְסַפֵּר תְּהִלָּתֶֽךָ: בָּרוּךְ יְהֹוָה בַּיּוֹם בָּרוּךְ יְהֹוָה בַּלָּֽיְלָה בָּרוּךְ יְהֹוָה בְּשָׁכְבֵֽנוּ בָּרוּךְ יְהֹוָה בְּקוּמֵֽנוּ: כִּי בְיָדְךָ נַפְשׁוֹת הַחַיִּים וְהַמֵּתִים אֲשֶׁר בְּיָדוֹ נֶֽפֶשׁ כָּל־חָי וְרֽוּחַ כָּל־בְּשַׂר־אִישׁ: בְּיָדְךָ אַפְקִיד רוּחִי פָּדִֽיתָה אוֹתִי יְהֹוָה אֵל אֱמֶת: אֱלֹהֵֽינוּ שֶׁבַּשָּׁמַֽיִם יַחֵד שִׁמְךָ וְקַיֵּם מַלְכוּתְךָ תָּמִיד וּמְלֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד:",
-      "en": "Blessed is Adonoy forever, Amein and Amein! Blessed is Adonoy from Zion Who dwells in Jerusalem, Praise God. Blessed is Adonoy, God, God of Israel Who alone performs wonders. Blessed is the Name of His glory forever and may His glory fill the whole earth; Amein and Amein! The Glory of Adonoy will endure forever; Adonoy will rejoice in His works. The Name of Adonoy will be blessed from now forever. For Adonoy will not cast off His people, for the sake of His great Name, because Adonoy has determined to make you His people. And all the people saw it and they fell on their faces, and proclaimed, “Adonoy, He is God! Adonoy, He is God!” And Adonoy will be King over the whole earth; on that day Adonoy will be One and His Name One. Adonoy, may Your kindness be upon us as we have hoped for You. Deliver us, Adonoy, our God, gather us from the nations to give thanks to Your Holy Name, to be extolled in Your praise. All the nations which You have made will come and bow down before You, my Master, and they will give honor to Your Name. For You are great and do wondrous things, You alone are God. And we, Your people, the sheep of Your pasture, will give thanks to You forever, from generation to generation we will recount Your praise. Blessed is Adonoy by day, Blessed is Adonoy by night, Blessed is Adonoy when we lie down, Blessed is Adonoy when we rise. For in Your hand are the souls of the living and the dead: [as it is written]: for in His hand is the soul of every living thing, and the spirit of every human being. In Your hand, I commit my spirit; You have liberated me Adonoy, Almighty of truth. Our God in heaven, reveal the unity of Your Name, preserve Your kingdom always and reign over us forever and ever.",
+      "id": "w:שְׁמֶךָ",
+      "type": "vocab",
+      "he": "שְׁמֶךָ",
+      "en": "Your name",
+      "prayer": "Second Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing after Shema:2",
+      "order": 75,
+      "freq": 34,
+      "ctx": {
+        "before": "טוֹבָה מִלְּפָנֶיךָ וְהוֹשִׁיעֵנוּ לְמַעַן",
+        "after": "וְהָגֵן בַּעֲדֵנוּ וְהָסֵר מֵעָלֵינוּ"
+      }
+    },
+    {
+      "id": "w:לָעַד",
+      "type": "vocab",
+      "he": "לָעַד",
+      "en": "forever",
+      "prayer": "Second Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Second Blessing after Shema:2",
+      "order": 76,
+      "freq": 13,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "יְהֹוָה שׁוֹמֵר עַמּוֹ יִשְׂרָאֵל",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:אָמֵן",
+      "type": "vocab",
+      "he": "אָמֵן",
+      "en": "amen; so be it; truly",
       "prayer": "Third Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
-      "order": 71,
-      "long": true
+      "order": 77,
+      "freq": 99,
+      "root": "א-מ-ן",
+      "ctx": {
+        "before": "בָּרוּךְ יְהֹוָה לְעוֹלָם",
+        "after": "וְאָמֵן: בָּרוּךְ יְהֹוָה מִצִּיּוֹן"
+      }
     },
     {
-      "id": "maariv-shema:third-blessing-after-shema:2.0",
-      "type": "phrase",
-      "he": "יִרְאוּ עֵינֵֽינוּ וְיִשְׂמַח לִבֵּֽנוּ וְתָגֵל נַפְשֵֽׁנוּ בִּישׁוּעָתְךָ בֶּאֱמֶת בֶּאֱמֹר לְצִיּוֹן מָלַךְ אֱלֹהָֽיִךְ:",
-      "en": "May our eyes behold, our heart rejoice, and our soul exalt in Your true deliverance, when it will be said to Zion:",
+      "id": "v:elohei",
+      "type": "vocab",
+      "he": "אֱלֹהֵי",
+      "en": "the God of",
       "prayer": "Third Blessing after Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:3",
-      "order": 72
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 78,
+      "freq": 38,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun (construct)",
+      "notes": "וֵאלֹהֵי = and the God of.",
+      "ctx": {
+        "before": "הַלְלוּיָהּ: בָּרוּךְ יְהֹוָה אֱלֹהִים",
+        "after": "יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ:"
+      }
     },
     {
-      "id": "maariv-shema:third-blessing-after-shema:2.1",
-      "type": "phrase",
-      "he": "יְהֹוָה מֶֽלֶךְ יְהֹוָה מָלָךְ יְהֹוָה יִמְלֹךְ לְעוֹלָם וָעֶד:",
-      "en": "“Your God has begun His reign.”",
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
       "prayer": "Third Blessing after Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:3",
-      "order": 73
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 79,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ: וּבָרוּךְ",
+        "after": "כְּבוֹדוֹ לְעוֹלָם וְיִמָּלֵא כְבוֹדוֹ"
+      }
     },
     {
-      "id": "maariv-shema:third-blessing-after-shema:2.2",
-      "type": "phrase",
-      "he": "כִּי הַמַּלְכוּת שֶׁלְּךָ הִיא וּלְעֽוֹלְמֵי עַד תִּמְלֹךְ בְּכָבוֹד כִּי אֵין לָֽנוּ מֶֽלֶךְ אֶלָּא אָֽתָּה:",
-      "en": "“Adonoy is King, Adonoy was King Adonoy will reign for ever and ever” For the kingdom is Yours and to all eternity, You will reign in glory; for we have no king except You.",
+      "id": "w:יְהִי",
+      "type": "vocab",
+      "he": "יְהִי",
+      "en": "may it be; let there be",
       "prayer": "Third Blessing after Shema",
-      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:3",
-      "order": 74
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 80,
+      "freq": 33,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "כָּל־הָאָרֶץ אָמֵן וְאָמֵן:",
+        "after": "כְבוֹד יְהֹוָה לְעוֹלָם יִשְׂמַח"
+      }
     },
     {
-      "id": "maariv-shema:third-blessing-after-shema:2.3",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ בִּכְבוֹדוֹ תָּמִיד יִמְלוֹךְ עָלֵֽינוּ לְעוֹלָם וָעֶד וְעַל כָּל מַעֲשָׂיו:",
-      "en": "Blessed are You, the King in His glory, will always reign over us forever and ever, and over all His creation.",
+      "id": "v:kevod",
+      "type": "vocab",
+      "he": "כְּבוֹד",
+      "en": "the glory of; the honor of",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 81,
+      "freq": 25,
+      "root": "כ-ב-ד",
+      "partOfSpeech": "noun (construct)",
+      "ctx": {
+        "before": "הָאָרֶץ אָמֵן וְאָמֵן: יְהִי",
+        "after": "יְהֹוָה לְעוֹלָם יִשְׂמַח יְהֹוָה"
+      }
+    },
+    {
+      "id": "v:hagadol",
+      "type": "vocab",
+      "he": "הַגָּדוֹל",
+      "en": "the great",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 82,
+      "freq": 24,
+      "root": "ג-ד-ל",
+      "partOfSpeech": "adjective with article",
+      "ctx": {
+        "before": "אֶת־עַמּוֹ בַּעֲבוּר שְׁמוֹ",
+        "after": "כִּי הוֹאִיל יְהֹוָה לַעֲשׂוֹת"
+      }
+    },
+    {
+      "id": "w:לַעֲשׂוֹת",
+      "type": "vocab",
+      "he": "לַעֲשׂוֹת",
+      "en": "to do; to act",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 83,
+      "freq": 9,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "הַגָּדוֹל כִּי הוֹאִיל יְהֹוָה",
+        "after": "אֶתְכֶם לוֹ לְעָם: וַיַּרְא"
+      }
+    },
+    {
+      "id": "w:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 84,
+      "freq": 62,
+      "ctx": {
+        "before": "הוֹשִׁיעֵנוּ יְהֹוָה אֱלֹהֵינוּ וְקַבְּצֵנוּ",
+        "after": "הַגּוֹיִם לְהוֹדוֹת לְשֵׁם קָדְשֶׁךָ"
+      }
+    },
+    {
+      "id": "w:לְשֵׁם",
+      "type": "vocab",
+      "he": "לְשֵׁם",
+      "en": "for the sake of",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 85,
+      "freq": 9,
+      "ctx": {
+        "before": "וְקַבְּצֵנוּ מִן־הַגּוֹיִם לְהוֹדוֹת",
+        "after": "קָדְשֶׁךָ לְהִשְׁתַּבֵּחַ בִּתְהִלָּתֶךָ: כָּל־"
+      }
+    },
+    {
+      "id": "v:lefanecha",
+      "type": "vocab",
+      "he": "לְפָנֶיךָ",
+      "en": "before You; in Your presence",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 86,
+      "freq": 53,
+      "root": "פ-נ-ה",
+      "partOfSpeech": "preposition + suffix",
+      "notes": "From פָּנִים (face): lit. 'to Your face'.",
+      "ctx": {
+        "before": "אֲשֶׁר עָשִׂיתָ יָבֹאוּ וְיִשְׁתַּחֲווּ",
+        "after": "אֲדֹנָי וִיכַבְּדוּ לִשְׁמֶךָ: כִּי־"
+      }
+    },
+    {
+      "id": "v:adonai",
+      "type": "vocab",
+      "he": "אֲדֹנָי",
+      "en": "my Lord; O Lord",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 87,
+      "freq": 28,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "עָשִׂיתָ יָבֹאוּ וְיִשְׁתַּחֲווּ לְפָנֶיךָ",
+        "after": "וִיכַבְּדוּ לִשְׁמֶךָ: כִּי־גָדוֹל"
+      }
+    },
+    {
+      "id": "v:tehilatecha",
+      "type": "vocab",
+      "he": "תְּהִלָּתֶךָ",
+      "en": "Your praise",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 88,
+      "freq": 7,
+      "root": "ה-ל-ל",
+      "partOfSpeech": "noun + suffix",
+      "notes": "Same root as הַלְלוּיָהּ and תְּהִלִּים (Psalms).",
+      "ctx": {
+        "before": "לְעוֹלָם לְדוֹר וָדוֹר נְסַפֵּר",
+        "after": "בָּרוּךְ יְהֹוָה בַּיּוֹם בָּרוּךְ"
+      }
+    },
+    {
+      "id": "w:אִישׁ",
+      "type": "vocab",
+      "he": "אִישׁ",
+      "en": "man; husband",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 89,
+      "freq": 7,
+      "ctx": {
+        "before": "חָי וְרוּחַ כָּל־בְּשַׂר־",
+        "after": "בְּיָדְךָ אַפְקִיד רוּחִי פָּדִיתָה"
+      }
+    },
+    {
+      "id": "w:רוּחִי",
+      "type": "vocab",
+      "he": "רוּחִי",
+      "en": "my spirit",
+      "prayer": "Third Blessing after Shema",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:2",
+      "order": 90,
+      "freq": 8,
+      "root": "ר-ו-ח",
+      "ctx": {
+        "before": "בְּשַׂר־אִישׁ: בְּיָדְךָ אַפְקִיד",
+        "after": "פָּדִיתָה אוֹתִי יְהֹוָה אֵל"
+      }
+    },
+    {
+      "id": "w:הִיא",
+      "type": "vocab",
+      "he": "הִיא",
+      "en": "she; it (fem.)",
       "prayer": "Third Blessing after Shema",
       "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Third Blessing after Shema:3",
-      "order": 75
+      "order": 91,
+      "freq": 14,
+      "ctx": {
+        "before": "וָעֶד: כִּי הַמַּלְכוּת שֶׁלְּךָ",
+        "after": "וּלְעוֹלְמֵי עַד תִּמְלֹךְ בְּכָבוֹד",
+        "en": "“Adonoy is King, Adonoy was King Adonoy will reign for ever and ever” For the kingdom is Yours and to all eternity, You will reign in glory; for we have no king except You."
+      }
+    },
+    {
+      "id": "w:בְרִיךְ",
+      "type": "vocab",
+      "he": "בְּרִיךְ",
+      "en": "blessed (Aramaic)",
+      "prayer": "Chatzi Kaddish",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Half Kaddish:5",
+      "order": 92,
+      "freq": 25,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
+        "after": "הוּא",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
+    },
+    {
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "Chatzi Kaddish",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Half Kaddish:6",
+      "order": 93,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "כָּל־( לְעֵלָּא לְעֵלָּא",
+        "after": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
     }
   ]
 }

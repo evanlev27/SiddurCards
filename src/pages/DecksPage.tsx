@@ -5,7 +5,7 @@ import { StreakHero } from '../components/StreakHero';
 import { collectCards } from '../data';
 import { useSettings } from '../db/repo';
 import { useCatalog, useNewLeft, useProgress, useStudyAll } from '../hooks';
-import { countCards, inMode, studyCount } from '../lib/counts';
+import { countCards, deckMode, inMode, studyCount } from '../lib/counts';
 import { dayKey } from '../lib/dates';
 
 export default function DecksPage() {
@@ -21,7 +21,7 @@ export default function DecksPage() {
     const m = new Map<string, ReturnType<typeof countCards>>();
     if (cat)
       for (const d of cat.decks.values()) {
-        const mode = settings.deckModes[d.id] ?? 'both';
+        const mode = deckMode(d.cards, settings.deckModes[d.id]);
         m.set(d.id, countCards(collectCards(cat, [d]).filter((c) => inMode(c, mode)), progress, today));
       }
     return m;

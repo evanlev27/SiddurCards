@@ -3,47 +3,737 @@
   "serviceId": "berachot",
   "title": "Common Blessings",
   "prayers": [
-    "Blessings Before Eating",
-    "Blessings on Mitzvot",
-    "Traveler's Prayer"
+    "Barachot Rishonot",
+    "Al Hamichyah",
+    "Borei Nefashot",
+    "Blessings on Sights Sounds and Smells",
+    "Birkhot Hamitzvot",
+    "Tefillat HaDerech",
+    "Havinenu"
   ],
   "cards": [
     {
-      "id": "berachot-common:barachot-rishonot:0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ עַל נְטִילַת יָדָים:",
-      "en": "Praised are You, Lord our God, Ruler of the universe, who made us holy with the Divine commandments and commanded us regarding the washing of hands.",
-      "prayer": "Blessings Before Eating",
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Barachot Rishonot",
       "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
-      "order": 0
+      "order": 0,
+      "freq": 246,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle",
+      "ctx": {
+        "before": "",
+        "after": "אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ"
+      }
     },
     {
-      "id": "berachot-common:barachot-rishonot:1",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ:",
-      "en": "Praised are you, Lord our G-d, Ruler of the universe, who brings forth bread from the earth.",
-      "prayer": "Blessings Before Eating",
-      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:2",
-      "order": 1
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 1,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "בָּרוּךְ",
+        "after": "יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם"
+      }
     },
     {
-      "id": "berachot-common:birkhot-hamitzvot:8",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לִקְבֹּעַ מְזוּזָה:",
-      "en": "Blessed are You, Lord our God, King of the Universe, who sanctified us with His commandments and commanded us to affix the mezuzah.",
-      "prayer": "Blessings on Mitzvot",
-      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:9",
-      "order": 2
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 2,
+      "freq": 203,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְיָ",
+        "after": "מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ"
+      }
     },
     {
-      "id": "berachot-common:tefillat-haderech:0",
-      "type": "phrase",
-      "he": "יְהִי רָצוֹן מִלְפָנֶיךָ יי אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתּוֹלִיכֵנוּ לְשָׁלוֹם וְתַצְעִידֵנוּ לְשָׁלוֹם וְתַדְרִיכֵנוּ לְשָׁלוֹם, וְתִסְמְכֵנוּ לְשָׁלוֹם, וְתַגִּיעֵנוּ לִמְחוֹז חֶפְצֵנוּ לְחַיִּים וּלְשִׂמְחָה וּלְשָׁלוֹם. ( וְתַחְזִירֵנוּ לְשָׁלוֹם) וְתַצִּילֵנוּ מִכַּף כָּל אוֹיֵב וְאוֹרֵב וְלִסְטִים וְחַיּוֹת רָעוֹת בַּדֶּרֶךְ, וּמִכָּל מִינֵי פֻּרְעָנֻיּוֹת הַמִּתְרַגְּשׁוֹת לָבוֹא לָעוֹלָם, וְתִתְּנֵנוּ לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רֹאֵינוּ, כִּי אל שׁוֹמֵעַ תְּפִלָּה וְתַחֲנוּן אַתָּה. בָּרוּךְ אַתָּה יי שׁוֹמֵעַ תְּפִלָּה:",
-      "en": "May it be Your will, Eternal One, our God and the God of our ancestors, that You lead us toward peace, support our footsteps towards peace, guide us toward peace, and make us reach our desired destination, for life, joy, and peace. May You rescue us from the hand of every foe, ambush, bandits and wild animals along the way, and from all manner of punishments that assemble to come to Earth. May You send blessing in our every handiwork, and grant us peace, kindness, and mercy in your eyes and in the eyes of all who see us. May You hear the sound of our supplication, because You are the God who hears prayer and supplications. Blessed are You, Eternal One, who hears prayer.",
-      "prayer": "Traveler's Prayer",
-      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "id": "v:melech",
+      "type": "vocab",
+      "he": "מֶלֶךְ",
+      "en": "king",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
       "order": 3,
-      "long": true
+      "freq": 127,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְיָ אֱלֹהֵינוּ",
+        "after": "הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו,"
+      }
+    },
+    {
+      "id": "w:הָעוֹלָם",
+      "type": "vocab",
+      "he": "הָעוֹלָם",
+      "en": "the world; the universe",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 4,
+      "freq": 73,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "אַתָּה יְיָ אֱלֹהֵינוּ מֶלֶךְ",
+        "after": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ"
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 5,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "יְיָ אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם",
+        "after": "קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ עַל"
+      }
+    },
+    {
+      "id": "w:קִדְּשָׁנוּ",
+      "type": "vocab",
+      "he": "קִדְּשָׁנוּ",
+      "en": "(who) sanctified us; made us holy",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 6,
+      "freq": 13,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר",
+        "after": "בְּמִצְוֹתָיו, וְצִוָּנוּ עַל נְטִילַת"
+      }
+    },
+    {
+      "id": "w:בְמִצְוֹתָיו",
+      "type": "vocab",
+      "he": "בְּמִצְוֹתָיו",
+      "en": "with His commandments",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 7,
+      "freq": 13,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ",
+        "after": "וְצִוָּנוּ עַל נְטִילַת יָדָים:"
+      }
+    },
+    {
+      "id": "w:וְצִוָּנוּ",
+      "type": "vocab",
+      "he": "וְצִוָּנוּ",
+      "en": "and commanded us",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 8,
+      "freq": 14,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו,",
+        "after": "עַל נְטִילַת יָדָים:"
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 9,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ",
+        "after": "נְטִילַת יָדָים:"
+      }
+    },
+    {
+      "id": "w:נְטִילַת",
+      "type": "vocab",
+      "he": "נְטִילַת",
+      "en": "washing of; lifting of (hands)",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 10,
+      "freq": 2,
+      "root": "נ-ט-ל",
+      "ctx": {
+        "before": "קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ עַל",
+        "after": "יָדָים:"
+      }
+    },
+    {
+      "id": "w:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from",
+      "prayer": "Barachot Rishonot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:2",
+      "order": 11,
+      "freq": 62,
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם הַמּוֹצִיא לֶחֶם",
+        "after": "הָאָרֶץ:"
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Al Hamichyah",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah:2",
+      "order": 12,
+      "freq": 137,
+      "ctx": {
+        "before": "עַל הַמִּחְיָה",
+        "after": "הַכַּלְכָּלָה"
+      }
+    },
+    {
+      "id": "w:נָא",
+      "type": "vocab",
+      "he": "נָא",
+      "en": "please; now",
+      "prayer": "Al Hamichyah",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah:5",
+      "order": 13,
+      "freq": 19,
+      "ctx": {
+        "before": "מִפִּרְיָהּ וְלִשְׂבּוֹעַ מִטּוּבָהּ. רַחֵם",
+        "after": "יְיָ אֱלֹהֵינוּ עַל יִשְׂרָאֵל"
+      }
+    },
+    {
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
+      "prayer": "Al Hamichyah",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah:5",
+      "order": 14,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "(נָא) יְיָ אֱלֹהֵינוּ עַל",
+        "after": "עַמֶּךָ וְעַל יְרוּשָׁלַיִם עִירֶךָ"
+      }
+    },
+    {
+      "id": "w:כְבוֹדֶךָ",
+      "type": "vocab",
+      "he": "כְבוֹדֶךָ",
+      "en": "Your glory",
+      "prayer": "Al Hamichyah",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah:5",
+      "order": 15,
+      "freq": 5,
+      "root": "כ-ב-ד",
+      "ctx": {
+        "before": "עִירֶךָ וְעַל צִיּוֹן מִשְׁכַּן",
+        "after": "וְעַל מִזְבְּחֶךָ, וְעַל הֵיכָלֶךָ."
+      }
+    },
+    {
+      "id": "w:הַזֶּה",
+      "type": "vocab",
+      "he": "הַזֶּה",
+      "en": "this; the this",
+      "prayer": "Al Hamichyah",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah:5",
+      "order": 16,
+      "freq": 51,
+      "ctx": {
+        "before": "וּרְצֵה וְהַחֲלִיצֵנוּ בְּיוֹם הַשַׁבָּת",
+        "after": "וְזָכְרֵנוּ לְטוֹבָה בְּיוֹם רֹאשׁ"
+      }
+    },
+    {
+      "id": "w:טוֹב",
+      "type": "vocab",
+      "he": "טוֹב",
+      "en": "good",
+      "prayer": "Al Hamichyah",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Al Hamichyah:5",
+      "order": 17,
+      "freq": 36,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "חַג עֲצֶרֶת הַזֶּה, בְּיוֹם",
+        "after": "מִקְרָא קֹדֶשׁ הַזֶּה. כִּי"
+      }
+    },
+    {
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Borei Nefashot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Brachot Achronot, Borei Nefashot:5",
+      "order": 18,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "נְפָשׁוֹת רַבּוֹת וְחֶסְרוֹנָן עַל",
+        "after": "מַה שֶׁבָּרָאתָּ לְהַחֲיוֹת בָּהֶם"
+      }
+    },
+    {
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Blessings on Sights Sounds and Smells",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Blessings on Sights Sounds and Smells:9",
+      "order": 19,
+      "freq": 284,
+      "ctx": {
+        "before": "אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, שֶׁעָשֹה",
+        "after": "הָיַּם הַגָּדוֹל:"
+      }
+    },
+    {
+      "id": "v:hagadol",
+      "type": "vocab",
+      "he": "הַגָּדוֹל",
+      "en": "the great",
+      "prayer": "Blessings on Sights Sounds and Smells",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Blessings on Sights Sounds and Smells:9",
+      "order": 20,
+      "freq": 24,
+      "root": "ג-ד-ל",
+      "partOfSpeech": "adjective with article",
+      "ctx": {
+        "before": "הָעוֹלָם, שֶׁעָשֹה אֶת הָיַּם",
+        "after": ""
+      }
+    },
+    {
+      "id": "v:vekayam",
+      "type": "vocab",
+      "he": "וְקַיָּם",
+      "en": "and enduring; everlasting; ever-existing",
+      "prayer": "Blessings on Sights Sounds and Smells",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Blessings on Sights Sounds and Smells:11",
+      "order": 21,
+      "freq": 12,
+      "root": "ק-ו-ם",
+      "partOfSpeech": "adjective",
+      "notes": "וְ = and.",
+      "ctx": {
+        "before": "זוֹכֵר הַבְּרִית וְנֶאֱמָן בְּרִיתוֹ",
+        "after": "בַּמַאֲמָרוֹ:"
+      }
+    },
+    {
+      "id": "w:בוֹ",
+      "type": "vocab",
+      "he": "בּוֹ",
+      "en": "in him; in it",
+      "prayer": "Birkhot Hamitzvot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:11",
+      "order": 22,
+      "freq": 30,
+      "ctx": {
+        "before": "הַשַּׁעַר לַיֹיָ, צַדִּיקִים יָבֹאוּ",
+        "after": ""
+      }
+    },
+    {
+      "id": "v:adonai",
+      "type": "vocab",
+      "he": "אֲדֹנָי",
+      "en": "my Lord; O Lord",
+      "prayer": "Birkhot Hamitzvot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:33",
+      "order": 23,
+      "freq": 28,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "\"וִיהִי נֹעַם",
+        "after": "אֱ-לֹהֵינוּ עָלֵינוּ, וּמַעֲשֹה יָדֵינוּ"
+      }
+    },
+    {
+      "id": "w:וּבָרָא",
+      "type": "vocab",
+      "he": "וּבָרָא",
+      "en": "and created",
+      "prayer": "Birkhot Hamitzvot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:35",
+      "order": 24,
+      "freq": 2,
+      "root": "ב-ר-א",
+      "ctx": {
+        "before": "שֶׁלֹּא חִסֵּר בְּעוֹלָמוֹ כְּלוּם,",
+        "after": "בוֹ בְּרִיּוֹת טוֹבוֹת וְאִילָנוֹת"
+      }
+    },
+    {
+      "id": "w:אָדָם",
+      "type": "vocab",
+      "he": "אָדָם",
+      "en": "person; man",
+      "prayer": "Birkhot Hamitzvot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:35",
+      "order": 25,
+      "freq": 22,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "טוֹבוֹת, לֵהָנוֹת בָּהֶם בְּנֵי",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:יְהִי",
+      "type": "vocab",
+      "he": "יְהִי",
+      "en": "may it be; let there be",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 26,
+      "freq": 33,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "",
+        "after": "רָצוֹן מִלְפָנֶיךָ יי אֱלֹהֵינוּ"
+      }
+    },
+    {
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 27,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "יְהִי",
+        "after": "מִלְפָנֶיךָ יי אֱלֹהֵינוּ וֵאלֹהֵי"
+      }
+    },
+    {
+      "id": "w:וֵאלֹהֵי",
+      "type": "vocab",
+      "he": "וֵאלֹהֵי",
+      "en": "and God of",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 28,
+      "freq": 40,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "רָצוֹן מִלְפָנֶיךָ יי אֱלֹהֵינוּ",
+        "after": "אֲבוֹתֵינוּ, שֶׁתּוֹלִיכֵנוּ לְשָׁלוֹם וְתַצְעִידֵנוּ"
+      }
+    },
+    {
+      "id": "v:avoteinu",
+      "type": "vocab",
+      "he": "אֲבוֹתֵינוּ",
+      "en": "our fathers; our ancestors",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 29,
+      "freq": 49,
+      "partOfSpeech": "noun (pl.) + suffix",
+      "notes": "From אָב (father).",
+      "ctx": {
+        "before": "מִלְפָנֶיךָ יי אֱלֹהֵינוּ וֵאלֹהֵי",
+        "after": "שֶׁתּוֹלִיכֵנוּ לְשָׁלוֹם וְתַצְעִידֵנוּ לְשָׁלוֹם"
+      }
+    },
+    {
+      "id": "v:vaderech",
+      "type": "vocab",
+      "he": "בַדֶּרֶךְ",
+      "en": "on the way; on the road",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 30,
+      "freq": 11,
+      "root": "ד-ר-ך",
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "וְאוֹרֵב וְלִסְטִים וְחַיּוֹת רָעוֹת",
+        "after": "וּמִכָּל מִינֵי פֻּרְעָנֻיּוֹת הַמִּתְרַגְּשׁוֹת"
+      }
+    },
+    {
+      "id": "w:לָעוֹלָם",
+      "type": "vocab",
+      "he": "לָעוֹלָם",
+      "en": "for the world; forever",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 31,
+      "freq": 5,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "מִינֵי פֻּרְעָנֻיּוֹת הַמִּתְרַגְּשׁוֹת לָבוֹא",
+        "after": "וְתִתְּנֵנוּ לְחֵן וּלְחֶסֶד וּלְרַחֲמִים"
+      }
+    },
+    {
+      "id": "w:תְפִלָּה",
+      "type": "vocab",
+      "he": "תְּפִלָּה",
+      "en": "prayer",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 32,
+      "freq": 6,
+      "root": "פ-ל-ל",
+      "ctx": {
+        "before": "רֹאֵינוּ, כִּי אל שׁוֹמֵעַ",
+        "after": "וְתַחֲנוּן אַתָּה. בָּרוּךְ אַתָּה"
+      }
+    },
+    {
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:2",
+      "order": 33,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "מַלְאָכָיו יְצַוֶּה לָךְ לִשְׁמָרְךָ",
+        "after": "דְרָכֶיךָ: יי יִשְׁמָר צֵאתְךָ"
+      }
+    },
+    {
+      "id": "v:yaakov",
+      "type": "vocab",
+      "he": "יַעֲקֹב",
+      "en": "Jacob",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:3",
+      "order": 34,
+      "freq": 25,
+      "partOfSpeech": "proper noun",
+      "notes": "Related to עָקֵב (heel).",
+      "ctx": {
+        "before": "בוֹ מַלְאֲכֵי אֱלֹהִים. וַיֹּאמֶר",
+        "after": "כַּאֲשֶׁר רָאָם : מַחֲנֵה"
+      }
+    },
+    {
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:3",
+      "order": 35,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "מַחֲנֵה אֱלֹהִים זֶה, וַיִּקְרָא",
+        "after": "הַמָּקוֹם הַהוּא מַחֲנָיִם."
+      }
+    },
+    {
+      "id": "w:יְבָרֶכְךָ",
+      "type": "vocab",
+      "he": "יְבָרֶכְךָ",
+      "en": "may (He) bless you",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:4",
+      "order": 36,
+      "freq": 6,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "",
+        "after": "יי וְיִשְׁמְרֶךָ:"
+      }
+    },
+    {
+      "id": "w:וְיִשְׁמְרֶךָ",
+      "type": "vocab",
+      "he": "וְיִשְׁמְרֶךָ",
+      "en": "and guard you",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:4",
+      "order": 37,
+      "freq": 4,
+      "root": "ש-מ-ר",
+      "ctx": {
+        "before": "יְבָרֶכְךָ יי",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:יָאֵר",
+      "type": "vocab",
+      "he": "יָאֵר",
+      "en": "may (He) shine; illuminate",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:5",
+      "order": 38,
+      "freq": 6,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "",
+        "after": "יי פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ:"
+      }
+    },
+    {
+      "id": "w:פָנָיו",
+      "type": "vocab",
+      "he": "פָּנָיו",
+      "en": "His face; His countenance",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:5",
+      "order": 39,
+      "freq": 13,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "יָאֵר יי",
+        "after": "אֵלֶיךָ וִיחֻנֶּךָּ:"
+      }
+    },
+    {
+      "id": "w:אֵלֶיךָ",
+      "type": "vocab",
+      "he": "אֵלֶיךָ",
+      "en": "to you; toward you",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:5",
+      "order": 40,
+      "freq": 30,
+      "ctx": {
+        "before": "יָאֵר יי פָּנָיו",
+        "after": "וִיחֻנֶּךָּ:"
+      }
+    },
+    {
+      "id": "w:וִיחֻנֶּךָּ",
+      "type": "vocab",
+      "he": "וִיחֻנֶּךָּ",
+      "en": "and be gracious to you",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:5",
+      "order": 41,
+      "freq": 4,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "יָאֵר יי פָּנָיו אֵלֶיךָ",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:יִשָּׂא",
+      "type": "vocab",
+      "he": "יִשָּׂא",
+      "en": "may (He) lift up; turn",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:6",
+      "order": 42,
+      "freq": 8,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "",
+        "after": "יי פָּנָיו אֵלֶיךָ וְיָשֵׂם"
+      }
+    },
+    {
+      "id": "w:וְיָשֵׂם",
+      "type": "vocab",
+      "he": "וְיָשֵׂם",
+      "en": "and may (He) place; grant",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:6",
+      "order": 43,
+      "freq": 6,
+      "root": "ש-י-ם",
+      "ctx": {
+        "before": "יִשָּׂא יי פָּנָיו אֵלֶיךָ",
+        "after": "לְךָ שָׁלוֹם:"
+      }
+    },
+    {
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:6",
+      "order": 44,
+      "freq": 62,
+      "ctx": {
+        "before": "יי פָּנָיו אֵלֶיךָ וְיָשֵׂם",
+        "after": "שָׁלוֹם:"
+      }
+    },
+    {
+      "id": "w:שָׁלוֹם",
+      "type": "vocab",
+      "he": "שָׁלוֹם",
+      "en": "peace; wholeness",
+      "prayer": "Tefillat HaDerech",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:6",
+      "order": 45,
+      "freq": 58,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:לָנוּ",
+      "type": "vocab",
+      "he": "לָנוּ",
+      "en": "to us",
+      "prayer": "Havinenu",
+      "ref": "Siddur Ashkenaz, Berachot, Havinenu:3",
+      "order": 46,
+      "freq": 60,
+      "ctx": {
+        "before": "וְתִסְלַח",
+        "after": "לִהְיוֹת גְּאוּלִים,",
+        "en": "and forgive us, so that we may be redeemed,"
+      }
+    },
+    {
+      "id": "v:yadecha",
+      "type": "vocab",
+      "he": "יָדֶךָ",
+      "en": "your hand; your arm",
+      "prayer": "Havinenu",
+      "ref": "Siddur Ashkenaz, Berachot, Havinenu:8",
+      "order": 47,
+      "freq": 13,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From יָד (hand).",
+      "ctx": {
+        "before": "וְעַל הַרְשָׁעִים תָּנִיף",
+        "after": "",
+        "en": "and may Thy Hand be upon the wicked to humble them,"
+      }
     }
   ]
 }

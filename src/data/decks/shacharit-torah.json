@@ -1,0 +1,862 @@
+{
+  "id": "shacharit-torah",
+  "serviceId": "shacharit",
+  "title": "Torah Reading",
+  "prayers": [
+    "El Erech Appayim",
+    "Vayehi Binsoa",
+    "Berich Shmei",
+    "Lekha Hashem",
+    "Av Harachamim",
+    "Vetigaleh Veteraeh",
+    "Birkat HaTorah",
+    "Birkat Hagomel",
+    "Raising the Torah",
+    "Yehalelu",
+    "LeDavid Mizmor",
+    "Uvenucho Yomar"
+  ],
+  "cards": [
+    {
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
+      "prayer": "El Erech Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, El Erech Appayim:2",
+      "order": 0,
+      "freq": 759,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "אַל בְּאַפְּךָ תוֹכִיחֵנוּ: חוּסָה",
+        "after": "עַל עַמֶּךָ וְהוֹשִׁיעֵנוּ מִכָּל־",
+        "en": "Adonoy, spare Your people and deliver us from all evil."
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "El Erech Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, El Erech Appayim:2",
+      "order": 1,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "בְּאַפְּךָ תוֹכִיחֵנוּ: חוּסָה יְהֹוָה",
+        "after": "עַמֶּךָ וְהוֹשִׁיעֵנוּ מִכָּל־רָע:",
+        "en": "Adonoy, spare Your people and deliver us from all evil."
+      }
+    },
+    {
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "El Erech Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, El Erech Appayim:2",
+      "order": 2,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "יְהֹוָה עַל עַמֶּךָ וְהוֹשִׁיעֵנוּ",
+        "after": "רָע: חָטָאנוּ לְךָ אָדוֹן",
+        "en": "Adonoy, spare Your people and deliver us from all evil."
+      }
+    },
+    {
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
+      "prayer": "El Erech Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, El Erech Appayim:2",
+      "order": 3,
+      "freq": 62,
+      "ctx": {
+        "before": "וְהוֹשִׁיעֵנוּ מִכָּל־רָע: חָטָאנוּ",
+        "after": "אָדוֹן סְלַח נָא כְּרוֹב",
+        "en": "We have sinned against You, Master, forgive us, please, in keeping with Your abundant mercy, Almighty."
+      }
+    },
+    {
+      "id": "w:נָא",
+      "type": "vocab",
+      "he": "נָא",
+      "en": "please; now",
+      "prayer": "El Erech Appayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, El Erech Appayim:2",
+      "order": 4,
+      "freq": 19,
+      "ctx": {
+        "before": "חָטָאנוּ לְךָ אָדוֹן סְלַח",
+        "after": "כְּרוֹב רַחֲמֶיךָ אֵל:",
+        "en": "We have sinned against You, Master, forgive us, please, in keeping with Your abundant mercy, Almighty."
+      }
+    },
+    {
+      "id": "w:תוֹרָה",
+      "type": "vocab",
+      "he": "תּוֹרָה",
+      "en": "Torah; teaching",
+      "prayer": "Vayehi Binsoa",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vayehi Binsoa:3",
+      "order": 5,
+      "freq": 13,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "מִפָּנֶיךָ: כִּי מִצִּיּוֹן תֵּצֵא",
+        "after": "וּדְבַר יְהֹוָה מִירוּשָׁלָםִ: בָּרוּךְ",
+        "en": "For from Zion will go forth the Torah, and the word of Adonoy from Jerusalem."
+      }
+    },
+    {
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Vayehi Binsoa",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vayehi Binsoa:3",
+      "order": 6,
+      "freq": 246,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle",
+      "ctx": {
+        "before": "תוֹרָה וּדְבַר יְהֹוָה מִירוּשָׁלָםִ:",
+        "after": "שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל",
+        "en": "Blessed is He Who gave the Torah to His people Israel in His holiness."
+      }
+    },
+    {
+      "id": "w:לְעַמּוֹ",
+      "type": "vocab",
+      "he": "לְעַמּוֹ",
+      "en": "to His people",
+      "prayer": "Vayehi Binsoa",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vayehi Binsoa:3",
+      "order": 7,
+      "freq": 17,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "מִירוּשָׁלָםִ: בָּרוּךְ שֶׁנָּתַן תּוֹרָה",
+        "after": "יִשְׂרָאֵל בִּקְדֻשָּׁתוֹ:",
+        "en": "Blessed is He Who gave the Torah to His people Israel in His holiness."
+      }
+    },
+    {
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
+      "prayer": "Vayehi Binsoa",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vayehi Binsoa:3",
+      "order": 8,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "בָּרוּךְ שֶׁנָּתַן תּוֹרָה לְעַמּוֹ",
+        "after": "בִּקְדֻשָּׁתוֹ:",
+        "en": "Blessed is He Who gave the Torah to His people Israel in His holiness."
+      }
+    },
+    {
+      "id": "w:בְרִיךְ",
+      "type": "vocab",
+      "he": "בְּרִיךְ",
+      "en": "blessed (Aramaic)",
+      "prayer": "Berich Shmei",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Berich Shmei:2",
+      "order": 9,
+      "freq": 25,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "",
+        "after": "שְׁמֵהּ דְּמָרֵא עָלְמָא. בְּרִיךְ"
+      }
+    },
+    {
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Berich Shmei",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Berich Shmei:2",
+      "order": 10,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "עָלַי וּלְמִנְטַר יָתִי וְיַת־",
+        "after": "דִּי־לִי וְדִי־לְעַמָּךְ"
+      }
+    },
+    {
+      "id": "w:הִיא",
+      "type": "vocab",
+      "he": "הִיא",
+      "en": "she; it (fem.)",
+      "prayer": "Berich Shmei",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Berich Shmei:2",
+      "order": 11,
+      "freq": 14,
+      "ctx": {
+        "before": "עַל־מַלְכַיָּא וּמַלְכוּתָא דִּילָךְ",
+        "after": "אֲנָא עַבְדָּא דְקֻדְשָׁא בְּרִיךְ"
+      }
+    },
+    {
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
+      "prayer": "Berich Shmei",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Berich Shmei:2",
+      "order": 12,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "קַמֵּהּ וּמִקַּמֵּי דִּיקַר אוֹרַיְתֵהּ",
+        "after": "עִדָּן וְעִדָּן. לָא עַל־"
+      }
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "Lekha Hashem",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Lekha Hashem:2",
+      "order": 13,
+      "freq": 40,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name).",
+      "ctx": {
+        "before": "גַּדְּלוּ לַיהוָֹה אִתִּי וּנְרוֹמְמָה",
+        "after": "יַחְדָּו:",
+        "en": "Declare the greatness of Adonoy, with me. and let us exalt His Name together."
+      }
+    },
+    {
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Lekha Hashem",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Lekha Hashem:3",
+      "order": 14,
+      "freq": 203,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "לְכֹל לְרֹאשׁ: רוֹמְמוּ יְהֹוָה",
+        "after": "וְהִשְׁתַּחֲווּ לַהֲדֹם רַגְלָיו קָדוֹשׁ",
+        "en": "Exalt Adonoy, our God, and prostrate yourselves at His footstool, Holy is He."
+      }
+    },
+    {
+      "id": "w:אָב",
+      "type": "vocab",
+      "he": "אָב",
+      "en": "father",
+      "prayer": "Av Harachamim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Av Harachamim:1",
+      "order": 15,
+      "freq": 7,
+      "ctx": {
+        "before": "",
+        "after": "הָרַחֲמִים הוּא יְרַחֵם עַם"
+      }
+    },
+    {
+      "id": "w:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from",
+      "prayer": "Av Harachamim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Av Harachamim:1",
+      "order": 16,
+      "freq": 62,
+      "ctx": {
+        "before": "בְּרִית אֵיתָנִים, וְיַצִּיל נַפְשׁוֹתֵינוּ",
+        "after": "הַשָּׁעוֹת הָרָעוֹת, וְיִגְעַר בְּיֵצֶר"
+      }
+    },
+    {
+      "id": "v:malchuto",
+      "type": "vocab",
+      "he": "מַלְכוּתוֹ",
+      "en": "His kingdom; His sovereignty",
+      "prayer": "Vetigaleh Veteraeh",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh:2",
+      "order": 17,
+      "freq": 10,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "וְתִגָּלֶה וְתֵרָאֶה",
+        "after": "עָלֵינוּ בִּזְמַן קָרוֹב וְיָחוֹן"
+      }
+    },
+    {
+      "id": "w:בֵית",
+      "type": "vocab",
+      "he": "בֵּית",
+      "en": "house of",
+      "prayer": "Vetigaleh Veteraeh",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh:2",
+      "order": 18,
+      "freq": 52,
+      "ctx": {
+        "before": "וְיָחוֹן פְּלֵטָתֵנוּ וּפְלֵטַת עַמּוֹ",
+        "after": "יִשְׂרָאֵל לְחֵן וּלְחֶסֶד וּלְרַחֲמִים"
+      }
+    },
+    {
+      "id": "w:אָמֵן",
+      "type": "vocab",
+      "he": "אָמֵן",
+      "en": "amen; so be it; truly",
+      "prayer": "Vetigaleh Veteraeh",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh:2",
+      "order": 19,
+      "freq": 99,
+      "root": "א-מ-ן",
+      "ctx": {
+        "before": "וּלְחֶסֶד וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר",
+        "after": "הַכֹּל הָבוּ גֹדֶל לֵאלֺהֵינוּ"
+      }
+    },
+    {
+      "id": "v:hakol",
+      "type": "vocab",
+      "he": "הַכֹּל",
+      "en": "everything; all",
+      "prayer": "Vetigaleh Veteraeh",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh:2",
+      "order": 20,
+      "freq": 13,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "וּלְרַחֲמִים וּלְרָצוֹן וְנֹאמַר אָמֵן,",
+        "after": "הָבוּ גֹדֶל לֵאלֺהֵינוּ וּתְנוּ"
+      }
+    },
+    {
+      "id": "v:hayom",
+      "type": "vocab",
+      "he": "הַיּוֹם",
+      "en": "today; this day",
+      "prayer": "Vetigaleh Veteraeh",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Removing the Torah from Ark, Vetigaleh Veteraeh:4",
+      "order": 21,
+      "freq": 79,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "בַּיהוָֹה אֱלֺהֵיכֶם חַיִּים כֻּלְּכֶם",
+        "after": "",
+        "en": "And you who cling to Adonoy, Your God, are all alive today."
+      }
+    },
+    {
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:2",
+      "order": 22,
+      "freq": 284,
+      "ctx": {
+        "before": "בָּרְכוּ",
+        "after": "יְהֹוָה הַמְּבֹרָךְ:",
+        "en": "Blessed Adonoy, who is blessed."
+      }
+    },
+    {
+      "id": "w:לְעוֹלָם",
+      "type": "vocab",
+      "he": "לְעוֹלָם",
+      "en": "forever; to eternity",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:4",
+      "order": 23,
+      "freq": 89,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ",
+        "after": "וָעֶד:",
+        "en": "Blessed is Adonoy, Who is blessed, forever and ever."
+      }
+    },
+    {
+      "id": "w:וָעֶד",
+      "type": "vocab",
+      "he": "וָעֶד",
+      "en": "and ever",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:4",
+      "order": 24,
+      "freq": 57,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם",
+        "after": "",
+        "en": "Blessed is Adonoy, Who is blessed, forever and ever."
+      }
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 25,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "בָּרוּךְ",
+        "after": "יְהֹוָה אֱלֺהֵינוּ מֶלֶךְ הָעוֹלָם",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "v:melech",
+      "type": "vocab",
+      "he": "מֶלֶךְ",
+      "en": "king",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 26,
+      "freq": 127,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֺהֵינוּ",
+        "after": "הָעוֹלָם אֲשֶׁר בָּחַר בָּנוּ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:הָעוֹלָם",
+      "type": "vocab",
+      "he": "הָעוֹלָם",
+      "en": "the world; the universe",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 27,
+      "freq": 73,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה אֱלֺהֵינוּ מֶלֶךְ",
+        "after": "אֲשֶׁר בָּחַר בָּנוּ מִכָּל",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 28,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֺהֵינוּ מֶלֶךְ הָעוֹלָם",
+        "after": "בָּחַר בָּנוּ מִכָּל הָעַמִּים",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:בָחַר",
+      "type": "vocab",
+      "he": "בָּחַר",
+      "en": "chose",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 29,
+      "freq": 4,
+      "root": "ב-ח-ר",
+      "ctx": {
+        "before": "אֱלֺהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר",
+        "after": "בָּנוּ מִכָּל הָעַמִּים וְנָתַן",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:בָנוּ",
+      "type": "vocab",
+      "he": "בָּנוּ",
+      "en": "us (chose us)",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 30,
+      "freq": 18,
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם אֲשֶׁר בָּחַר",
+        "after": "מִכָּל הָעַמִּים וְנָתַן לָנוּ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:הָעַמִּים",
+      "type": "vocab",
+      "he": "הָעַמִּים",
+      "en": "the peoples; the nations",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 31,
+      "freq": 5,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "אֲשֶׁר בָּחַר בָּנוּ מִכָּל",
+        "after": "וְנָתַן לָנוּ אֶת תּוֹרָתוֹ:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:וְנָתַן",
+      "type": "vocab",
+      "he": "וְנָתַן",
+      "en": "and gave",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 32,
+      "freq": 4,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "בָּחַר בָּנוּ מִכָּל הָעַמִּים",
+        "after": "לָנוּ אֶת תּוֹרָתוֹ: בָּרוּךְ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:לָנוּ",
+      "type": "vocab",
+      "he": "לָנוּ",
+      "en": "to us",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 33,
+      "freq": 60,
+      "ctx": {
+        "before": "בָּנוּ מִכָּל הָעַמִּים וְנָתַן",
+        "after": "אֶת תּוֹרָתוֹ: בָּרוּךְ אַתָּה",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:תוֹרָתוֹ",
+      "type": "vocab",
+      "he": "תּוֹרָתוֹ",
+      "en": "His Torah",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 34,
+      "freq": 2,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "הָעַמִּים וְנָתַן לָנוּ אֶת",
+        "after": "בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:נוֹתֵן",
+      "type": "vocab",
+      "he": "נוֹתֵן",
+      "en": "giver of; gives",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 35,
+      "freq": 10,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "תּוֹרָתוֹ: בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "הַתּוֹרָה:",
+        "en": "Blessed are You, Adonoy, Giver of the Torah."
+      }
+    },
+    {
+      "id": "w:הַתּוֹרָה",
+      "type": "vocab",
+      "he": "הַתּוֹרָה",
+      "en": "the Torah",
+      "prayer": "Birkat HaTorah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat HaTorah:6",
+      "order": 36,
+      "freq": 7,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן",
+        "after": "",
+        "en": "Blessed are You, Adonoy, Giver of the Torah."
+      }
+    },
+    {
+      "id": "w:טוֹב",
+      "type": "vocab",
+      "he": "טוֹב",
+      "en": "good",
+      "prayer": "Birkat Hagomel",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat Hagomel:2",
+      "order": 37,
+      "freq": 36,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "לְחַיָּבִים טוֹבוֹת שֶׁגְּמָלַנִי כָּל",
+        "after": "",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who bestows goodness upon the guilty, Who has bestowed every goodness upon me."
+      }
+    },
+    {
+      "id": "w:סֶלָה",
+      "type": "vocab",
+      "he": "סֶלָה",
+      "en": "Selah (liturgical affirmation: forever)",
+      "prayer": "Birkat Hagomel",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Birkat Hagomel:3",
+      "order": 38,
+      "freq": 35,
+      "ctx": {
+        "before": "הוּא יִגְמָלְךָ כָּל־טוֹב",
+        "after": "",
+        "en": "The congregation responds: He Who has bestowed goodness upon you, may He bestow every goodness upon you, forever."
+      }
+    },
+    {
+      "id": "w:לִפְנֵי",
+      "type": "vocab",
+      "he": "לִפְנֵי",
+      "en": "before; in front of",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:2",
+      "order": 39,
+      "freq": 14,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "הַתּוֹרָה אֲשֶׁר שָׂם משֶׁה",
+        "after": "בְּנֵי יִשְׂרָאֵל עַל פִּי",
+        "en": "This is the Torah which Moses placed before the children of Israel at Adonoy’s command by the hand of Moses."
+      }
+    },
+    {
+      "id": "w:בָהּ",
+      "type": "vocab",
+      "he": "בָּהּ",
+      "en": "on it; in it (fem.)",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:3",
+      "order": 40,
+      "freq": 19,
+      "ctx": {
+        "before": "עֵץ חַיִּים הִיא לַמַּחֲזִיקִים",
+        "after": "וְתוֹמְכֶיהָ מְאֻשָּׁר: דְּרָכֶיהָ דַּרְכֵי",
+        "en": "It is a tree of life to those who grasp to it, and those who support it are fortunate."
+      }
+    },
+    {
+      "id": "w:שָׁלוֹם",
+      "type": "vocab",
+      "he": "שָׁלוֹם",
+      "en": "peace; wholeness",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:3",
+      "order": 41,
+      "freq": 58,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "דַּרְכֵי נֹעַם וְכָל נְתִיבוֹתֶיהָ",
+        "after": "אֹרֶךְ יָמִים בִּימִינָהּ בִּשְׂמֹאלָהּ",
+        "en": "Its ways are ways of pleasantness, and all its paths are peace."
+      }
+    },
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:3",
+      "order": 42,
+      "freq": 80,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "עשֶׁר וְכָבוֹד: יְהֹוָה חָפֵץ",
+        "after": "צִדְקוֹ יַגְדִּיל תּוֹרָה וְיַאְדִּיר:",
+        "en": "Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it."
+      }
+    },
+    {
+      "id": "w:יְהִי",
+      "type": "vocab",
+      "he": "יְהִי",
+      "en": "may it be; let there be",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:5",
+      "order": 43,
+      "freq": 33,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "",
+        "after": "רָצוֹן מִלִּפְנֵי אָבִינוּ שֶׁבַּשָּׁמַיִם",
+        "en": "May it be the will of our Father in heaven to establish the House of our lives and restore His Divine Presence to our midst, speedily in our days, and let us say Amein."
+      }
+    },
+    {
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:5",
+      "order": 44,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "יְהִי",
+        "after": "מִלִּפְנֵי אָבִינוּ שֶׁבַּשָּׁמַיִם לְכוֹנֵן",
+        "en": "May it be the will of our Father in heaven to establish the House of our lives and restore His Divine Presence to our midst, speedily in our days, and let us say Amein."
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:6",
+      "order": 45,
+      "freq": 137,
+      "ctx": {
+        "before": "אָבִינוּ שֶׁבַּשָּׁמַיִם לְרַחֵם עָלֵינוּ",
+        "after": "פְּלֵטָתֵנוּ וְלִמְנֹעַ מַשְׁחִית וּמַגֵּפָה"
+      }
+    },
+    {
+      "id": "v:bein",
+      "type": "vocab",
+      "he": "בֵּין",
+      "en": "between",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:9",
+      "order": 46,
+      "freq": 39,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "הַנְּתוּנִים בַּצָּרָה וּבַשִּׁבְיָה הָעוֹמְדִים",
+        "after": "בַּיָּם וּבֵין בַּיַּבָּשָׁה הַמָּקוֹם"
+      }
+    },
+    {
+      "id": "w:עֲלֵיהֶם",
+      "type": "vocab",
+      "he": "עֲלֵיהֶם",
+      "en": "over them",
+      "prayer": "Raising the Torah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Raising the Torah:9",
+      "order": 47,
+      "freq": 19,
+      "ctx": {
+        "before": "וּבֵין בַּיַּבָּשָׁה הַמָּקוֹם יְרַחֵם",
+        "after": "וְיוֹצִיאֵם מִצָּרָה לִרְוָחָה וּמֵאֲפֵלָה"
+      }
+    },
+    {
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
+      "prayer": "Yehalelu",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, Yehalelu:2",
+      "order": 48,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "יְהַלְלוּ אֶת־",
+        "after": "יְהֹוָה כִּי־נִשְׂגָּב שְׁמוֹ",
+        "en": "They will praise the Name of Adonoy for His Name alone is exalted."
+      }
+    },
+    {
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
+      "prayer": "Yehalelu",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, Yehalelu:3",
+      "order": 49,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "וַיָּרֶם קֶרֶן לְעַמּוֹ תְּהִלָּה",
+        "after": "חֲסִידָיו לִבְנֵי יִשְׂרָאֵל עַם",
+        "en": "He will raise the might of His people, [which is] praise for all His pious ones, for the children of Israel, the people near to Him. Praise God."
+      }
+    },
+    {
+      "id": "w:נַפְשִׁי",
+      "type": "vocab",
+      "he": "נַפְשִׁי",
+      "en": "my soul",
+      "prayer": "LeDavid Mizmor",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, LeDavid Mizmor:1",
+      "order": 50,
+      "freq": 22,
+      "root": "נ-פ-ש",
+      "ctx": {
+        "before": "אֲשֶׁר לֺא נָשָׂא לַשָּׁוְא",
+        "after": "וְלֺא נִשְׁבַּע לְמִרְמָה: יִשָּׂא"
+      }
+    },
+    {
+      "id": "w:יִשָּׂא",
+      "type": "vocab",
+      "he": "יִשָּׂא",
+      "en": "may (He) lift up; turn",
+      "prayer": "LeDavid Mizmor",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, LeDavid Mizmor:1",
+      "order": 51,
+      "freq": 8,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "נַפְשִׁי וְלֺא נִשְׁבַּע לְמִרְמָה:",
+        "after": "בְרָכָה מֵאֵת יְהֹוָה וּצְדָקָה"
+      }
+    },
+    {
+      "id": "v:yaakov",
+      "type": "vocab",
+      "he": "יַעֲקֹב",
+      "en": "Jacob",
+      "prayer": "LeDavid Mizmor",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, LeDavid Mizmor:1",
+      "order": 52,
+      "freq": 25,
+      "partOfSpeech": "proper noun",
+      "notes": "Related to עָקֵב (heel).",
+      "ctx": {
+        "before": "דּוֹר דּוֹרְשָׁיו מְבַקְשֵׁי פָנֶיךָ",
+        "after": "סֶלָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם"
+      }
+    },
+    {
+      "id": "w:אֵלֶיךָ",
+      "type": "vocab",
+      "he": "אֵלֶיךָ",
+      "en": "to you; toward you",
+      "prayer": "Uvenucho Yomar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Returning Sefer to Aron, Uvenucho Yomar:1",
+      "order": 53,
+      "freq": 30,
+      "ctx": {
+        "before": "נְתִיבוֹתֶיהָ שָׁלוֹם: הֲשִׁיבֵנוּ יְהֹוָה",
+        "after": "וְנָשׁוּבָה חַדֵּשׁ יָמֵינוּ כְּקֶדֶם:",
+        "en": "Cause us to return to you, Adonoy, and we shall return; renew our days as of old."
+      }
+    }
+  ]
+}

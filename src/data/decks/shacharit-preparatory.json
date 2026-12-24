@@ -7,50 +7,37 @@
     "Netilat Yadayim",
     "Asher Yatzar",
     "Elokai Neshama",
+    "Tzitzit",
     "Torah Blessings",
+    "Torah Study",
+    "Tallit",
+    "Tefillin",
     "Ma Tovu",
     "Adon Olam",
     "Yigdal",
-    "Morning Blessings (Birkot HaShachar)"
+    "Morning Blessings",
+    "Akedah",
+    "Sovereignty of Heaven",
+    "Ketoret"
   ],
   "cards": [
-    {
-      "id": "shacharit-preparatory:modeh-ani:0",
-      "type": "phrase",
-      "he": "מוֹדֶה אֲנִי לְפָנֶֽיךָ מֶֽלֶךְ חַי וְקַיָּם שֶׁהֶחֱזַֽרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה, רַבָּה אֱמוּנָתֶֽךָ:",
-      "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness.",
-      "prayer": "Modeh Ani",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
-      "order": 0
-    },
-    {
-      "id": "shacharit-preparatory:modeh-ani:1.0",
-      "type": "phrase",
-      "he": "רֵאשִׁית חָכְמָה יִרְאַת יְהֹוָה, שֵֽׂכֶל טוֹב לְכָל־עֹשֵׂיהֶם, תְּהִלָּתוֹ עוֹמֶֽדֶת לָעַד:",
-      "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever.",
-      "prayer": "Modeh Ani",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
-      "order": 1
-    },
-    {
-      "id": "shacharit-preparatory:modeh-ani:1.1",
-      "type": "phrase",
-      "he": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:",
-      "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever.",
-      "prayer": "Modeh Ani",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
-      "order": 2
-    },
     {
       "id": "v:modeh",
       "type": "vocab",
       "he": "מוֹדֶה",
       "en": "give thanks; acknowledge (I, masc.)",
       "prayer": "Modeh Ani",
-      "order": 3,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 0,
+      "freq": 2,
       "root": "י-ד-ה",
       "partOfSpeech": "verb (hif'il participle)",
-      "notes": "A woman says מוֹדָה. Same root as תּוֹדָה (thanks)."
+      "notes": "A woman says מוֹדָה. Same root as תּוֹדָה (thanks).",
+      "ctx": {
+        "before": "",
+        "after": "אֲנִי לְפָנֶיךָ מֶלֶךְ חַי",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:ani",
@@ -58,8 +45,15 @@
       "he": "אֲנִי",
       "en": "I",
       "prayer": "Modeh Ani",
-      "order": 4,
-      "partOfSpeech": "pronoun"
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 1,
+      "freq": 27,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "מוֹדֶה",
+        "after": "לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:lefanecha",
@@ -67,10 +61,17 @@
       "he": "לְפָנֶיךָ",
       "en": "before You; in Your presence",
       "prayer": "Modeh Ani",
-      "order": 5,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 2,
+      "freq": 53,
       "root": "פ-נ-ה",
       "partOfSpeech": "preposition + suffix",
-      "notes": "From פָּנִים (face): lit. 'to Your face'."
+      "notes": "From פָּנִים (face): lit. 'to Your face'.",
+      "ctx": {
+        "before": "מוֹדֶה אֲנִי",
+        "after": "מֶלֶךְ חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:melech",
@@ -78,9 +79,16 @@
       "he": "מֶלֶךְ",
       "en": "king",
       "prayer": "Modeh Ani",
-      "order": 6,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 3,
+      "freq": 127,
       "root": "מ-ל-ך",
-      "partOfSpeech": "noun"
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "מוֹדֶה אֲנִי לְפָנֶיךָ",
+        "after": "חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:chai",
@@ -88,71 +96,120 @@
       "he": "חַי",
       "en": "living; alive",
       "prayer": "Modeh Ani",
-      "order": 7,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 4,
+      "freq": 15,
       "root": "ח-י-ה",
-      "partOfSpeech": "adjective"
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "מוֹדֶה אֲנִי לְפָנֶיךָ מֶלֶךְ",
+        "after": "וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:vekayam",
       "type": "vocab",
-      "he": "וְקַיָּם",
+      "he": "וְקַיָּם",
       "en": "and enduring; everlasting; ever-existing",
       "prayer": "Modeh Ani",
-      "order": 8,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 5,
+      "freq": 12,
       "root": "ק-ו-ם",
       "partOfSpeech": "adjective",
-      "notes": "וְ = and."
+      "notes": "וְ = and.",
+      "ctx": {
+        "before": "אֲנִי לְפָנֶיךָ מֶלֶךְ חַי",
+        "after": "שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה,",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:shehechezarta",
       "type": "vocab",
-      "he": "שֶׁהֶחֱזַרְתָּ",
+      "he": "שֶׁהֶחֱזַרְתָּ",
       "en": "for You have returned; You restored",
       "prayer": "Modeh Ani",
-      "order": 9,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 6,
+      "freq": 1,
       "root": "ח-ז-ר",
       "partOfSpeech": "verb (hif'il, past, 2nd m.s.)",
-      "notes": "שֶׁ = that / for."
+      "notes": "שֶׁ = that / for.",
+      "ctx": {
+        "before": "לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם",
+        "after": "בִּי נִשְׁמָתִי בְּחֶמְלָה, רַבָּה",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:bi",
       "type": "vocab",
-      "he": "בִּי",
+      "he": "בִּי",
       "en": "in me; within me",
       "prayer": "Modeh Ani",
-      "order": 10,
-      "partOfSpeech": "preposition + suffix"
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 7,
+      "freq": 10,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "מֶלֶךְ חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ",
+        "after": "נִשְׁמָתִי בְּחֶמְלָה, רַבָּה אֱמוּנָתֶךָ:",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:nishmati",
       "type": "vocab",
-      "he": "נִשְׁמָתִי",
+      "he": "נִשְׁמָתִי",
       "en": "my soul",
       "prayer": "Modeh Ani",
-      "order": 11,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 8,
+      "freq": 2,
       "root": "נ-ש-ם",
       "partOfSpeech": "noun + suffix",
-      "notes": "Related to נְשִׁימָה (breath)."
+      "notes": "Related to נְשִׁימָה (breath).",
+      "ctx": {
+        "before": "חַי וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי",
+        "after": "בְּחֶמְלָה, רַבָּה אֱמוּנָתֶךָ:",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:bechemla",
       "type": "vocab",
-      "he": "בְּחֶמְלָה",
+      "he": "בְּחֶמְלָה",
       "en": "with compassion; mercifully",
       "prayer": "Modeh Ani",
-      "order": 12,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 9,
+      "freq": 1,
       "root": "ח-מ-ל",
-      "partOfSpeech": "noun with prefix"
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "וְקַיָּם שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי",
+        "after": "רַבָּה אֱמוּנָתֶךָ:",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:rabba",
       "type": "vocab",
-      "he": "רַבָּה",
+      "he": "רַבָּה",
       "en": "great; abundant",
       "prayer": "Modeh Ani",
-      "order": 13,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 10,
+      "freq": 4,
       "root": "ר-ב-ב",
-      "partOfSpeech": "adjective (fem.)"
+      "partOfSpeech": "adjective (fem.)",
+      "ctx": {
+        "before": "שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה,",
+        "after": "אֱמוּנָתֶךָ:",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
       "id": "v:emunatecha",
@@ -160,492 +217,4685 @@
       "he": "אֱמוּנָתֶךָ",
       "en": "Your faithfulness",
       "prayer": "Modeh Ani",
-      "order": 14,
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:1",
+      "order": 11,
+      "freq": 1,
       "root": "א-מ-ן",
       "partOfSpeech": "noun + suffix",
-      "notes": "Same root as אָמֵן (amen)."
+      "notes": "Same root as אָמֵן (amen).",
+      "ctx": {
+        "before": "בִּי נִשְׁמָתִי בְּחֶמְלָה, רַבָּה",
+        "after": "",
+        "en": "I give thanks to You living and everlasting King for You have restored my soul with mercy. Great is Your faithfulness."
+      }
     },
     {
-      "id": "shacharit-preparatory:netilat-yadayim:0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל נְטִילַת יָדָֽיִם:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands.",
+      "id": "w:רֵאשִׁית",
+      "type": "vocab",
+      "he": "רֵאשִׁית",
+      "en": "beginning of; first",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 12,
+      "freq": 4,
+      "root": "ר-א-ש",
+      "ctx": {
+        "before": "",
+        "after": "חָכְמָה יִרְאַת יְהֹוָה, שֵׂכֶל",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:חָכְמָה",
+      "type": "vocab",
+      "he": "חָכְמָה",
+      "en": "wisdom",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 13,
+      "freq": 1,
+      "root": "ח-כ-ם",
+      "ctx": {
+        "before": "רֵאשִׁית",
+        "after": "יִרְאַת יְהֹוָה, שֵׂכֶל טוֹב",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:יִרְאַת",
+      "type": "vocab",
+      "he": "יִרְאַת",
+      "en": "fear of; awe of",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 14,
+      "freq": 2,
+      "root": "י-ר-א",
+      "ctx": {
+        "before": "רֵאשִׁית חָכְמָה",
+        "after": "יְהֹוָה, שֵׂכֶל טוֹב לְכָל־",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 15,
+      "freq": 759,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "רֵאשִׁית חָכְמָה יִרְאַת",
+        "after": "שֵׂכֶל טוֹב לְכָל־עֹשֵׂיהֶם,",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:שֵׂכֶל",
+      "type": "vocab",
+      "he": "שֵׂכֶל",
+      "en": "understanding; good sense",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 16,
+      "freq": 1,
+      "root": "ש-כ-ל",
+      "ctx": {
+        "before": "רֵאשִׁית חָכְמָה יִרְאַת יְהֹוָה,",
+        "after": "טוֹב לְכָל־עֹשֵׂיהֶם, תְּהִלָּתוֹ",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:טוֹב",
+      "type": "vocab",
+      "he": "טוֹב",
+      "en": "good",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 17,
+      "freq": 36,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "חָכְמָה יִרְאַת יְהֹוָה, שֵׂכֶל",
+        "after": "לְכָל־עֹשֵׂיהֶם, תְּהִלָּתוֹ עוֹמֶדֶת",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 18,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "יִרְאַת יְהֹוָה, שֵׂכֶל טוֹב",
+        "after": "עֹשֵׂיהֶם, תְּהִלָּתוֹ עוֹמֶדֶת לָעַד:",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:עֹשֵׂיהֶם",
+      "type": "vocab",
+      "he": "עֹשֵׂיהֶם",
+      "en": "those who do them; who perform them",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 19,
+      "freq": 1,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "יְהֹוָה, שֵׂכֶל טוֹב לְכָל־",
+        "after": "תְּהִלָּתוֹ עוֹמֶדֶת לָעַד: בָּרוּךְ",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:תְהִלָּתוֹ",
+      "type": "vocab",
+      "he": "תְּהִלָּתוֹ",
+      "en": "His praise",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 20,
+      "freq": 3,
+      "root": "ה-ל-ל",
+      "ctx": {
+        "before": "שֵׂכֶל טוֹב לְכָל־עֹשֵׂיהֶם,",
+        "after": "עוֹמֶדֶת לָעַד: בָּרוּךְ שֵׁם",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:עוֹמֶדֶת",
+      "type": "vocab",
+      "he": "עוֹמֶדֶת",
+      "en": "stands; endures (fem.)",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 21,
+      "freq": 1,
+      "root": "ע-מ-ד",
+      "ctx": {
+        "before": "טוֹב לְכָל־עֹשֵׂיהֶם, תְּהִלָּתוֹ",
+        "after": "לָעַד: בָּרוּךְ שֵׁם כְּבוֹד",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "w:לָעַד",
+      "type": "vocab",
+      "he": "לָעַד",
+      "en": "forever",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 22,
+      "freq": 13,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "לְכָל־עֹשֵׂיהֶם, תְּהִלָּתוֹ עוֹמֶדֶת",
+        "after": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ",
+        "en": "The beginning of wisdom is fear of Adonoy, good understanding to all who perform [His commandments], His praise endures forever."
+      }
+    },
+    {
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 23,
+      "freq": 246,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle",
+      "ctx": {
+        "before": "עֹשֵׂיהֶם, תְּהִלָּתוֹ עוֹמֶדֶת לָעַד:",
+        "after": "שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם",
+        "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 24,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "תְּהִלָּתוֹ עוֹמֶדֶת לָעַד: בָּרוּךְ",
+        "after": "כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:",
+        "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "v:kevod",
+      "type": "vocab",
+      "he": "כְּבוֹד",
+      "en": "the glory of; the honor of",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 25,
+      "freq": 25,
+      "root": "כ-ב-ד",
+      "partOfSpeech": "noun (construct)",
+      "ctx": {
+        "before": "עוֹמֶדֶת לָעַד: בָּרוּךְ שֵׁם",
+        "after": "מַלְכוּתוֹ לְעוֹלָם וָעֶד:",
+        "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "v:malchuto",
+      "type": "vocab",
+      "he": "מַלְכוּתוֹ",
+      "en": "His kingdom; His sovereignty",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 26,
+      "freq": 10,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "לָעַד: בָּרוּךְ שֵׁם כְּבוֹד",
+        "after": "לְעוֹלָם וָעֶד:",
+        "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "w:לְעוֹלָם",
+      "type": "vocab",
+      "he": "לְעוֹלָם",
+      "en": "forever; to eternity",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 27,
+      "freq": 89,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ",
+        "after": "וָעֶד:",
+        "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "w:וָעֶד",
+      "type": "vocab",
+      "he": "וָעֶד",
+      "en": "and ever",
+      "prayer": "Modeh Ani",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Modeh Ani:2",
+      "order": 28,
+      "freq": 57,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם",
+        "after": "",
+        "en": "Blessed [is His] Name, Whose glorious kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
       "prayer": "Netilat Yadayim",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
-      "order": 15
+      "order": 29,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "בָּרוּךְ",
+        "after": "יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
     },
     {
-      "id": "shacharit-preparatory:asher-yatzar:0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר יָצַר אֶת־הָאָדָם בְּחָכְמָה וּבָֽרָא בוֹ נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי וְיָדֽוּעַ לִפְנֵי כִסֵּא כְבוֹדֶֽךָ שֶׁאִם יִפָּתֵֽחַ אֶחָד מֵהֶם אוֹ יִסָּתֵם אֶחָד מֵהֶם אִי אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶֽיךָ אֲפִילוּ שָׁעָה אֶחָת. בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא כָל־בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who formed man with wisdom and created within him openings and hollows. It is obvious and known in the presence of Your glorious throne that if one of them were ruptured, or if one of them were blocked, it would be impossible to exist and stand in Your Presence even for a short while. Blessed are You, Adonoy, Who heals all flesh and performs wonders.",
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 30,
+      "freq": 203,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:הָעוֹלָם",
+      "type": "vocab",
+      "he": "הָעוֹלָם",
+      "en": "the world; the universe",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 31,
+      "freq": 73,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ",
+        "after": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 32,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם",
+        "after": "קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:קִדְּשָׁנוּ",
+      "type": "vocab",
+      "he": "קִדְּשָׁנוּ",
+      "en": "(who) sanctified us; made us holy",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 33,
+      "freq": 13,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר",
+        "after": "בְּמִצְוֹתָיו וְצִוָּנוּ עַל נְטִילַת",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:בְמִצְוֹתָיו",
+      "type": "vocab",
+      "he": "בְּמִצְוֹתָיו",
+      "en": "with His commandments",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 34,
+      "freq": 13,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ",
+        "after": "וְצִוָּנוּ עַל נְטִילַת יָדָיִם:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:וְצִוָּנוּ",
+      "type": "vocab",
+      "he": "וְצִוָּנוּ",
+      "en": "and commanded us",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 35,
+      "freq": 14,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו",
+        "after": "עַל נְטִילַת יָדָיִם:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 36,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ",
+        "after": "נְטִילַת יָדָיִם:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:נְטִילַת",
+      "type": "vocab",
+      "he": "נְטִילַת",
+      "en": "washing of; lifting of (hands)",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 37,
+      "freq": 2,
+      "root": "נ-ט-ל",
+      "ctx": {
+        "before": "קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל",
+        "after": "יָדָיִם:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:יָדָיִם",
+      "type": "vocab",
+      "he": "יָדָיִם",
+      "en": "hands",
+      "prayer": "Netilat Yadayim",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Netilat Yadayim:1",
+      "order": 38,
+      "freq": 2,
+      "ctx": {
+        "before": "בְּמִצְוֹתָיו וְצִוָּנוּ עַל נְטִילַת",
+        "after": "",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the washing of hands."
+      }
+    },
+    {
+      "id": "w:יָצַר",
+      "type": "vocab",
+      "he": "יָצַר",
+      "en": "formed; fashioned",
       "prayer": "Asher Yatzar",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
-      "order": 16,
-      "long": true
+      "order": 39,
+      "freq": 2,
+      "root": "י-צ-ר",
+      "ctx": {
+        "before": "אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר",
+        "after": "אֶת־הָאָדָם בְּחָכְמָה וּבָרָא"
+      }
     },
     {
-      "id": "shacharit-preparatory:elokai-neshama:0",
-      "type": "phrase",
-      "he": "אֱלֹהַי נְשָׁמָה שֶׁנָּתַֽתָּ בִּי טְהוֹרָה הִיא אַתָּה בְרָאתָהּ אַתָּה יְצַרְתָּהּ אַתָּה נְפַחְתָּהּ בִּי וְאַתָּה מְשַׁמְּרָהּ בְּקִרְבִּי וְאַתָּה עָתִיד לִטְּלָהּ מִמֶּֽנִּי וּלְהַחֲזִירָהּ בִּי לֶעָתִיד לָבֹא, כָּל זְמַן שֶׁהַנְּשָׁמָה בְקִרְבִּי מוֹדֶה אֲנִי לְפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי רִבּוֹן כָּל הַמַּעֲשִׂים אֲדוֹן כָּל הַנְּשָׁמוֹת: בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר נְשָׁמוֹת לִפְגָרִים מֵתִים:",
-      "en": "My God! the soul which You bestowed in me is pure; You created it, You formed it, You breathed it into me and You preserve it within me. You will eventually take it from me, and restore it in me in the time to come. So long as the soul is within me I give thanks to You, Adonoy my God, and God of my fathers, Lord of all creatures, Master of all souls. Blessed are You, Adonoy, Who restores souls to dead bodies.",
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 40,
+      "freq": 284,
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם אֲשֶׁר יָצַר",
+        "after": "הָאָדָם בְּחָכְמָה וּבָרָא בוֹ"
+      }
+    },
+    {
+      "id": "w:הָאָדָם",
+      "type": "vocab",
+      "he": "הָאָדָם",
+      "en": "the man; mankind",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 41,
+      "freq": 6,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "הָעוֹלָם אֲשֶׁר יָצַר אֶת־",
+        "after": "בְּחָכְמָה וּבָרָא בוֹ נְקָבִים"
+      }
+    },
+    {
+      "id": "w:בְחָכְמָה",
+      "type": "vocab",
+      "he": "בְּחָכְמָה",
+      "en": "with wisdom",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 42,
+      "freq": 4,
+      "root": "ח-כ-ם",
+      "ctx": {
+        "before": "אֲשֶׁר יָצַר אֶת־הָאָדָם",
+        "after": "וּבָרָא בוֹ נְקָבִים נְקָבִים"
+      }
+    },
+    {
+      "id": "w:וּבָרָא",
+      "type": "vocab",
+      "he": "וּבָרָא",
+      "en": "and created",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 43,
+      "freq": 2,
+      "root": "ב-ר-א",
+      "ctx": {
+        "before": "יָצַר אֶת־הָאָדָם בְּחָכְמָה",
+        "after": "בוֹ נְקָבִים נְקָבִים חֲלוּלִים"
+      }
+    },
+    {
+      "id": "w:בוֹ",
+      "type": "vocab",
+      "he": "בּוֹ",
+      "en": "in him; in it",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 44,
+      "freq": 30,
+      "ctx": {
+        "before": "אֶת־הָאָדָם בְּחָכְמָה וּבָרָא",
+        "after": "נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים"
+      }
+    },
+    {
+      "id": "w:נְקָבִים",
+      "type": "vocab",
+      "he": "נְקָבִים",
+      "en": "openings; orifices",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 45,
+      "freq": 2,
+      "root": "נ-ק-ב",
+      "ctx": {
+        "before": "הָאָדָם בְּחָכְמָה וּבָרָא בוֹ",
+        "after": "נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי"
+      }
+    },
+    {
+      "id": "w:חֲלוּלִים",
+      "type": "vocab",
+      "he": "חֲלוּלִים",
+      "en": "hollow spaces; cavities",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 46,
+      "freq": 2,
+      "root": "ח-ל-ל",
+      "ctx": {
+        "before": "וּבָרָא בוֹ נְקָבִים נְקָבִים",
+        "after": "חֲלוּלִים גָּלוּי וְיָדוּעַ לִפְנֵי"
+      }
+    },
+    {
+      "id": "w:גָלוּי",
+      "type": "vocab",
+      "he": "גָּלוּי",
+      "en": "revealed; open; known",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 47,
+      "freq": 1,
+      "root": "ג-ל-ה",
+      "ctx": {
+        "before": "נְקָבִים נְקָבִים חֲלוּלִים חֲלוּלִים",
+        "after": "וְיָדוּעַ לִפְנֵי כִסֵּא כְבוֹדֶךָ"
+      }
+    },
+    {
+      "id": "w:וְיָדוּעַ",
+      "type": "vocab",
+      "he": "וְיָדוּעַ",
+      "en": "and known",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 48,
+      "freq": 1,
+      "root": "י-ד-ע",
+      "ctx": {
+        "before": "נְקָבִים חֲלוּלִים חֲלוּלִים גָּלוּי",
+        "after": "לִפְנֵי כִסֵּא כְבוֹדֶךָ שֶׁאִם"
+      }
+    },
+    {
+      "id": "w:לִפְנֵי",
+      "type": "vocab",
+      "he": "לִפְנֵי",
+      "en": "before; in front of",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 49,
+      "freq": 14,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "חֲלוּלִים חֲלוּלִים גָּלוּי וְיָדוּעַ",
+        "after": "כִסֵּא כְבוֹדֶךָ שֶׁאִם יִפָּתֵחַ"
+      }
+    },
+    {
+      "id": "w:כִסֵּא",
+      "type": "vocab",
+      "he": "כִסֵּא",
+      "en": "throne of",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 50,
+      "freq": 2,
+      "root": "כ-ס-א",
+      "ctx": {
+        "before": "חֲלוּלִים גָּלוּי וְיָדוּעַ לִפְנֵי",
+        "after": "כְבוֹדֶךָ שֶׁאִם יִפָּתֵחַ אֶחָד"
+      }
+    },
+    {
+      "id": "w:כְבוֹדֶךָ",
+      "type": "vocab",
+      "he": "כְבוֹדֶךָ",
+      "en": "Your glory",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 51,
+      "freq": 5,
+      "root": "כ-ב-ד",
+      "ctx": {
+        "before": "גָּלוּי וְיָדוּעַ לִפְנֵי כִסֵּא",
+        "after": "שֶׁאִם יִפָּתֵחַ אֶחָד מֵהֶם"
+      }
+    },
+    {
+      "id": "w:שֶׁאִם",
+      "type": "vocab",
+      "he": "שֶׁאִם",
+      "en": "that if",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 52,
+      "freq": 1,
+      "ctx": {
+        "before": "וְיָדוּעַ לִפְנֵי כִסֵּא כְבוֹדֶךָ",
+        "after": "יִפָּתֵחַ אֶחָד מֵהֶם אוֹ"
+      }
+    },
+    {
+      "id": "w:יִפָּתֵחַ",
+      "type": "vocab",
+      "he": "יִפָּתֵחַ",
+      "en": "would be opened; ruptured",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 53,
+      "freq": 1,
+      "root": "פ-ת-ח",
+      "ctx": {
+        "before": "לִפְנֵי כִסֵּא כְבוֹדֶךָ שֶׁאִם",
+        "after": "אֶחָד מֵהֶם אוֹ יִסָּתֵם"
+      }
+    },
+    {
+      "id": "v:echad",
+      "type": "vocab",
+      "he": "אֶחָד",
+      "en": "one; unique; alone",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 54,
+      "freq": 58,
+      "root": "א-ח-ד",
+      "partOfSpeech": "number",
+      "ctx": {
+        "before": "כִסֵּא כְבוֹדֶךָ שֶׁאִם יִפָּתֵחַ",
+        "after": "מֵהֶם אוֹ יִסָּתֵם אֶחָד"
+      }
+    },
+    {
+      "id": "w:מֵהֶם",
+      "type": "vocab",
+      "he": "מֵהֶם",
+      "en": "of them; from them",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 55,
+      "freq": 5,
+      "ctx": {
+        "before": "כְבוֹדֶךָ שֶׁאִם יִפָּתֵחַ אֶחָד",
+        "after": "אוֹ יִסָּתֵם אֶחָד מֵהֶם"
+      }
+    },
+    {
+      "id": "w:אוֹ",
+      "type": "vocab",
+      "he": "אוֹ",
+      "en": "or",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 56,
+      "freq": 6,
+      "ctx": {
+        "before": "שֶׁאִם יִפָּתֵחַ אֶחָד מֵהֶם",
+        "after": "יִסָּתֵם אֶחָד מֵהֶם אִי"
+      }
+    },
+    {
+      "id": "w:יִסָּתֵם",
+      "type": "vocab",
+      "he": "יִסָּתֵם",
+      "en": "would be blocked; sealed",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 57,
+      "freq": 1,
+      "root": "ס-ת-ם",
+      "ctx": {
+        "before": "יִפָּתֵחַ אֶחָד מֵהֶם אוֹ",
+        "after": "אֶחָד מֵהֶם אִי אֶפְשַׁר"
+      }
+    },
+    {
+      "id": "w:אִי",
+      "type": "vocab",
+      "he": "אִי",
+      "en": "not (אִי אֶפְשַׁר = impossible)",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 58,
+      "freq": 3,
+      "ctx": {
+        "before": "אוֹ יִסָּתֵם אֶחָד מֵהֶם",
+        "after": "אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶיךָ"
+      }
+    },
+    {
+      "id": "w:אֶפְשַׁר",
+      "type": "vocab",
+      "he": "אֶפְשַׁר",
+      "en": "possible (אִי אֶפְשַׁר = impossible)",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 59,
+      "freq": 1,
+      "ctx": {
+        "before": "יִסָּתֵם אֶחָד מֵהֶם אִי",
+        "after": "לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶיךָ אֲפִילוּ"
+      }
+    },
+    {
+      "id": "w:לְהִתְקַיֵּם",
+      "type": "vocab",
+      "he": "לְהִתְקַיֵּם",
+      "en": "to survive; to exist",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 60,
+      "freq": 1,
+      "root": "ק-ו-ם",
+      "ctx": {
+        "before": "אֶחָד מֵהֶם אִי אֶפְשַׁר",
+        "after": "וְלַעֲמֹד לְפָנֶיךָ אֲפִילוּ שָׁעָה"
+      }
+    },
+    {
+      "id": "w:וְלַעֲמֹד",
+      "type": "vocab",
+      "he": "וְלַעֲמֹד",
+      "en": "and to stand",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 61,
+      "freq": 1,
+      "root": "ע-מ-ד",
+      "ctx": {
+        "before": "מֵהֶם אִי אֶפְשַׁר לְהִתְקַיֵּם",
+        "after": "לְפָנֶיךָ אֲפִילוּ שָׁעָה אֶחָת."
+      }
+    },
+    {
+      "id": "w:אֲפִילוּ",
+      "type": "vocab",
+      "he": "אֲפִילוּ",
+      "en": "even",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 62,
+      "freq": 1,
+      "ctx": {
+        "before": "אֶפְשַׁר לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶיךָ",
+        "after": "שָׁעָה אֶחָת. בָּרוּךְ אַתָּה"
+      }
+    },
+    {
+      "id": "w:שָׁעָה",
+      "type": "vocab",
+      "he": "שָׁעָה",
+      "en": "hour; moment",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 63,
+      "freq": 5,
+      "root": "ש-ע-ה",
+      "ctx": {
+        "before": "לְהִתְקַיֵּם וְלַעֲמֹד לְפָנֶיךָ אֲפִילוּ",
+        "after": "אֶחָת. בָּרוּךְ אַתָּה יְהֹוָה"
+      }
+    },
+    {
+      "id": "w:אֶחָת",
+      "type": "vocab",
+      "he": "אֶחָת",
+      "en": "one (fem.)",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 64,
+      "freq": 2,
+      "root": "א-ח-ד",
+      "ctx": {
+        "before": "וְלַעֲמֹד לְפָנֶיךָ אֲפִילוּ שָׁעָה",
+        "after": "בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא"
+      }
+    },
+    {
+      "id": "w:רוֹפֵא",
+      "type": "vocab",
+      "he": "רוֹפֵא",
+      "en": "healer of; heals",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 65,
+      "freq": 7,
+      "root": "ר-פ-א",
+      "ctx": {
+        "before": "אֶחָת. בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "כָל־בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:"
+      }
+    },
+    {
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 66,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא",
+        "after": "בָּשָׂר וּמַפְלִיא לַעֲשׂוֹת:"
+      }
+    },
+    {
+      "id": "w:בָשָׂר",
+      "type": "vocab",
+      "he": "בָּשָׂר",
+      "en": "flesh; living creatures",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 67,
+      "freq": 9,
+      "root": "ב-ש-ר",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה רוֹפֵא כָל־",
+        "after": "וּמַפְלִיא לַעֲשׂוֹת:"
+      }
+    },
+    {
+      "id": "w:וּמַפְלִיא",
+      "type": "vocab",
+      "he": "וּמַפְלִיא",
+      "en": "and does wonders",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 68,
+      "freq": 1,
+      "root": "פ-ל-א",
+      "ctx": {
+        "before": "יְהֹוָה רוֹפֵא כָל־בָּשָׂר",
+        "after": "לַעֲשׂוֹת:"
+      }
+    },
+    {
+      "id": "w:לַעֲשׂוֹת",
+      "type": "vocab",
+      "he": "לַעֲשׂוֹת",
+      "en": "to do; to act",
+      "prayer": "Asher Yatzar",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Asher Yatzar:1",
+      "order": 69,
+      "freq": 9,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "רוֹפֵא כָל־בָּשָׂר וּמַפְלִיא",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:אֱלֹהַי",
+      "type": "vocab",
+      "he": "אֱלֹהַי",
+      "en": "my God",
       "prayer": "Elokai Neshama",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
-      "order": 17,
-      "long": true
+      "order": 70,
+      "freq": 20,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "",
+        "after": "נְשָׁמָה שֶׁנָּתַתָּ בִּי טְהוֹרָה"
+      }
     },
     {
-      "id": "shacharit-preparatory:torah-blessings:0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָֽׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לַעֲסֹק בְּדִבְרֵי תוֹרָה:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to be engrossed in the words of Torah.",
+      "id": "w:נְשָׁמָה",
+      "type": "vocab",
+      "he": "נְשָׁמָה",
+      "en": "soul; breath",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 71,
+      "freq": 1,
+      "root": "נ-ש-ם",
+      "ctx": {
+        "before": "אֱלֹהַי",
+        "after": "שֶׁנָּתַתָּ בִּי טְהוֹרָה הִיא"
+      }
+    },
+    {
+      "id": "w:שֶׁנָּתַתָּ",
+      "type": "vocab",
+      "he": "שֶׁנָּתַתָּ",
+      "en": "that You gave",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 72,
+      "freq": 1,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "אֱלֹהַי נְשָׁמָה",
+        "after": "בִּי טְהוֹרָה הִיא אַתָּה"
+      }
+    },
+    {
+      "id": "w:טְהוֹרָה",
+      "type": "vocab",
+      "he": "טְהוֹרָה",
+      "en": "pure",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 73,
+      "freq": 1,
+      "root": "ט-ה-ר",
+      "ctx": {
+        "before": "אֱלֹהַי נְשָׁמָה שֶׁנָּתַתָּ בִּי",
+        "after": "הִיא אַתָּה בְרָאתָהּ אַתָּה"
+      }
+    },
+    {
+      "id": "w:הִיא",
+      "type": "vocab",
+      "he": "הִיא",
+      "en": "she; it (fem.)",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 74,
+      "freq": 14,
+      "ctx": {
+        "before": "נְשָׁמָה שֶׁנָּתַתָּ בִּי טְהוֹרָה",
+        "after": "אַתָּה בְרָאתָהּ אַתָּה יְצַרְתָּהּ"
+      }
+    },
+    {
+      "id": "w:בְרָאתָהּ",
+      "type": "vocab",
+      "he": "בְרָאתָהּ",
+      "en": "You created it",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 75,
+      "freq": 1,
+      "root": "ב-ר-א",
+      "ctx": {
+        "before": "בִּי טְהוֹרָה הִיא אַתָּה",
+        "after": "אַתָּה יְצַרְתָּהּ אַתָּה נְפַחְתָּהּ"
+      }
+    },
+    {
+      "id": "w:יְצַרְתָּהּ",
+      "type": "vocab",
+      "he": "יְצַרְתָּהּ",
+      "en": "You formed it",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 76,
+      "freq": 1,
+      "root": "י-צ-ר",
+      "ctx": {
+        "before": "הִיא אַתָּה בְרָאתָהּ אַתָּה",
+        "after": "אַתָּה נְפַחְתָּהּ בִּי וְאַתָּה"
+      }
+    },
+    {
+      "id": "w:נְפַחְתָּהּ",
+      "type": "vocab",
+      "he": "נְפַחְתָּהּ",
+      "en": "You breathed it",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 77,
+      "freq": 1,
+      "root": "נ-פ-ח",
+      "ctx": {
+        "before": "בְרָאתָהּ אַתָּה יְצַרְתָּהּ אַתָּה",
+        "after": "בִּי וְאַתָּה מְשַׁמְּרָהּ בְּקִרְבִּי"
+      }
+    },
+    {
+      "id": "w:וְאַתָּה",
+      "type": "vocab",
+      "he": "וְאַתָּה",
+      "en": "and You",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 78,
+      "freq": 31,
+      "ctx": {
+        "before": "יְצַרְתָּהּ אַתָּה נְפַחְתָּהּ בִּי",
+        "after": "מְשַׁמְּרָהּ בְּקִרְבִּי וְאַתָּה עָתִיד"
+      }
+    },
+    {
+      "id": "w:מְשַׁמְּרָהּ",
+      "type": "vocab",
+      "he": "מְשַׁמְּרָהּ",
+      "en": "guard it; preserve it",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 79,
+      "freq": 1,
+      "root": "ש-מ-ר",
+      "ctx": {
+        "before": "אַתָּה נְפַחְתָּהּ בִּי וְאַתָּה",
+        "after": "בְּקִרְבִּי וְאַתָּה עָתִיד לִטְּלָהּ"
+      }
+    },
+    {
+      "id": "w:בְקִרְבִּי",
+      "type": "vocab",
+      "he": "בְּקִרְבִּי",
+      "en": "within me",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 80,
+      "freq": 3,
+      "root": "ק-ר-ב",
+      "ctx": {
+        "before": "נְפַחְתָּהּ בִּי וְאַתָּה מְשַׁמְּרָהּ",
+        "after": "וְאַתָּה עָתִיד לִטְּלָהּ מִמֶּנִּי"
+      }
+    },
+    {
+      "id": "w:עָתִיד",
+      "type": "vocab",
+      "he": "עָתִיד",
+      "en": "destined; will (in the future)",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 81,
+      "freq": 1,
+      "root": "ע-ת-ד",
+      "ctx": {
+        "before": "וְאַתָּה מְשַׁמְּרָהּ בְּקִרְבִּי וְאַתָּה",
+        "after": "לִטְּלָהּ מִמֶּנִּי וּלְהַחֲזִירָהּ בִּי"
+      }
+    },
+    {
+      "id": "w:לִטְּלָהּ",
+      "type": "vocab",
+      "he": "לִטְּלָהּ",
+      "en": "to take it",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 82,
+      "freq": 1,
+      "root": "ל-ק-ח",
+      "ctx": {
+        "before": "מְשַׁמְּרָהּ בְּקִרְבִּי וְאַתָּה עָתִיד",
+        "after": "מִמֶּנִּי וּלְהַחֲזִירָהּ בִּי לֶעָתִיד"
+      }
+    },
+    {
+      "id": "w:מִמֶּנִּי",
+      "type": "vocab",
+      "he": "מִמֶּנִּי",
+      "en": "from me",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 83,
+      "freq": 7,
+      "ctx": {
+        "before": "בְּקִרְבִּי וְאַתָּה עָתִיד לִטְּלָהּ",
+        "after": "וּלְהַחֲזִירָהּ בִּי לֶעָתִיד לָבֹא,"
+      }
+    },
+    {
+      "id": "w:וּלְהַחֲזִירָהּ",
+      "type": "vocab",
+      "he": "וּלְהַחֲזִירָהּ",
+      "en": "and to return it",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 84,
+      "freq": 1,
+      "root": "ח-ז-ר",
+      "ctx": {
+        "before": "וְאַתָּה עָתִיד לִטְּלָהּ מִמֶּנִּי",
+        "after": "בִּי לֶעָתִיד לָבֹא, כָּל"
+      }
+    },
+    {
+      "id": "w:לֶעָתִיד",
+      "type": "vocab",
+      "he": "לֶעָתִיד",
+      "en": "in the future",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 85,
+      "freq": 1,
+      "root": "ע-ת-ד",
+      "ctx": {
+        "before": "לִטְּלָהּ מִמֶּנִּי וּלְהַחֲזִירָהּ בִּי",
+        "after": "לָבֹא, כָּל זְמַן שֶׁהַנְּשָׁמָה"
+      }
+    },
+    {
+      "id": "w:לָבֹא",
+      "type": "vocab",
+      "he": "לָבֹא",
+      "en": "to come",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 86,
+      "freq": 1,
+      "root": "ב-ו-א",
+      "ctx": {
+        "before": "מִמֶּנִּי וּלְהַחֲזִירָהּ בִּי לֶעָתִיד",
+        "after": "כָּל זְמַן שֶׁהַנְּשָׁמָה בְקִרְבִּי"
+      }
+    },
+    {
+      "id": "w:זְמַן",
+      "type": "vocab",
+      "he": "זְמַן",
+      "en": "time",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 87,
+      "freq": 1,
+      "root": "ז-מ-ן",
+      "ctx": {
+        "before": "בִּי לֶעָתִיד לָבֹא, כָּל",
+        "after": "שֶׁהַנְּשָׁמָה בְקִרְבִּי מוֹדֶה אֲנִי"
+      }
+    },
+    {
+      "id": "w:שֶׁהַנְּשָׁמָה",
+      "type": "vocab",
+      "he": "שֶׁהַנְּשָׁמָה",
+      "en": "that the soul",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 88,
+      "freq": 2,
+      "root": "נ-ש-ם",
+      "ctx": {
+        "before": "לֶעָתִיד לָבֹא, כָּל זְמַן",
+        "after": "בְקִרְבִּי מוֹדֶה אֲנִי לְפָנֶיךָ"
+      }
+    },
+    {
+      "id": "w:וֵאלֹהֵי",
+      "type": "vocab",
+      "he": "וֵאלֹהֵי",
+      "en": "and God of",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 89,
+      "freq": 40,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "אֲנִי לְפָנֶיךָ יְהֹוָה אֱלֹהַי",
+        "after": "אֲבוֹתַי רִבּוֹן כָּל הַמַּעֲשִׂים"
+      }
+    },
+    {
+      "id": "w:אֲבוֹתַי",
+      "type": "vocab",
+      "he": "אֲבוֹתַי",
+      "en": "my fathers; my ancestors",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 90,
+      "freq": 7,
+      "root": "א-ב-ה",
+      "ctx": {
+        "before": "לְפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי",
+        "after": "רִבּוֹן כָּל הַמַּעֲשִׂים אֲדוֹן"
+      }
+    },
+    {
+      "id": "w:רִבּוֹן",
+      "type": "vocab",
+      "he": "רִבּוֹן",
+      "en": "Master of",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 91,
+      "freq": 3,
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי",
+        "after": "כָּל הַמַּעֲשִׂים אֲדוֹן כָּל"
+      }
+    },
+    {
+      "id": "w:הַמַּעֲשִׂים",
+      "type": "vocab",
+      "he": "הַמַּעֲשִׂים",
+      "en": "the works; the creations",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 92,
+      "freq": 2,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "וֵאלֹהֵי אֲבוֹתַי רִבּוֹן כָּל",
+        "after": "אֲדוֹן כָּל הַנְּשָׁמוֹת: בָּרוּךְ"
+      }
+    },
+    {
+      "id": "w:אֲדוֹן",
+      "type": "vocab",
+      "he": "אֲדוֹן",
+      "en": "Lord of; Master of",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 93,
+      "freq": 7,
+      "ctx": {
+        "before": "אֲבוֹתַי רִבּוֹן כָּל הַמַּעֲשִׂים",
+        "after": "כָּל הַנְּשָׁמוֹת: בָּרוּךְ אַתָּה"
+      }
+    },
+    {
+      "id": "w:הַנְּשָׁמוֹת",
+      "type": "vocab",
+      "he": "הַנְּשָׁמוֹת",
+      "en": "the souls",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 94,
+      "freq": 1,
+      "root": "נ-ש-ם",
+      "ctx": {
+        "before": "כָּל הַמַּעֲשִׂים אֲדוֹן כָּל",
+        "after": "בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר"
+      }
+    },
+    {
+      "id": "w:הַמַּחֲזִיר",
+      "type": "vocab",
+      "he": "הַמַּחֲזִיר",
+      "en": "who restores; returns",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 95,
+      "freq": 4,
+      "root": "ח-ז-ר",
+      "ctx": {
+        "before": "הַנְּשָׁמוֹת: בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "נְשָׁמוֹת לִפְגָרִים מֵתִים:"
+      }
+    },
+    {
+      "id": "w:נְשָׁמוֹת",
+      "type": "vocab",
+      "he": "נְשָׁמוֹת",
+      "en": "souls",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 96,
+      "freq": 1,
+      "root": "נ-ש-ם",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר",
+        "after": "לִפְגָרִים מֵתִים:"
+      }
+    },
+    {
+      "id": "w:לִפְגָרִים",
+      "type": "vocab",
+      "he": "לִפְגָרִים",
+      "en": "to dead bodies; to lifeless forms",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 97,
+      "freq": 1,
+      "root": "פ-ג-ר",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה הַמַּחֲזִיר נְשָׁמוֹת",
+        "after": "מֵתִים:"
+      }
+    },
+    {
+      "id": "w:מֵתִים",
+      "type": "vocab",
+      "he": "מֵתִים",
+      "en": "dead (pl.)",
+      "prayer": "Elokai Neshama",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Elokai Neshama:1",
+      "order": 98,
+      "freq": 11,
+      "root": "מ-ו-ת",
+      "ctx": {
+        "before": "יְהֹוָה הַמַּחֲזִיר נְשָׁמוֹת לִפְגָרִים",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:מִצְוַת",
+      "type": "vocab",
+      "he": "מִצְוַת",
+      "en": "commandment of; mitzvah of",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:1",
+      "order": 99,
+      "freq": 9,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל־",
+        "after": "צִיצִת:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the commandment of tsitsit."
+      }
+    },
+    {
+      "id": "w:צִיצִת",
+      "type": "vocab",
+      "he": "צִיצִת",
+      "en": "tzitzit (fringes)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:1",
+      "order": 100,
+      "freq": 7,
+      "ctx": {
+        "before": "בְּמִצְוֹתָיו וְצִוָּנוּ עַל־מִצְוַת",
+        "after": "",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us concerning the commandment of tsitsit."
+      }
+    },
+    {
+      "id": "w:יְהִי",
+      "type": "vocab",
+      "he": "יְהִי",
+      "en": "may it be; let there be",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 101,
+      "freq": 33,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "",
+        "after": "רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי"
+      }
+    },
+    {
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 102,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "יְהִי",
+        "after": "מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי"
+      }
+    },
+    {
+      "id": "w:מִלְּפָנֶיךָ",
+      "type": "vocab",
+      "he": "מִלְּפָנֶיךָ",
+      "en": "from before You; (it be Your will)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 103,
+      "freq": 24,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "יְהִי רָצוֹן",
+        "after": "יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי"
+      }
+    },
+    {
+      "id": "w:שֶׁתְּהֵא",
+      "type": "vocab",
+      "he": "שֶׁתְּהֵא",
+      "en": "that it be (considered)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 104,
+      "freq": 9,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי",
+        "after": "חֲשׁוּבָה מִצְוַת צִיצִית לְפָנֶיךָ"
+      }
+    },
+    {
+      "id": "w:חֲשׁוּבָה",
+      "type": "vocab",
+      "he": "חֲשׁוּבָה",
+      "en": "considered; regarded (fem.)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 105,
+      "freq": 4,
+      "root": "ח-ש-ב",
+      "ctx": {
+        "before": "אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁתְּהֵא",
+        "after": "מִצְוַת צִיצִית לְפָנֶיךָ כְּאִלּוּ"
+      }
+    },
+    {
+      "id": "w:צִיצִית",
+      "type": "vocab",
+      "he": "צִיצִית",
+      "en": "tzitzit (fringes)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 106,
+      "freq": 3,
+      "ctx": {
+        "before": "אֲבוֹתַי שֶׁתְּהֵא חֲשׁוּבָה מִצְוַת",
+        "after": "לְפָנֶיךָ כְּאִלּוּ קִיַּמְתִּיהָ בְּכָל"
+      }
+    },
+    {
+      "id": "w:כְאִלּוּ",
+      "type": "vocab",
+      "he": "כְּאִלּוּ",
+      "en": "as if; as though",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 107,
+      "freq": 5,
+      "ctx": {
+        "before": "חֲשׁוּבָה מִצְוַת צִיצִית לְפָנֶיךָ",
+        "after": "קִיַּמְתִּיהָ בְּכָל פְּרָטֶיהָ וְדִקְדּוּקֶיהָ"
+      }
+    },
+    {
+      "id": "w:קִיַּמְתִּיהָ",
+      "type": "vocab",
+      "he": "קִיַּמְתִּיהָ",
+      "en": "I fulfilled it",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 108,
+      "freq": 3,
+      "root": "ק-ו-ם",
+      "ctx": {
+        "before": "מִצְוַת צִיצִית לְפָנֶיךָ כְּאִלּוּ",
+        "after": "בְּכָל פְּרָטֶיהָ וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ"
+      }
+    },
+    {
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 109,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "צִיצִית לְפָנֶיךָ כְּאִלּוּ קִיַּמְתִּיהָ",
+        "after": "פְּרָטֶיהָ וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ וְתַרְיַ\"ג"
+      }
+    },
+    {
+      "id": "w:פְרָטֶיהָ",
+      "type": "vocab",
+      "he": "פְּרָטֶיהָ",
+      "en": "its details",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 110,
+      "freq": 3,
+      "root": "פ-ר-ט",
+      "ctx": {
+        "before": "לְפָנֶיךָ כְּאִלּוּ קִיַּמְתִּיהָ בְּכָל",
+        "after": "וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ וְתַרְיַ\"ג מִצְווֹת"
+      }
+    },
+    {
+      "id": "w:וְדִקְדּוּקֶיהָ",
+      "type": "vocab",
+      "he": "וְדִקְדּוּקֶיהָ",
+      "en": "and its fine points",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 111,
+      "freq": 3,
+      "root": "ד-ק-ד-ק",
+      "ctx": {
+        "before": "כְּאִלּוּ קִיַּמְתִּיהָ בְּכָל פְּרָטֶיהָ",
+        "after": "וְכַוָּנוֹתֶיהָ וְתַרְיַ\"ג מִצְווֹת הַתְּלוּיוֹת"
+      }
+    },
+    {
+      "id": "w:וְכַוָּנוֹתֶיהָ",
+      "type": "vocab",
+      "he": "וְכַוָּנוֹתֶיהָ",
+      "en": "and its intentions",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 112,
+      "freq": 3,
+      "root": "כ-ו-ן",
+      "ctx": {
+        "before": "קִיַּמְתִּיהָ בְּכָל פְּרָטֶיהָ וְדִקְדּוּקֶיהָ",
+        "after": "וְתַרְיַ\"ג מִצְווֹת הַתְּלוּיוֹת בָּהּ,"
+      }
+    },
+    {
+      "id": "w:וְתַרְיַג",
+      "type": "vocab",
+      "he": "וְתַרְיַג",
+      "en": "and the 613 (תרי\"ג)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 113,
+      "freq": 3,
+      "ctx": {
+        "before": "בְּכָל פְּרָטֶיהָ וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ",
+        "after": "מִצְווֹת הַתְּלוּיוֹת בָּהּ, אָמֵן"
+      }
+    },
+    {
+      "id": "w:מִצְווֹת",
+      "type": "vocab",
+      "he": "מִצְווֹת",
+      "en": "commandments",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 114,
+      "freq": 2,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "פְּרָטֶיהָ וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ וְתַרְיַ\"ג",
+        "after": "הַתְּלוּיוֹת בָּהּ, אָמֵן סֶלָה:"
+      }
+    },
+    {
+      "id": "w:הַתְּלוּיוֹת",
+      "type": "vocab",
+      "he": "הַתְּלוּיוֹת",
+      "en": "that depend (on it)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 115,
+      "freq": 2,
+      "root": "ת-ל-ה",
+      "ctx": {
+        "before": "וְדִקְדּוּקֶיהָ וְכַוָּנוֹתֶיהָ וְתַרְיַ\"ג מִצְווֹת",
+        "after": "בָּהּ, אָמֵן סֶלָה:"
+      }
+    },
+    {
+      "id": "w:בָהּ",
+      "type": "vocab",
+      "he": "בָּהּ",
+      "en": "on it; in it (fem.)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 116,
+      "freq": 19,
+      "ctx": {
+        "before": "וְכַוָּנוֹתֶיהָ וְתַרְיַ\"ג מִצְווֹת הַתְּלוּיוֹת",
+        "after": "אָמֵן סֶלָה:"
+      }
+    },
+    {
+      "id": "w:אָמֵן",
+      "type": "vocab",
+      "he": "אָמֵן",
+      "en": "amen; so be it; truly",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 117,
+      "freq": 99,
+      "root": "א-מ-ן",
+      "ctx": {
+        "before": "וְתַרְיַ\"ג מִצְווֹת הַתְּלוּיוֹת בָּהּ,",
+        "after": "סֶלָה:"
+      }
+    },
+    {
+      "id": "w:סֶלָה",
+      "type": "vocab",
+      "he": "סֶלָה",
+      "en": "Selah (liturgical affirmation: forever)",
+      "prayer": "Tzitzit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tzitzit:2",
+      "order": 118,
+      "freq": 35,
+      "ctx": {
+        "before": "מִצְווֹת הַתְּלוּיוֹת בָּהּ, אָמֵן",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:לַעֲסֹק",
+      "type": "vocab",
+      "he": "לַעֲסֹק",
+      "en": "to occupy ourselves; to engage",
       "prayer": "Torah Blessings",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:1",
-      "order": 18
+      "order": 119,
+      "freq": 1,
+      "root": "ע-ס-ק",
+      "ctx": {
+        "before": "אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ",
+        "after": "בְּדִבְרֵי תוֹרָה:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to be engrossed in the words of Torah."
+      }
     },
     {
-      "id": "shacharit-preparatory:torah-blessings:1",
-      "type": "phrase",
-      "he": "וְהַעֲרֶב נָא יְהֹוָה אֱלֹהֵֽינוּ אֶת־דִּבְרֵי תוֹרָתְךָ בְּפִֽינוּ וּבְפִי עַמְּךָ בֵּית יִשְׂרָאֵל. וְנִהְיֶה אֲנַֽחְנוּ וְצֶאֱצָאֵֽינוּ וְצֶאֱצָאֵי עַמְּךָ בֵּית יִשְׂרָאֵל כֻּלָּֽנוּ יוֹדְעֵי שְׁמֶֽךָ וְלוֹמְדֵי תוֹרָתֶֽךָ. ( תוֹרָתְךָ) לִשְׁמָהּ. בָּרוּךְ אַתָּה יְהֹוָה הַמְלַמֵּד תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל.",
-      "en": "Adonoy our God, please make the words of Your Torah pleasant in our mouths and in the mouths of Your people Israel. And may we and our descendants [and the descendants of our descendants] and the descendants of Your people the House of Israel, all know Your Name and be students of Your Torah for its own sake. Blessed are You, Adonoy Who teaches Torah to His people, Israel.",
+      "id": "w:בְדִבְרֵי",
+      "type": "vocab",
+      "he": "בְּדִבְרֵי",
+      "en": "in the words of",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:1",
+      "order": 120,
+      "freq": 2,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לַעֲסֹק",
+        "after": "תוֹרָה:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to be engrossed in the words of Torah."
+      }
+    },
+    {
+      "id": "w:תוֹרָה",
+      "type": "vocab",
+      "he": "תּוֹרָה",
+      "en": "Torah; teaching",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:1",
+      "order": 121,
+      "freq": 13,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "בְּמִצְוֹתָיו וְצִוָּנוּ לַעֲסֹק בְּדִבְרֵי",
+        "after": "",
+        "en": "Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with His commandments and commanded us to be engrossed in the words of Torah."
+      }
+    },
+    {
+      "id": "w:וְהַעֲרֶב",
+      "type": "vocab",
+      "he": "וְהַעֲרֶב",
+      "en": "and make pleasant; make sweet",
       "prayer": "Torah Blessings",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
-      "order": 19,
-      "long": true
+      "order": 122,
+      "freq": 1,
+      "root": "ע-ר-ב",
+      "ctx": {
+        "before": "",
+        "after": "נָא יְהֹוָה אֱלֹהֵינוּ אֶת־"
+      }
     },
     {
-      "id": "shacharit-preparatory:torah-blessings:2.0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר בָּֽחַר בָּֽנוּ מִכָּל הָעַמִּים וְנָֽתַן לָֽנוּ אֶת־תּוֹרָתוֹ:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah.",
+      "id": "w:נָא",
+      "type": "vocab",
+      "he": "נָא",
+      "en": "please; now",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 123,
+      "freq": 19,
+      "ctx": {
+        "before": "וְהַעֲרֶב",
+        "after": "יְהֹוָה אֱלֹהֵינוּ אֶת־דִּבְרֵי"
+      }
+    },
+    {
+      "id": "w:דִבְרֵי",
+      "type": "vocab",
+      "he": "דִּבְרֵי",
+      "en": "the words of",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 124,
+      "freq": 5,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "נָא יְהֹוָה אֱלֹהֵינוּ אֶת־",
+        "after": "תוֹרָתְךָ בְּפִינוּ וּבְפִי עַמְּךָ"
+      }
+    },
+    {
+      "id": "w:תוֹרָתְךָ",
+      "type": "vocab",
+      "he": "תוֹרָתְךָ",
+      "en": "Your Torah",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 125,
+      "freq": 3,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהֵינוּ אֶת־דִּבְרֵי",
+        "after": "בְּפִינוּ וּבְפִי עַמְּךָ בֵּית"
+      }
+    },
+    {
+      "id": "w:בְפִינוּ",
+      "type": "vocab",
+      "he": "בְּפִינוּ",
+      "en": "in our mouth",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 126,
+      "freq": 1,
+      "ctx": {
+        "before": "אֱלֹהֵינוּ אֶת־דִּבְרֵי תוֹרָתְךָ",
+        "after": "וּבְפִי עַמְּךָ בֵּית יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:וּבְפִי",
+      "type": "vocab",
+      "he": "וּבְפִי",
+      "en": "and in the mouth of",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 127,
+      "freq": 1,
+      "ctx": {
+        "before": "אֶת־דִּבְרֵי תוֹרָתְךָ בְּפִינוּ",
+        "after": "עַמְּךָ בֵּית יִשְׂרָאֵל. וְנִהְיֶה"
+      }
+    },
+    {
+      "id": "w:עַמְּךָ",
+      "type": "vocab",
+      "he": "עַמְּךָ",
+      "en": "Your people",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 128,
+      "freq": 37,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "דִּבְרֵי תוֹרָתְךָ בְּפִינוּ וּבְפִי",
+        "after": "בֵּית יִשְׂרָאֵל. וְנִהְיֶה אֲנַחְנוּ"
+      }
+    },
+    {
+      "id": "w:בֵית",
+      "type": "vocab",
+      "he": "בֵּית",
+      "en": "house of",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 129,
+      "freq": 52,
+      "ctx": {
+        "before": "תוֹרָתְךָ בְּפִינוּ וּבְפִי עַמְּךָ",
+        "after": "יִשְׂרָאֵל. וְנִהְיֶה אֲנַחְנוּ וְצֶאֱצָאֵינוּ"
+      }
+    },
+    {
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 130,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "בְּפִינוּ וּבְפִי עַמְּךָ בֵּית",
+        "after": "וְנִהְיֶה אֲנַחְנוּ וְצֶאֱצָאֵינוּ וְצֶאֱצָאֵי"
+      }
+    },
+    {
+      "id": "w:וְנִהְיֶה",
+      "type": "vocab",
+      "he": "וְנִהְיֶה",
+      "en": "and may we be",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 131,
+      "freq": 1,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "וּבְפִי עַמְּךָ בֵּית יִשְׂרָאֵל.",
+        "after": "אֲנַחְנוּ וְצֶאֱצָאֵינוּ וְצֶאֱצָאֵי עַמְּךָ"
+      }
+    },
+    {
+      "id": "w:אֲנַחְנוּ",
+      "type": "vocab",
+      "he": "אֲנַחְנוּ",
+      "en": "we",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 132,
+      "freq": 18,
+      "ctx": {
+        "before": "עַמְּךָ בֵּית יִשְׂרָאֵל. וְנִהְיֶה",
+        "after": "וְצֶאֱצָאֵינוּ וְצֶאֱצָאֵי עַמְּךָ בֵּית"
+      }
+    },
+    {
+      "id": "w:וְצֶאֱצָאֵינוּ",
+      "type": "vocab",
+      "he": "וְצֶאֱצָאֵינוּ",
+      "en": "and our descendants; our offspring",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 133,
+      "freq": 1,
+      "root": "י-צ-א",
+      "ctx": {
+        "before": "בֵּית יִשְׂרָאֵל. וְנִהְיֶה אֲנַחְנוּ",
+        "after": "וְצֶאֱצָאֵי עַמְּךָ בֵּית יִשְׂרָאֵל"
+      }
+    },
+    {
+      "id": "w:וְצֶאֱצָאֵי",
+      "type": "vocab",
+      "he": "וְצֶאֱצָאֵי",
+      "en": "and the descendants of",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 134,
+      "freq": 1,
+      "root": "י-צ-א",
+      "ctx": {
+        "before": "יִשְׂרָאֵל. וְנִהְיֶה אֲנַחְנוּ וְצֶאֱצָאֵינוּ",
+        "after": "עַמְּךָ בֵּית יִשְׂרָאֵל כֻּלָּנוּ"
+      }
+    },
+    {
+      "id": "w:כֻלָּנוּ",
+      "type": "vocab",
+      "he": "כֻּלָּנוּ",
+      "en": "all of us",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 135,
+      "freq": 5,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "וְצֶאֱצָאֵי עַמְּךָ בֵּית יִשְׂרָאֵל",
+        "after": "יוֹדְעֵי שְׁמֶךָ וְלוֹמְדֵי תוֹרָתֶךָ."
+      }
+    },
+    {
+      "id": "w:יוֹדְעֵי",
+      "type": "vocab",
+      "he": "יוֹדְעֵי",
+      "en": "those who know",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 136,
+      "freq": 3,
+      "root": "י-ד-ע",
+      "ctx": {
+        "before": "עַמְּךָ בֵּית יִשְׂרָאֵל כֻּלָּנוּ",
+        "after": "שְׁמֶךָ וְלוֹמְדֵי תוֹרָתֶךָ. ("
+      }
+    },
+    {
+      "id": "w:שְׁמֶךָ",
+      "type": "vocab",
+      "he": "שְׁמֶךָ",
+      "en": "Your name",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 137,
+      "freq": 34,
+      "ctx": {
+        "before": "בֵּית יִשְׂרָאֵל כֻּלָּנוּ יוֹדְעֵי",
+        "after": "וְלוֹמְדֵי תוֹרָתֶךָ. ( תוֹרָתְךָ)"
+      }
+    },
+    {
+      "id": "w:וְלוֹמְדֵי",
+      "type": "vocab",
+      "he": "וְלוֹמְדֵי",
+      "en": "and those who study",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 138,
+      "freq": 1,
+      "root": "ל-מ-ד",
+      "ctx": {
+        "before": "יִשְׂרָאֵל כֻּלָּנוּ יוֹדְעֵי שְׁמֶךָ",
+        "after": "תוֹרָתֶךָ. ( תוֹרָתְךָ) לִשְׁמָהּ."
+      }
+    },
+    {
+      "id": "w:תוֹרָתֶךָ",
+      "type": "vocab",
+      "he": "תּוֹרָתֶךָ",
+      "en": "Your Torah",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 139,
+      "freq": 15,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "כֻּלָּנוּ יוֹדְעֵי שְׁמֶךָ וְלוֹמְדֵי",
+        "after": "( תוֹרָתְךָ) לִשְׁמָהּ. בָּרוּךְ"
+      }
+    },
+    {
+      "id": "w:לִשְׁמָהּ",
+      "type": "vocab",
+      "he": "לִשְׁמָהּ",
+      "en": "for its own sake",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 140,
+      "freq": 1,
+      "ctx": {
+        "before": "וְלוֹמְדֵי תוֹרָתֶךָ. ( תוֹרָתְךָ)",
+        "after": "בָּרוּךְ אַתָּה יְהֹוָה הַמְלַמֵּד"
+      }
+    },
+    {
+      "id": "w:הַמְלַמֵּד",
+      "type": "vocab",
+      "he": "הַמְלַמֵּד",
+      "en": "who teaches",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 141,
+      "freq": 2,
+      "root": "ל-מ-ד",
+      "ctx": {
+        "before": "לִשְׁמָהּ. בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:לְעַמּוֹ",
+      "type": "vocab",
+      "he": "לְעַמּוֹ",
+      "en": "to His people",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:2",
+      "order": 142,
+      "freq": 17,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה הַמְלַמֵּד תּוֹרָה",
+        "after": "יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:בָחַר",
+      "type": "vocab",
+      "he": "בָּחַר",
+      "en": "chose",
       "prayer": "Torah Blessings",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
-      "order": 20
+      "order": 143,
+      "freq": 4,
+      "root": "ב-ח-ר",
+      "ctx": {
+        "before": "אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר",
+        "after": "בָּנוּ מִכָּל הָעַמִּים וְנָתַן",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
     },
     {
-      "id": "shacharit-preparatory:torah-blessings:2.1",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן הַתּוֹרָה:",
-      "en": "Blessed are You, Adonoy, Giver of the Torah!",
+      "id": "w:בָנוּ",
+      "type": "vocab",
+      "he": "בָּנוּ",
+      "en": "us (chose us)",
       "prayer": "Torah Blessings",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
-      "order": 21
+      "order": 144,
+      "freq": 18,
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם אֲשֶׁר בָּחַר",
+        "after": "מִכָּל הָעַמִּים וְנָתַן לָנוּ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
     },
     {
-      "id": "shacharit-preparatory:ma-tovu:0.0",
-      "type": "phrase",
-      "he": "מַה־טֹּֽבוּ אֹהָלֶֽיךָ יַעֲקֹב מִשְׁכְּנֹתֶֽיךָ יִשְׂרָאֵל:",
-      "en": "How good are your tents, Jacob: your dwelling places, Israel.",
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 145,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "הָעוֹלָם אֲשֶׁר בָּחַר בָּנוּ",
+        "after": "הָעַמִּים וְנָתַן לָנוּ אֶת־",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:הָעַמִּים",
+      "type": "vocab",
+      "he": "הָעַמִּים",
+      "en": "the peoples; the nations",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 146,
+      "freq": 5,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "אֲשֶׁר בָּחַר בָּנוּ מִכָּל",
+        "after": "וְנָתַן לָנוּ אֶת־תּוֹרָתוֹ:",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:וְנָתַן",
+      "type": "vocab",
+      "he": "וְנָתַן",
+      "en": "and gave",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 147,
+      "freq": 4,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "בָּחַר בָּנוּ מִכָּל הָעַמִּים",
+        "after": "לָנוּ אֶת־תּוֹרָתוֹ: בָּרוּךְ",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:לָנוּ",
+      "type": "vocab",
+      "he": "לָנוּ",
+      "en": "to us",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 148,
+      "freq": 60,
+      "ctx": {
+        "before": "בָּנוּ מִכָּל הָעַמִּים וְנָתַן",
+        "after": "אֶת־תּוֹרָתוֹ: בָּרוּךְ אַתָּה",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:תוֹרָתוֹ",
+      "type": "vocab",
+      "he": "תּוֹרָתוֹ",
+      "en": "His Torah",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 149,
+      "freq": 2,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "הָעַמִּים וְנָתַן לָנוּ אֶת־",
+        "after": "בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן",
+        "en": "Blessed are You, Adonoy our God, King of the Universe Who chose us from among all the peoples and gave us His Torah."
+      }
+    },
+    {
+      "id": "w:נוֹתֵן",
+      "type": "vocab",
+      "he": "נוֹתֵן",
+      "en": "giver of; gives",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 150,
+      "freq": 10,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "תּוֹרָתוֹ: בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "הַתּוֹרָה:",
+        "en": "Blessed are You, Adonoy, Giver of the Torah!"
+      }
+    },
+    {
+      "id": "w:הַתּוֹרָה",
+      "type": "vocab",
+      "he": "הַתּוֹרָה",
+      "en": "the Torah",
+      "prayer": "Torah Blessings",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Blessings:3",
+      "order": 151,
+      "freq": 7,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה נוֹתֵן",
+        "after": "",
+        "en": "Blessed are You, Adonoy, Giver of the Torah!"
+      }
+    },
+    {
+      "id": "w:יְבָרֶכְךָ",
+      "type": "vocab",
+      "he": "יְבָרֶכְךָ",
+      "en": "may (He) bless you",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 152,
+      "freq": 6,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "",
+        "after": "יְהֹוָה וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה",
+        "en": "May Adonoy bless you and guard you."
+      }
+    },
+    {
+      "id": "w:וְיִשְׁמְרֶךָ",
+      "type": "vocab",
+      "he": "וְיִשְׁמְרֶךָ",
+      "en": "and guard you",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 153,
+      "freq": 4,
+      "root": "ש-מ-ר",
+      "ctx": {
+        "before": "יְבָרֶכְךָ יְהֹוָה",
+        "after": "יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "en": "May Adonoy bless you and guard you."
+      }
+    },
+    {
+      "id": "w:יָאֵר",
+      "type": "vocab",
+      "he": "יָאֵר",
+      "en": "may (He) shine; illuminate",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 154,
+      "freq": 6,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ:",
+        "after": "יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ:",
+        "en": "May Adonoy shine His countenance upon you and be gracious unto you."
+      }
+    },
+    {
+      "id": "w:פָנָיו",
+      "type": "vocab",
+      "he": "פָּנָיו",
+      "en": "His face; His countenance",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 155,
+      "freq": 13,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "יְהֹוָה וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה",
+        "after": "אֵלֶיךָ וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה",
+        "en": "May Adonoy shine His countenance upon you and be gracious unto you."
+      }
+    },
+    {
+      "id": "w:אֵלֶיךָ",
+      "type": "vocab",
+      "he": "אֵלֶיךָ",
+      "en": "to you; toward you",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 156,
+      "freq": 30,
+      "ctx": {
+        "before": "וְיִשְׁמְרֶךָ: יָאֵר יְהֹוָה פָּנָיו",
+        "after": "וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה פָּנָיו",
+        "en": "May Adonoy shine His countenance upon you and be gracious unto you."
+      }
+    },
+    {
+      "id": "w:וִיחֻנֶּךָּ",
+      "type": "vocab",
+      "he": "וִיחֻנֶּךָּ",
+      "en": "and be gracious to you",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 157,
+      "freq": 4,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "after": "יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "en": "May Adonoy shine His countenance upon you and be gracious unto you."
+      }
+    },
+    {
+      "id": "w:יִשָּׂא",
+      "type": "vocab",
+      "he": "יִשָּׂא",
+      "en": "may (He) lift up; turn",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 158,
+      "freq": 8,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ:",
+        "after": "יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם",
+        "en": "May Adonoy turn His countenance toward you and grant you peace."
+      }
+    },
+    {
+      "id": "w:וְיָשֵׂם",
+      "type": "vocab",
+      "he": "וְיָשֵׂם",
+      "en": "and may (He) place; grant",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 159,
+      "freq": 6,
+      "root": "ש-י-ם",
+      "ctx": {
+        "before": "יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "after": "לְךָ שָׁלוֹם:",
+        "en": "May Adonoy turn His countenance toward you and grant you peace."
+      }
+    },
+    {
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 160,
+      "freq": 62,
+      "ctx": {
+        "before": "יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם",
+        "after": "שָׁלוֹם:",
+        "en": "May Adonoy turn His countenance toward you and grant you peace."
+      }
+    },
+    {
+      "id": "w:שָׁלוֹם",
+      "type": "vocab",
+      "he": "שָׁלוֹם",
+      "en": "peace; wholeness",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:1",
+      "order": 161,
+      "freq": 58,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ",
+        "after": "",
+        "en": "May Adonoy turn His countenance toward you and grant you peace."
+      }
+    },
+    {
+      "id": "w:אֵלּוּ",
+      "type": "vocab",
+      "he": "אֵלּוּ",
+      "en": "these",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 162,
+      "freq": 10,
+      "ctx": {
+        "before": "",
+        "after": "דְבָרִים שֶׁאֵין לָהֶם שִׁעוּר"
+      }
+    },
+    {
+      "id": "w:דְבָרִים",
+      "type": "vocab",
+      "he": "דְבָרִים",
+      "en": "things; matters",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 163,
+      "freq": 2,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "אֵלּוּ",
+        "after": "שֶׁאֵין לָהֶם שִׁעוּר הַפֵּאָה"
+      }
+    },
+    {
+      "id": "w:שֶׁאֵין",
+      "type": "vocab",
+      "he": "שֶׁאֵין",
+      "en": "that have no",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 164,
+      "freq": 5,
+      "ctx": {
+        "before": "אֵלּוּ דְבָרִים",
+        "after": "לָהֶם שִׁעוּר הַפֵּאָה וְהַבִּכּוּרִים"
+      }
+    },
+    {
+      "id": "w:לָהֶם",
+      "type": "vocab",
+      "he": "לָהֶם",
+      "en": "to them; for them",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 165,
+      "freq": 24,
+      "ctx": {
+        "before": "אֵלּוּ דְבָרִים שֶׁאֵין",
+        "after": "שִׁעוּר הַפֵּאָה וְהַבִּכּוּרִים וְהָרְאָיוֹן"
+      }
+    },
+    {
+      "id": "w:שִׁעוּר",
+      "type": "vocab",
+      "he": "שִׁעוּר",
+      "en": "measure; fixed amount",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 166,
+      "freq": 1,
+      "root": "ש-ע-ר",
+      "ctx": {
+        "before": "אֵלּוּ דְבָרִים שֶׁאֵין לָהֶם",
+        "after": "הַפֵּאָה וְהַבִּכּוּרִים וְהָרְאָיוֹן וּגְמִילוּת"
+      }
+    },
+    {
+      "id": "w:הַפֵּאָה",
+      "type": "vocab",
+      "he": "הַפֵּאָה",
+      "en": "the corner (of the field left for the poor)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 167,
+      "freq": 1,
+      "root": "פ-א-ה",
+      "ctx": {
+        "before": "דְבָרִים שֶׁאֵין לָהֶם שִׁעוּר",
+        "after": "וְהַבִּכּוּרִים וְהָרְאָיוֹן וּגְמִילוּת חֲסָדִים"
+      }
+    },
+    {
+      "id": "w:וְהַבִּכּוּרִים",
+      "type": "vocab",
+      "he": "וְהַבִּכּוּרִים",
+      "en": "and the first fruits",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 168,
+      "freq": 1,
+      "root": "ב-כ-ר",
+      "ctx": {
+        "before": "שֶׁאֵין לָהֶם שִׁעוּר הַפֵּאָה",
+        "after": "וְהָרְאָיוֹן וּגְמִילוּת חֲסָדִים וְתַלְמוּד"
+      }
+    },
+    {
+      "id": "w:וְהָרְאָיוֹן",
+      "type": "vocab",
+      "he": "וְהָרְאָיוֹן",
+      "en": "and the appearance (pilgrimage offering)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 169,
+      "freq": 1,
+      "root": "ר-א-ה",
+      "ctx": {
+        "before": "לָהֶם שִׁעוּר הַפֵּאָה וְהַבִּכּוּרִים",
+        "after": "וּגְמִילוּת חֲסָדִים וְתַלְמוּד תּוֹרָה:"
+      }
+    },
+    {
+      "id": "w:וּגְמִילוּת",
+      "type": "vocab",
+      "he": "וּגְמִילוּת",
+      "en": "and the bestowing of (kindness)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 170,
+      "freq": 2,
+      "root": "ג-מ-ל",
+      "ctx": {
+        "before": "שִׁעוּר הַפֵּאָה וְהַבִּכּוּרִים וְהָרְאָיוֹן",
+        "after": "חֲסָדִים וְתַלְמוּד תּוֹרָה: אֵלּוּ"
+      }
+    },
+    {
+      "id": "v:chasadim",
+      "type": "vocab",
+      "he": "חֲסָדִים",
+      "en": "kindnesses; acts of lovingkindness",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 171,
+      "freq": 7,
+      "root": "ח-ס-ד",
+      "partOfSpeech": "noun (pl.)",
+      "notes": "Singular: חֶסֶד.",
+      "ctx": {
+        "before": "הַפֵּאָה וְהַבִּכּוּרִים וְהָרְאָיוֹן וּגְמִילוּת",
+        "after": "וְתַלְמוּד תּוֹרָה: אֵלּוּ דְבָרִים"
+      }
+    },
+    {
+      "id": "w:וְתַלְמוּד",
+      "type": "vocab",
+      "he": "וְתַלְמוּד",
+      "en": "and the study of",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 172,
+      "freq": 2,
+      "root": "ל-מ-ד",
+      "ctx": {
+        "before": "וְהַבִּכּוּרִים וְהָרְאָיוֹן וּגְמִילוּת חֲסָדִים",
+        "after": "תּוֹרָה: אֵלּוּ דְבָרִים שֶׁאָדָם"
+      }
+    },
+    {
+      "id": "w:שֶׁאָדָם",
+      "type": "vocab",
+      "he": "שֶׁאָדָם",
+      "en": "that a person",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 173,
+      "freq": 1,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "וְתַלְמוּד תּוֹרָה: אֵלּוּ דְבָרִים",
+        "after": "אוֹכֵל פֵּרוֹתֵיהֶם בָּעוֹלָם הַזֶּה"
+      }
+    },
+    {
+      "id": "w:אוֹכֵל",
+      "type": "vocab",
+      "he": "אוֹכֵל",
+      "en": "eats",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 174,
+      "freq": 1,
+      "root": "א-כ-ל",
+      "ctx": {
+        "before": "תּוֹרָה: אֵלּוּ דְבָרִים שֶׁאָדָם",
+        "after": "פֵּרוֹתֵיהֶם בָּעוֹלָם הַזֶּה וְהַקֶּרֶן"
+      }
+    },
+    {
+      "id": "w:פֵרוֹתֵיהֶם",
+      "type": "vocab",
+      "he": "פֵּרוֹתֵיהֶם",
+      "en": "their fruits; their dividends",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 175,
+      "freq": 1,
+      "root": "פ-ר-ה",
+      "ctx": {
+        "before": "אֵלּוּ דְבָרִים שֶׁאָדָם אוֹכֵל",
+        "after": "בָּעוֹלָם הַזֶּה וְהַקֶּרֶן קַיֶּמֶת"
+      }
+    },
+    {
+      "id": "w:בָעוֹלָם",
+      "type": "vocab",
+      "he": "בָּעוֹלָם",
+      "en": "in the world",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 176,
+      "freq": 11,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "דְבָרִים שֶׁאָדָם אוֹכֵל פֵּרוֹתֵיהֶם",
+        "after": "הַזֶּה וְהַקֶּרֶן קַיֶּמֶת לָעוֹלָם"
+      }
+    },
+    {
+      "id": "w:הַזֶּה",
+      "type": "vocab",
+      "he": "הַזֶּה",
+      "en": "this; the this",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 177,
+      "freq": 51,
+      "ctx": {
+        "before": "שֶׁאָדָם אוֹכֵל פֵּרוֹתֵיהֶם בָּעוֹלָם",
+        "after": "וְהַקֶּרֶן קַיֶּמֶת לָעוֹלָם הַבָּא,"
+      }
+    },
+    {
+      "id": "w:וְהַקֶּרֶן",
+      "type": "vocab",
+      "he": "וְהַקֶּרֶן",
+      "en": "and the principal; the capital",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 178,
+      "freq": 1,
+      "root": "ק-ר-ן",
+      "ctx": {
+        "before": "אוֹכֵל פֵּרוֹתֵיהֶם בָּעוֹלָם הַזֶּה",
+        "after": "קַיֶּמֶת לָעוֹלָם הַבָּא, וְאֵלּוּ"
+      }
+    },
+    {
+      "id": "w:קַיֶּמֶת",
+      "type": "vocab",
+      "he": "קַיֶּמֶת",
+      "en": "remains; endures (fem.)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 179,
+      "freq": 1,
+      "root": "ק-ו-ם",
+      "ctx": {
+        "before": "פֵּרוֹתֵיהֶם בָּעוֹלָם הַזֶּה וְהַקֶּרֶן",
+        "after": "לָעוֹלָם הַבָּא, וְאֵלּוּ הֵן"
+      }
+    },
+    {
+      "id": "w:לָעוֹלָם",
+      "type": "vocab",
+      "he": "לָעוֹלָם",
+      "en": "for the world; forever",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 180,
+      "freq": 5,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "בָּעוֹלָם הַזֶּה וְהַקֶּרֶן קַיֶּמֶת",
+        "after": "הַבָּא, וְאֵלּוּ הֵן כִּבּוּד"
+      }
+    },
+    {
+      "id": "w:הַבָּא",
+      "type": "vocab",
+      "he": "הַבָּא",
+      "en": "to come (the World to Come)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 181,
+      "freq": 9,
+      "root": "ב-ו-א",
+      "ctx": {
+        "before": "הַזֶּה וְהַקֶּרֶן קַיֶּמֶת לָעוֹלָם",
+        "after": "וְאֵלּוּ הֵן כִּבּוּד אָב"
+      }
+    },
+    {
+      "id": "w:וְאֵלּוּ",
+      "type": "vocab",
+      "he": "וְאֵלּוּ",
+      "en": "and these",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 182,
+      "freq": 2,
+      "ctx": {
+        "before": "וְהַקֶּרֶן קַיֶּמֶת לָעוֹלָם הַבָּא,",
+        "after": "הֵן כִּבּוּד אָב וָאֵם"
+      }
+    },
+    {
+      "id": "w:הֵן",
+      "type": "vocab",
+      "he": "הֵן",
+      "en": "they are (fem.)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 183,
+      "freq": 4,
+      "ctx": {
+        "before": "קַיֶּמֶת לָעוֹלָם הַבָּא, וְאֵלּוּ",
+        "after": "כִּבּוּד אָב וָאֵם וּגְמִילוּת"
+      }
+    },
+    {
+      "id": "w:כִבּוּד",
+      "type": "vocab",
+      "he": "כִּבּוּד",
+      "en": "honoring of",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 184,
+      "freq": 1,
+      "root": "כ-ב-ד",
+      "ctx": {
+        "before": "לָעוֹלָם הַבָּא, וְאֵלּוּ הֵן",
+        "after": "אָב וָאֵם וּגְמִילוּת חֲסָדִים"
+      }
+    },
+    {
+      "id": "w:אָב",
+      "type": "vocab",
+      "he": "אָב",
+      "en": "father",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 185,
+      "freq": 7,
+      "ctx": {
+        "before": "הַבָּא, וְאֵלּוּ הֵן כִּבּוּד",
+        "after": "וָאֵם וּגְמִילוּת חֲסָדִים וְהַשְׁכָּמַת"
+      }
+    },
+    {
+      "id": "w:וָאֵם",
+      "type": "vocab",
+      "he": "וָאֵם",
+      "en": "and mother",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 186,
+      "freq": 1,
+      "ctx": {
+        "before": "וְאֵלּוּ הֵן כִּבּוּד אָב",
+        "after": "וּגְמִילוּת חֲסָדִים וְהַשְׁכָּמַת בֵּית"
+      }
+    },
+    {
+      "id": "w:וְהַשְׁכָּמַת",
+      "type": "vocab",
+      "he": "וְהַשְׁכָּמַת",
+      "en": "and the early arrival at",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 187,
+      "freq": 1,
+      "root": "ש-כ-ם",
+      "ctx": {
+        "before": "אָב וָאֵם וּגְמִילוּת חֲסָדִים",
+        "after": "בֵּית הַמִּדְרָשׁ שַׁחֲרִית וְעַרְבִית"
+      }
+    },
+    {
+      "id": "w:הַמִּדְרָשׁ",
+      "type": "vocab",
+      "he": "הַמִּדְרָשׁ",
+      "en": "the house of study (בֵּית הַמִּדְרָשׁ)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 188,
+      "freq": 1,
+      "root": "ד-ר-ש",
+      "ctx": {
+        "before": "וּגְמִילוּת חֲסָדִים וְהַשְׁכָּמַת בֵּית",
+        "after": "שַׁחֲרִית וְעַרְבִית וְהַכְנָסַת אוֹרְחִים"
+      }
+    },
+    {
+      "id": "w:שַׁחֲרִית",
+      "type": "vocab",
+      "he": "שַׁחֲרִית",
+      "en": "morning (prayer)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 189,
+      "freq": 1,
+      "root": "ש-ח-ר",
+      "ctx": {
+        "before": "חֲסָדִים וְהַשְׁכָּמַת בֵּית הַמִּדְרָשׁ",
+        "after": "וְעַרְבִית וְהַכְנָסַת אוֹרְחִים וּבִקּוּר"
+      }
+    },
+    {
+      "id": "w:וְעַרְבִית",
+      "type": "vocab",
+      "he": "וְעַרְבִית",
+      "en": "and evening (prayer)",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 190,
+      "freq": 1,
+      "root": "ע-ר-ב",
+      "ctx": {
+        "before": "וְהַשְׁכָּמַת בֵּית הַמִּדְרָשׁ שַׁחֲרִית",
+        "after": "וְהַכְנָסַת אוֹרְחִים וּבִקּוּר חוֹלִים"
+      }
+    },
+    {
+      "id": "w:וְהַכְנָסַת",
+      "type": "vocab",
+      "he": "וְהַכְנָסַת",
+      "en": "and bringing in; welcoming of",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 191,
+      "freq": 2,
+      "root": "כ-נ-ס",
+      "ctx": {
+        "before": "בֵּית הַמִּדְרָשׁ שַׁחֲרִית וְעַרְבִית",
+        "after": "אוֹרְחִים וּבִקּוּר חוֹלִים וְהַכְנָסַת"
+      }
+    },
+    {
+      "id": "w:אוֹרְחִים",
+      "type": "vocab",
+      "he": "אוֹרְחִים",
+      "en": "guests",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 192,
+      "freq": 1,
+      "root": "א-ר-ח",
+      "ctx": {
+        "before": "הַמִּדְרָשׁ שַׁחֲרִית וְעַרְבִית וְהַכְנָסַת",
+        "after": "וּבִקּוּר חוֹלִים וְהַכְנָסַת כַּלָּה"
+      }
+    },
+    {
+      "id": "w:וּבִקּוּר",
+      "type": "vocab",
+      "he": "וּבִקּוּר",
+      "en": "and visiting",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 193,
+      "freq": 1,
+      "root": "ב-ק-ר",
+      "ctx": {
+        "before": "שַׁחֲרִית וְעַרְבִית וְהַכְנָסַת אוֹרְחִים",
+        "after": "חוֹלִים וְהַכְנָסַת כַּלָּה וּלְוָיַת"
+      }
+    },
+    {
+      "id": "w:חוֹלִים",
+      "type": "vocab",
+      "he": "חוֹלִים",
+      "en": "the sick",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 194,
+      "freq": 4,
+      "root": "ח-ל-ה",
+      "ctx": {
+        "before": "וְעַרְבִית וְהַכְנָסַת אוֹרְחִים וּבִקּוּר",
+        "after": "וְהַכְנָסַת כַּלָּה וּלְוָיַת הַמֵּת"
+      }
+    },
+    {
+      "id": "w:כַלָּה",
+      "type": "vocab",
+      "he": "כַּלָּה",
+      "en": "bride",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 195,
+      "freq": 1,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "אוֹרְחִים וּבִקּוּר חוֹלִים וְהַכְנָסַת",
+        "after": "וּלְוָיַת הַמֵּת וְעִיּוּן תְּפִלָּה"
+      }
+    },
+    {
+      "id": "w:וּלְוָיַת",
+      "type": "vocab",
+      "he": "וּלְוָיַת",
+      "en": "and escorting of; accompanying",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 196,
+      "freq": 1,
+      "root": "ל-ו-ה",
+      "ctx": {
+        "before": "וּבִקּוּר חוֹלִים וְהַכְנָסַת כַּלָּה",
+        "after": "הַמֵּת וְעִיּוּן תְּפִלָּה וַהֲבָאַת"
+      }
+    },
+    {
+      "id": "w:הַמֵּת",
+      "type": "vocab",
+      "he": "הַמֵּת",
+      "en": "the dead",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 197,
+      "freq": 1,
+      "root": "מ-ו-ת",
+      "ctx": {
+        "before": "חוֹלִים וְהַכְנָסַת כַּלָּה וּלְוָיַת",
+        "after": "וְעִיּוּן תְּפִלָּה וַהֲבָאַת שָׁלוֹם"
+      }
+    },
+    {
+      "id": "w:וְעִיּוּן",
+      "type": "vocab",
+      "he": "וְעִיּוּן",
+      "en": "and concentration in; contemplation of",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 198,
+      "freq": 1,
+      "root": "ע-י-ן",
+      "ctx": {
+        "before": "וְהַכְנָסַת כַּלָּה וּלְוָיַת הַמֵּת",
+        "after": "תְּפִלָּה וַהֲבָאַת שָׁלוֹם בֵּין"
+      }
+    },
+    {
+      "id": "w:תְפִלָּה",
+      "type": "vocab",
+      "he": "תְּפִלָּה",
+      "en": "prayer",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 199,
+      "freq": 6,
+      "root": "פ-ל-ל",
+      "ctx": {
+        "before": "כַּלָּה וּלְוָיַת הַמֵּת וְעִיּוּן",
+        "after": "וַהֲבָאַת שָׁלוֹם בֵּין אָדָם"
+      }
+    },
+    {
+      "id": "w:וַהֲבָאַת",
+      "type": "vocab",
+      "he": "וַהֲבָאַת",
+      "en": "and bringing of",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 200,
+      "freq": 1,
+      "root": "ב-ו-א",
+      "ctx": {
+        "before": "וּלְוָיַת הַמֵּת וְעִיּוּן תְּפִלָּה",
+        "after": "שָׁלוֹם בֵּין אָדָם לַחֲבֵרוֹ"
+      }
+    },
+    {
+      "id": "v:bein",
+      "type": "vocab",
+      "he": "בֵּין",
+      "en": "between",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 201,
+      "freq": 39,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "וְעִיּוּן תְּפִלָּה וַהֲבָאַת שָׁלוֹם",
+        "after": "אָדָם לַחֲבֵרוֹ ובֵין אִישׁ"
+      }
+    },
+    {
+      "id": "w:אָדָם",
+      "type": "vocab",
+      "he": "אָדָם",
+      "en": "person; man",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 202,
+      "freq": 22,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "תְּפִלָּה וַהֲבָאַת שָׁלוֹם בֵּין",
+        "after": "לַחֲבֵרוֹ ובֵין אִישׁ לְאִשְׁתּוֹ"
+      }
+    },
+    {
+      "id": "w:לַחֲבֵרוֹ",
+      "type": "vocab",
+      "he": "לַחֲבֵרוֹ",
+      "en": "to his fellow; and his friend",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 203,
+      "freq": 1,
+      "root": "ח-ב-ר",
+      "ctx": {
+        "before": "וַהֲבָאַת שָׁלוֹם בֵּין אָדָם",
+        "after": "ובֵין אִישׁ לְאִשְׁתּוֹ וְתַלְמוּד"
+      }
+    },
+    {
+      "id": "w:ובֵין",
+      "type": "vocab",
+      "he": "ובֵין",
+      "en": "and between",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 204,
+      "freq": 1,
+      "ctx": {
+        "before": "שָׁלוֹם בֵּין אָדָם לַחֲבֵרוֹ",
+        "after": "אִישׁ לְאִשְׁתּוֹ וְתַלְמוּד תּוֹרָה"
+      }
+    },
+    {
+      "id": "w:אִישׁ",
+      "type": "vocab",
+      "he": "אִישׁ",
+      "en": "man; husband",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 205,
+      "freq": 7,
+      "ctx": {
+        "before": "בֵּין אָדָם לַחֲבֵרוֹ ובֵין",
+        "after": "לְאִשְׁתּוֹ וְתַלְמוּד תּוֹרָה כְּנֶגֶד"
+      }
+    },
+    {
+      "id": "w:לְאִשְׁתּוֹ",
+      "type": "vocab",
+      "he": "לְאִשְׁתּוֹ",
+      "en": "and his wife",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 206,
+      "freq": 1,
+      "ctx": {
+        "before": "אָדָם לַחֲבֵרוֹ ובֵין אִישׁ",
+        "after": "וְתַלְמוּד תּוֹרָה כְּנֶגֶד כֻּלָּם:"
+      }
+    },
+    {
+      "id": "w:כְנֶגֶד",
+      "type": "vocab",
+      "he": "כְּנֶגֶד",
+      "en": "is equal to; corresponds to",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 207,
+      "freq": 2,
+      "root": "נ-ג-ד",
+      "ctx": {
+        "before": "אִישׁ לְאִשְׁתּוֹ וְתַלְמוּד תּוֹרָה",
+        "after": "כֻּלָּם:"
+      }
+    },
+    {
+      "id": "w:כֻלָּם",
+      "type": "vocab",
+      "he": "כֻּלָּם",
+      "en": "all of them",
+      "prayer": "Torah Study",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Torah Study:3",
+      "order": 208,
+      "freq": 26,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "לְאִשְׁתּוֹ וְתַלְמוּד תּוֹרָה כְּנֶגֶד",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:בָרְכִי",
+      "type": "vocab",
+      "he": "בָּרְכִי",
+      "en": "bless! (fem. imperative, to the soul)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 209,
+      "freq": 3,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "",
+        "after": "נַפְשִׁי אֶת־יְהֹוָה, יְהֹוָה",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:נַפְשִׁי",
+      "type": "vocab",
+      "he": "נַפְשִׁי",
+      "en": "my soul",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 210,
+      "freq": 22,
+      "root": "נ-פ-ש",
+      "ctx": {
+        "before": "בָּרְכִי",
+        "after": "אֶת־יְהֹוָה, יְהֹוָה אֱלֹהַי",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:גָדַלְתָּ",
+      "type": "vocab",
+      "he": "גָּדַלְתָּ",
+      "en": "You are great; You became great",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 211,
+      "freq": 2,
+      "root": "ג-ד-ל",
+      "ctx": {
+        "before": "אֶת־יְהֹוָה, יְהֹוָה אֱלֹהַי",
+        "after": "מְאֹד, הוֹד וְהָדָר לָבָשְׁתָּ:",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:מְאֹד",
+      "type": "vocab",
+      "he": "מְאֹד",
+      "en": "very; greatly",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 212,
+      "freq": 17,
+      "ctx": {
+        "before": "יְהֹוָה, יְהֹוָה אֱלֹהַי גָּדַלְתָּ",
+        "after": "הוֹד וְהָדָר לָבָשְׁתָּ: עֹטֶה־",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:הוֹד",
+      "type": "vocab",
+      "he": "הוֹד",
+      "en": "majesty; glory",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 213,
+      "freq": 3,
+      "root": "ה-ו-ד",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהַי גָּדַלְתָּ מְאֹד,",
+        "after": "וְהָדָר לָבָשְׁתָּ: עֹטֶה־אוֹר",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:וְהָדָר",
+      "type": "vocab",
+      "he": "וְהָדָר",
+      "en": "and splendor",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 214,
+      "freq": 3,
+      "root": "ה-ד-ר",
+      "ctx": {
+        "before": "אֱלֹהַי גָּדַלְתָּ מְאֹד, הוֹד",
+        "after": "לָבָשְׁתָּ: עֹטֶה־אוֹר כַּשַּׂלְמָה,",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:לָבָשְׁתָּ",
+      "type": "vocab",
+      "he": "לָבָשְׁתָּ",
+      "en": "You are clothed; You put on",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 215,
+      "freq": 2,
+      "root": "ל-ב-ש",
+      "ctx": {
+        "before": "גָּדַלְתָּ מְאֹד, הוֹד וְהָדָר",
+        "after": "עֹטֶה־אוֹר כַּשַּׂלְמָה, נוֹטֶה",
+        "en": "My soul, bless Adonoy, Adonoy, my God, You are greatly exalted."
+      }
+    },
+    {
+      "id": "w:עֹטֶה",
+      "type": "vocab",
+      "he": "עֹטֶה",
+      "en": "wraps; enwraps (Himself)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 216,
+      "freq": 2,
+      "root": "ע-ט-ה",
+      "ctx": {
+        "before": "מְאֹד, הוֹד וְהָדָר לָבָשְׁתָּ:",
+        "after": "אוֹר כַּשַּׂלְמָה, נוֹטֶה שָׁמַיִם",
+        "en": "With beauty and splendor are You clothed, enwrapped in light, garment-like; You spread out the heavens like a curtain."
+      }
+    },
+    {
+      "id": "w:אוֹר",
+      "type": "vocab",
+      "he": "אוֹר",
+      "en": "light",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 217,
+      "freq": 11,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "הוֹד וְהָדָר לָבָשְׁתָּ: עֹטֶה־",
+        "after": "כַּשַּׂלְמָה, נוֹטֶה שָׁמַיִם כַּיְרִיעָה:",
+        "en": "With beauty and splendor are You clothed, enwrapped in light, garment-like; You spread out the heavens like a curtain."
+      }
+    },
+    {
+      "id": "w:כַשַּׂלְמָה",
+      "type": "vocab",
+      "he": "כַּשַּׂלְמָה",
+      "en": "like a garment",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 218,
+      "freq": 2,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "וְהָדָר לָבָשְׁתָּ: עֹטֶה־אוֹר",
+        "after": "נוֹטֶה שָׁמַיִם כַּיְרִיעָה:",
+        "en": "With beauty and splendor are You clothed, enwrapped in light, garment-like; You spread out the heavens like a curtain."
+      }
+    },
+    {
+      "id": "w:נוֹטֶה",
+      "type": "vocab",
+      "he": "נוֹטֶה",
+      "en": "spreads out; stretches out",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 219,
+      "freq": 5,
+      "root": "נ-ט-ה",
+      "ctx": {
+        "before": "לָבָשְׁתָּ: עֹטֶה־אוֹר כַּשַּׂלְמָה,",
+        "after": "שָׁמַיִם כַּיְרִיעָה:",
+        "en": "With beauty and splendor are You clothed, enwrapped in light, garment-like; You spread out the heavens like a curtain."
+      }
+    },
+    {
+      "id": "w:שָׁמַיִם",
+      "type": "vocab",
+      "he": "שָׁמַיִם",
+      "en": "heavens; sky",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 220,
+      "freq": 15,
+      "ctx": {
+        "before": "עֹטֶה־אוֹר כַּשַּׂלְמָה, נוֹטֶה",
+        "after": "כַּיְרִיעָה:",
+        "en": "With beauty and splendor are You clothed, enwrapped in light, garment-like; You spread out the heavens like a curtain."
+      }
+    },
+    {
+      "id": "w:כַיְרִיעָה",
+      "type": "vocab",
+      "he": "כַּיְרִיעָה",
+      "en": "like a curtain",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:1",
+      "order": 221,
+      "freq": 2,
+      "root": "י-ר-ע",
+      "ctx": {
+        "before": "אוֹר כַּשַּׂלְמָה, נוֹטֶה שָׁמַיִם",
+        "after": "",
+        "en": "With beauty and splendor are You clothed, enwrapped in light, garment-like; You spread out the heavens like a curtain."
+      }
+    },
+    {
+      "id": "w:לְשֵׁם",
+      "type": "vocab",
+      "he": "לְשֵׁם",
+      "en": "for the sake of",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 222,
+      "freq": 9,
+      "ctx": {
+        "before": "",
+        "after": "יִחוּד קוּדְשָׁא בְּרִיךְ הוּא"
+      }
+    },
+    {
+      "id": "w:יִחוּד",
+      "type": "vocab",
+      "he": "יִחוּד",
+      "en": "unification of",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 223,
+      "freq": 4,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "לְשֵׁם",
+        "after": "קוּדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ"
+      }
+    },
+    {
+      "id": "w:קוּדְשָׁא",
+      "type": "vocab",
+      "he": "קוּדְשָׁא",
+      "en": "holiness (Aramaic: the Holy One)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 224,
+      "freq": 2,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "לְשֵׁם יִחוּד",
+        "after": "בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ בִּדְחִילוּ"
+      }
+    },
+    {
+      "id": "w:בְרִיךְ",
+      "type": "vocab",
+      "he": "בְּרִיךְ",
+      "en": "blessed (Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 225,
+      "freq": 25,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "לְשֵׁם יִחוּד קוּדְשָׁא",
+        "after": "הוּא וּשְׁכִינְתֵּהּ בִּדְחִילוּ וּרְחִימוּ"
+      }
+    },
+    {
+      "id": "w:וּשְׁכִינְתֵּהּ",
+      "type": "vocab",
+      "he": "וּשְׁכִינְתֵּהּ",
+      "en": "and His Divine Presence (Shechinah; Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 226,
+      "freq": 3,
+      "root": "ש-כ-ן",
+      "ctx": {
+        "before": "יִחוּד קוּדְשָׁא בְּרִיךְ הוּא",
+        "after": "בִּדְחִילוּ וּרְחִימוּ לְיַחֵד שֵׁם"
+      }
+    },
+    {
+      "id": "w:בִדְחִילוּ",
+      "type": "vocab",
+      "he": "בִּדְחִילוּ",
+      "en": "in awe; with fear (Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 227,
+      "freq": 3,
+      "root": "ד-ח-ל",
+      "ctx": {
+        "before": "קוּדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ",
+        "after": "וּרְחִימוּ לְיַחֵד שֵׁם י\"ה"
+      }
+    },
+    {
+      "id": "w:וּרְחִימוּ",
+      "type": "vocab",
+      "he": "וּרְחִימוּ",
+      "en": "and love (Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 228,
+      "freq": 3,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ בִּדְחִילוּ",
+        "after": "לְיַחֵד שֵׁם י\"ה בו\"ה"
+      }
+    },
+    {
+      "id": "w:לְיַחֵד",
+      "type": "vocab",
+      "he": "לְיַחֵד",
+      "en": "to unify",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 229,
+      "freq": 3,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "הוּא וּשְׁכִינְתֵּהּ בִּדְחִילוּ וּרְחִימוּ",
+        "after": "שֵׁם י\"ה בו\"ה בְּיִחוּדָא"
+      }
+    },
+    {
+      "id": "w:בְיִחוּדָא",
+      "type": "vocab",
+      "he": "בְּיִחוּדָא",
+      "en": "in unity (Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 230,
+      "freq": 3,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "לְיַחֵד שֵׁם י\"ה בו\"ה",
+        "after": "שְׁלִים בְּשֵׁם כָּל־יִשְׂרָאֵל"
+      }
+    },
+    {
+      "id": "w:שְׁלִים",
+      "type": "vocab",
+      "he": "שְׁלִים",
+      "en": "complete; perfect (Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 231,
+      "freq": 3,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "שֵׁם י\"ה בו\"ה בְּיִחוּדָא",
+        "after": "בְּשֵׁם כָּל־יִשְׂרָאֵל הֲרֵינִי"
+      }
+    },
+    {
+      "id": "w:בְשֵׁם",
+      "type": "vocab",
+      "he": "בְּשֵׁם",
+      "en": "in the name of",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 232,
+      "freq": 10,
+      "ctx": {
+        "before": "י\"ה בו\"ה בְּיִחוּדָא שְׁלִים",
+        "after": "כָּל־יִשְׂרָאֵל הֲרֵינִי מִתְעַטֵּף"
+      }
+    },
+    {
+      "id": "w:הֲרֵינִי",
+      "type": "vocab",
+      "he": "הֲרֵינִי",
+      "en": "behold I am; I am hereby",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 233,
+      "freq": 2,
+      "ctx": {
+        "before": "שְׁלִים בְּשֵׁם כָּל־יִשְׂרָאֵל",
+        "after": "מִתְעַטֵּף גּוּפִי בַּצִּיצִית כֵּן"
+      }
+    },
+    {
+      "id": "w:מִתְעַטֵּף",
+      "type": "vocab",
+      "he": "מִתְעַטֵּף",
+      "en": "wrapping myself",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 234,
+      "freq": 1,
+      "root": "ע-ט-ף",
+      "ctx": {
+        "before": "בְּשֵׁם כָּל־יִשְׂרָאֵל הֲרֵינִי",
+        "after": "גּוּפִי בַּצִּיצִית כֵּן תִּתְעַטֵּף"
+      }
+    },
+    {
+      "id": "w:גוּפִי",
+      "type": "vocab",
+      "he": "גּוּפִי",
+      "en": "my body",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 235,
+      "freq": 1,
+      "ctx": {
+        "before": "כָּל־יִשְׂרָאֵל הֲרֵינִי מִתְעַטֵּף",
+        "after": "בַּצִּיצִית כֵּן תִּתְעַטֵּף נִשְׁמָתִי"
+      }
+    },
+    {
+      "id": "w:בַצִּיצִית",
+      "type": "vocab",
+      "he": "בַּצִּיצִית",
+      "en": "in the tzitzit",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 236,
+      "freq": 2,
+      "ctx": {
+        "before": "יִשְׂרָאֵל הֲרֵינִי מִתְעַטֵּף גּוּפִי",
+        "after": "כֵּן תִּתְעַטֵּף נִשְׁמָתִי וּרְמַ\"ח"
+      }
+    },
+    {
+      "id": "w:כֵן",
+      "type": "vocab",
+      "he": "כֵּן",
+      "en": "so; thus",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 237,
+      "freq": 21,
+      "ctx": {
+        "before": "הֲרֵינִי מִתְעַטֵּף גּוּפִי בַּצִּיצִית",
+        "after": "תִּתְעַטֵּף נִשְׁמָתִי וּרְמַ\"ח אֵיבָרַי"
+      }
+    },
+    {
+      "id": "w:תִתְעַטֵּף",
+      "type": "vocab",
+      "he": "תִּתְעַטֵּף",
+      "en": "may (it) be wrapped",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 238,
+      "freq": 1,
+      "root": "ע-ט-ף",
+      "ctx": {
+        "before": "מִתְעַטֵּף גּוּפִי בַּצִּיצִית כֵּן",
+        "after": "נִשְׁמָתִי וּרְמַ\"ח אֵיבָרַי וּשְׁסָ\"ה"
+      }
+    },
+    {
+      "id": "w:וּרְמַח",
+      "type": "vocab",
+      "he": "וּרְמַח",
+      "en": "and the 248 (רמ\"ח)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 239,
+      "freq": 1,
+      "ctx": {
+        "before": "בַּצִּיצִית כֵּן תִּתְעַטֵּף נִשְׁמָתִי",
+        "after": "אֵיבָרַי וּשְׁסָ\"ה גִידַי בְּאוֹר"
+      }
+    },
+    {
+      "id": "w:אֵיבָרַי",
+      "type": "vocab",
+      "he": "אֵיבָרַי",
+      "en": "my limbs",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 240,
+      "freq": 1,
+      "root": "א-ב-ר",
+      "ctx": {
+        "before": "כֵּן תִּתְעַטֵּף נִשְׁמָתִי וּרְמַ\"ח",
+        "after": "וּשְׁסָ\"ה גִידַי בְּאוֹר הַצִּיצִית"
+      }
+    },
+    {
+      "id": "w:וּשְׁסָה",
+      "type": "vocab",
+      "he": "וּשְׁסָה",
+      "en": "and the 365 (שס\"ה)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 241,
+      "freq": 1,
+      "ctx": {
+        "before": "תִּתְעַטֵּף נִשְׁמָתִי וּרְמַ\"ח אֵיבָרַי",
+        "after": "גִידַי בְּאוֹר הַצִּיצִית הָעוֹלֶה"
+      }
+    },
+    {
+      "id": "w:גִידַי",
+      "type": "vocab",
+      "he": "גִידַי",
+      "en": "my sinews; my veins",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 242,
+      "freq": 1,
+      "ctx": {
+        "before": "נִשְׁמָתִי וּרְמַ\"ח אֵיבָרַי וּשְׁסָ\"ה",
+        "after": "בְּאוֹר הַצִּיצִית הָעוֹלֶה תַּרְיַ\"ג."
+      }
+    },
+    {
+      "id": "w:בְאוֹר",
+      "type": "vocab",
+      "he": "בְּאוֹר",
+      "en": "in the light of",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 243,
+      "freq": 4,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "וּרְמַ\"ח אֵיבָרַי וּשְׁסָ\"ה גִידַי",
+        "after": "הַצִּיצִית הָעוֹלֶה תַּרְיַ\"ג. וּכְשֵׁם"
+      }
+    },
+    {
+      "id": "w:הַצִּיצִית",
+      "type": "vocab",
+      "he": "הַצִּיצִית",
+      "en": "the tzitzit",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 244,
+      "freq": 1,
+      "ctx": {
+        "before": "אֵיבָרַי וּשְׁסָ\"ה גִידַי בְּאוֹר",
+        "after": "הָעוֹלֶה תַּרְיַ\"ג. וּכְשֵׁם שֶׁאֲנִי"
+      }
+    },
+    {
+      "id": "w:הָעוֹלֶה",
+      "type": "vocab",
+      "he": "הָעוֹלֶה",
+      "en": "which equals; which amounts to",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 245,
+      "freq": 1,
+      "root": "ע-ל-ה",
+      "ctx": {
+        "before": "וּשְׁסָ\"ה גִידַי בְּאוֹר הַצִּיצִית",
+        "after": "תַּרְיַ\"ג. וּכְשֵׁם שֶׁאֲנִי מִתְכַּסֶּה"
+      }
+    },
+    {
+      "id": "w:תַרְיַג",
+      "type": "vocab",
+      "he": "תַּרְיַג",
+      "en": "613 (תרי\"ג)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 246,
+      "freq": 1,
+      "ctx": {
+        "before": "גִידַי בְּאוֹר הַצִּיצִית הָעוֹלֶה",
+        "after": "וּכְשֵׁם שֶׁאֲנִי מִתְכַּסֶּה בַּטַּלִּית"
+      }
+    },
+    {
+      "id": "w:וּכְשֵׁם",
+      "type": "vocab",
+      "he": "וּכְשֵׁם",
+      "en": "and just as",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 247,
+      "freq": 1,
+      "ctx": {
+        "before": "בְּאוֹר הַצִּיצִית הָעוֹלֶה תַּרְיַ\"ג.",
+        "after": "שֶׁאֲנִי מִתְכַּסֶּה בַּטַּלִּית בָּעוֹלָם"
+      }
+    },
+    {
+      "id": "w:שֶׁאֲנִי",
+      "type": "vocab",
+      "he": "שֶׁאֲנִי",
+      "en": "that I",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 248,
+      "freq": 2,
+      "ctx": {
+        "before": "הַצִּיצִית הָעוֹלֶה תַּרְיַ\"ג. וּכְשֵׁם",
+        "after": "מִתְכַּסֶּה בַּטַּלִּית בָּעוֹלָם הַזֶּה"
+      }
+    },
+    {
+      "id": "w:מִתְכַּסֶּה",
+      "type": "vocab",
+      "he": "מִתְכַּסֶּה",
+      "en": "cover myself",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 249,
+      "freq": 1,
+      "root": "כ-ס-ה",
+      "ctx": {
+        "before": "הָעוֹלֶה תַּרְיַ\"ג. וּכְשֵׁם שֶׁאֲנִי",
+        "after": "בַּטַּלִּית בָּעוֹלָם הַזֶּה כַּךְ"
+      }
+    },
+    {
+      "id": "w:בַטַּלִּית",
+      "type": "vocab",
+      "he": "בַּטַּלִּית",
+      "en": "in the tallit",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 250,
+      "freq": 1,
+      "ctx": {
+        "before": "תַּרְיַ\"ג. וּכְשֵׁם שֶׁאֲנִי מִתְכַּסֶּה",
+        "after": "בָּעוֹלָם הַזֶּה כַּךְ אֶזְכֶּה"
+      }
+    },
+    {
+      "id": "w:כַךְ",
+      "type": "vocab",
+      "he": "כַּךְ",
+      "en": "so; thus",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 251,
+      "freq": 3,
+      "ctx": {
+        "before": "מִתְכַּסֶּה בַּטַּלִּית בָּעוֹלָם הַזֶּה",
+        "after": "אֶזְכֶּה לַחֲלוּקָא דְרַבָּנָן וּלְטַלִּית"
+      }
+    },
+    {
+      "id": "w:אֶזְכֶּה",
+      "type": "vocab",
+      "he": "אֶזְכֶּה",
+      "en": "may I merit; may I be worthy",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 252,
+      "freq": 1,
+      "root": "ז-כ-ה",
+      "ctx": {
+        "before": "בַּטַּלִּית בָּעוֹלָם הַזֶּה כַּךְ",
+        "after": "לַחֲלוּקָא דְרַבָּנָן וּלְטַלִּית נָאָה"
+      }
+    },
+    {
+      "id": "w:לַחֲלוּקָא",
+      "type": "vocab",
+      "he": "לַחֲלוּקָא",
+      "en": "to the robe (Aramaic)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 253,
+      "freq": 1,
+      "ctx": {
+        "before": "בָּעוֹלָם הַזֶּה כַּךְ אֶזְכֶּה",
+        "after": "דְרַבָּנָן וּלְטַלִּית נָאָה לָעוֹלָם"
+      }
+    },
+    {
+      "id": "w:דְרַבָּנָן",
+      "type": "vocab",
+      "he": "דְרַבָּנָן",
+      "en": "of the Sages (Aramaic: of our Rabbis)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 254,
+      "freq": 1,
+      "ctx": {
+        "before": "הַזֶּה כַּךְ אֶזְכֶּה לַחֲלוּקָא",
+        "after": "וּלְטַלִּית נָאָה לָעוֹלָם הַבָּא"
+      }
+    },
+    {
+      "id": "w:וּלְטַלִּית",
+      "type": "vocab",
+      "he": "וּלְטַלִּית",
+      "en": "and to a tallit",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 255,
+      "freq": 1,
+      "ctx": {
+        "before": "כַּךְ אֶזְכֶּה לַחֲלוּקָא דְרַבָּנָן",
+        "after": "נָאָה לָעוֹלָם הַבָּא בְּגַן"
+      }
+    },
+    {
+      "id": "w:נָאָה",
+      "type": "vocab",
+      "he": "נָאָה",
+      "en": "beautiful; fine",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 256,
+      "freq": 3,
+      "root": "נ-א-ה",
+      "ctx": {
+        "before": "אֶזְכֶּה לַחֲלוּקָא דְרַבָּנָן וּלְטַלִּית",
+        "after": "לָעוֹלָם הַבָּא בְּגַן עֵדֶן."
+      }
+    },
+    {
+      "id": "w:בְגַן",
+      "type": "vocab",
+      "he": "בְּגַן",
+      "en": "in the Garden of",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 257,
+      "freq": 1,
+      "root": "ג-נ-ן",
+      "ctx": {
+        "before": "וּלְטַלִּית נָאָה לָעוֹלָם הַבָּא",
+        "after": "עֵדֶן. וְעַל יְדֵי מִצְוַת"
+      }
+    },
+    {
+      "id": "w:עֵדֶן",
+      "type": "vocab",
+      "he": "עֵדֶן",
+      "en": "Eden",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 258,
+      "freq": 1,
+      "ctx": {
+        "before": "נָאָה לָעוֹלָם הַבָּא בְּגַן",
+        "after": "וְעַל יְדֵי מִצְוַת צִיצִית"
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 259,
+      "freq": 137,
+      "ctx": {
+        "before": "לָעוֹלָם הַבָּא בְּגַן עֵדֶן.",
+        "after": "יְדֵי מִצְוַת צִיצִית תִּנָּצֵל"
+      }
+    },
+    {
+      "id": "w:יְדֵי",
+      "type": "vocab",
+      "he": "יְדֵי",
+      "en": "hands of (עַל יְדֵי = by means of)",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 260,
+      "freq": 9,
+      "ctx": {
+        "before": "הַבָּא בְּגַן עֵדֶן. וְעַל",
+        "after": "מִצְוַת צִיצִית תִּנָּצֵל נַפְשִׁי"
+      }
+    },
+    {
+      "id": "w:תִנָּצֵל",
+      "type": "vocab",
+      "he": "תִּנָּצֵל",
+      "en": "may (it) be rescued; saved",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 261,
+      "freq": 1,
+      "root": "נ-צ-ל",
+      "ctx": {
+        "before": "וְעַל יְדֵי מִצְוַת צִיצִית",
+        "after": "נַפְשִׁי רוּחִי וְנִשְׁמָתִי וּתְפִלָּתִי"
+      }
+    },
+    {
+      "id": "w:רוּחִי",
+      "type": "vocab",
+      "he": "רוּחִי",
+      "en": "my spirit",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 262,
+      "freq": 8,
+      "root": "ר-ו-ח",
+      "ctx": {
+        "before": "מִצְוַת צִיצִית תִּנָּצֵל נַפְשִׁי",
+        "after": "וְנִשְׁמָתִי וּתְפִלָּתִי מִן הַחִיצוֹנִים"
+      }
+    },
+    {
+      "id": "w:וְנִשְׁמָתִי",
+      "type": "vocab",
+      "he": "וְנִשְׁמָתִי",
+      "en": "and my soul",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 263,
+      "freq": 1,
+      "root": "נ-ש-ם",
+      "ctx": {
+        "before": "צִיצִית תִּנָּצֵל נַפְשִׁי רוּחִי",
+        "after": "וּתְפִלָּתִי מִן הַחִיצוֹנִים וְהַטַּלִּית"
+      }
+    },
+    {
+      "id": "w:וּתְפִלָּתִי",
+      "type": "vocab",
+      "he": "וּתְפִלָּתִי",
+      "en": "and my prayer",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 264,
+      "freq": 1,
+      "root": "פ-ל-ל",
+      "ctx": {
+        "before": "תִּנָּצֵל נַפְשִׁי רוּחִי וְנִשְׁמָתִי",
+        "after": "מִן הַחִיצוֹנִים וְהַטַּלִּית יִפְרֹשׂ"
+      }
+    },
+    {
+      "id": "w:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 265,
+      "freq": 62,
+      "ctx": {
+        "before": "נַפְשִׁי רוּחִי וְנִשְׁמָתִי וּתְפִלָּתִי",
+        "after": "הַחִיצוֹנִים וְהַטַּלִּית יִפְרֹשׂ כְּנָפָיו"
+      }
+    },
+    {
+      "id": "w:הַחִיצוֹנִים",
+      "type": "vocab",
+      "he": "הַחִיצוֹנִים",
+      "en": "the external (forces); outside forces",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 266,
+      "freq": 1,
+      "root": "ח-ו-ץ",
+      "ctx": {
+        "before": "רוּחִי וְנִשְׁמָתִי וּתְפִלָּתִי מִן",
+        "after": "וְהַטַּלִּית יִפְרֹשׂ כְּנָפָיו עֲלֵיהֶם"
+      }
+    },
+    {
+      "id": "w:וְהַטַּלִּית",
+      "type": "vocab",
+      "he": "וְהַטַּלִּית",
+      "en": "and the tallit",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 267,
+      "freq": 1,
+      "ctx": {
+        "before": "וְנִשְׁמָתִי וּתְפִלָּתִי מִן הַחִיצוֹנִים",
+        "after": "יִפְרֹשׂ כְּנָפָיו עֲלֵיהֶם וְיַצִּילֵם"
+      }
+    },
+    {
+      "id": "w:יִפְרֹשׂ",
+      "type": "vocab",
+      "he": "יִפְרֹשׂ",
+      "en": "will spread",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 268,
+      "freq": 1,
+      "root": "פ-ר-ש",
+      "ctx": {
+        "before": "וּתְפִלָּתִי מִן הַחִיצוֹנִים וְהַטַּלִּית",
+        "after": "כְּנָפָיו עֲלֵיהֶם וְיַצִּילֵם כְּנֶשֶׁר"
+      }
+    },
+    {
+      "id": "w:כְנָפָיו",
+      "type": "vocab",
+      "he": "כְּנָפָיו",
+      "en": "its wings; its corners",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 269,
+      "freq": 3,
+      "root": "כ-נ-ף",
+      "ctx": {
+        "before": "מִן הַחִיצוֹנִים וְהַטַּלִּית יִפְרֹשׂ",
+        "after": "עֲלֵיהֶם וְיַצִּילֵם כְּנֶשֶׁר יָעִיר"
+      }
+    },
+    {
+      "id": "w:עֲלֵיהֶם",
+      "type": "vocab",
+      "he": "עֲלֵיהֶם",
+      "en": "over them",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 270,
+      "freq": 19,
+      "ctx": {
+        "before": "הַחִיצוֹנִים וְהַטַּלִּית יִפְרֹשׂ כְּנָפָיו",
+        "after": "וְיַצִּילֵם כְּנֶשֶׁר יָעִיר קִנּוֹ"
+      }
+    },
+    {
+      "id": "w:וְיַצִּילֵם",
+      "type": "vocab",
+      "he": "וְיַצִּילֵם",
+      "en": "and rescue them",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 271,
+      "freq": 1,
+      "root": "נ-צ-ל",
+      "ctx": {
+        "before": "וְהַטַּלִּית יִפְרֹשׂ כְּנָפָיו עֲלֵיהֶם",
+        "after": "כְּנֶשֶׁר יָעִיר קִנּוֹ עַל"
+      }
+    },
+    {
+      "id": "w:כְנֶשֶׁר",
+      "type": "vocab",
+      "he": "כְּנֶשֶׁר",
+      "en": "like an eagle",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 272,
+      "freq": 1,
+      "root": "נ-ש-ר",
+      "ctx": {
+        "before": "יִפְרֹשׂ כְּנָפָיו עֲלֵיהֶם וְיַצִּילֵם",
+        "after": "יָעִיר קִנּוֹ עַל גּוֹזָלָיו"
+      }
+    },
+    {
+      "id": "w:יָעִיר",
+      "type": "vocab",
+      "he": "יָעִיר",
+      "en": "rouses; stirs up",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 273,
+      "freq": 7,
+      "root": "ע-ו-ר",
+      "ctx": {
+        "before": "כְּנָפָיו עֲלֵיהֶם וְיַצִּילֵם כְּנֶשֶׁר",
+        "after": "קִנּוֹ עַל גּוֹזָלָיו יְרַחֵף."
+      }
+    },
+    {
+      "id": "w:קִנּוֹ",
+      "type": "vocab",
+      "he": "קִנּוֹ",
+      "en": "its nest",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 274,
+      "freq": 1,
+      "root": "ק-נ-ן",
+      "ctx": {
+        "before": "עֲלֵיהֶם וְיַצִּילֵם כְּנֶשֶׁר יָעִיר",
+        "after": "עַל גּוֹזָלָיו יְרַחֵף. וּתְהֵא"
+      }
+    },
+    {
+      "id": "w:גוֹזָלָיו",
+      "type": "vocab",
+      "he": "גּוֹזָלָיו",
+      "en": "its young; its fledglings",
+      "prayer": "Tallit",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tallit:2",
+      "order": 275,
+      "freq": 1,
+      "root": "ג-ז-ל",
+      "ctx": {
+        "before": "כְּנֶשֶׁר יָעִיר קִנּוֹ עַל",
+        "after": "יְרַחֵף. וּתְהֵא חֲשׁוּבָה מִצְוַת"
+      }
+    },
+    {
+      "id": "v:ukshartam",
+      "type": "vocab",
+      "he": "וּקְשַׁרְתָּם",
+      "en": "and you shall bind them",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 276,
+      "freq": 5,
+      "root": "ק-ש-ר",
+      "partOfSpeech": "verb + suffix",
+      "ctx": {
+        "before": "לְהָנִיחַ תְּפִלִּין כַּכָּתוּב בְּתוֹרָתוֹ",
+        "after": "לְאוֹת עַל־יָדֶךָ וְהָיוּ"
+      }
+    },
+    {
+      "id": "v:leot",
+      "type": "vocab",
+      "he": "לְאוֹת",
+      "en": "as a sign",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 277,
+      "freq": 13,
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "תְּפִלִּין כַּכָּתוּב בְּתוֹרָתוֹ וּקְשַׁרְתָּם",
+        "after": "עַל־יָדֶךָ וְהָיוּ לְטֹטָפוֹת"
+      }
+    },
+    {
+      "id": "v:yadecha",
+      "type": "vocab",
+      "he": "יָדֶךָ",
+      "en": "your hand; your arm",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 278,
+      "freq": 13,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From יָד (hand).",
+      "ctx": {
+        "before": "בְּתוֹרָתוֹ וּקְשַׁרְתָּם לְאוֹת עַל־",
+        "after": "וְהָיוּ לְטֹטָפוֹת בֵּין עֵינֶיךָ"
+      }
+    },
+    {
+      "id": "v:vehayu",
+      "type": "vocab",
+      "he": "וְהָיוּ",
+      "en": "and (they) shall be",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 279,
+      "freq": 12,
+      "root": "ה-י-ה",
+      "partOfSpeech": "verb (vav-consecutive, 3rd pl.)",
+      "ctx": {
+        "before": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ",
+        "after": "לְטֹטָפוֹת בֵּין עֵינֶיךָ וְהֵם"
+      }
+    },
+    {
+      "id": "v:einecha",
+      "type": "vocab",
+      "he": "עֵינֶיךָ",
+      "en": "your eyes",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 280,
+      "freq": 11,
+      "partOfSpeech": "noun (dual) + suffix",
+      "notes": "From עַיִן (eye).",
+      "ctx": {
+        "before": "יָדֶךָ וְהָיוּ לְטֹטָפוֹת בֵּין",
+        "after": "וְהֵם אַרְבַּע פָּרָשִׁיּוֹת אֵלּוּ:"
+      }
+    },
+    {
+      "id": "v:shema",
+      "type": "vocab",
+      "he": "שְׁמַע",
+      "en": "hear! listen! (command)",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 281,
+      "freq": 21,
+      "root": "ש-מ-ע",
+      "partOfSpeech": "verb (imperative)",
+      "ctx": {
+        "before": "וְהֵם אַרְבַּע פָּרָשִׁיּוֹת אֵלּוּ:",
+        "after": "וְהָיָה אִם־שָׁמֹעַ. קַדֶּשׁ־"
+      }
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 282,
+      "freq": 40,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name).",
+      "ctx": {
+        "before": "בָּהֶן יִחוּדוֹ וְאַחְדּוּתוֹ יִתְבָּרַךְ",
+        "after": "בָּעוֹלָם וְשֶׁנִּזְכֹּר נִסִּים וְנִפְלָאוֹת"
+      }
+    },
+    {
+      "id": "v:avoteinu",
+      "type": "vocab",
+      "he": "אֲבוֹתֵינוּ",
+      "en": "our fathers; our ancestors",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:1",
+      "order": 283,
+      "freq": 49,
+      "partOfSpeech": "noun (pl.) + suffix",
+      "notes": "From אָב (father).",
+      "ctx": {
+        "before": "לְפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי",
+        "after": "שֶׁתְּהֵא חֲשׁוּבָה מִצְוַת הֲנָחַת"
+      }
+    },
+    {
+      "id": "v:elyon",
+      "type": "vocab",
+      "he": "עֶלְיוֹן",
+      "en": "Most High; supreme",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:8",
+      "order": 284,
+      "freq": 10,
+      "root": "ע-ל-ה",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "וּמֵחָכְמָתְךָ אֵל",
+        "after": "תַּאֲצִיל עָלַי וּמִבִּינָתְךָ תְּבִינֵנִי"
+      }
+    },
+    {
+      "id": "v:hayom",
+      "type": "vocab",
+      "he": "הַיּוֹם",
+      "en": "today; this day",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:12",
+      "order": 285,
+      "freq": 79,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "אֶל־הָעָם זָכוֹר אֶת־",
+        "after": "הַזֶּה אֲשֶׁר יְצָאתֶם מִמִּצְרַיִם"
+      }
+    },
+    {
+      "id": "v:et",
+      "type": "vocab",
+      "he": "אֵת",
+      "en": "(marks the definite direct object; not translated)",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:12",
+      "order": 286,
+      "freq": 12,
+      "partOfSpeech": "particle",
+      "ctx": {
+        "before": "חַג לַיהוָֹה: מַצּוֹת יֵאָכֵל",
+        "after": "שִׁבְעַת הַיָּמִים וְלֹא־יֵרָאֶה"
+      }
+    },
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Tefillin",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Tefillin:12",
+      "order": 287,
+      "freq": 80,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "יָדְךָ וּלְזִכָּרוֹן בֵּין עֵינֶיךָ",
+        "after": "תִּהְיֶה תּוֹרַת יְהֹוָה בְּפִיךָ"
+      }
+    },
+    {
+      "id": "v:yaakov",
+      "type": "vocab",
+      "he": "יַעֲקֹב",
+      "en": "Jacob",
       "prayer": "Ma Tovu",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu:1",
-      "order": 22
+      "order": 288,
+      "freq": 25,
+      "partOfSpeech": "proper noun",
+      "notes": "Related to עָקֵב (heel).",
+      "ctx": {
+        "before": "מַה־טֹּבוּ אֹהָלֶיךָ",
+        "after": "מִשְׁכְּנֹתֶיךָ יִשְׂרָאֵל: וַאֲנִי בְּרֹב",
+        "en": "How good are your tents, Jacob: your dwelling places, Israel."
+      }
     },
     {
-      "id": "shacharit-preparatory:ma-tovu:0.1",
-      "type": "phrase",
-      "he": "וַאֲנִי בְּרֹב חַסְדְּךָ אָבוֹא בֵיתֶֽךָ אֶשְׁתַּחֲוֶה אֶל־הֵיכַל־קָדְשְׁךָ בְּיִרְאָתֶֽךָ:",
-      "en": "As for me, through Your abundant kindness I will enter Your House; I will prostrate myself toward Your Holy Sanctuary in awe of You.",
-      "prayer": "Ma Tovu",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu:1",
-      "order": 23
-    },
-    {
-      "id": "shacharit-preparatory:ma-tovu:0.2",
-      "type": "phrase",
-      "he": "יְהֹוָה אָהַֽבְתִּי מְעוֹן בֵּיתֶֽךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶֽךָ:",
-      "en": "Adonoy, I love the Dwelling, Your House, and the place where Your glory resides.",
-      "prayer": "Ma Tovu",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu:1",
-      "order": 24
-    },
-    {
-      "id": "shacharit-preparatory:ma-tovu:0.3",
-      "type": "phrase",
-      "he": "וַאֲנִי אֶשְׁתַּחֲוֶה וְאֶכְרָֽעָה אֶבְרְכָה לִפְנֵי יְהֹוָה עֹשִׂי:",
-      "en": "I will prostrate myself, and bow, I will kneel before Adonoy, my Maker.",
-      "prayer": "Ma Tovu",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu:1",
-      "order": 25
-    },
-    {
-      "id": "shacharit-preparatory:ma-tovu:0.4",
-      "type": "phrase",
-      "he": "וַאֲנִי תְפִלָּתִי־לְךָ יְהֹוָה עֵת רָצוֹן אֱלֹהִים בְּרָב־חַסְדֶּֽךָ עֲנֵֽנִי בֶּאֱמֶת יִשְׁעֶֽךָ:",
-      "en": "May my prayer to You Adonoy be at a favorable time; God, in the abundance of Your kindness answer me with the truth of Your deliverance.",
-      "prayer": "Ma Tovu",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Ma Tovu:1",
-      "order": 26
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:0",
-      "type": "phrase",
-      "he": "אֲדוֹן עוֹלָם אֲשֶׁר מָלַךְ, בְּטֶֽרֶם כָּל יְצִיר נִבְרָא:",
-      "en": "Master of the Universe Who reigned before any creature was created.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:1",
-      "order": 27
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:1",
-      "type": "phrase",
-      "he": "לְעֵת נַעֲשָׂה בְחֶפְצוֹ כֹּל, אֲזַי מֶֽלֶךְ שְׁמוֹ נִקְרָא:",
-      "en": "At the time when all was made by His will, then was His Name proclaimed King.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:2",
-      "order": 28
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:2",
-      "type": "phrase",
-      "he": "וְאַחֲרֵי כִּכְלוֹת הַכֹּל, לְבַדּוֹ יִמְלֹךְ נוֹרָא:",
-      "en": "And after all things shall cease to be the Awesome One will reign alone.",
+      "id": "v:hakol",
+      "type": "vocab",
+      "he": "הַכֹּל",
+      "en": "everything; all",
       "prayer": "Adon Olam",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:3",
-      "order": 29
+      "order": 289,
+      "freq": 13,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "וְאַחֲרֵי כִּכְלוֹת",
+        "after": "לְבַדּוֹ יִמְלֹךְ נוֹרָא:",
+        "en": "And after all things shall cease to be the Awesome One will reign alone."
+      }
     },
     {
-      "id": "shacharit-preparatory:adon-olam:3",
-      "type": "phrase",
-      "he": "וְהוּא הָיָה וְהוּא הֹוֶה, וְהוּא יִהְיֶה בְּתִפְאָרָה:",
-      "en": "He was, He is, and He shall be in glory.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:4",
-      "order": 30
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:4",
-      "type": "phrase",
-      "he": "וְהוּא אֶחָד וְאֵין שֵׁנִי, לְהַמְשִׁיל לוֹ לְהַחְבִּֽירָה:",
-      "en": "He is One, and there is no second to compare to Him, to associate [with Him].",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:5",
-      "order": 31
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:5",
-      "type": "phrase",
-      "he": "בְּלִי רֵאשִׁית בְּלִי תַכְלִית, וְלוֹ הָעֹז וְהַמִּשְׂרָה:",
-      "en": "Without beginning, without end, power and dominion are His.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:6",
-      "order": 32
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:6",
-      "type": "phrase",
-      "he": "וְהוּא אֵלִי וְחַי גּוֹאֲלִי, וְצוּר חֶבְלִי בְּעֵת צָרָה:",
-      "en": "He is my God and my ever-living Redeemer, the Rock of my destiny on the day of distress.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:7",
-      "order": 33
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:7",
-      "type": "phrase",
-      "he": "וְהוּא נִסִּי וּמָנוֹס לִי, מְנָת כּוֹסִי בְּיוֹם אֶקְרָא:",
-      "en": "He is my flag and my refuge; He is the portion of my cup on the day I call.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:8",
-      "order": 34
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:8",
-      "type": "phrase",
-      "he": "בְּיָדוֹ אַפְקִיד רוּחִי, בְּעֵת אִישַׁן וְאָעִֽירָה:",
-      "en": "Into His hand I entrust my spirit [both] when I sleep and when I awaken.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:9",
-      "order": 35
-    },
-    {
-      "id": "shacharit-preparatory:adon-olam:9",
-      "type": "phrase",
-      "he": "וְעִם רוּחִי גְּוִיָּתִי, יְהֹוָה לִי וְלֹא אִירָא:",
-      "en": "And with my spirit my body [too], Adonoy is with me, I shall not fear.",
-      "prayer": "Adon Olam",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Adon Olam:10",
-      "order": 36
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:2",
-      "type": "phrase",
-      "he": "יִגְדַּל אֱלֹהִים חַי וְיִשְׁתַּבַּח, נִמְצָא וְאֵין עֵת אֶל מְצִיאוּתוֹ:",
-      "en": "Exalted is the living God, and praised He exists, and His existence transcends time.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:3",
-      "order": 37
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:4",
-      "type": "phrase",
-      "he": "אֶחָד וְאֵין יָחִיד כְּיִחוּדוֹ, נֶעְלָם וְגַם אֵין סוֹף לְאַחְדּוּתוֹ:",
-      "en": "He is One, and there is no unity like His, He is invisible, His unity is infinite.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:5",
-      "order": 38
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:6",
-      "type": "phrase",
-      "he": "אֵין לוֹ דְמוּת הַגּוּף וְאֵינוֹ גוּף, לֹא נַעֲרֹךְ אֵלָיו קְדֻשָּׁתוֹ:",
-      "en": "He is unlike the corporeal or even the non-corporeal, His holiness is beyond comparison.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:7",
-      "order": 39
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:8",
-      "type": "phrase",
-      "he": "קַדְמוֹן לְכָל־דָּבָר אֲשֶׁר נִבְרָא, רִאשׁוֹן וְאֵין רֵאשִׁית לְרֵאשִׁיתוֹ:",
-      "en": "He preceded every being that was created, He was First, and there was no genesis to His beginning.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:9",
-      "order": 40
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:10",
-      "type": "phrase",
-      "he": "הִנּוֹ אֲדוֹן עוֹלָם לְכָל־נוֹצָר, יוֹרֶה גְדֻלָּתוֹ וּמַלְכוּתוֹ:",
-      "en": "He is Master of the Universe to every creature, (all) proclaim His greatness and His majesty.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:11",
-      "order": 41
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:12",
-      "type": "phrase",
-      "he": "שֶֽׁפַע נְבוּאָתוֹ נְתָנוֹ, אֶל אַנְשֵׁי סְגֻלָּתוֹ וְתִפְאַרְתּוֹ:",
-      "en": "The fullness of His prophecy, He bestowed on those He treasured, and in whom He gloried.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:13",
-      "order": 42
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:14",
-      "type": "phrase",
-      "he": "לֹא קָם בְּיִשְׂרָאֵל כְּמשֶׁה עוֹד, נָבִיא וּמַבִּיט אֶת־תְּמוּנָתוֹ:",
-      "en": "There never arose in Israel another like Moses, a prophet who beheld God’s image.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:15",
-      "order": 43
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:16",
-      "type": "phrase",
-      "he": "תּוֹרַת אֱמֶת נָתַן לְעַמּוֹ אֵל, עַל יַד נְבִיאוֹ נֶאֱמַן בֵּיתוֹ:",
-      "en": "The Torah of truth the Almighty gave to His people through His prophet, the trusted one of His house.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:17",
-      "order": 44
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:18",
-      "type": "phrase",
-      "he": "לֹא יַחֲלִיף הָאֵל וְלֹא יָמִיר דָּתוֹ, לְעוֹלָמִים לְזוּלָתוֹ:",
-      "en": "The Almighty will not exchange nor alter His Law. Never will He offer any alternative.",
+      "id": "v:hael",
+      "type": "vocab",
+      "he": "הָאֵל",
+      "en": "the God; the Mighty One",
       "prayer": "Yigdal",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:19",
-      "order": 45
+      "order": 290,
+      "freq": 20,
+      "partOfSpeech": "noun with article",
+      "notes": "אֵל = God, mighty one.",
+      "ctx": {
+        "before": "לֹא יַחֲלִיף",
+        "after": "וְלֹא יָמִיר דָּתוֹ, לְעוֹלָמִים",
+        "en": "The Almighty will not exchange nor alter His Law. Never will He offer any alternative."
+      }
     },
     {
-      "id": "shacharit-preparatory:yigdal:20",
-      "type": "phrase",
-      "he": "צוֹפֶה וְיוֹדֵֽעַ סְתָרֵֽינוּ, מַבִּיט לְסוֹף דָּבָר בְּקַדְמָתוֹ:",
-      "en": "He scrutinizes and knows our secrets. He beholds the end of a thing at its beginning.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:21",
-      "order": 46
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:22",
-      "type": "phrase",
-      "he": "גּוֹמֵל לְאִישׁ חֶֽסֶד כְּמִפְעָלוֹ, נוֹתֵן לְרָשָׁע רָע כְּרִשְׁעָתוֹ:",
-      "en": "He rewards man with kindness according to his deeds. He sends evil to the wicked according to his wickedness.",
+      "id": "v:gomel",
+      "type": "vocab",
+      "he": "גּוֹמֵל",
+      "en": "bestows; grants (one who bestows)",
       "prayer": "Yigdal",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:23",
-      "order": 47
+      "order": 291,
+      "freq": 6,
+      "root": "ג-מ-ל",
+      "partOfSpeech": "participle",
+      "ctx": {
+        "before": "",
+        "after": "לְאִישׁ חֶסֶד כְּמִפְעָלוֹ, נוֹתֵן",
+        "en": "He rewards man with kindness according to his deeds. He sends evil to the wicked according to his wickedness."
+      }
     },
     {
-      "id": "shacharit-preparatory:yigdal:24",
-      "type": "phrase",
-      "he": "יִשְׁלַח לְקֵץ הַיָּמִין מְשִׁיחֵֽנוּ, לִפְדּוֹת מְחַכֵּי קֵץ יְשׁוּעָתוֹ:",
-      "en": "He will send our Messiah at the end of days, to redeem all who await His final deliverance.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:25",
-      "order": 48
-    },
-    {
-      "id": "shacharit-preparatory:yigdal:26",
-      "type": "phrase",
-      "he": "מֵתִים יְחַיֶּה אֵל בְּרֹב חַסְדּוֹ, בָּרוּךְ עֲדֵי עַד שֵׁם תְּהִלָּתוֹ:",
-      "en": "The Almighty will revive the dead because of His abundant kindness: Blessed forever is His praised Name.",
-      "prayer": "Yigdal",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Yigdal:27",
-      "order": 49
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:0",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אֲשֶׁר נָתַן לַשֶּֽׂכְוִי בִינָה לְהַבְחִין בֵּין יוֹם וּבֵין לָֽיְלָה:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who gives the rooster understanding to distinguish between day and night.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:1",
-      "order": 50
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:1",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁלֹּא עָשַֽׂנִי גּוֹי:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who did not make me a gentile.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:2",
-      "order": 51
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:2",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁלֹּא עָשַֽׂנִי עָֽבֶד:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who did not make me a slave.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:3",
-      "order": 52
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:3",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁלֹּא עָשַֽׂנִי אִשָּׁה:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who did not make me a woman.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:4",
-      "order": 53
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:4",
-      "type": "phrase",
-      "he": "( בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁעָשַֽׂנִי כִּרְצוֹנוֹ:)",
-      "en": "(A woman says: Blessed are You, Adonoy our God, King of the Universe, Who made me according to His will.)",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:5",
-      "order": 54
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:5",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם פּוֹקֵֽחַ עִוְרִים:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who gives sight to the blind.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:6",
-      "order": 55
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:6",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם מַלְבִּישׁ עֲרֻמִּים:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who clothes the naked.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:7",
-      "order": 56
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:7",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם מַתִּיר אֲסוּרִים:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who releases the imprisoned.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:8",
-      "order": 57
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:8",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם זוֹקֵף כְּפוּפִים:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who straightens the bent.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:9",
-      "order": 58
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:9",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם רוֹקַע הָאָֽרֶץ עַל הַמָּֽיִם:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who spreads the earth above the waters.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:10",
-      "order": 59
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:10",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם שֶׁעָשָׂה לִי כָּל־צָרְכִּי:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who provided me with all my needs.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:11",
-      "order": 60
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:11",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַמֵּכִין מִצְעֲדֵי גָֽבֶר:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who prepares the steps of man.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:12",
-      "order": 61
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:12",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם אוֹזֵר יִשְׂרָאֵל בִּגְבוּרָה:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who girds Israel with might.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:13",
-      "order": 62
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:13",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם עוֹטֵר יִשְׂרָאֵל בְּתִפְאָרָה:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who crowns Israel with glory.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:14",
-      "order": 63
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:14",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַנּוֹתֵן לַיָּעֵף כֹּֽחַ:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who gives strength to the weary.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:15",
-      "order": 64
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:15",
-      "type": "phrase",
-      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַמַּעֲבִיר שֵׁנָה מֵעֵינָי וּתְנוּמָה מֵעַפְעַפָּי:",
-      "en": "Blessed are You, Adonoy our God, King of the Universe, Who removes sleep from my eyes and slumber from my eyelids.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:16",
-      "order": 65
-    },
-    {
-      "id": "shacharit-preparatory:morning-blessings:16",
-      "type": "phrase",
-      "he": "וִיהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁתַּרְגִּילֵֽנוּ בְּתוֹרָתֶֽךָ וְדַבְּקֵֽנוּ בְּמִצְוֹתֶֽיךָ, וְאַל תְּבִיאֵֽנוּ לֹא לִידֵי חֵטְא וְלֹא לִידֵי עֲבֵרָה וְעָוֹן וְלֹא לִידֵי נִסָּיוֹן וְלֹא לִידֵי בִזָּיוֹן וְאַל יִשְׁלֹט בָּֽנוּ יֵֽצֶר הָרָע וְהַרְחִיקֵֽנוּ מֵאָדָם רָע וּמֵחָבֵר רָע וְדַבְּקֵֽנוּ בְּיֵֽצֶר הַטּוֹב וּבְמַעֲשִׂים טוֹבִים וְכוֹף אֶת־יִצְרֵֽנוּ לְהִשְׁתַּעְבֶּד־לָךְ וּתְנֵֽנוּ הַיּוֹם וּבְכָל־יוֹם לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים בְּעֵינֶֽיךָ וּבְעֵינֵי כָל־רוֹאֵֽינוּ וְתִגְמְלֵֽנוּ חֲסָדִים טוֹבִים: בָּרוּךְ אַתָּה יְהֹוָה גּוֹמֵל חֲסָדִים טוֹבִים לְעַמּוֹ יִשְׂרָאֵל:",
-      "en": "And may it be Your will Adonoy, our God And God of our fathers, to make us study Torah regularly, and hold fast to Your commandments. Do not bring us into the grasp of sin, nor into the grasp of transgression or iniquity. Do not cause us to be tested, or brought to disgrace. Let us not be ruled over by the Evil Inclination. Keep us far from an evil person, and from an evil companion. Make us hold fast to the Good Inclination, and to good deeds, and compel our Evil Inclination to be subservient to You. Grant us this day and every day favor, kindness, and compassion in Your eyes and in the eyes of all who see us, and bestow bountiful kindness upon us, Blessed are You, Adonoy, Who bestows bountiful kindness upon His people Israel.",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
+      "id": "v:tovim",
+      "type": "vocab",
+      "he": "טוֹבִים",
+      "en": "good (pl.)",
+      "prayer": "Morning Blessings",
       "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:17",
-      "order": 66,
-      "long": true
+      "order": 292,
+      "freq": 21,
+      "root": "ט-ו-ב",
+      "partOfSpeech": "adjective (pl.)",
+      "ctx": {
+        "before": "וְדַבְּקֵנוּ בְּיֵצֶר הַטּוֹב וּבְמַעֲשִׂים",
+        "after": "וְכוֹף אֶת־יִצְרֵנוּ לְהִשְׁתַּעְבֶּד־"
+      }
     },
     {
-      "id": "shacharit-preparatory:morning-blessings:17",
-      "type": "phrase",
-      "he": "יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁתַּצִּילֵֽנִי הַיּוֹם וּבְכָל־יוֹם מֵעַזֵּי פָנִים וּמֵעַזּוּת פָּנִים מֵאָדָם רָע וּמֵחָבֵר רָע וּמִשָּׁכֵן רָע וּמִפֶּֽגַע רָע וּמִשָּׂטָן הַמַּשְׁחִית מִדִּין קָשֶׁה וּמִבַּֽעַל דִּין קָשֶׁה, בֵּין שֶׁהוּא בֶן בְּרִית וּבֵין שֶׁאֵינוֹ בֶן בְּרִית:",
-      "en": "May it be Your will, Adonoy, my God and God of my fathers, to save me today and every day from arrogant men and from arrogance; from an evil man, from an evil companion, from an evil neighbor; from an evil mishap and from the destructive Satan; from a difficult judgment and a difficult opponent, whether he is a [fellow Jew] or not a [fellow Jew].",
-      "prayer": "Morning Blessings (Birkot HaShachar)",
-      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Morning Blessings:18",
-      "order": 67,
-      "long": true
+      "id": "v:avraham",
+      "type": "vocab",
+      "he": "אַבְרָהָם",
+      "en": "Abraham",
+      "prayer": "Akedah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah:1",
+      "order": 293,
+      "freq": 36,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֹהֵינוּ אַהֲבַת הַקַּדְמוֹנִים",
+        "after": "יִצְחָק וְיִשְׂרָאֵל עֲבָדֶיךָ אֶת־"
+      }
+    },
+    {
+      "id": "v:yitzchak",
+      "type": "vocab",
+      "he": "יִצְחָק",
+      "en": "Isaac",
+      "prayer": "Akedah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah:1",
+      "order": 294,
+      "freq": 15,
+      "root": "צ-ח-ק",
+      "partOfSpeech": "proper noun",
+      "notes": "Lit. 'he will laugh'.",
+      "ctx": {
+        "before": "אֱלֹהֵינוּ אַהֲבַת הַקַּדְמוֹנִים אַבְרָהָם",
+        "after": "וְיִשְׂרָאֵל עֲבָדֶיךָ אֶת־הַבְּרִית"
+      }
+    },
+    {
+      "id": "v:hadevarim",
+      "type": "vocab",
+      "he": "הַדְּבָרִים",
+      "en": "the words; the things",
+      "prayer": "Akedah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah:2",
+      "order": 295,
+      "freq": 6,
+      "root": "ד-ב-ר",
+      "partOfSpeech": "noun (pl.) with article",
+      "ctx": {
+        "before": "וַיְהִי אַחַר",
+        "after": "הָאֵלֶּה וְהָאֱלֹהִים נִסָּה אֶת־"
+      }
+    },
+    {
+      "id": "v:haeleh",
+      "type": "vocab",
+      "he": "הָאֵלֶּה",
+      "en": "these",
+      "prayer": "Akedah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah:2",
+      "order": 296,
+      "freq": 5,
+      "partOfSpeech": "demonstrative",
+      "ctx": {
+        "before": "וַיְהִי אַחַר הַדְּבָרִים",
+        "after": "וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם"
+      }
+    },
+    {
+      "id": "v:hagadol",
+      "type": "vocab",
+      "he": "הַגָּדוֹל",
+      "en": "the great",
+      "prayer": "Akedah",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Akedah:3",
+      "order": 297,
+      "freq": 24,
+      "root": "ג-ד-ל",
+      "partOfSpeech": "adjective with article",
+      "ctx": {
+        "before": "הַחֶסֶד וּבְמִדַּת הָרַחֲמִים וּבְטוּבְךָ",
+        "after": "יָשׁוּב חֲרוֹן אַפְּךָ מֵעַמְּךָ"
+      }
+    },
+    {
+      "id": "v:veahavta",
+      "type": "vocab",
+      "he": "וְאָהַבְתָּ",
+      "en": "and you shall love",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 298,
+      "freq": 4,
+      "root": "א-ה-ב",
+      "partOfSpeech": "verb (vav-consecutive, 2nd m.s.)",
+      "ctx": {
+        "before": "",
+        "after": "אֵת יְהֹוָה אֱלֹהֶיךָ בְּכָל־"
+      }
+    },
+    {
+      "id": "v:elohecha",
+      "type": "vocab",
+      "he": "אֱלֹהֶיךָ",
+      "en": "your God",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 299,
+      "freq": 24,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "וְאָהַבְתָּ אֵת יְהֹוָה",
+        "after": "בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ"
+      }
+    },
+    {
+      "id": "v:levavcha",
+      "type": "vocab",
+      "he": "לְבָבְךָ",
+      "en": "your heart (mind, will and feelings)",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 300,
+      "freq": 4,
+      "root": "ל-ב-ב",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֵת יְהֹוָה אֱלֹהֶיךָ בְּכָל־",
+        "after": "וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ:"
+      }
+    },
+    {
+      "id": "v:nafshecha",
+      "type": "vocab",
+      "he": "נַפְשְׁךָ",
+      "en": "your soul; your life; your whole being",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 301,
+      "freq": 5,
+      "root": "נ-פ-ש",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֱלֹהֶיךָ בְּכָל־לְבָבְךָ וּבְכָל־",
+        "after": "וּבְכָל־מְאֹדֶךָ: וְהָיוּ הַדְּבָרִים"
+      }
+    },
+    {
+      "id": "v:meodecha",
+      "type": "vocab",
+      "he": "מְאֹדֶךָ",
+      "en": "your might; your resources (lit. your 'very much')",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 302,
+      "freq": 4,
+      "root": "מ-א-ד",
+      "partOfSpeech": "noun + suffix",
+      "notes": "The Sages read it as 'your wealth'.",
+      "ctx": {
+        "before": "לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־",
+        "after": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר"
+      }
+    },
+    {
+      "id": "v:anochi",
+      "type": "vocab",
+      "he": "אָנֹכִי",
+      "en": "I (emphatic, Biblical)",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 303,
+      "freq": 14,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר",
+        "after": "מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ:"
+      }
+    },
+    {
+      "id": "v:metzavcha",
+      "type": "vocab",
+      "he": "מְצַוְּךָ",
+      "en": "command you",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 304,
+      "freq": 4,
+      "root": "צ-ו-ה",
+      "partOfSpeech": "verb (pi'el participle) + suffix",
+      "notes": "Same root as מִצְוָה (commandment).",
+      "ctx": {
+        "before": "הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי",
+        "after": "הַיּוֹם עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם"
+      }
+    },
+    {
+      "id": "v:veshinantam",
+      "type": "vocab",
+      "he": "וְשִׁנַּנְתָּם",
+      "en": "and you shall teach them diligently (repeat them sharply)",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 305,
+      "freq": 4,
+      "root": "ש-נ-ן",
+      "partOfSpeech": "verb (pi'el) + suffix",
+      "notes": "Related to שֵׁן (tooth): to make sharp.",
+      "ctx": {
+        "before": "מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ:",
+        "after": "לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ"
+      }
+    },
+    {
+      "id": "v:levanecha",
+      "type": "vocab",
+      "he": "לְבָנֶיךָ",
+      "en": "to your children (lit. sons)",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 306,
+      "freq": 7,
+      "partOfSpeech": "noun + suffix",
+      "notes": "Singular: בֵּן (son).",
+      "ctx": {
+        "before": "הַיּוֹם עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם",
+        "after": "וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ"
+      }
+    },
+    {
+      "id": "v:vedibarta",
+      "type": "vocab",
+      "he": "וְדִבַּרְתָּ",
+      "en": "and you shall speak",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 307,
+      "freq": 4,
+      "root": "ד-ב-ר",
+      "partOfSpeech": "verb (pi'el, vav-consecutive)",
+      "ctx": {
+        "before": "עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ",
+        "after": "בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ"
+      }
+    },
+    {
+      "id": "v:bam",
+      "type": "vocab",
+      "he": "בָּם",
+      "en": "of them; in them",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 308,
+      "freq": 11,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ",
+        "after": "בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ"
+      }
+    },
+    {
+      "id": "v:beshivtecha",
+      "type": "vocab",
+      "he": "בְּשִׁבְתְּךָ",
+      "en": "when you sit",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 309,
+      "freq": 7,
+      "root": "י-ש-ב",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם",
+        "after": "בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ"
+      }
+    },
+    {
+      "id": "v:beveitecha",
+      "type": "vocab",
+      "he": "בְּבֵיתֶךָ",
+      "en": "in your house",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 310,
+      "freq": 7,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From בַּיִת (house).",
+      "ctx": {
+        "before": "לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ",
+        "after": "וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ:"
+      }
+    },
+    {
+      "id": "v:uvlechtecha",
+      "type": "vocab",
+      "he": "וּבְלֶכְתְּךָ",
+      "en": "and when you walk / go",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 311,
+      "freq": 7,
+      "root": "ה-ל-ך",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ",
+        "after": "בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם"
+      }
+    },
+    {
+      "id": "v:vaderech",
+      "type": "vocab",
+      "he": "בַדֶּרֶךְ",
+      "en": "on the way; on the road",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 312,
+      "freq": 11,
+      "root": "ד-ר-ך",
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ",
+        "after": "וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת"
+      }
+    },
+    {
+      "id": "v:uvshochbecha",
+      "type": "vocab",
+      "he": "וּבְשָׁכְבְּךָ",
+      "en": "and when you lie down",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 313,
+      "freq": 7,
+      "root": "ש-כ-ב",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ",
+        "after": "וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת עַל־"
+      }
+    },
+    {
+      "id": "v:uvkumecha",
+      "type": "vocab",
+      "he": "וּבְקוּמֶךָ",
+      "en": "and when you rise up",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 314,
+      "freq": 7,
+      "root": "ק-ו-ם",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ",
+        "after": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ"
+      }
+    },
+    {
+      "id": "v:letotafot",
+      "type": "vocab",
+      "he": "לְטֹטָפֹת",
+      "en": "as frontlets (the head tefillin)",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 315,
+      "freq": 4,
+      "partOfSpeech": "noun (pl.) with prefix",
+      "ctx": {
+        "before": "לְאוֹת עַל־יָדֶךָ וְהָיוּ",
+        "after": "בֵּין עֵינֶיךָ: וּכְתַבְתָּם עַל־"
+      }
+    },
+    {
+      "id": "v:uchtavtam",
+      "type": "vocab",
+      "he": "וּכְתַבְתָּם",
+      "en": "and you shall write them",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 316,
+      "freq": 7,
+      "root": "כ-ת-ב",
+      "partOfSpeech": "verb + suffix",
+      "ctx": {
+        "before": "וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ:",
+        "after": "עַל־מְזֻזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ:"
+      }
+    },
+    {
+      "id": "v:mezuzot",
+      "type": "vocab",
+      "he": "מְזֻזוֹת",
+      "en": "doorposts",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 317,
+      "freq": 4,
+      "partOfSpeech": "noun (pl.)",
+      "notes": "Singular: מְזוּזָה, also the name of the scroll on the doorpost.",
+      "ctx": {
+        "before": "בֵּין עֵינֶיךָ: וּכְתַבְתָּם עַל־",
+        "after": "בֵּיתֶךָ וּבִשְׁעָרֶיךָ:"
+      }
+    },
+    {
+      "id": "v:uvisharecha",
+      "type": "vocab",
+      "he": "וּבִשְׁעָרֶיךָ",
+      "en": "and on your gates",
+      "prayer": "Sovereignty of Heaven",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Sovereignty of Heaven:8",
+      "order": 318,
+      "freq": 7,
+      "partOfSpeech": "noun (pl.) + suffix",
+      "notes": "From שַׁעַר (gate).",
+      "ctx": {
+        "before": "וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶךָ",
+        "after": ""
+      }
+    },
+    {
+      "id": "v:elohei",
+      "type": "vocab",
+      "he": "אֱלֹהֵי",
+      "en": "the God of",
+      "prayer": "Ketoret",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Ketoret:8",
+      "order": 319,
+      "freq": 38,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun (construct)",
+      "notes": "וֵאלֹהֵי = and the God of.",
+      "ctx": {
+        "before": "צְבָאוֹת עִמָּנוּ מִשְׂגַּב־לָנוּ",
+        "after": "יַעֲקֹב סֶלָה: יְהֹוָה צְבָאוֹת",
+        "en": "Recite each of these verses three times: Adonoy of Hosts is with us, a stronghold for us is the God of Jacob, Selah!"
+      }
     }
   ]
 }

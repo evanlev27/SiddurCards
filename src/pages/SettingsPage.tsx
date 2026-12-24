@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import pkg from '../../package.json';
 import { Panel, Row, Segmented, Toggle } from '../components/Controls';
+import { SpeechSettings } from '../components/SpeechSettings';
 import { HebrewText } from '../components/HebrewText';
 import {
   deleteCustomDeck,
@@ -11,10 +12,9 @@ import {
   updateSettings,
   useSettings,
 } from '../db/repo';
-import { useCatalog, useVoiceAvailability } from '../hooks';
+import { useCatalog } from '../hooks';
 import { dayKey } from '../lib/dates';
 import { parseDelimited, parseJsonDeck, swapColumns, type DelimitedResult, type PairCard } from '../lib/importers';
-import { speak, voicesFor } from '../lib/tts';
 import type { QueueOrder } from '../lib/queue';
 
 const section = (title: string, children: ReactNode) => (
@@ -26,28 +26,6 @@ const section = (title: string, children: ReactNode) => (
 
 const inputCls = 'min-h-11 rounded-lg border border-navy/30 bg-white px-3 text-base';
 const btn = 'min-h-11 rounded-lg border border-navy/30 px-4 font-medium text-navy active:bg-navy/5 disabled:opacity-40';
-
-function VoiceSelect({ lang, value, onChange }: { lang: 'he' | 'en'; value: string | null; onChange: (v: string | null) => void }) {
-  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
-  useEffect(() => {
-    void voicesFor(lang).then(setVoices);
-  }, [lang]);
-  return (
-    <select
-      aria-label={`${lang === 'he' ? 'Hebrew' : 'English'} voice`}
-      className={`${inputCls} w-40 max-w-full`}
-      value={value ?? ''}
-      onChange={(e) => onChange(e.target.value || null)}
-    >
-      <option value="">Default</option>
-      {voices.map((v) => (
-        <option key={v.voiceURI} value={v.voiceURI}>
-          {v.name}
-        </option>
-      ))}
-    </select>
-  );
-}
 
 type Parsed = { cards: PairCard[]; csv?: DelimitedResult; warnings: string[] } | { error: string } | null;
 
@@ -210,7 +188,6 @@ function Backup() {
 
 export default function SettingsPage() {
   const s = useSettings();
-  const voices = useVoiceAvailability();
   const num = (key: 'dailyGoal' | 'newPerDay', min: number, max: number) => (
     <input
       type="number"
@@ -226,12 +203,6 @@ export default function SettingsPage() {
       className={`${inputCls} w-24 text-right`}
     />
   );
-  const test = (lang: 'he' | 'en') =>
-    speak(lang === 'he' ? 'בָּרוּךְ אַתָּה יְהֹוָה' : 'Blessed are You', lang, {
-      voiceURI: lang === 'he' ? s.tts.heVoiceURI : s.tts.enVoiceURI,
-      rate: s.tts.rate,
-    });
-
   return (
     <div className="space-y-4">
       <h1 className="text-2xl font-bold text-navy">Settings</h1>
@@ -257,35 +228,7 @@ export default function SettingsPage() {
           </Row>
         </div>,
       )}
-      {section(
-        'Speech',
-        <div className="divide-y divide-navy/10">
-          <Row label="Hebrew voice"><VoiceSelect lang="he" value={s.tts.heVoiceURI} onChange={(v) => void updateSettings({ tts: { heVoiceURI: v } })} /></Row>
-          <Row label="English voice"><VoiceSelect lang="en" value={s.tts.enVoiceURI} onChange={(v) => void updateSettings({ tts: { enVoiceURI: v } })} /></Row>
-          <Row label={`Speed ${s.tts.rate.toFixed(2)}×`}>
-            <input
-              type="range"
-              aria-label="Speech rate"
-              min={0.5}
-              max={1.5}
-              step={0.05}
-              value={s.tts.rate}
-              onChange={(e) => void updateSettings({ tts: { rate: Number(e.target.value) } })}
-              className="w-40 max-w-full"
-            />
-          </Row>
-          <Row label="Auto-play"><Toggle label="Auto-play" checked={s.tts.autoPlay} onChange={(v) => void updateSettings({ tts: { autoPlay: v } })} /></Row>
-          <div className="flex gap-2 py-2">
-            <button type="button" className={btn} onClick={() => test('he')}>Test Hebrew</button>
-            <button type="button" className={btn} onClick={() => test('en')}>Test English</button>
-          </div>
-          {!voices.he && (
-            <p className="py-2 text-xs text-gray-600">
-              No Hebrew voice found. On iPhone: Settings → Accessibility → Spoken Content → Voices → Hebrew.
-            </p>
-          )}
-        </div>,
-      )}
+      <SpeechSettings />
       <ImportDeck />
       <Backup />
       {section(

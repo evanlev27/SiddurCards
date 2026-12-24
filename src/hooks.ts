@@ -7,7 +7,7 @@ import { getMetDays, getProgressMap, getTodayStat, toDeckCards, useSettings } fr
 import { countCards, studyCount, type Counts } from './lib/counts';
 import { dayKey } from './lib/dates';
 import type { CardProgress } from './lib/sm2';
-import { hasVoice } from './lib/tts';
+import { ttsSupported, voiceLang } from './lib/tts';
 
 export function useCatalog(): Catalog | null {
   const [builtIn, setBuiltIn] = useState<DeckFile[] | null>(null);
@@ -48,14 +48,29 @@ export function useStudyAll(): { counts: Counts; count: number } | null {
   }, [cat, progress, newLeft]);
 }
 
-export function useVoiceAvailability(): { he: boolean; en: boolean } {
-  const [v, setV] = useState({ he: false, en: false });
+export function useVoices(): { voices: SpeechSynthesisVoice[]; refresh: () => void } {
+  const read = () => {
+    if (!ttsSupported()) return [];
+    const seen = new Set<string>();
+    return window.speechSynthesis.getVoices().filter((v) => !seen.has(v.voiceURI) && seen.add(v.voiceURI));
+  };
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>(read);
   useEffect(() => {
-    let live = true;
-    void Promise.all([hasVoice('he'), hasVoice('en')]).then(([he, en]) => live && setV({ he, en }));
+    if (!ttsSupported()) return;
+    const synth = window.speechSynthesis;
+    const update = () => setVoices(read());
+    update();
+    synth.addEventListener('voiceschanged', update);
+    const timers = [250, 1000, 3000].map((ms) => setTimeout(update, ms));
     return () => {
-      live = false;
+      synth.removeEventListener('voiceschanged', update);
+      timers.forEach(clearTimeout);
     };
   }, []);
-  return v;
+  return { voices, refresh: () => setVoices(read()) };
+}
+
+export function useVoiceAvailability(): { he: boolean; en: boolean } {
+  const { voices } = useVoices();
+  return useMemo(() => ({ he: voices.some((v) => voiceLang(v) === 'he'), en: voices.some((v) => voiceLang(v) === 'en') }), [voices]);
 }

@@ -135,11 +135,26 @@ async function run() {
       await checkLayout(page, `02-deck-${id}`);
     }
 
+    await page.goto(`${URL_BASE}/deck/shacharit-preparatory`);
+    await page.getByText(/Study \(/).waitFor();
+    const more = page.getByTestId('show-more');
+    if (await more.count()) {
+      const rows = () => page.locator('main ul li').count();
+      const before = await rows();
+      await more.click();
+      const after = await rows();
+      check(`deck "Show more" adds rows (${before} -> ${after})`, after > before && after <= before + 100);
+      await checkLayout(page, '02-deck-show-more');
+    } else {
+      check('deck small enough to need no "Show more"', true);
+    }
+
     // 3. study session with order toggle
     await page.goto(`${URL_BASE}/study/shacharit-amidah`);
     await page.getByTestId('card-face').waitFor();
     await checkLayout(page, '03-study');
     const s0 = await sessionState(page);
+    check('session has at least 8 cards', s0.left >= 8, String(s0.left));
     check('queue shows up to 5 items', s0.queue.length === 5, String(s0.queue.length));
     await page.getByTestId('order-shuffle').click();
     await page.waitForFunction((q) => [...document.querySelectorAll('[data-testid="queue-item"]')].map((e) => e.getAttribute('data-card-id')).join() !== q, s0.queue.join());
@@ -165,15 +180,14 @@ async function run() {
     await page.waitForTimeout(200);
     check('shuffle again: completed still 1', (await sessionState(page)).completed === 1);
 
-    // 4. long card
-    await page.goto(`${URL_BASE}/study/shacharit-pesukei?prayer=Az%20Yashir&all=1`);
+    // 4. vocab card with context block
+    await page.goto(`${URL_BASE}/study/shacharit-shema?all=1`);
     await page.getByTestId('card-face').waitFor();
-    let guard = 0;
-    while (!(await sessionState(page)).current?.endsWith('az-yashir:2') && guard++ < 40) await rate(page, 'good');
-    check('reached long Az Yashir card', !!(await sessionState(page)).current?.endsWith('az-yashir:2'));
-    await checkLayout(page, '04-long-front');
+    await checkLayout(page, '04-word-front');
     await page.getByTestId('flip').click();
-    await checkLayout(page, '04-long-flipped');
+    await page.getByTestId('ctx-block').waitFor();
+    check('context block shows the highlighted word', ((await page.getByTestId('ctx-word').textContent()) ?? '').length > 0);
+    await checkLayout(page, '04-word-flipped-context');
 
     // 5. streak + persistence
     await page.goto(`${URL_BASE}/study/shacharit-amidah`);
@@ -200,6 +214,15 @@ async function run() {
     await page.getByText('Reset progress').first().waitFor();
     await page.locator('textarea').fill('שָׁלוֹם\tpeace\nמֶלֶךְ\tking');
     await page.getByTestId('import-preview').waitFor();
+    const status = (await page.getByTestId('voice-status').textContent()) ?? '';
+    check('speech status line renders', /voices|not supported/.test(status), status);
+    const allVoices = page.getByTestId('all-voices');
+    await allVoices.check();
+    await allVoices.uncheck();
+    check('all-languages checkbox toggles', !(await allVoices.isChecked()));
+    await page.getByText('Voice details').click();
+    await page.getByTestId('voice-select-he').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: join(ART, '06-speech-settings.png') });
     await checkLayout(page, '06-settings', { fullPage: true });
 
     // 7. EN -> HE

@@ -7,265 +7,464 @@
   ],
   "cards": [
     {
-      "id": "mincha-ashrei:ashrei:0.0",
-      "type": "phrase",
-      "he": "אַשְׁרֵי יוֹשְׁבֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה:",
-      "en": "Fortunate are those who dwell in Your house; may they continue to praise You, Selah.",
+      "id": "w:לְעוֹלָם",
+      "type": "vocab",
+      "he": "לְעוֹלָם",
+      "en": "forever; to eternity",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 0
+      "order": 0,
+      "freq": 89,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "אֱלוֹהַי הַמֶּלֶךְ וַאֲבָרְכָה שִׁמְךָ",
+        "after": "וָעֶד: בְּכָל־יוֹם אֲבָרְכֶךָּ",
+        "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.1",
-      "type": "phrase",
-      "he": "אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו:",
-      "en": "Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God.",
+      "id": "w:וָעֶד",
+      "type": "vocab",
+      "he": "וָעֶד",
+      "en": "and ever",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 1
+      "order": 1,
+      "freq": 57,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "הַמֶּלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם",
+        "after": "בְּכָל־יוֹם אֲבָרְכֶךָּ וַאֲהַלְלָה",
+        "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.2",
-      "type": "phrase",
-      "he": "תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד:",
-      "en": "A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever.",
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 2
+      "order": 2,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "וַאֲבָרְכָה שִׁמְךָ לְעוֹלָם וָעֶד:",
+        "after": "יוֹם אֲבָרְכֶךָּ וַאֲהַלְלָה שִׁמְךָ",
+        "en": "Every day I will bless You and extol Your Name forever and ever."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.3",
-      "type": "phrase",
-      "he": "בְּכָל־יוֹם אֲבָרְכֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד:",
-      "en": "Every day I will bless You and extol Your Name forever and ever.",
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 3
+      "order": 3,
+      "freq": 759,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל",
+        "after": "וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין",
+        "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.4",
-      "type": "phrase",
-      "he": "גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר:",
-      "en": "Adonoy is great and highly extolled, and His greatness is unfathomable.",
+      "id": "w:מְאֹד",
+      "type": "vocab",
+      "he": "מְאֹד",
+      "en": "very; greatly",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 4
+      "order": 4,
+      "freq": 17,
+      "ctx": {
+        "before": "וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל",
+        "after": "וְלִגְדֻלָּתוֹ אֵין חֵקֶר: דּוֹר",
+        "en": "Adonoy is great and highly extolled, and His greatness is unfathomable."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.5",
-      "type": "phrase",
-      "he": "דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ:",
-      "en": "One generation to another will praise Your works, and Your mighty acts they will declare.",
+      "id": "v:kevod",
+      "type": "vocab",
+      "he": "כְּבוֹד",
+      "en": "the glory of; the honor of",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 5
+      "order": 5,
+      "freq": 25,
+      "root": "כ-ב-ד",
+      "partOfSpeech": "noun (construct)",
+      "ctx": {
+        "before": "מַעֲשֶׂיךָ וּגְבוּרֹתֶיךָ יַגִּידוּ: הֲדַר",
+        "after": "הוֹדֶךָ וְדִבְרֵי נִפְלְאֹתֶיךָ אָשִׂיחָה:",
+        "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.6",
-      "type": "phrase",
-      "he": "הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְאֹתֶֽיךָ אָשִֽׂיחָה:",
-      "en": "The splendor of Your glorious majesty, and the words of Your wonders I will speak.",
+      "id": "w:טוֹב",
+      "type": "vocab",
+      "he": "טוֹב",
+      "en": "good",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 6
+      "order": 6,
+      "freq": 36,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "אֶרֶךְ אַפַּיִם וּגְדָל־חָסֶד:",
+        "after": "יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־",
+        "en": "Adonoy is good to all, His mercy encompasses all His works."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.7",
-      "type": "phrase",
-      "he": "וֶעֱזוּז נוֹרְאֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְךָ אֲסַפְּרֶֽנָּה:",
-      "en": "Of Your awesome might, they will speak, and Your greatness I will recount.",
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 7
+      "order": 7,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו",
+        "after": "כָּל־מַעֲשָׂיו: יוֹדוּךָ יְהֹוָה",
+        "en": "Adonoy is good to all, His mercy encompasses all His works."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.8",
-      "type": "phrase",
-      "he": "זֵֽכֶר רַב־טוּבְךָ יַבִּֽיעוּ וְצִדְקָתְךָ יְרַנֵּֽנוּ:",
-      "en": "Mention of Your bountifulness they will express, and in Your righteousness joyfully exult.",
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 8
+      "order": 8,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־",
+        "after": "מַעֲשָׂיו: יוֹדוּךָ יְהֹוָה כָּל־",
+        "en": "Adonoy is good to all, His mercy encompasses all His works."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.9",
-      "type": "phrase",
-      "he": "חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד:",
-      "en": "Adonoy is gracious and merciful, slow to anger and great in kindliness.",
+      "id": "w:הָאָדָם",
+      "type": "vocab",
+      "he": "הָאָדָם",
+      "en": "the man; mankind",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 9
+      "order": 9,
+      "freq": 6,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "וּגְבוּרָתְךָ יְדַבֵּרוּ: לְהוֹדִיעַ לִבְנֵי",
+        "after": "גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ:",
+        "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.10",
-      "type": "phrase",
-      "he": "טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו:",
-      "en": "Adonoy is good to all, His mercy encompasses all His works.",
+      "id": "v:malchuto",
+      "type": "vocab",
+      "he": "מַלְכוּתוֹ",
+      "en": "His kingdom; His sovereignty",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 10
+      "order": 10,
+      "freq": 10,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר",
+        "after": "מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים",
+        "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.11",
-      "type": "phrase",
-      "he": "יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְכֽוּכָה:",
-      "en": "All Your works will thank You, Adonoy, and Your pious ones will bless You.",
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 11
+      "order": 11,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה",
+        "after": "הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים:",
+        "en": "Adonoy supports all the fallen, and straightens all the bent."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.12",
-      "type": "phrase",
-      "he": "כְּבוֹד מַלְכוּתְךָ יֹאמֵרוּ וּגְבוּרָתְךָ יְדַבֵּֽרוּ:",
-      "en": "Of the honor of Your kingship, they will speak, and Your might they will declare.",
+      "id": "w:אֵלֶיךָ",
+      "type": "vocab",
+      "he": "אֵלֶיךָ",
+      "en": "to you; toward you",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 12
+      "order": 12,
+      "freq": 30,
+      "ctx": {
+        "before": "לְכָל־הַכְּפוּפִים: עֵינֵי־כֹל",
+        "after": "יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־לָהֶם",
+        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.13",
-      "type": "phrase",
-      "he": "לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ:",
-      "en": "To reveal to men His mighty acts, and the glorious splendor of His kingship.",
+      "id": "w:וְאַתָּה",
+      "type": "vocab",
+      "he": "וְאַתָּה",
+      "en": "and You",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 13
+      "order": 13,
+      "freq": 31,
+      "ctx": {
+        "before": "עֵינֵי־כֹל אֵלֶיךָ יְשַׂבֵּרוּ",
+        "after": "נוֹתֵן־לָהֶם אֶת־אָכְלָם",
+        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.14",
-      "type": "phrase",
-      "he": "מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּךָ בְּכָל־דּוֹר וָדֹר:",
-      "en": "Your kingship is the kingship for all times, and Your dominion is in every generation.",
+      "id": "w:נוֹתֵן",
+      "type": "vocab",
+      "he": "נוֹתֵן",
+      "en": "giver of; gives",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 14
+      "order": 14,
+      "freq": 10,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "כֹל אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה",
+        "after": "לָהֶם אֶת־אָכְלָם בְּעִתּוֹ:",
+        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.15",
-      "type": "phrase",
-      "he": "סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְלִים וְזוֹקֵף לְכָל־הַכְּפוּפִים:",
-      "en": "Adonoy supports all the fallen, and straightens all the bent.",
+      "id": "w:לָהֶם",
+      "type": "vocab",
+      "he": "לָהֶם",
+      "en": "to them; for them",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 15
+      "order": 15,
+      "freq": 24,
+      "ctx": {
+        "before": "אֵלֶיךָ יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־",
+        "after": "אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵחַ",
+        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.16",
-      "type": "phrase",
-      "he": "עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ:",
-      "en": "The eyes of all look expectantly to You, and You give them their food at its proper time.",
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 16
+      "order": 16,
+      "freq": 284,
+      "ctx": {
+        "before": "יְשַׂבֵּרוּ וְאַתָּה נוֹתֵן־לָהֶם",
+        "after": "אָכְלָם בְּעִתּוֹ: פּוֹתֵחַ אֶת־",
+        "en": "The eyes of all look expectantly to You, and You give them their food at its proper time."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.17",
-      "type": "phrase",
-      "he": "פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן:",
-      "en": "You open Your hand and satisfy the desire of every living being.",
+      "id": "v:yadecha",
+      "type": "vocab",
+      "he": "יָדֶךָ",
+      "en": "your hand; your arm",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 17
+      "order": 17,
+      "freq": 13,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From יָד (hand).",
+      "ctx": {
+        "before": "אָכְלָם בְּעִתּוֹ: פּוֹתֵחַ אֶת־",
+        "after": "וּמַשְׂבִּיעַ לְכָל־חַי רָצוֹן:",
+        "en": "You open Your hand and satisfy the desire of every living being."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.18",
-      "type": "phrase",
-      "he": "צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו:",
-      "en": "Adonoy is just in all His ways and benevolent in all His deeds.",
+      "id": "v:chai",
+      "type": "vocab",
+      "he": "חַי",
+      "en": "living; alive",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 18
+      "order": 18,
+      "freq": 15,
+      "root": "ח-י-ה",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "אֶת־יָדֶךָ וּמַשְׂבִּיעַ לְכָל־",
+        "after": "רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־",
+        "en": "You open Your hand and satisfy the desire of every living being."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.19",
-      "type": "phrase",
-      "he": "קָרוֹב יְהֹוָה לְכָל־קֹרְאָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת:",
-      "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth.",
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 19
+      "order": 19,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "יָדֶךָ וּמַשְׂבִּיעַ לְכָל־חַי",
+        "after": "צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו",
+        "en": "You open Your hand and satisfy the desire of every living being."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.20",
-      "type": "phrase",
-      "he": "רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם:",
-      "en": "The will of those who fear Him, He fulfills; He hears their cry and delivers them.",
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 20
+      "order": 20,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "יְהֹוָה לְכָל־קֹרְאָיו לְכֹל",
+        "after": "יִקְרָאֻהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו",
+        "en": "Adonoy is near to all who call upon Him, to all who call upon Him in truth."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.21",
-      "type": "phrase",
-      "he": "שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד:",
-      "en": "Adonoy watches over all those who love Him, and will destroy all the wicked.",
+      "id": "w:בָשָׂר",
+      "type": "vocab",
+      "he": "בָּשָׂר",
+      "en": "flesh; living creatures",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 21
+      "order": 21,
+      "freq": 9,
+      "root": "ב-ש-ר",
+      "ctx": {
+        "before": "יְדַבֶּר פִּי וִיבָרֵךְ כָּל־",
+        "after": "שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד:",
+        "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.22",
-      "type": "phrase",
-      "he": "תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד:",
-      "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever.",
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 22
+      "order": 22,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "פִּי וִיבָרֵךְ כָּל־בָּשָׂר",
+        "after": "קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַחְנוּ",
+        "en": "Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever."
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:0.23",
-      "type": "phrase",
-      "he": "וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּיָהּ:",
-      "en": "And we will bless God from now forever. Praise God.",
-      "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:1",
-      "order": 23
-    },
-    {
-      "id": "mincha-ashrei:ashrei:2",
-      "type": "phrase",
-      "he": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (אָמֵן)",
-      "en": "Exalted and sanctified be His great Name",
+      "id": "w:אָמֵן",
+      "type": "vocab",
+      "he": "אָמֵן",
+      "en": "amen; so be it; truly",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:3",
-      "order": 24
+      "order": 23,
+      "freq": 99,
+      "root": "א-מ-ן",
+      "ctx": {
+        "before": "יִתְגַּדַּל וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא",
+        "after": "",
+        "en": "Exalted and sanctified be His great Name"
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:3",
-      "type": "phrase",
-      "he": "בְּעָלְמָֽא דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ אָמֵן:",
-      "en": "in the world which He created according to His will and may He rule His kingdom. In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future— and say Amein.",
+      "id": "w:בֵית",
+      "type": "vocab",
+      "he": "בֵּית",
+      "en": "house of",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
-      "order": 25
+      "order": 24,
+      "freq": 52,
+      "ctx": {
+        "before": "בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־",
+        "after": "יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב"
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:4",
-      "type": "phrase",
-      "he": "יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא",
-      "en": "May His great Name be blessed forever and for all eternity.",
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
       "prayer": "Ashrei",
-      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:5",
-      "order": 26
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:4",
+      "order": 25,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית",
+        "after": "בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ"
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:5",
-      "type": "phrase",
-      "he": "יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא בְּרִיךְ הוּא",
-      "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;",
+      "id": "w:בְרִיךְ",
+      "type": "vocab",
+      "he": "בְּרִיךְ",
+      "en": "blessed (Aramaic)",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:6",
-      "order": 27
+      "order": 26,
+      "freq": 25,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא",
+        "after": "הוּא",
+        "en": "Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled be the Name of the Holy One, blessed is He;"
+      }
     },
     {
-      "id": "mincha-ashrei:ashrei:6",
-      "type": "phrase",
-      "he": "לְעֵֽלָּא מִן־כָּל־ ( לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּחָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְמָֽא וְאִמְרוּ אָמֵן:",
-      "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein.",
+      "id": "w:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from",
       "prayer": "Ashrei",
       "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
-      "order": 28
+      "order": 27,
+      "freq": 62,
+      "ctx": {
+        "before": "לְעֵלָּא",
+        "after": "כָּל־( לְעֵלָּא לְעֵלָּא",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
+    },
+    {
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "Ashrei",
+      "ref": "Siddur Ashkenaz, Weekday, Minchah, Ashrei:7",
+      "order": 28,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "כָּל־( לְעֵלָּא לְעֵלָּא",
+        "after": "בִּרְכָתָא וְשִׁירָתָא תֻּשְׁבְּחָתָא וְנֶחָמָתָא",
+        "en": "above (Ten Days of Penitence: far above) all the blessings and hymns, praises and consolations which we utter in the world—and say Amein."
+      }
     }
   ]
 }

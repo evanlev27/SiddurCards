@@ -3,7 +3,7 @@ import type { StudyCard } from '../data';
 import type { Settings } from '../db/db';
 import { speak } from '../lib/tts';
 import type { Rating } from '../lib/sm2';
-import { HebrewText, MixedText } from './HebrewText';
+import { HebrewContext, HebrewText, MixedText } from './HebrewText';
 
 interface Props {
   card: StudyCard;
@@ -27,7 +27,7 @@ function Speaker({ lang, text, settings, enabled }: { lang: 'he' | 'en'; text: s
       disabled={!enabled}
       title={enabled ? `Speak ${lang === 'he' ? 'Hebrew' : 'English'}` : `No ${lang === 'he' ? 'Hebrew' : 'English'} voice available`}
       aria-label={`Speak ${lang === 'he' ? 'Hebrew' : 'English'}`}
-      onClick={() => speak(text, lang, { voiceURI: lang === 'he' ? tts.heVoiceURI : tts.enVoiceURI, rate: tts.rate })}
+      onClick={() => speak(text, lang, { voiceURI: lang === 'he' ? tts.heVoiceURI : tts.enVoiceURI, rate: tts.rate, pitch: tts.pitch })}
       className="mx-auto mt-1 flex min-h-10 items-center gap-1 rounded-full border border-navy/20 px-3 text-xs font-semibold text-navy disabled:opacity-30"
     >
       <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -138,6 +138,13 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
                     </p>
                   )}
                 </dl>
+              )}
+              {card.type === 'vocab' && card.ctx && (
+                <div data-testid="ctx-block" className="rounded-xl bg-parchment p-3">
+                  <div className="mb-1 text-xs font-medium text-gray-500">In context · {card.prayer}</div>
+                  <HebrewContext before={card.ctx.before} word={card.he} after={card.ctx.after} showNiqqud={settings.showNiqqud} className="text-xl" />
+                  {card.ctx.en && <p lang="en" className="mt-1 text-xs text-gray-500">{card.ctx.en}</p>}
+                </div>
               )}
             </>
           )}

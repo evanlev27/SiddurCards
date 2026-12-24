@@ -12,6 +12,8 @@ export interface Card {
   partOfSpeech?: string;
   notes?: string;
   long?: boolean;
+  freq?: number;
+  ctx?: { before: string; after: string; en?: string };
 }
 
 export interface DeckFile {
@@ -25,6 +27,7 @@ export interface DeckFile {
 export interface Manifest {
   generatedAt: string;
   source: string;
+  totalUniqueWords: number;
   services: {
     id: string;
     title: string;

@@ -1,0 +1,1574 @@
+{
+  "id": "maariv-bedtime",
+  "serviceId": "maariv",
+  "title": "Bedtime Shema",
+  "prayers": [
+    "Keri'at Shema al Hamita"
+  ],
+  "cards": [
+    {
+      "id": "w:הֲרֵינִי",
+      "type": "vocab",
+      "he": "הֲרֵינִי",
+      "en": "behold I am; I am hereby",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 0,
+      "freq": 2,
+      "ctx": {
+        "before": "רִבּוֹנוֹ שֶׁל עוֹלָם",
+        "after": "מוֹחֵל לְכָל־מִי שֶׁהִכְעִיס"
+      }
+    },
+    {
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 1,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "שֶׁל עוֹלָם הֲרֵינִי מוֹחֵל",
+        "after": "מִי שֶׁהִכְעִיס וְהִקְנִיט אוֹתִי"
+      }
+    },
+    {
+      "id": "w:אוֹ",
+      "type": "vocab",
+      "he": "אוֹ",
+      "en": "or",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 2,
+      "freq": 6,
+      "ctx": {
+        "before": "מִי שֶׁהִכְעִיס וְהִקְנִיט אוֹתִי",
+        "after": "שֶׁחָטָא כְנֶגְדִּי בֵּין בְּגוּפִי"
+      }
+    },
+    {
+      "id": "v:bein",
+      "type": "vocab",
+      "he": "בֵּין",
+      "en": "between",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 3,
+      "freq": 39,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "אוֹתִי אוֹ שֶׁחָטָא כְנֶגְדִּי",
+        "after": "בְּגוּפִי בֵּין בְּמָמוֹנִי בֵּין"
+      }
+    },
+    {
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 4,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "בְּמָמוֹנִי בֵּין בִּכְבוֹדִי בֵּין",
+        "after": "אֲשֶׁר לִי בֵּין בְּאוֹנֶס"
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 5,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "בֵּין בִּכְבוֹדִי בֵּין בְּכָל־",
+        "after": "לִי בֵּין בְּאוֹנֶס בֵּין"
+      }
+    },
+    {
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 6,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "בְּגִלְגּוּל אַחֵר לְכָל־בַּר",
+        "after": "וְלֹא יֵעָנֵשׁ שׁוּם אָדָם"
+      }
+    },
+    {
+      "id": "w:אָדָם",
+      "type": "vocab",
+      "he": "אָדָם",
+      "en": "person; man",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 7,
+      "freq": 22,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "יִשְׂרָאֵל וְלֹא יֵעָנֵשׁ שׁוּם",
+        "after": "בְּסִבָּתִי: יְהִי רָצוֹן מִלְּפָנֶיךָ"
+      }
+    },
+    {
+      "id": "w:יְהִי",
+      "type": "vocab",
+      "he": "יְהִי",
+      "en": "may it be; let there be",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 8,
+      "freq": 33,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "יֵעָנֵשׁ שׁוּם אָדָם בְּסִבָּתִי:",
+        "after": "רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי"
+      }
+    },
+    {
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 9,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "שׁוּם אָדָם בְּסִבָּתִי: יְהִי",
+        "after": "מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי"
+      }
+    },
+    {
+      "id": "w:מִלְּפָנֶיךָ",
+      "type": "vocab",
+      "he": "מִלְּפָנֶיךָ",
+      "en": "from before You; (it be Your will)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 10,
+      "freq": 24,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "אָדָם בְּסִבָּתִי: יְהִי רָצוֹן",
+        "after": "יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי"
+      }
+    },
+    {
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 11,
+      "freq": 759,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "בְּסִבָּתִי: יְהִי רָצוֹן מִלְּפָנֶיךָ",
+        "after": "אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁלֹא"
+      }
+    },
+    {
+      "id": "w:אֱלֹהַי",
+      "type": "vocab",
+      "he": "אֱלֹהַי",
+      "en": "my God",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 12,
+      "freq": 20,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה",
+        "after": "וֵאלֹהֵי אֲבוֹתַי שֶׁלֹא אֶחֱטָא"
+      }
+    },
+    {
+      "id": "w:וֵאלֹהֵי",
+      "type": "vocab",
+      "he": "וֵאלֹהֵי",
+      "en": "and God of",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 13,
+      "freq": 40,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי",
+        "after": "אֲבוֹתַי שֶׁלֹא אֶחֱטָא עוֹד"
+      }
+    },
+    {
+      "id": "w:אֲבוֹתַי",
+      "type": "vocab",
+      "he": "אֲבוֹתַי",
+      "en": "my fathers; my ancestors",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 14,
+      "freq": 7,
+      "root": "א-ב-ה",
+      "ctx": {
+        "before": "מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי",
+        "after": "שֶׁלֹא אֶחֱטָא עוֹד וּמַה־"
+      }
+    },
+    {
+      "id": "v:lefanecha",
+      "type": "vocab",
+      "he": "לְפָנֶיךָ",
+      "en": "before You; in Your presence",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 15,
+      "freq": 53,
+      "root": "פ-נ-ה",
+      "partOfSpeech": "preposition + suffix",
+      "notes": "From פָּנִים (face): lit. 'to Your face'.",
+      "ctx": {
+        "before": "אֶחֱטָא עוֹד וּמַה־שֶּׁחָטָאתִי",
+        "after": "מְחוֹק בְּרַחֲמֶיךָ הָרַבִּים אֲבָל"
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 16,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "בְּרַחֲמֶיךָ הָרַבִּים אֲבָל לֹא",
+        "after": "יְדֵי יִסּוֹרִים וָחֳלָיִים רָעִים:"
+      }
+    },
+    {
+      "id": "w:יְדֵי",
+      "type": "vocab",
+      "he": "יְדֵי",
+      "en": "hands of (עַל יְדֵי = by means of)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:1",
+      "order": 17,
+      "freq": 9,
+      "ctx": {
+        "before": "הָרַבִּים אֲבָל לֹא עַל־",
+        "after": "יִסּוֹרִים וָחֳלָיִים רָעִים: יִהְיוּ"
+      }
+    },
+    {
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:2",
+      "order": 18,
+      "freq": 246,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle",
+      "ctx": {
+        "before": "",
+        "after": "אַתָּה יְהֹוָה אֱלֺהֵינוּ מֶלֶךְ"
+      }
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:2",
+      "order": 19,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "בָּרוּךְ",
+        "after": "יְהֹוָה אֱלֺהֵינוּ מֶלֶךְ הָעוֹלָם"
+      }
+    },
+    {
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:2",
+      "order": 20,
+      "freq": 203,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה",
+        "after": "מֶלֶךְ הָעוֹלָם הַמַּפִּיל חֶבְלֵי"
+      }
+    },
+    {
+      "id": "v:melech",
+      "type": "vocab",
+      "he": "מֶלֶךְ",
+      "en": "king",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:2",
+      "order": 21,
+      "freq": 127,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֺהֵינוּ",
+        "after": "הָעוֹלָם הַמַּפִּיל חֶבְלֵי שֵׁנָה"
+      }
+    },
+    {
+      "id": "w:הָעוֹלָם",
+      "type": "vocab",
+      "he": "הָעוֹלָם",
+      "en": "the world; the universe",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:2",
+      "order": 22,
+      "freq": 73,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "אַתָּה יְהֹוָה אֱלֺהֵינוּ מֶלֶךְ",
+        "after": "הַמַּפִּיל חֶבְלֵי שֵׁנָה עַל"
+      }
+    },
+    {
+      "id": "w:לָעוֹלָם",
+      "type": "vocab",
+      "he": "לָעוֹלָם",
+      "en": "for the world; forever",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:2",
+      "order": 23,
+      "freq": 5,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה הַמֵּאִיר",
+        "after": "כֻּלּוֹ בִּכְבוֹדוֹ:"
+      }
+    },
+    {
+      "id": "v:shema",
+      "type": "vocab",
+      "he": "שְׁמַע",
+      "en": "hear! listen! (command)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:4",
+      "order": 24,
+      "freq": 21,
+      "root": "ש-מ-ע",
+      "partOfSpeech": "verb (imperative)",
+      "ctx": {
+        "before": "",
+        "after": "יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה",
+        "en": "Hear, Israel Adonoy is our God Adonoy is One"
+      }
+    },
+    {
+      "id": "v:echad",
+      "type": "vocab",
+      "he": "אֶחָד",
+      "en": "one; unique; alone",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:4",
+      "order": 25,
+      "freq": 58,
+      "root": "א-ח-ד",
+      "partOfSpeech": "number",
+      "ctx": {
+        "before": "יִשְׂרָאֵל יְהֹוָה אֱלֹהֵינוּ יְהֹוָה",
+        "after": "",
+        "en": "Hear, Israel Adonoy is our God Adonoy is One"
+      }
+    },
+    {
+      "id": "v:veahavta",
+      "type": "vocab",
+      "he": "וְאָהַבְתָּ",
+      "en": "and you shall love",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 26,
+      "freq": 4,
+      "root": "א-ה-ב",
+      "partOfSpeech": "verb (vav-consecutive, 2nd m.s.)",
+      "ctx": {
+        "before": "",
+        "after": "אֵת יְהֹוָה אֱלֹהֶיךָ בְּכָל־",
+        "en": "And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions."
+      }
+    },
+    {
+      "id": "v:et",
+      "type": "vocab",
+      "he": "אֵת",
+      "en": "(marks the definite direct object; not translated)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 27,
+      "freq": 12,
+      "partOfSpeech": "particle",
+      "ctx": {
+        "before": "וְאָהַבְתָּ",
+        "after": "יְהֹוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ",
+        "en": "And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions."
+      }
+    },
+    {
+      "id": "v:elohecha",
+      "type": "vocab",
+      "he": "אֱלֹהֶיךָ",
+      "en": "your God",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 28,
+      "freq": 24,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "וְאָהַבְתָּ אֵת יְהֹוָה",
+        "after": "בְּכָל־לְבָבְךָ וּבְכָל־נַפְשְׁךָ",
+        "en": "And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions."
+      }
+    },
+    {
+      "id": "v:levavcha",
+      "type": "vocab",
+      "he": "לְבָבְךָ",
+      "en": "your heart (mind, will and feelings)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 29,
+      "freq": 4,
+      "root": "ל-ב-ב",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֵת יְהֹוָה אֱלֹהֶיךָ בְּכָל־",
+        "after": "וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ:",
+        "en": "And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions."
+      }
+    },
+    {
+      "id": "v:nafshecha",
+      "type": "vocab",
+      "he": "נַפְשְׁךָ",
+      "en": "your soul; your life; your whole being",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 30,
+      "freq": 5,
+      "root": "נ-פ-ש",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֱלֹהֶיךָ בְּכָל־לְבָבְךָ וּבְכָל־",
+        "after": "וּבְכָל־מְאֹדֶךָ: וְהָיוּ הַדְּבָרִים",
+        "en": "And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions."
+      }
+    },
+    {
+      "id": "v:meodecha",
+      "type": "vocab",
+      "he": "מְאֹדֶךָ",
+      "en": "your might; your resources (lit. your 'very much')",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 31,
+      "freq": 4,
+      "root": "מ-א-ד",
+      "partOfSpeech": "noun + suffix",
+      "notes": "The Sages read it as 'your wealth'.",
+      "ctx": {
+        "before": "לְבָבְךָ וּבְכָל־נַפְשְׁךָ וּבְכָל־",
+        "after": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר",
+        "en": "And you shall love Adonoy, your God with all your heart and with all your soul and with all your possessions."
+      }
+    },
+    {
+      "id": "v:vehayu",
+      "type": "vocab",
+      "he": "וְהָיוּ",
+      "en": "and (they) shall be",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 32,
+      "freq": 12,
+      "root": "ה-י-ה",
+      "partOfSpeech": "verb (vav-consecutive, 3rd pl.)",
+      "ctx": {
+        "before": "וּבְכָל־נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ:",
+        "after": "הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי",
+        "en": "And these words which I command you today shall be upon your heart."
+      }
+    },
+    {
+      "id": "v:hadevarim",
+      "type": "vocab",
+      "he": "הַדְּבָרִים",
+      "en": "the words; the things",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 33,
+      "freq": 6,
+      "root": "ד-ב-ר",
+      "partOfSpeech": "noun (pl.) with article",
+      "ctx": {
+        "before": "נַפְשְׁךָ וּבְכָל־מְאֹדֶךָ: וְהָיוּ",
+        "after": "הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ",
+        "en": "And these words which I command you today shall be upon your heart."
+      }
+    },
+    {
+      "id": "v:haeleh",
+      "type": "vocab",
+      "he": "הָאֵלֶּה",
+      "en": "these",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 34,
+      "freq": 5,
+      "partOfSpeech": "demonstrative",
+      "ctx": {
+        "before": "וּבְכָל־מְאֹדֶךָ: וְהָיוּ הַדְּבָרִים",
+        "after": "אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם",
+        "en": "And these words which I command you today shall be upon your heart."
+      }
+    },
+    {
+      "id": "v:anochi",
+      "type": "vocab",
+      "he": "אָנֹכִי",
+      "en": "I (emphatic, Biblical)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 35,
+      "freq": 14,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "וְהָיוּ הַדְּבָרִים הָאֵלֶּה אֲשֶׁר",
+        "after": "מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ:",
+        "en": "And these words which I command you today shall be upon your heart."
+      }
+    },
+    {
+      "id": "v:metzavcha",
+      "type": "vocab",
+      "he": "מְצַוְּךָ",
+      "en": "command you",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 36,
+      "freq": 4,
+      "root": "צ-ו-ה",
+      "partOfSpeech": "verb (pi'el participle) + suffix",
+      "notes": "Same root as מִצְוָה (commandment).",
+      "ctx": {
+        "before": "הַדְּבָרִים הָאֵלֶּה אֲשֶׁר אָנֹכִי",
+        "after": "הַיּוֹם עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם",
+        "en": "And these words which I command you today shall be upon your heart."
+      }
+    },
+    {
+      "id": "v:hayom",
+      "type": "vocab",
+      "he": "הַיּוֹם",
+      "en": "today; this day",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 37,
+      "freq": 79,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "הָאֵלֶּה אֲשֶׁר אָנֹכִי מְצַוְּךָ",
+        "after": "עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ",
+        "en": "And these words which I command you today shall be upon your heart."
+      }
+    },
+    {
+      "id": "v:veshinantam",
+      "type": "vocab",
+      "he": "וְשִׁנַּנְתָּם",
+      "en": "and you shall teach them diligently (repeat them sharply)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 38,
+      "freq": 4,
+      "root": "ש-נ-ן",
+      "partOfSpeech": "verb (pi'el) + suffix",
+      "notes": "Related to שֵׁן (tooth): to make sharp.",
+      "ctx": {
+        "before": "מְצַוְּךָ הַיּוֹם עַל־לְבָבֶךָ:",
+        "after": "לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:levanecha",
+      "type": "vocab",
+      "he": "לְבָנֶיךָ",
+      "en": "to your children (lit. sons)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 39,
+      "freq": 7,
+      "partOfSpeech": "noun + suffix",
+      "notes": "Singular: בֵּן (son).",
+      "ctx": {
+        "before": "הַיּוֹם עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם",
+        "after": "וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:vedibarta",
+      "type": "vocab",
+      "he": "וְדִבַּרְתָּ",
+      "en": "and you shall speak",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 40,
+      "freq": 4,
+      "root": "ד-ב-ר",
+      "partOfSpeech": "verb (pi'el, vav-consecutive)",
+      "ctx": {
+        "before": "עַל־לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ",
+        "after": "בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:bam",
+      "type": "vocab",
+      "he": "בָּם",
+      "en": "of them; in them",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 41,
+      "freq": 11,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "לְבָבֶךָ: וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ",
+        "after": "בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:beshivtecha",
+      "type": "vocab",
+      "he": "בְּשִׁבְתְּךָ",
+      "en": "when you sit",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 42,
+      "freq": 7,
+      "root": "י-ש-ב",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "וְשִׁנַּנְתָּם לְבָנֶיךָ וְדִבַּרְתָּ בָּם",
+        "after": "בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:beveitecha",
+      "type": "vocab",
+      "he": "בְּבֵיתֶךָ",
+      "en": "in your house",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 43,
+      "freq": 7,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From בַּיִת (house).",
+      "ctx": {
+        "before": "לְבָנֶיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ",
+        "after": "וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ:",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:uvlechtecha",
+      "type": "vocab",
+      "he": "וּבְלֶכְתְּךָ",
+      "en": "and when you walk / go",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 44,
+      "freq": 7,
+      "root": "ה-ל-ך",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "וְדִבַּרְתָּ בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ",
+        "after": "בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:vaderech",
+      "type": "vocab",
+      "he": "בַדֶּרֶךְ",
+      "en": "on the way; on the road",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 45,
+      "freq": 11,
+      "root": "ד-ר-ך",
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "בָּם בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ",
+        "after": "וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:uvshochbecha",
+      "type": "vocab",
+      "he": "וּבְשָׁכְבְּךָ",
+      "en": "and when you lie down",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 46,
+      "freq": 7,
+      "root": "ש-כ-ב",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "בְּשִׁבְתְּךָ בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ",
+        "after": "וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת עַל־",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:uvkumecha",
+      "type": "vocab",
+      "he": "וּבְקוּמֶךָ",
+      "en": "and when you rise up",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 47,
+      "freq": 7,
+      "root": "ק-ו-ם",
+      "partOfSpeech": "infinitive + suffix",
+      "ctx": {
+        "before": "בְּבֵיתֶךָ וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ",
+        "after": "וּקְשַׁרְתָּם לְאוֹת עַל־יָדֶךָ",
+        "en": "And you shall teach them sharply to your children, and you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise."
+      }
+    },
+    {
+      "id": "v:ukshartam",
+      "type": "vocab",
+      "he": "וּקְשַׁרְתָּם",
+      "en": "and you shall bind them",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 48,
+      "freq": 5,
+      "root": "ק-ש-ר",
+      "partOfSpeech": "verb + suffix",
+      "ctx": {
+        "before": "וּבְלֶכְתְּךָ בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ:",
+        "after": "לְאוֹת עַל־יָדֶךָ וְהָיוּ",
+        "en": "And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes."
+      }
+    },
+    {
+      "id": "v:leot",
+      "type": "vocab",
+      "he": "לְאוֹת",
+      "en": "as a sign",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 49,
+      "freq": 13,
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "בַדֶּרֶךְ וּבְשָׁכְבְּךָ וּבְקוּמֶךָ: וּקְשַׁרְתָּם",
+        "after": "עַל־יָדֶךָ וְהָיוּ לְטֹטָפֹת",
+        "en": "And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes."
+      }
+    },
+    {
+      "id": "v:yadecha",
+      "type": "vocab",
+      "he": "יָדֶךָ",
+      "en": "your hand; your arm",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 50,
+      "freq": 13,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From יָד (hand).",
+      "ctx": {
+        "before": "וּבְקוּמֶךָ: וּקְשַׁרְתָּם לְאוֹת עַל־",
+        "after": "וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ:",
+        "en": "And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes."
+      }
+    },
+    {
+      "id": "v:letotafot",
+      "type": "vocab",
+      "he": "לְטֹטָפֹת",
+      "en": "as frontlets (the head tefillin)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 51,
+      "freq": 4,
+      "partOfSpeech": "noun (pl.) with prefix",
+      "ctx": {
+        "before": "לְאוֹת עַל־יָדֶךָ וְהָיוּ",
+        "after": "בֵּין עֵינֶיךָ: וּכְתַבְתָּם עַל־",
+        "en": "And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes."
+      }
+    },
+    {
+      "id": "v:einecha",
+      "type": "vocab",
+      "he": "עֵינֶיךָ",
+      "en": "your eyes",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 52,
+      "freq": 11,
+      "partOfSpeech": "noun (dual) + suffix",
+      "notes": "From עַיִן (eye).",
+      "ctx": {
+        "before": "יָדֶךָ וְהָיוּ לְטֹטָפֹת בֵּין",
+        "after": "וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶךָ",
+        "en": "And you shall bind them for a sign upon your hand, and they shall be for totafos between your eyes."
+      }
+    },
+    {
+      "id": "v:uchtavtam",
+      "type": "vocab",
+      "he": "וּכְתַבְתָּם",
+      "en": "and you shall write them",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 53,
+      "freq": 7,
+      "root": "כ-ת-ב",
+      "partOfSpeech": "verb + suffix",
+      "ctx": {
+        "before": "וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶיךָ:",
+        "after": "עַל־מְזֻזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ:",
+        "en": "And you shall write them upon the doorposts of your house and upon your gateways."
+      }
+    },
+    {
+      "id": "v:mezuzot",
+      "type": "vocab",
+      "he": "מְזֻזוֹת",
+      "en": "doorposts",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 54,
+      "freq": 4,
+      "partOfSpeech": "noun (pl.)",
+      "notes": "Singular: מְזוּזָה, also the name of the scroll on the doorpost.",
+      "ctx": {
+        "before": "בֵּין עֵינֶיךָ: וּכְתַבְתָּם עַל־",
+        "after": "בֵּיתֶךָ וּבִשְׁעָרֶיךָ:",
+        "en": "And you shall write them upon the doorposts of your house and upon your gateways."
+      }
+    },
+    {
+      "id": "v:uvisharecha",
+      "type": "vocab",
+      "he": "וּבִשְׁעָרֶיךָ",
+      "en": "and on your gates",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:7",
+      "order": 55,
+      "freq": 7,
+      "partOfSpeech": "noun (pl.) + suffix",
+      "notes": "From שַׁעַר (gate).",
+      "ctx": {
+        "before": "וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶךָ",
+        "after": "",
+        "en": "And you shall write them upon the doorposts of your house and upon your gateways."
+      }
+    },
+    {
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:8",
+      "order": 56,
+      "freq": 284,
+      "ctx": {
+        "before": "מְצַוֶּה אֶתְכֶם הַיּוֹם לְאַהֲבָה",
+        "after": "יְהֹוָה אֱלֹהֵיכֶם וּלְעָבְדוֹ בְּכָל־"
+      }
+    },
+    {
+      "id": "w:לָהֶם",
+      "type": "vocab",
+      "he": "לָהֶם",
+      "en": "to them; for them",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:8",
+      "order": 57,
+      "freq": 24,
+      "ctx": {
+        "before": "וַעֲבַדְתֶּם אֱלֹהִים אֲחֵרִים וְהִשְׁתַּחֲוִיתֶם",
+        "after": "וְחָרָה אַף־יְהֹוָה בָּכֶם"
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:8",
+      "order": 58,
+      "freq": 137,
+      "ctx": {
+        "before": "דְּבָרַי אֵלֶּה עַל־לְבַבְכֶם",
+        "after": "נַפְשְׁכֶם וּקְשַׁרְתֶּם אֹתָם לְאוֹת"
+      }
+    },
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:8",
+      "order": 59,
+      "freq": 80,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "עַל־מְזוּזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ:",
+        "after": "יִרְבּוּ יְמֵיכֶם וִימֵי בְנֵיכֶם"
+      }
+    },
+    {
+      "id": "w:צִיצִת",
+      "type": "vocab",
+      "he": "צִיצִת",
+      "en": "tzitzit (fringes)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:9",
+      "order": 60,
+      "freq": 7,
+      "ctx": {
+        "before": "וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם",
+        "after": "עַל־כַּנְפֵי בִגְדֵיהֶם לְדֹרֹתָם",
+        "en": "Speak to the children of Israel, and tell them to make for themselves fringes on the corners of their garments throughout their generations; and they will place with the fringes of each corner a thread of blue."
+      }
+    },
+    {
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:9",
+      "order": 61,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "וּרְאִיתֶם אֹתוֹ וּזְכַרְתֶּם אֶת־",
+        "after": "מִצְוֹת יְהֹוָה וַעֲשִׂיתֶם אֹתָם"
+      }
+    },
+    {
+      "id": "v:ani",
+      "type": "vocab",
+      "he": "אֲנִי",
+      "en": "I",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:9",
+      "order": 62,
+      "freq": 27,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם:",
+        "after": "יְהֹוָה אֱלֹהֵיכֶם אֲשֶׁר הוֹצֵאתִי",
+        "en": "I am Adonoy, your God, Who brought you out of the land of Egypt to be your God:"
+      }
+    },
+    {
+      "id": "v:adonai",
+      "type": "vocab",
+      "he": "אֲדֹנָי",
+      "en": "my Lord; O Lord",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:10",
+      "order": 63,
+      "freq": 28,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "וִיהִי נֹעַם",
+        "after": "אֱלֹהֵינוּ עָלֵינוּ וּמַעֲשֵׂה יָדֵינוּ",
+        "en": "May the pleasantness of my Master, our God, be upon us, and the work of our hands be established for us and may the work of our hands—establish it."
+      }
+    },
+    {
+      "id": "v:elyon",
+      "type": "vocab",
+      "he": "עֶלְיוֹן",
+      "en": "Most High; supreme",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:11",
+      "order": 64,
+      "freq": 10,
+      "root": "ע-ל-ה",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "ישֵׁב בְּסֵתֶר",
+        "after": "בְּצֵל שַׁדַּי יִתְלוֹנָן: אֹמַר"
+      }
+    },
+    {
+      "id": "w:בוֹ",
+      "type": "vocab",
+      "he": "בּוֹ",
+      "en": "in him; in it",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:11",
+      "order": 65,
+      "freq": 30,
+      "ctx": {
+        "before": "מַחְסִי וּמְצוּדָתִי אֱלֹהַי אֶבְטַח־",
+        "after": "כִּי הוּא יַצִּילְךָ מִפַּח"
+      }
+    },
+    {
+      "id": "w:כְנָפָיו",
+      "type": "vocab",
+      "he": "כְּנָפָיו",
+      "en": "its wings; its corners",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:11",
+      "order": 66,
+      "freq": 3,
+      "root": "כ-נ-ף",
+      "ctx": {
+        "before": "בְּאֶבְרָתוֹ יָסֶךְ לָךְ וְתַחַת־",
+        "after": "תֶּחְסֶה צִנָּה וְסֹחֵרָה אֲמִתּוֹ:"
+      }
+    },
+    {
+      "id": "w:אֵלֶיךָ",
+      "type": "vocab",
+      "he": "אֵלֶיךָ",
+      "en": "to you; toward you",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:11",
+      "order": 67,
+      "freq": 30,
+      "ctx": {
+        "before": "מִצִּדְּךָ אֶלֶף וּרְבָבָה מִימִינֶךָ",
+        "after": "לֹא יִגָּשׁ: רַק בְּעֵינֶיךָ"
+      }
+    },
+    {
+      "id": "v:bi",
+      "type": "vocab",
+      "he": "בִּי",
+      "en": "in me; within me",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:11",
+      "order": 68,
+      "freq": 10,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "תִּרְמֹס כְּפִיר וְתַנִּין: כִּי",
+        "after": "חָשַׁק וַאֲפַלְּטֵהוּ אֲשַׂגְּבֵהוּ כִּי־"
+      }
+    },
+    {
+      "id": "w:סֶלָה",
+      "type": "vocab",
+      "he": "סֶלָה",
+      "en": "Selah (liturgical affirmation: forever)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:12",
+      "order": 69,
+      "freq": 35,
+      "ctx": {
+        "before": "אֵין יְשׁוּעָתָה לוֹ בֵאלֺהִים",
+        "after": "וְאַתָּה יְהֹוָה מָגֵן בַּעֲדִי",
+        "en": "Many say of my soul: There is no deliverance for him through God, forever."
+      }
+    },
+    {
+      "id": "w:וְאַתָּה",
+      "type": "vocab",
+      "he": "וְאַתָּה",
+      "en": "and You",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:12",
+      "order": 70,
+      "freq": 31,
+      "ctx": {
+        "before": "יְשׁוּעָתָה לוֹ בֵאלֺהִים סֶלָה:",
+        "after": "יְהֹוָה מָגֵן בַּעֲדִי כְּבוֹדִי",
+        "en": "But You, Adonoy, are a shield for me; my glory and Raiser of my head."
+      }
+    },
+    {
+      "id": "v:magen",
+      "type": "vocab",
+      "he": "מָגֵן",
+      "en": "shield; protector",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:12",
+      "order": 71,
+      "freq": 11,
+      "root": "ג-נ-ן",
+      "partOfSpeech": "noun",
+      "notes": "מָגֵן אַבְרָהָם = Shield of Abraham (the blessing's closing).",
+      "ctx": {
+        "before": "בֵאלֺהִים סֶלָה: וְאַתָּה יְהֹוָה",
+        "after": "בַּעֲדִי כְּבוֹדִי וּמֵרִים רֹאשִׁי:",
+        "en": "But You, Adonoy, are a shield for me; my glory and Raiser of my head."
+      }
+    },
+    {
+      "id": "w:עַמְּךָ",
+      "type": "vocab",
+      "he": "עַמְּךָ",
+      "en": "Your people",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:12",
+      "order": 72,
+      "freq": 37,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "שִׁבַּרְתָּ: לַיהוָֹה הַיְשׁוּעָה עַל־",
+        "after": "בִרְכָתֶךָ סֶלָה:",
+        "en": "Deliverance is Adonoy’s; upon Your people is Your blessing, selah."
+      }
+    },
+    {
+      "id": "w:שְׁמֶךָ",
+      "type": "vocab",
+      "he": "שְׁמֶךָ",
+      "en": "Your name",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:13",
+      "order": 73,
+      "freq": 34,
+      "ctx": {
+        "before": "טוֹבָה מִלְּפָנֶיךָ וְהוֹשִׁיעֵנוּ לְמַעַן",
+        "after": "וְהָגֵן בַּעֲדֵנוּ וְהָסֵר מֵעָלֵינוּ"
+      }
+    },
+    {
+      "id": "w:אִישׁ",
+      "type": "vocab",
+      "he": "אִישׁ",
+      "en": "man; husband",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:14",
+      "order": 74,
+      "freq": 7,
+      "ctx": {
+        "before": "חָי וְרוּחַ כָּל בְּשַׂר",
+        "after": "בְּיָדְךָ אַפְקִיד רוּחִי פָּדִיתָה"
+      }
+    },
+    {
+      "id": "w:רוּחִי",
+      "type": "vocab",
+      "he": "רוּחִי",
+      "en": "my spirit",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:14",
+      "order": 75,
+      "freq": 8,
+      "root": "ר-ו-ח",
+      "ctx": {
+        "before": "בְּשַׂר אִישׁ. בְּיָדְךָ אַפְקִיד",
+        "after": "פָּדִיתָה אוֹתִי יְהֹוָה אֵל"
+      }
+    },
+    {
+      "id": "w:לְעוֹלָם",
+      "type": "vocab",
+      "he": "לְעוֹלָם",
+      "en": "forever; to eternity",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:14",
+      "order": 76,
+      "freq": 89,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "מַלְכוּתְךָ תָּמִיד וּמְלֺךְ עָלֵינוּ",
+        "after": "וָעֶד:"
+      }
+    },
+    {
+      "id": "w:וָעֶד",
+      "type": "vocab",
+      "he": "וָעֶד",
+      "en": "and ever",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:14",
+      "order": 77,
+      "freq": 57,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "תָּמִיד וּמְלֺךְ עָלֵינוּ לְעוֹלָם",
+        "after": ""
+      }
+    },
+    {
+      "id": "w:הִיא",
+      "type": "vocab",
+      "he": "הִיא",
+      "en": "she; it (fem.)",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:15",
+      "order": 78,
+      "freq": 14,
+      "ctx": {
+        "before": "וָעֶד: כִּי הַמַּלְכוּת שֶׁלְּךָ",
+        "after": "וּלְעוֹלְמֵי עַד תִּמְלוֹךְ בְּכָבוֹד",
+        "en": "Your God has begun His reign Adonoy is King, Adonoy was King, Adonoy will reign forever and ever For the Kingdom is Yours and to all eternity, You will reign in glory, for we have no king except You."
+      }
+    },
+    {
+      "id": "w:לָנוּ",
+      "type": "vocab",
+      "he": "לָנוּ",
+      "en": "to us",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:15",
+      "order": 79,
+      "freq": 60,
+      "ctx": {
+        "before": "תִּמְלוֹךְ בְּכָבוֹד כִּי אֵין",
+        "after": "מֶלֶךְ אֶלָּא אָתָּה:",
+        "en": "Your God has begun His reign Adonoy is King, Adonoy was King, Adonoy will reign forever and ever For the Kingdom is Yours and to all eternity, You will reign in glory, for we have no king except You."
+      }
+    },
+    {
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:16",
+      "order": 80,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "הַמַּלְאָךְ הַגֹּאֵל אֹתִי",
+        "after": "רָע יְבָרֵךְ אֶת הַנְּעָרִים",
+        "en": "The angel who redeemed me from all evil May he bless the lads; and may they be called by my name and the names of my fathers, Abraham and Isaac; and may they multiply like fish within the land."
+      }
+    },
+    {
+      "id": "v:avraham",
+      "type": "vocab",
+      "he": "אַבְרָהָם",
+      "en": "Abraham",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:16",
+      "order": 81,
+      "freq": 36,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "בָהֶם שְׁמִי וְשֵׁם אֲבוֹתַי",
+        "after": "וְיִצְחָק וְיִדְגּוּ לָרֹב בְּקֶרֶב",
+        "en": "The angel who redeemed me from all evil May he bless the lads; and may they be called by my name and the names of my fathers, Abraham and Isaac; and may they multiply like fish within the land."
+      }
+    },
+    {
+      "id": "w:כֻלָּם",
+      "type": "vocab",
+      "he": "כֻּלָּם",
+      "en": "all of them",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:19",
+      "order": 82,
+      "freq": 26,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "סָבִיב לָהּ מִגִּבֹּרֵי יִשְׂרָאֵל",
+        "after": "אֲחֻזֵי חֶרֶב מְלֻמְּדֵי מִלְחָמָה"
+      }
+    },
+    {
+      "id": "w:יְבָרֶכְךָ",
+      "type": "vocab",
+      "he": "יְבָרֶכְךָ",
+      "en": "may (He) bless you",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 83,
+      "freq": 6,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "",
+        "after": "יְהֹוָה וְיִשְׁמְרֶךָ יָאֵר יְהֹוָה",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:וְיִשְׁמְרֶךָ",
+      "type": "vocab",
+      "he": "וְיִשְׁמְרֶךָ",
+      "en": "and guard you",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 84,
+      "freq": 4,
+      "root": "ש-מ-ר",
+      "ctx": {
+        "before": "יְבָרֶכְךָ יְהֹוָה",
+        "after": "יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:יָאֵר",
+      "type": "vocab",
+      "he": "יָאֵר",
+      "en": "may (He) shine; illuminate",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 85,
+      "freq": 6,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ",
+        "after": "יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ:",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:פָנָיו",
+      "type": "vocab",
+      "he": "פָּנָיו",
+      "en": "His face; His countenance",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 86,
+      "freq": 13,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "יְהֹוָה וְיִשְׁמְרֶךָ יָאֵר יְהֹוָה",
+        "after": "אֵלֶיךָ וִיחֻנֶּךָּ: יִשָּׂא יְהֹוָה",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:וִיחֻנֶּךָּ",
+      "type": "vocab",
+      "he": "וִיחֻנֶּךָּ",
+      "en": "and be gracious to you",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 87,
+      "freq": 4,
+      "root": "ח-נ-ן",
+      "ctx": {
+        "before": "יָאֵר יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "after": "יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:יִשָּׂא",
+      "type": "vocab",
+      "he": "יִשָּׂא",
+      "en": "may (He) lift up; turn",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 88,
+      "freq": 8,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "יְהֹוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ:",
+        "after": "יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:וְיָשֵׂם",
+      "type": "vocab",
+      "he": "וְיָשֵׂם",
+      "en": "and may (He) place; grant",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 89,
+      "freq": 6,
+      "root": "ש-י-ם",
+      "ctx": {
+        "before": "יִשָּׂא יְהֹוָה פָּנָיו אֵלֶיךָ",
+        "after": "לְךָ שָׁלוֹם:",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 90,
+      "freq": 62,
+      "ctx": {
+        "before": "יְהֹוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם",
+        "after": "שָׁלוֹם:",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:שָׁלוֹם",
+      "type": "vocab",
+      "he": "שָׁלוֹם",
+      "en": "peace; wholeness",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:21",
+      "order": 91,
+      "freq": 58,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ",
+        "after": "",
+        "en": "Adonoy bless you and guard you! Adonoy shine His countenance upon you and be gracious unto You! Adonoy turn His countenance toward you and grant you peace!"
+      }
+    },
+    {
+      "id": "w:בְשֵׁם",
+      "type": "vocab",
+      "he": "בְּשֵׁם",
+      "en": "in the name of",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:24",
+      "order": 92,
+      "freq": 10,
+      "ctx": {
+        "before": "",
+        "after": "יְהֹוָה אֱלֺהֵי יִשְׂרָאֵל מִימִינִי",
+        "en": "In the Name of Adonoy, God of Israel: at my right [hand] Michael, at my left [hand] Gabriel, before me Uriel, behind me Raphael, and above my head, the Presence of Almighty."
+      }
+    },
+    {
+      "id": "v:elohei",
+      "type": "vocab",
+      "he": "אֱלֹהֵי",
+      "en": "the God of",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:24",
+      "order": 93,
+      "freq": 38,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun (construct)",
+      "notes": "וֵאלֹהֵי = and the God of.",
+      "ctx": {
+        "before": "בְּשֵׁם יְהֹוָה",
+        "after": "יִשְׂרָאֵל מִימִינִי מִיכָאֵל וּמִשְּׂמֹאלִי",
+        "en": "In the Name of Adonoy, God of Israel: at my right [hand] Michael, at my left [hand] Gabriel, before me Uriel, behind me Raphael, and above my head, the Presence of Almighty."
+      }
+    },
+    {
+      "id": "w:כֵן",
+      "type": "vocab",
+      "he": "כֵּן",
+      "en": "so; thus",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:25",
+      "order": 94,
+      "freq": 21,
+      "ctx": {
+        "before": "סָבִיב לְשֻׁלְחָנֶךָ: הִנֵּה כִי־",
+        "after": "יְבֹרַךְ גָּבֶר יְרֵא יְהֹוָה:"
+      }
+    },
+    {
+      "id": "w:אֲדוֹן",
+      "type": "vocab",
+      "he": "אֲדוֹן",
+      "en": "Lord of; Master of",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:28",
+      "order": 95,
+      "freq": 7,
+      "ctx": {
+        "before": "",
+        "after": "עוֹלָם אֲשֶׁר מָלַךְ, בְּטֶרֶם",
+        "en": "Master of the Universe Who reigned before any creature was created."
+      }
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:29",
+      "order": 96,
+      "freq": 40,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name).",
+      "ctx": {
+        "before": "בְחֶפְצוֹ כֹּל, אֲזַי מֶלֶךְ",
+        "after": "נִקְרָא:",
+        "en": "At the time when all was made by His will, then was His Name proclaimed King."
+      }
+    },
+    {
+      "id": "v:hakol",
+      "type": "vocab",
+      "he": "הַכֹּל",
+      "en": "everything; all",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:30",
+      "order": 97,
+      "freq": 13,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "וְאַחֲרֵי כִּכְלוֹת",
+        "after": "לְבַדּוֹ יִמְלֹךְ נוֹרָא:",
+        "en": "And after all things shall cease to be the Awesome One will reign alone."
+      }
+    },
+    {
+      "id": "w:רֵאשִׁית",
+      "type": "vocab",
+      "he": "רֵאשִׁית",
+      "en": "beginning of; first",
+      "prayer": "Keri'at Shema al Hamita",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita:33",
+      "order": 98,
+      "freq": 4,
+      "root": "ר-א-ש",
+      "ctx": {
+        "before": "בְּלִי",
+        "after": "בְּלִי תַכְלִית, וְלוֹ הָעֹז",
+        "en": "Without beginning, without end, power and dominion are His."
+      }
+    }
+  ]
+}

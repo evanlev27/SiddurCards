@@ -1,0 +1,1763 @@
+{
+  "id": "maariv-seasonal",
+  "serviceId": "maariv",
+  "title": "Seasonal Additions",
+  "prayers": [
+    "Viyehi Noam",
+    "Veyiten Lekha",
+    "Sefirat HaOmer",
+    "LeDavid",
+    "Birkat HaLevana"
+  ],
+  "cards": [
+    {
+      "id": "v:adonai",
+      "type": "vocab",
+      "he": "אֲדֹנָי",
+      "en": "my Lord; O Lord",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:1",
+      "order": 0,
+      "freq": 28,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "וִיהִי נֹעַם",
+        "after": "אֱלֹהֵינוּ עָלֵינוּ וּמַעֲשֵׂה יָדֵינוּ",
+        "en": "May the pleasantness of my Master our God be upon us, and the work of our hands established for us, and the work of our hands—establish it."
+      }
+    },
+    {
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:1",
+      "order": 1,
+      "freq": 203,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "וִיהִי נֹעַם אֲדֹנָי",
+        "after": "עָלֵינוּ וּמַעֲשֵׂה יָדֵינוּ כּוֹנְנָה",
+        "en": "May the pleasantness of my Master our God be upon us, and the work of our hands established for us, and the work of our hands—establish it."
+      }
+    },
+    {
+      "id": "v:elyon",
+      "type": "vocab",
+      "he": "עֶלְיוֹן",
+      "en": "Most High; supreme",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 2,
+      "freq": 10,
+      "root": "ע-ל-ה",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "ישֵׁב בְּסֵתֶר",
+        "after": "בְּצֵל שַׁדַּי יִתְלוֹנָן: אֹמַר",
+        "en": "He who dwells in the shelter of the Supreme One, under the protection of Shadai he will abide."
+      }
+    },
+    {
+      "id": "w:אֱלֹהַי",
+      "type": "vocab",
+      "he": "אֱלֹהַי",
+      "en": "my God",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 3,
+      "freq": 20,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "אֹמַר לַיהֹוָה מַחְסִי וּמְצוּדָתִי",
+        "after": "אֶבְטַח־בּוֹ: כִּי הוּא",
+        "en": "I say of Adonoy, [He is] my refuge and my stronghold, my God in Whom I trust."
+      }
+    },
+    {
+      "id": "w:בוֹ",
+      "type": "vocab",
+      "he": "בּוֹ",
+      "en": "in him; in it",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 4,
+      "freq": 30,
+      "ctx": {
+        "before": "מַחְסִי וּמְצוּדָתִי אֱלֹהַי אֶבְטַח־",
+        "after": "כִּי הוּא יַצִּילְךָ מִפַּח",
+        "en": "I say of Adonoy, [He is] my refuge and my stronghold, my God in Whom I trust."
+      }
+    },
+    {
+      "id": "w:כְנָפָיו",
+      "type": "vocab",
+      "he": "כְּנָפָיו",
+      "en": "its wings; its corners",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 5,
+      "freq": 3,
+      "root": "כ-נ-ף",
+      "ctx": {
+        "before": "בְּאֶבְרָתוֹ יָסֶךְ לָךְ וְתַחַת־",
+        "after": "תֶּחְסֶה צִנָּה וְסֹחֵרָה אֲמִתּוֹ:",
+        "en": "With His wings He will cover you and beneath His wings, you will find refuge; His truth is a shield, a full shield."
+      }
+    },
+    {
+      "id": "w:אֵלֶיךָ",
+      "type": "vocab",
+      "he": "אֵלֶיךָ",
+      "en": "to you; toward you",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 6,
+      "freq": 30,
+      "ctx": {
+        "before": "מִצִּדְּךָ אֶלֶף וּרְבָבָה מִימִינֶךָ",
+        "after": "לֹא יִגָּשׁ: רַק בְּעֵינֶיךָ",
+        "en": "A thousand will fall at your [left] side, and ten thousand at your [right] side but it shall not come near you."
+      }
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 7,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה: כִּי־",
+        "after": "יְהֹוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ",
+        "en": "For you [have proclaimed]: “Adonoy is my refuge,” the Supreme One you have made your dwelling."
+      }
+    },
+    {
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 8,
+      "freq": 759,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "רְשָׁעִים תִּרְאֶה: כִּי־אַתָּה",
+        "after": "מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ:",
+        "en": "For you [have proclaimed]: “Adonoy is my refuge,” the Supreme One you have made your dwelling."
+      }
+    },
+    {
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 9,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "מַלְאָכָיו יְצַוֶּה־לָּךְ לִשְׁמָרְךָ",
+        "after": "דְּרָכֶיךָ: עַל־כַּפַּיִם יִשָּׂאוּנְךָ",
+        "en": "For His angels He will command on your behalf— to guard you in all your ways."
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 10,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "לָּךְ לִשְׁמָרְךָ בְּכָל־דְּרָכֶיךָ:",
+        "after": "כַּפַּיִם יִשָּׂאוּנְךָ פֶּן־תִּגֹּף",
+        "en": "They will carry you upon their hands, lest you hurt your foot on a rock."
+      }
+    },
+    {
+      "id": "v:bi",
+      "type": "vocab",
+      "he": "בִּי",
+      "en": "in me; within me",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 11,
+      "freq": 10,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "תִּרְמֹס כְּפִיר וְתַנִּין: כִּי",
+        "after": "חָשַׁק וַאֲפַלְּטֵהוּ אֲשַׂגְּבֵהוּ כִּי־",
+        "en": "Because he clings to Me with desire, I will save him; I will strengthen him, for he knows My Name."
+      }
+    },
+    {
+      "id": "v:anochi",
+      "type": "vocab",
+      "he": "אָנֹכִי",
+      "en": "I (emphatic, Biblical)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:2",
+      "order": 12,
+      "freq": 14,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "שְׁמִי: יִקְרָאֵנִי וְאֶעֱנֵהוּ עִמּוֹ־",
+        "after": "בְצָרָה אֲחַלְּצֵהוּ וַאֲכַבְּדֵהוּ: אֹרֶךְ",
+        "en": "When he calls upon Me, I will answer him; I am with him in distress, I will free him and honor him."
+      }
+    },
+    {
+      "id": "w:וְאַתָּה",
+      "type": "vocab",
+      "he": "וְאַתָּה",
+      "en": "and You",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:3",
+      "order": 13,
+      "freq": 31,
+      "ctx": {
+        "before": "",
+        "after": "קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל:",
+        "en": "And You, Holy One, are enthroned upon the praises of Israel."
+      }
+    },
+    {
+      "id": "v:yisrael",
+      "type": "vocab",
+      "he": "יִשְׂרָאֵל",
+      "en": "Israel",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:3",
+      "order": 14,
+      "freq": 210,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת",
+        "after": "וְקָרָא זֶה אֶל זֶה",
+        "en": "And You, Holy One, are enthroned upon the praises of Israel."
+      }
+    },
+    {
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:3",
+      "order": 15,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֺא",
+        "after": "הָאָרֶץ כְּבוֹדוֹ:",
+        "en": "Holy, holy, holy is Adonoy of Hosts: the fullness of all the earth is His glory.”"
+      }
+    },
+    {
+      "id": "w:מִן",
+      "type": "vocab",
+      "he": "מִן",
+      "en": "from",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:4",
+      "order": 16,
+      "freq": 62,
+      "ctx": {
+        "before": "וּמְקַבְּלִין דֵּין",
+        "after": "דֵּין וְאָמְרִין קַדִּישׁ בִּשְׁמֵי"
+      }
+    },
+    {
+      "id": "w:בֵית",
+      "type": "vocab",
+      "he": "בֵּית",
+      "en": "house of",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:4",
+      "order": 17,
+      "freq": 52,
+      "ctx": {
+        "before": "קַדִּישׁ בִּשְׁמֵי מְרוֹמָא עִלָּאָה",
+        "after": "שְׁכִינְתֵּהּ קַדִּישׁ עַל אַרְעָא"
+      }
+    },
+    {
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:5",
+      "order": 18,
+      "freq": 246,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle",
+      "ctx": {
+        "before": "אַחֲרַי קוֹל רַעַשׁ גָּדוֹל:",
+        "after": "כְּבוֹד יְהֹוָה מִמְּקוֹמוֹ:",
+        "en": "Blessed is the glory of Adonoy from His place."
+      }
+    },
+    {
+      "id": "v:kevod",
+      "type": "vocab",
+      "he": "כְּבוֹד",
+      "en": "the glory of; the honor of",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:5",
+      "order": 19,
+      "freq": 25,
+      "root": "כ-ב-ד",
+      "partOfSpeech": "noun (construct)",
+      "ctx": {
+        "before": "קוֹל רַעַשׁ גָּדוֹל: בָּרוּךְ",
+        "after": "יְהֹוָה מִמְּקוֹמוֹ:",
+        "en": "Blessed is the glory of Adonoy from His place."
+      }
+    },
+    {
+      "id": "w:בְרִיךְ",
+      "type": "vocab",
+      "he": "בְּרִיךְ",
+      "en": "blessed (Aramaic)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:6",
+      "order": 20,
+      "freq": 25,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "זִיעַ סַגִּיא דִּמְשַׁבְּחִין וְאָמְרִין",
+        "after": "יְקָרָא דַיהוָֹה מֵאֲתַר בֵּית",
+        "en": "And a wind lifted me and I heard behind me a sound of a great rushing of those who uttered praises and said, ‘Blessed is the glory of Adonoy from the place, the abode of His Divine Presence."
+      }
+    },
+    {
+      "id": "w:לְעוֹלָם",
+      "type": "vocab",
+      "he": "לְעוֹלָם",
+      "en": "forever; to eternity",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:7",
+      "order": 21,
+      "freq": 89,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "יְהֹוָה יִמְלֺךְ",
+        "after": "וָעֶד:",
+        "en": "Adonoy will reign forever and ever."
+      }
+    },
+    {
+      "id": "w:וָעֶד",
+      "type": "vocab",
+      "he": "וָעֶד",
+      "en": "and ever",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:7",
+      "order": 22,
+      "freq": 57,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "יְהֹוָה יִמְלֺךְ לְעוֹלָם",
+        "after": "",
+        "en": "Adonoy will reign forever and ever."
+      }
+    },
+    {
+      "id": "v:elohei",
+      "type": "vocab",
+      "he": "אֱלֹהֵי",
+      "en": "the God of",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 23,
+      "freq": 38,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun (construct)",
+      "notes": "וֵאלֹהֵי = and the God of.",
+      "ctx": {
+        "before": "יְהֹוָה",
+        "after": "אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל אֲבוֹתֵינוּ",
+        "en": "Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You."
+      }
+    },
+    {
+      "id": "v:avraham",
+      "type": "vocab",
+      "he": "אַבְרָהָם",
+      "en": "Abraham",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 24,
+      "freq": 36,
+      "partOfSpeech": "proper noun",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֺהֵי",
+        "after": "יִצְחָק וְיִשְׂרָאֵל אֲבוֹתֵינוּ שָׁמְרָה",
+        "en": "Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You."
+      }
+    },
+    {
+      "id": "v:yitzchak",
+      "type": "vocab",
+      "he": "יִצְחָק",
+      "en": "Isaac",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 25,
+      "freq": 15,
+      "root": "צ-ח-ק",
+      "partOfSpeech": "proper noun",
+      "notes": "Lit. 'he will laugh'.",
+      "ctx": {
+        "before": "יְהֹוָה אֱלֺהֵי אַבְרָהָם",
+        "after": "וְיִשְׂרָאֵל אֲבוֹתֵינוּ שָׁמְרָה זֹאת",
+        "en": "Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You."
+      }
+    },
+    {
+      "id": "v:avoteinu",
+      "type": "vocab",
+      "he": "אֲבוֹתֵינוּ",
+      "en": "our fathers; our ancestors",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 26,
+      "freq": 49,
+      "partOfSpeech": "noun (pl.) + suffix",
+      "notes": "From אָב (father).",
+      "ctx": {
+        "before": "אֱלֺהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל",
+        "after": "שָׁמְרָה זֹאת לְעֹלָם לְיֵצֶר",
+        "en": "Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You."
+      }
+    },
+    {
+      "id": "w:יָעִיר",
+      "type": "vocab",
+      "he": "יָעִיר",
+      "en": "rouses; stirs up",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 27,
+      "freq": 7,
+      "root": "ע-ו-ר",
+      "ctx": {
+        "before": "וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֺא",
+        "after": "כָּל חֲמָתוֹ: כִּי אַתָּה",
+        "en": "And He, the merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage."
+      }
+    },
+    {
+      "id": "w:טוֹב",
+      "type": "vocab",
+      "he": "טוֹב",
+      "en": "good",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 28,
+      "freq": 36,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "חֲמָתוֹ: כִּי אַתָּה אֲדֹנָי",
+        "after": "וְסַלָּח וְרַב חֶסֶד לְכָל",
+        "en": "For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You."
+      }
+    },
+    {
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 29,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "טוֹב וְסַלָּח וְרַב חֶסֶד",
+        "after": "קֹרְאֶיךָ: צִדְקָתְךָ צֶדֶק לְעוֹלָם",
+        "en": "For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You."
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 30,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם",
+        "after": "נִשְׁבַּעְתָּ לַאֲבוֹתֵינוּ מִימֵי קֶדֶם:",
+        "en": "You will grant truth to Jacob, kindliness to Abraham, as You have sworn to our fathers from the days of old."
+      }
+    },
+    {
+      "id": "w:לָנוּ",
+      "type": "vocab",
+      "he": "לָנוּ",
+      "en": "to us",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 31,
+      "freq": 60,
+      "ctx": {
+        "before": "אֲדֹנָי יוֹם יוֹם יַעֲמָס",
+        "after": "הָאֵל יְשׁוּעָתֵנוּ סֶלָה: יְהֹוָה",
+        "en": "Blessed is my Master day by day; He loads us [with blessings], the Almighty Who is our deliverance, forever."
+      }
+    },
+    {
+      "id": "v:hael",
+      "type": "vocab",
+      "he": "הָאֵל",
+      "en": "the God; the Mighty One",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 32,
+      "freq": 20,
+      "partOfSpeech": "noun with article",
+      "notes": "אֵל = God, mighty one.",
+      "ctx": {
+        "before": "יוֹם יוֹם יַעֲמָס לָנוּ",
+        "after": "יְשׁוּעָתֵנוּ סֶלָה: יְהֹוָה צְבָאוֹת",
+        "en": "Blessed is my Master day by day; He loads us [with blessings], the Almighty Who is our deliverance, forever."
+      }
+    },
+    {
+      "id": "w:סֶלָה",
+      "type": "vocab",
+      "he": "סֶלָה",
+      "en": "Selah (liturgical affirmation: forever)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 33,
+      "freq": 35,
+      "ctx": {
+        "before": "יַעֲמָס לָנוּ הָאֵל יְשׁוּעָתֵנוּ",
+        "after": "יְהֹוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב",
+        "en": "Blessed is my Master day by day; He loads us [with blessings], the Almighty Who is our deliverance, forever."
+      }
+    },
+    {
+      "id": "v:yaakov",
+      "type": "vocab",
+      "he": "יַעֲקֹב",
+      "en": "Jacob",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 34,
+      "freq": 25,
+      "partOfSpeech": "proper noun",
+      "notes": "Related to עָקֵב (heel).",
+      "ctx": {
+        "before": "עִמָּנוּ מִשְׂגָּב לָנוּ אֱלֺהֵי",
+        "after": "סֶלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי",
+        "en": "Adonoy of Hosts is with us a stronghold for us is the God of Jacob, Selah."
+      }
+    },
+    {
+      "id": "w:אָדָם",
+      "type": "vocab",
+      "he": "אָדָם",
+      "en": "person; man",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:9",
+      "order": 35,
+      "freq": 22,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "סֶלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי",
+        "after": "בֹּטֵחַ בָּךְ: יְהֹוָה הוֹשִׁיעָה",
+        "en": "Adonoy of Hosts, fortunate is the man who trusts in You."
+      }
+    },
+    {
+      "id": "w:וְנָתַן",
+      "type": "vocab",
+      "he": "וְנָתַן",
+      "en": "and gave",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:10",
+      "order": 36,
+      "freq": 4,
+      "root": "נ-ת-ן",
+      "ctx": {
+        "before": "לִכְבוֹדוֹ וְהִבְדִּילָנוּ מִן הַתּוֹעִים",
+        "after": "לָנוּ תּוֹרַת אֱמֶת וְחַיֵּי"
+      }
+    },
+    {
+      "id": "w:וְיָשֵׂם",
+      "type": "vocab",
+      "he": "וְיָשֵׂם",
+      "en": "and may (He) place; grant",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:10",
+      "order": 37,
+      "freq": 6,
+      "root": "ש-י-ם",
+      "ctx": {
+        "before": "הוּא יִפְתַּח לִבֵּנוּ בְּתוֹרָתוֹ",
+        "after": "בְּלִבֵּנוּ אַהֲבָתוֹ וְיִרְאָתוֹ וְלַעֲשׂוֹת"
+      }
+    },
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:10",
+      "order": 38,
+      "freq": 80,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "רְצוֹנוֹ וּלְעָבְדוֹ בְּלֵבָב שָׁלֵם",
+        "after": "לֺא נִיגַע לָרִיק וְלֺא"
+      }
+    },
+    {
+      "id": "w:יְהִי",
+      "type": "vocab",
+      "he": "יְהִי",
+      "en": "may it be; let there be",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 39,
+      "freq": 33,
+      "root": "ה-י-ה",
+      "ctx": {
+        "before": "",
+        "after": "רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ"
+      }
+    },
+    {
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 40,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "יְהִי",
+        "after": "מִלְּפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ וֵאלֺהֵי"
+      }
+    },
+    {
+      "id": "w:מִלְּפָנֶיךָ",
+      "type": "vocab",
+      "he": "מִלְּפָנֶיךָ",
+      "en": "from before You; (it be Your will)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 41,
+      "freq": 24,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "יְהִי רָצוֹן",
+        "after": "יְהֹוָה אֱלֺהֵינוּ וֵאלֺהֵי אֲבוֹתֵינוּ"
+      }
+    },
+    {
+      "id": "w:וֵאלֹהֵי",
+      "type": "vocab",
+      "he": "וֵאלֹהֵי",
+      "en": "and God of",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 42,
+      "freq": 40,
+      "root": "א-ל-ה",
+      "ctx": {
+        "before": "רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֺהֵינוּ",
+        "after": "אֲבוֹתֵינוּ שֶׁנִּשְׁמֹר חֻקֶּיךָ בָּעוֹלָם"
+      }
+    },
+    {
+      "id": "w:בָעוֹלָם",
+      "type": "vocab",
+      "he": "בָּעוֹלָם",
+      "en": "in the world",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 43,
+      "freq": 11,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "וֵאלֺהֵי אֲבוֹתֵינוּ שֶׁנִּשְׁמֹר חֻקֶּיךָ",
+        "after": "הַזֶּה וְנִזְכֶּה וְנִחְיֶה וְנִרְאֶה"
+      }
+    },
+    {
+      "id": "w:הַזֶּה",
+      "type": "vocab",
+      "he": "הַזֶּה",
+      "en": "this; the this",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 44,
+      "freq": 51,
+      "ctx": {
+        "before": "אֲבוֹתֵינוּ שֶׁנִּשְׁמֹר חֻקֶּיךָ בָּעוֹלָם",
+        "after": "וְנִזְכֶּה וְנִחְיֶה וְנִרְאֶה וְנִירַשׁ"
+      }
+    },
+    {
+      "id": "w:הָעוֹלָם",
+      "type": "vocab",
+      "he": "הָעוֹלָם",
+      "en": "the world; the universe",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 45,
+      "freq": 73,
+      "root": "ע-ל-ם",
+      "ctx": {
+        "before": "לִשְׁנֵי יְמוֹת הַמָּשִׁיחַ וּלְחַיֵּי",
+        "after": "הַבָּא: לְמַעַן יְזַמֶּרְךָ כָבוֹד"
+      }
+    },
+    {
+      "id": "w:הַבָּא",
+      "type": "vocab",
+      "he": "הַבָּא",
+      "en": "to come (the World to Come)",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 46,
+      "freq": 9,
+      "root": "ב-ו-א",
+      "ctx": {
+        "before": "יְמוֹת הַמָּשִׁיחַ וּלְחַיֵּי הָעוֹלָם",
+        "after": "לְמַעַן יְזַמֶּרְךָ כָבוֹד וְלֺא"
+      }
+    },
+    {
+      "id": "w:יוֹדְעֵי",
+      "type": "vocab",
+      "he": "יוֹדְעֵי",
+      "en": "those who know",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 47,
+      "freq": 3,
+      "root": "י-ד-ע",
+      "ctx": {
+        "before": "צוּר עוֹלָמִים: וְיִבְטְחוּ בְךָ",
+        "after": "שְׁמֶךָ כִּי לֺא עָזַבְתָּ",
+        "en": "And they will trust in You— those who know your Name, for You have never forsaken those who seek You, Adonoy."
+      }
+    },
+    {
+      "id": "w:שְׁמֶךָ",
+      "type": "vocab",
+      "he": "שְׁמֶךָ",
+      "en": "Your name",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 48,
+      "freq": 34,
+      "ctx": {
+        "before": "עוֹלָמִים: וְיִבְטְחוּ בְךָ יוֹדְעֵי",
+        "after": "כִּי לֺא עָזַבְתָּ דֹרְשֶׁיךָ",
+        "en": "And they will trust in You— those who know your Name, for You have never forsaken those who seek You, Adonoy."
+      }
+    },
+    {
+      "id": "w:תוֹרָה",
+      "type": "vocab",
+      "he": "תּוֹרָה",
+      "en": "Torah; teaching",
+      "prayer": "Viyehi Noam",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam:11",
+      "order": 49,
+      "freq": 13,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "חָפֵץ לְמַעַן צִדְקוֹ יַגְדִּיל",
+        "after": "וְיַאְדִּיר:",
+        "en": "Adonoy desired, for the sake of His righteousness, to make the Torah great and to glorify it."
+      }
+    },
+    {
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:1",
+      "order": 50,
+      "freq": 62,
+      "ctx": {
+        "before": "וְיִתֶּן־",
+        "after": "הָאֱלֹהִים מִטַּל הַשָּׁמַיִם וּמִשְׁמַנֵּי"
+      }
+    },
+    {
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:1",
+      "order": 51,
+      "freq": 284,
+      "ctx": {
+        "before": "לִקְהַל עַמִּים. וְיִתֶּן־לְךָ",
+        "after": "בִּרְכַּת אַבְרָהָם לְךָ וּלְזַרְעֲךָ"
+      }
+    },
+    {
+      "id": "w:שָׁמַיִם",
+      "type": "vocab",
+      "he": "שָׁמַיִם",
+      "en": "heavens; sky",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:1",
+      "order": 52,
+      "freq": 15,
+      "ctx": {
+        "before": "וְאֵת שַׁדַּי וִיבָרְכֶךָּ בִּרְכֹת",
+        "after": "מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת"
+      }
+    },
+    {
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:1",
+      "order": 53,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "לָתֶת לָךְ. בָּרוּךְ תִּהְיֶה",
+        "after": "הָעַמִּים לֹא־יִהְיֶה בְךָ"
+      }
+    },
+    {
+      "id": "w:הָעַמִּים",
+      "type": "vocab",
+      "he": "הָעַמִּים",
+      "en": "the peoples; the nations",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:1",
+      "order": 54,
+      "freq": 5,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "לָךְ. בָּרוּךְ תִּהְיֶה מִכָּל־",
+        "after": "לֹא־יִהְיֶה בְךָ עָקָר"
+      }
+    },
+    {
+      "id": "v:hayom",
+      "type": "vocab",
+      "he": "הַיּוֹם",
+      "en": "today; this day",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:2",
+      "order": 55,
+      "freq": 79,
+      "partOfSpeech": "noun with article",
+      "ctx": {
+        "before": "אֱלֹהֵיכֶם הִרְבָּה אֶתְכֶם וְהִנְּכֶם",
+        "after": "כְּכוֹכְבֵי הַשָּׁמַיִם לָרֹב. יְהֹוָה"
+      }
+    },
+    {
+      "id": "v:yadecha",
+      "type": "vocab",
+      "he": "יָדֶךָ",
+      "en": "your hand; your arm",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:3",
+      "order": 56,
+      "freq": 13,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From יָד (hand).",
+      "ctx": {
+        "before": "הַבְּרָכָה בַּאֲסָמֶיךָ וּבְכֹל מִשְׁלַח",
+        "after": "וּבֵרַכְךָ בָּאָרֶץ אֲשֶׁר־יְהוָה"
+      }
+    },
+    {
+      "id": "v:elohecha",
+      "type": "vocab",
+      "he": "אֱלֹהֶיךָ",
+      "en": "your God",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:3",
+      "order": 57,
+      "freq": 24,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "וּבֵרַכְךָ בָּאָרֶץ אֲשֶׁר־יְהוָה",
+        "after": "נֹתֵן לָךְ. יִפְתַּח יְהֹוָה"
+      }
+    },
+    {
+      "id": "v:et",
+      "type": "vocab",
+      "he": "אֵת",
+      "en": "(marks the definite direct object; not translated)",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:3",
+      "order": 58,
+      "freq": 12,
+      "partOfSpeech": "particle",
+      "ctx": {
+        "before": "מְטַר־אַרְצְךָ בְּעִתּוֹ וּלְבָרֵךְ",
+        "after": "כָּל־מַעֲשֵׂה יָדֶךָ וְהִלְוִיתָ"
+      }
+    },
+    {
+      "id": "v:magen",
+      "type": "vocab",
+      "he": "מָגֵן",
+      "en": "shield; protector",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:3",
+      "order": 59,
+      "freq": 11,
+      "root": "ג-נ-ן",
+      "partOfSpeech": "noun",
+      "notes": "מָגֵן אַבְרָהָם = Shield of Abraham (the blessing's closing).",
+      "ctx": {
+        "before": "כָמוֹךָ עַם נוֹשַׁע בַּיהֹוָה",
+        "after": "עֶזְרֶךָ וַאֲשֶׁר־חֶרֶב גַּאֲוָתֶךָ"
+      }
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:4",
+      "order": 60,
+      "freq": 40,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name).",
+      "ctx": {
+        "before": "יִתְפָּאָר. גֹּאֲלֵנוּ יְהֹוָה צְבָאוֹת",
+        "after": "קְדוֹשׁ יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:5",
+      "order": 61,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "אָכוֹל וְשָׂבוֹעַ וְהִלַּלְתֶּם אֶת־",
+        "after": "יְהֹוָה אֱלֹהֵיכֶם אֲשֶׁר־עָשָׂה"
+      }
+    },
+    {
+      "id": "w:בְאוֹר",
+      "type": "vocab",
+      "he": "בְּאוֹר",
+      "en": "in the light of",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:6",
+      "order": 62,
+      "freq": 4,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "בֵּית יַעֲקֹב לְכוּ וְנֵלְכָה",
+        "after": "יְהֹוָה. וְהָיָה אֱמוּנַת עִתֶּיךָ"
+      }
+    },
+    {
+      "id": "w:יִרְאַת",
+      "type": "vocab",
+      "he": "יִרְאַת",
+      "en": "fear of; awe of",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:6",
+      "order": 63,
+      "freq": 2,
+      "root": "י-ר-א",
+      "ctx": {
+        "before": "חֹסֶן יְשׁוּעֹת חָכְמַת וָדָעַת",
+        "after": "יְהֹוָה הִיא אוֹצָרוֹ. וַיְהִי"
+      }
+    },
+    {
+      "id": "w:הִיא",
+      "type": "vocab",
+      "he": "הִיא",
+      "en": "she; it (fem.)",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:6",
+      "order": 64,
+      "freq": 14,
+      "ctx": {
+        "before": "חָכְמַת וָדָעַת יִרְאַת יְהֹוָה",
+        "after": "אוֹצָרוֹ. וַיְהִי דָוִד לְכָל־"
+      }
+    },
+    {
+      "id": "w:נַפְשִׁי",
+      "type": "vocab",
+      "he": "נַפְשִׁי",
+      "en": "my soul",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:6",
+      "order": 65,
+      "freq": 22,
+      "root": "נ-פ-ש",
+      "ctx": {
+        "before": "וַיהֹוָה עִמּוֹ. פָּדָה בְשָׁלוֹם",
+        "after": "מִקְּרָב־לִי כִּי־בְרַבִּים"
+      }
+    },
+    {
+      "id": "v:chai",
+      "type": "vocab",
+      "he": "חַי",
+      "en": "living; alive",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:6",
+      "order": 66,
+      "freq": 15,
+      "root": "ח-י-ה",
+      "partOfSpeech": "adjective",
+      "ctx": {
+        "before": "הַגְּדוֹלָה הַזֹּאת בְּיִשְׂרָאֵל חָלִילָה",
+        "after": "יְהֹוָה אִם־יִפֹּל מִשַּׂעֲרַת"
+      }
+    },
+    {
+      "id": "w:שָׁלוֹם",
+      "type": "vocab",
+      "he": "שָׁלוֹם",
+      "en": "peace; wholeness",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:7",
+      "order": 67,
+      "freq": 58,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "בּוֹרֵא נִיב שְׂפָתָיִם",
+        "after": "| שָׁלוֹם לָרָחוֹק וְלַקָּרוֹב"
+      }
+    },
+    {
+      "id": "w:לְעַמּוֹ",
+      "type": "vocab",
+      "he": "לְעַמּוֹ",
+      "en": "to His people",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:7",
+      "order": 68,
+      "freq": 17,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "לְךָ שָׁלוֹם. יְהֹוָה עֹז",
+        "after": "יִתֵּן יְהֹוָה | יְבָרֵךְ"
+      }
+    },
+    {
+      "id": "v:vehanora",
+      "type": "vocab",
+      "he": "וְהַנּוֹרָא",
+      "en": "and the awesome; the awe-inspiring",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:8",
+      "order": 69,
+      "freq": 8,
+      "root": "י-ר-א",
+      "partOfSpeech": "adjective with article",
+      "ctx": {
+        "before": "הָאֲדֹנִים הָאֵל הַגָּדֹל הַגִּבֹּר",
+        "after": "אֲשֶׁר לֹא־יִשָּׂא פָנִים"
+      }
+    },
+    {
+      "id": "w:יִשָּׂא",
+      "type": "vocab",
+      "he": "יִשָּׂא",
+      "en": "may (He) lift up; turn",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:8",
+      "order": 70,
+      "freq": 8,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "הַגִּבֹּר וְהַנּוֹרָא אֲשֶׁר לֹא־",
+        "after": "פָנִים וְלֹא יִקַּח שֹׁחַד."
+      }
+    },
+    {
+      "id": "w:בָהּ",
+      "type": "vocab",
+      "he": "בָּהּ",
+      "en": "on it; in it (fem.)",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:9",
+      "order": 71,
+      "freq": 19,
+      "ctx": {
+        "before": "יְהֹוָה שָׂשׂוֹן וְשִׂמְחָה יִמָּצֵא",
+        "after": "תּוֹדָה וְקוֹל זִמְרָה. יְהֹוָה"
+      }
+    },
+    {
+      "id": "w:כֵן",
+      "type": "vocab",
+      "he": "כֵּן",
+      "en": "so; thus",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:10",
+      "order": 72,
+      "freq": 21,
+      "ctx": {
+        "before": "סָבִיב לְשֻׁלְחָנֶךָ. הִנֵּה כִי־",
+        "after": "יְבֹרַךְ גָּבֶר יְרֵא יְהֹוָה."
+      }
+    },
+    {
+      "id": "w:יְבָרֶכְךָ",
+      "type": "vocab",
+      "he": "יְבָרֶכְךָ",
+      "en": "may (He) bless you",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:10",
+      "order": 73,
+      "freq": 6,
+      "root": "ב-ר-ך",
+      "ctx": {
+        "before": "יְבֹרַךְ גָּבֶר יְרֵא יְהֹוָה.",
+        "after": "יְהֹוָה מִצִּיּוֹן וּרְאֵה בְּטוּב"
+      }
+    },
+    {
+      "id": "v:levanecha",
+      "type": "vocab",
+      "he": "לְבָנֶיךָ",
+      "en": "to your children (lit. sons)",
+      "prayer": "Veyiten Lekha",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Veyiten Lekha:10",
+      "order": 74,
+      "freq": 7,
+      "partOfSpeech": "noun + suffix",
+      "notes": "Singular: בֵּן (son).",
+      "ctx": {
+        "before": "יְמֵי חַיֶּיךָ. וּרְאֵה־בָנִים",
+        "after": "שָׁלוֹם עַל־יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:לְשֵׁם",
+      "type": "vocab",
+      "he": "לְשֵׁם",
+      "en": "for the sake of",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 75,
+      "freq": 9,
+      "ctx": {
+        "before": "",
+        "after": "יִחוּד קֻדְשָׁא בְּרִיךְ הוּא"
+      }
+    },
+    {
+      "id": "w:יִחוּד",
+      "type": "vocab",
+      "he": "יִחוּד",
+      "en": "unification of",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 76,
+      "freq": 4,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "לְשֵׁם",
+        "after": "קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ"
+      }
+    },
+    {
+      "id": "w:בִדְחִילוּ",
+      "type": "vocab",
+      "he": "בִּדְחִילוּ",
+      "en": "in awe; with fear (Aramaic)",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 77,
+      "freq": 3,
+      "root": "ד-ח-ל",
+      "ctx": {
+        "before": "קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ",
+        "after": "וּרְחִימוּ לְיַחֵד שֵׁם י\"ה"
+      }
+    },
+    {
+      "id": "w:וּרְחִימוּ",
+      "type": "vocab",
+      "he": "וּרְחִימוּ",
+      "en": "and love (Aramaic)",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 78,
+      "freq": 3,
+      "root": "ר-ח-ם",
+      "ctx": {
+        "before": "בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ בִּדְחִילוּ",
+        "after": "לְיַחֵד שֵׁם י\"ה בְּו\"ה"
+      }
+    },
+    {
+      "id": "w:לְיַחֵד",
+      "type": "vocab",
+      "he": "לְיַחֵד",
+      "en": "to unify",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 79,
+      "freq": 3,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "הוּא וּשְׁכִינְתֵּיהּ בִּדְחִילוּ וּרְחִימוּ",
+        "after": "שֵׁם י\"ה בְּו\"ה בְּיִחוּדָא"
+      }
+    },
+    {
+      "id": "w:בְיִחוּדָא",
+      "type": "vocab",
+      "he": "בְּיִחוּדָא",
+      "en": "in unity (Aramaic)",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 80,
+      "freq": 3,
+      "root": "י-ח-ד",
+      "ctx": {
+        "before": "לְיַחֵד שֵׁם י\"ה בְּו\"ה",
+        "after": "שְׁלִים בְּשֵׁם כָּל יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:שְׁלִים",
+      "type": "vocab",
+      "he": "שְׁלִים",
+      "en": "complete; perfect (Aramaic)",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 81,
+      "freq": 3,
+      "root": "ש-ל-ם",
+      "ctx": {
+        "before": "שֵׁם י\"ה בְּו\"ה בְּיִחוּדָא",
+        "after": "בְּשֵׁם כָּל יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:בְשֵׁם",
+      "type": "vocab",
+      "he": "בְּשֵׁם",
+      "en": "in the name of",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:2",
+      "order": 82,
+      "freq": 10,
+      "ctx": {
+        "before": "י\"ה בְּו\"ה בְּיִחוּדָא שְׁלִים",
+        "after": "כָּל יִשְׂרָאֵל."
+      }
+    },
+    {
+      "id": "w:מִצְוַת",
+      "type": "vocab",
+      "he": "מִצְוַת",
+      "en": "commandment of; mitzvah of",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:3",
+      "order": 83,
+      "freq": 9,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "הִנְנִי מוּכָן וּמְזֻמָּן לְקַיֵּם",
+        "after": "עֲשֵׂה שֶׁל סְפִירַת הָעֹמֶר"
+      }
+    },
+    {
+      "id": "v:melech",
+      "type": "vocab",
+      "he": "מֶלֶךְ",
+      "en": "king",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:5",
+      "order": 84,
+      "freq": 127,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵינוּ",
+        "after": "הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו",
+        "en": "Blessed are You, Adonoy, our God, King of the universe, Who sanctified us with His commandments and commanded us to count the Omer."
+      }
+    },
+    {
+      "id": "w:קִדְּשָׁנוּ",
+      "type": "vocab",
+      "he": "קִדְּשָׁנוּ",
+      "en": "(who) sanctified us; made us holy",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:5",
+      "order": 85,
+      "freq": 13,
+      "root": "ק-ד-ש",
+      "ctx": {
+        "before": "אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר",
+        "after": "בְּמִצְוֹתָיו וְצִוָּנוּ עַל סְפִירַת",
+        "en": "Blessed are You, Adonoy, our God, King of the universe, Who sanctified us with His commandments and commanded us to count the Omer."
+      }
+    },
+    {
+      "id": "w:בְמִצְוֹתָיו",
+      "type": "vocab",
+      "he": "בְּמִצְוֹתָיו",
+      "en": "with His commandments",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:5",
+      "order": 86,
+      "freq": 13,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ",
+        "after": "וְצִוָּנוּ עַל סְפִירַת הָעֹמֶר:",
+        "en": "Blessed are You, Adonoy, our God, King of the universe, Who sanctified us with His commandments and commanded us to count the Omer."
+      }
+    },
+    {
+      "id": "w:וְצִוָּנוּ",
+      "type": "vocab",
+      "he": "וְצִוָּנוּ",
+      "en": "and commanded us",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:5",
+      "order": 87,
+      "freq": 14,
+      "root": "צ-ו-ה",
+      "ctx": {
+        "before": "הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו",
+        "after": "עַל סְפִירַת הָעֹמֶר:",
+        "en": "Blessed are You, Adonoy, our God, King of the universe, Who sanctified us with His commandments and commanded us to count the Omer."
+      }
+    },
+    {
+      "id": "v:echad",
+      "type": "vocab",
+      "he": "אֶחָד",
+      "en": "one; unique; alone",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:6",
+      "order": 88,
+      "freq": 58,
+      "root": "א-ח-ד",
+      "partOfSpeech": "number",
+      "ctx": {
+        "before": "1. הַיּוֹם יוֹם",
+        "after": "בָּעֹמֶר:"
+      }
+    },
+    {
+      "id": "w:אָמֵן",
+      "type": "vocab",
+      "he": "אָמֵן",
+      "en": "amen; so be it; truly",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:55",
+      "order": 89,
+      "freq": 99,
+      "root": "א-מ-ן",
+      "ctx": {
+        "before": "הַמִּקְדָּשׁ לִמְקוֹמָהּ בִּמְהֵרָה בְּיָמֵינוּ",
+        "after": "סֶלָה:",
+        "en": "The Merciful One, may He return for us the service of the Beis Hamikdash in its place speedily in our days, Amein, Selah."
+      }
+    },
+    {
+      "id": "w:יָאֵר",
+      "type": "vocab",
+      "he": "יָאֵר",
+      "en": "may (He) shine; illuminate",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:56",
+      "order": 90,
+      "freq": 6,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "שִׁיר: אֱלֹהִים יְחָנֵּנוּ וִיבָרְכֵנוּ",
+        "after": "פָּנָיו אִתָּנוּ סֶלָה: לָדַעַת",
+        "en": "[May] God favor us and bless us, [may He] cause His countenance to shine among us forever; [so] that Your way become known on earth, [and] Your deliverance among all nations."
+      }
+    },
+    {
+      "id": "w:פָנָיו",
+      "type": "vocab",
+      "he": "פָּנָיו",
+      "en": "His face; His countenance",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:56",
+      "order": 91,
+      "freq": 13,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "אֱלֹהִים יְחָנֵּנוּ וִיבָרְכֵנוּ יָאֵר",
+        "after": "אִתָּנוּ סֶלָה: לָדַעַת בָּאָרֶץ",
+        "en": "[May] God favor us and bless us, [may He] cause His countenance to shine among us forever; [so] that Your way become known on earth, [and] Your deliverance among all nations."
+      }
+    },
+    {
+      "id": "w:כֻלָּם",
+      "type": "vocab",
+      "he": "כֻּלָּם",
+      "en": "all of them",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:56",
+      "order": 92,
+      "freq": 26,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "עַמִּים אֱלֹהִים יוֹדוּךָ עַמִּים",
+        "after": "יִשְׂמְחוּ וִירַנְּנוּ לְאֻמִּים כִּי",
+        "en": "Nations will rejoice and sing when You judge the peoples justly, and lead the nations upon the earth forever."
+      }
+    },
+    {
+      "id": "w:עַמְּךָ",
+      "type": "vocab",
+      "he": "עַמְּךָ",
+      "en": "Your people",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:58",
+      "order": 93,
+      "freq": 37,
+      "root": "ע-מ-ם",
+      "ctx": {
+        "before": "קַבֵּל רִנַּת",
+        "after": "שַׂגְּבֵנוּ טַהֲרֵנוּ נוֹרָא:",
+        "en": "Accept the prayer of Your people; strengthen us, purify us, awesome One!"
+      }
+    },
+    {
+      "id": "w:נָא",
+      "type": "vocab",
+      "he": "נָא",
+      "en": "please; now",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:59",
+      "order": 94,
+      "freq": 19,
+      "ctx": {
+        "before": "",
+        "after": "גִבּוֹר דּוֹרְשֵׁי יִחוּדְךָ כְּבָבַת",
+        "en": "Please mighty One— those who seek Your unity— preserve them like the apple [of Your eye.]"
+      }
+    },
+    {
+      "id": "v:malchuto",
+      "type": "vocab",
+      "he": "מַלְכוּתוֹ",
+      "en": "His kingdom; His sovereignty",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:64",
+      "order": 95,
+      "freq": 10,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "בָּרוּךְ שֵׁם כְּבוֹד",
+        "after": "לְעוֹלָם וָעֶד:",
+        "en": "Blessed [is His] Name, Whose glorious Kingdom is forever and ever."
+      }
+    },
+    {
+      "id": "w:יְדֵי",
+      "type": "vocab",
+      "he": "יְדֵי",
+      "en": "hands of (עַל יְדֵי = by means of)",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:65",
+      "order": 96,
+      "freq": 9,
+      "ctx": {
+        "before": "עוֹלָם אַתָּה צִוִּיתָנוּ עַל",
+        "after": "משֶׁה עַבְדֶּךָ לִסְפֹּר סְפִירַת"
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Sefirat HaOmer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Sefirat HaOmer:65",
+      "order": 97,
+      "freq": 137,
+      "ctx": {
+        "before": "וְאֶתְקַדֵּשׁ בִּקְדֻשָּׁה שֶׁל מַעְלָה",
+        "after": "יְדֵי זֶה יֻשְׁפַּע שֶׁפַע"
+      }
+    },
+    {
+      "id": "v:ani",
+      "type": "vocab",
+      "he": "אֲנִי",
+      "en": "I",
+      "prayer": "LeDavid",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, LeDavid:2",
+      "order": 98,
+      "freq": 27,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "תָּקוּם עָלַי מִלְחָמָה בְּזֹאת",
+        "after": "בוֹטֵחַ: אַחַת שָׁאַלְתִּי מֵאֵת"
+      }
+    },
+    {
+      "id": "v:shema",
+      "type": "vocab",
+      "he": "שְׁמַע",
+      "en": "hear! listen! (command)",
+      "prayer": "LeDavid",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, LeDavid:2",
+      "order": 99,
+      "freq": 21,
+      "root": "ש-מ-ע",
+      "partOfSpeech": "verb (imperative)",
+      "ctx": {
+        "before": "תְרוּעָה אָשִׁירָה וַאֲזַמְּרָה לַיהוָֹה:",
+        "after": "יְהֹוָה קוֹלִי אֶקְרָא וְחָנֵּנִי"
+      }
+    },
+    {
+      "id": "w:מִמֶּנִּי",
+      "type": "vocab",
+      "he": "מִמֶּנִּי",
+      "en": "from me",
+      "prayer": "LeDavid",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, LeDavid:2",
+      "order": 100,
+      "freq": 7,
+      "ctx": {
+        "before": "אֲבַקֵּשׁ: אַל תַּסְתֵּר פָּנֶיךָ",
+        "after": "אַל תַּט בְּאַף עַבְדֶּךָ"
+      }
+    },
+    {
+      "id": "w:אוֹר",
+      "type": "vocab",
+      "he": "אוֹר",
+      "en": "light",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:2",
+      "order": 101,
+      "freq": 11,
+      "root": "א-ו-ר",
+      "ctx": {
+        "before": "וְיָרֵחַ הַלְלוּהוּ כָּל־כּוֹכְבֵי",
+        "after": "הַלְלוּהוּ שְׁמֵי הַשָּׁמָיִם וְהַמַּיִם"
+      }
+    },
+    {
+      "id": "w:לָעַד",
+      "type": "vocab",
+      "he": "לָעַד",
+      "en": "forever",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:2",
+      "order": 102,
+      "freq": 13,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "הוּא צִוָּה וְנִבְרָאוּ: וַיַּעֲמִידֵם",
+        "after": "לְעוֹלָם חָק־נָתַן וְלֹא"
+      }
+    },
+    {
+      "id": "w:וּשְׁכִינְתֵּהּ",
+      "type": "vocab",
+      "he": "וּשְׁכִינְתֵּהּ",
+      "en": "and His Divine Presence (Shechinah; Aramaic)",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:3",
+      "order": 103,
+      "freq": 3,
+      "root": "ש-כ-ן",
+      "ctx": {
+        "before": "יִחוּד קֻדְשָׁא בְּרִיךְ הוּא",
+        "after": "עַל יְדֵי הַהוּא טָמִיר"
+      }
+    },
+    {
+      "id": "w:לָהֶם",
+      "type": "vocab",
+      "he": "לָהֶם",
+      "en": "to them; for them",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:4",
+      "order": 104,
+      "freq": 24,
+      "ctx": {
+        "before": "צְבָאָם: חֹק וּזְמַן נָתַן",
+        "after": "שֶׁלֹּא יְשַׁנּוּ אֶת־תַּפְקִידָם:",
+        "en": "Law and season did He give them, that they not deviate from their set function."
+      }
+    },
+    {
+      "id": "w:לַעֲשׂוֹת",
+      "type": "vocab",
+      "he": "לַעֲשׂוֹת",
+      "en": "to do; to act",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:4",
+      "order": 105,
+      "freq": 9,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "אֶת־תַּפְקִידָם: שָׂשִׂים וּשְׂמֵחִים",
+        "after": "רְצוֹן קוֹנָם פּוֹעֵל אֱמֶת",
+        "en": "They are glad and rejoice to do the will of their Possessor —the Worker of truth Whose work is true."
+      }
+    },
+    {
+      "id": "w:שֶׁאֲנִי",
+      "type": "vocab",
+      "he": "שֶׁאֲנִי",
+      "en": "that I",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:6",
+      "order": 106,
+      "freq": 2,
+      "ctx": {
+        "before": "כְּשֵׁם",
+        "after": "רוֹקֵד כְּנֶגְדֵּךְ וְאֵינִי יָכוֹל",
+        "en": "Recite three times: Just as I leap toward you but cannot touch you, so may all my enemies be unable to touch me with evil intent."
+      }
+    },
+    {
+      "id": "w:כַךְ",
+      "type": "vocab",
+      "he": "כַּךְ",
+      "en": "so; thus",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:6",
+      "order": 107,
+      "freq": 3,
+      "ctx": {
+        "before": "וְאֵינִי יָכוֹל לִנְגוֹעַ בָּךְ",
+        "after": "לֹא יוּכְלוּ כָּל־אוֹיְבַי",
+        "en": "Recite three times: Just as I leap toward you but cannot touch you, so may all my enemies be unable to touch me with evil intent."
+      }
+    },
+    {
+      "id": "w:עֲלֵיהֶם",
+      "type": "vocab",
+      "he": "עֲלֵיהֶם",
+      "en": "over them",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:7",
+      "order": 108,
+      "freq": 19,
+      "ctx": {
+        "before": "תִּפֹּל",
+        "after": "אֵימָתָה וָפַחַד בִּגְדֹל זְרוֹעֲךָ",
+        "en": "Recite three times: Let fall upon them terror and dread at the greatness of Your arm let them be still as stone."
+      }
+    },
+    {
+      "id": "v:vekayam",
+      "type": "vocab",
+      "he": "וְקַיָּם",
+      "en": "and enduring; everlasting; ever-existing",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:9",
+      "order": 109,
+      "freq": 12,
+      "root": "ק-ו-ם",
+      "partOfSpeech": "adjective",
+      "notes": "וְ = and.",
+      "ctx": {
+        "before": "דָּוִד מֶלֶךְ יִשְׂרָאֵל חַי",
+        "after": "",
+        "en": "Recite three times: David, King of Israel, lives and endures [forever.]"
+      }
+    },
+    {
+      "id": "w:אוֹ",
+      "type": "vocab",
+      "he": "אוֹ",
+      "en": "or",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:13",
+      "order": 110,
+      "freq": 6,
+      "ctx": {
+        "before": "הַגְּבָעוֹת: דּוֹמֶה דוֹדִי לִצְבִי",
+        "after": "לְעֹפֶר הָאַיָּלִים הִנֵּה־זֶה",
+        "en": "The voice of my beloved! Behold—He is coming, leaping over the mountains bounding over the hills. My Beloved is like a hart or a young deer. Behold!—He stands behind our wall, observing through the windows, looking through the lattice."
+      }
+    },
+    {
+      "id": "w:אֲבוֹתַי",
+      "type": "vocab",
+      "he": "אֲבוֹתַי",
+      "en": "my fathers; my ancestors",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:16",
+      "order": 111,
+      "freq": 7,
+      "root": "א-ב-ה",
+      "ctx": {
+        "before": "מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי",
+        "after": "לְמַלֹּאת פְּגִימַת הַלְּבָנָה וְלֹא"
+      }
+    },
+    {
+      "id": "w:בָנוּ",
+      "type": "vocab",
+      "he": "בָּנוּ",
+      "en": "us (chose us)",
+      "prayer": "Birkat HaLevana",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Birkat HaLevana:16",
+      "order": 112,
+      "freq": 18,
+      "ctx": {
+        "before": "שְׁנֵי הַמְּאֹרוֹת הַגְּדֹלִים וְיִתְקַיֵּם",
+        "after": "מִקְרָא שֶׁכָּתוּב וּבִקְשׁוּ אֶת־"
+      }
+    }
+  ]
+}

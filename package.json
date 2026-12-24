@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "build:data": "tsx scripts/build_siddur_decks.ts",
+    "words:worklist": "tsx scripts/build_siddur_decks.ts --worklist",
     "generate-pwa-assets": "pwa-assets-generator",
     "smoke": "tsx scripts/smoke.e2e.ts"
   },

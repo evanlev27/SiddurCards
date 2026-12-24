@@ -5,8 +5,10 @@ import { HebrewText } from '../components/HebrewText';
 import { collectCards } from '../data';
 import { updateSettings, useSettings } from '../db/repo';
 import { useCatalog, useNewLeft, useProgress } from '../hooks';
-import { countCards, inMode, studyCount, type DeckMode } from '../lib/counts';
+import { countCards, deckMode, inMode, studyCount, type DeckMode } from '../lib/counts';
 import { dayKey, diffDays } from '../lib/dates';
+
+const PAGE = 100;
 
 export default function DeckPage() {
   const { deckId = '' } = useParams();
@@ -17,8 +19,11 @@ export default function DeckPage() {
   const [prayer, setPrayer] = useState<string | null>(null);
   const today = dayKey();
   const deck = cat?.decks.get(deckId);
-  const hasVocab = !!deck?.cards.some((c) => c.type === 'vocab');
-  const mode: DeckMode = hasVocab ? (settings.deckModes[deckId] ?? 'both') : 'phrase';
+  const mixed = !!deck && new Set(deck.cards.map((c) => c.type)).size > 1;
+  const mode: DeckMode = deck ? deckMode(deck.cards, settings.deckModes[deckId]) : 'both';
+  const filterKey = `${deckId}|${prayer}|${mode}`;
+  const [limit, setLimit] = useState({ key: filterKey, n: PAGE });
+  const shown = limit.key === filterKey ? limit.n : PAGE;
 
   const cards = useMemo(
     () => (cat && deck ? collectCards(cat, [deck]).filter((c) => inMode(c, mode) && (!prayer || c.prayer === prayer)) : []),
@@ -46,15 +51,17 @@ export default function DeckPage() {
         <div className="text-sm text-gray-500">{cat.services.find((s) => s.id === deck.serviceId)?.title}</div>
       </div>
 
-      <Segmented<DeckMode>
-        value={mode}
-        onChange={(m) => void updateSettings({ deckModes: { [deckId]: m } })}
-        options={[
-          { value: 'phrase', label: 'Phrases' },
-          { value: 'vocab', label: 'Vocab', disabled: !hasVocab },
-          { value: 'both', label: 'Both', disabled: !hasVocab },
-        ]}
-      />
+      {mixed && (
+        <Segmented<DeckMode>
+          value={mode}
+          onChange={(m) => void updateSettings({ deckModes: { [deckId]: m } })}
+          options={[
+            { value: 'phrase', label: 'Phrases' },
+            { value: 'vocab', label: 'Words' },
+            { value: 'both', label: 'Both' },
+          ]}
+        />
+      )}
 
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Prayer filter">
         {[null, ...deck.prayers].map((p) => (
@@ -74,7 +81,7 @@ export default function DeckPage() {
         <div className="flex flex-wrap gap-2 text-sm">
           <Badge tone="gold">{counts.due} due</Badge>
           <Badge>{counts.fresh} new</Badge>
-          <Badge tone="gray">{counts.total} total</Badge>
+          <Badge tone="gray">{counts.total} {cards.every((c) => c.type === 'vocab') ? 'words' : 'cards'}</Badge>
         </div>
         <div className="mt-3 grid gap-2">
           <Link
@@ -93,17 +100,29 @@ export default function DeckPage() {
       </Panel>
 
       <ul className="space-y-2">
-        {cards.slice(0, 200).map((c) => (
+        {cards.slice(0, shown).map((c) => (
           <li key={c.id} className="rounded-xl border border-navy/10 bg-white p-3">
             <HebrewText text={c.he} showNiqqud={settings.showNiqqud} className="text-xl" />
             <div className="mt-1 flex items-start justify-between gap-2">
-              <p className="min-w-0 text-sm text-gray-600 [overflow-wrap:anywhere]">{c.en}</p>
+              <p className="min-w-0 text-sm text-gray-600 [overflow-wrap:anywhere]">
+                {c.en}
+                {c.freq ? <span className="ml-1 text-xs text-gray-400">×{c.freq}</span> : null}
+              </p>
               {status(c.id)}
             </div>
           </li>
         ))}
       </ul>
-      {cards.length > 200 && <p className="text-center text-sm text-gray-500">Showing the first 200 cards.</p>}
+      {cards.length > shown && (
+        <button
+          type="button"
+          data-testid="show-more"
+          onClick={() => setLimit({ key: filterKey, n: shown + PAGE })}
+          className="min-h-12 w-full rounded-xl border border-navy/30 font-medium text-navy"
+        >
+          Show more ({cards.length - shown} left)
+        </button>
+      )}
     </div>
   );
 }

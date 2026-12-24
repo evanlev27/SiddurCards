@@ -1,0 +1,677 @@
+{
+  "id": "shacharit-post",
+  "serviceId": "shacharit",
+  "title": "After the Service",
+  "prayers": [
+    "Six Remembrances",
+    "Ten Commandments",
+    "Thirteen Principles"
+  ],
+  "cards": [
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:2",
+      "order": 0,
+      "freq": 80,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "",
+        "after": "תִּזְכֹּר אֶת יוֹם צֵאתְךָ",
+        "en": "...in order that you remember the day you came out of the land of Egypt all the days of your life."
+      }
+    },
+    {
+      "id": "w:אֶת",
+      "type": "vocab",
+      "he": "אֶת",
+      "en": "(marks the direct object)",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:2",
+      "order": 1,
+      "freq": 284,
+      "ctx": {
+        "before": "לְמַעַן תִּזְכֹּר",
+        "after": "יוֹם צֵאתְךָ מֵאֶרֶץ מִצְרַיִם",
+        "en": "...in order that you remember the day you came out of the land of Egypt all the days of your life."
+      }
+    },
+    {
+      "id": "w:לְךָ",
+      "type": "vocab",
+      "he": "לְךָ",
+      "en": "to you; for you",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 2,
+      "freq": 62,
+      "ctx": {
+        "before": "רַק הִשָּׁמֶר",
+        "after": "וּשְׁמֹר נַפְשְׁךָ מְאֹד פֶּן"
+      }
+    },
+    {
+      "id": "v:nafshecha",
+      "type": "vocab",
+      "he": "נַפְשְׁךָ",
+      "en": "your soul; your life; your whole being",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 3,
+      "freq": 5,
+      "root": "נ-פ-ש",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "רַק הִשָּׁמֶר לְךָ וּשְׁמֹר",
+        "after": "מְאֹד פֶּן תִּשְׁכַּח אֶת"
+      }
+    },
+    {
+      "id": "w:מְאֹד",
+      "type": "vocab",
+      "he": "מְאֹד",
+      "en": "very; greatly",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 4,
+      "freq": 17,
+      "ctx": {
+        "before": "הִשָּׁמֶר לְךָ וּשְׁמֹר נַפְשְׁךָ",
+        "after": "פֶּן תִּשְׁכַּח אֶת הַדְּבָרִים"
+      }
+    },
+    {
+      "id": "v:hadevarim",
+      "type": "vocab",
+      "he": "הַדְּבָרִים",
+      "en": "the words; the things",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 5,
+      "freq": 6,
+      "root": "ד-ב-ר",
+      "partOfSpeech": "noun (pl.) with article",
+      "ctx": {
+        "before": "מְאֹד פֶּן תִּשְׁכַּח אֶת",
+        "after": "אֲשֶׁר רָאוּ עֵינֶיךָ וּפֶן"
+      }
+    },
+    {
+      "id": "v:asher",
+      "type": "vocab",
+      "he": "אֲשֶׁר",
+      "en": "that; which; who",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 6,
+      "freq": 128,
+      "partOfSpeech": "relative pronoun",
+      "ctx": {
+        "before": "פֶּן תִּשְׁכַּח אֶת הַדְּבָרִים",
+        "after": "רָאוּ עֵינֶיךָ וּפֶן יָסוּרוּ"
+      }
+    },
+    {
+      "id": "v:einecha",
+      "type": "vocab",
+      "he": "עֵינֶיךָ",
+      "en": "your eyes",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 7,
+      "freq": 11,
+      "partOfSpeech": "noun (dual) + suffix",
+      "notes": "From עַיִן (eye).",
+      "ctx": {
+        "before": "אֶת הַדְּבָרִים אֲשֶׁר רָאוּ",
+        "after": "וּפֶן יָסוּרוּ מִלְּבָבְךָ כֹּל"
+      }
+    },
+    {
+      "id": "v:levanecha",
+      "type": "vocab",
+      "he": "לְבָנֶיךָ",
+      "en": "to your children (lit. sons)",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 8,
+      "freq": 7,
+      "partOfSpeech": "noun + suffix",
+      "notes": "Singular: בֵּן (son).",
+      "ctx": {
+        "before": "כֹּל יְמֵי חַיֶּיךָ, וְהוֹדַעְתָּם",
+        "after": "וְלִבְנֵי בָנֶיךָ: יוֹם אֲשֶׁר"
+      }
+    },
+    {
+      "id": "w:לִפְנֵי",
+      "type": "vocab",
+      "he": "לִפְנֵי",
+      "en": "before; in front of",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 9,
+      "freq": 14,
+      "root": "פ-נ-ה",
+      "ctx": {
+        "before": "בָנֶיךָ: יוֹם אֲשֶׁר עָמַדְתָּ",
+        "after": "יְהֹוָה אֱלֺהֶיךָ בְּחֹרֵב:",
+        "en": "[That what you witnessed] the day you stood before Adonoy your God at Chorev."
+      }
+    },
+    {
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 10,
+      "freq": 759,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai).",
+      "ctx": {
+        "before": "יוֹם אֲשֶׁר עָמַדְתָּ לִפְנֵי",
+        "after": "אֱלֺהֶיךָ בְּחֹרֵב:",
+        "en": "[That what you witnessed] the day you stood before Adonoy your God at Chorev."
+      }
+    },
+    {
+      "id": "v:elohecha",
+      "type": "vocab",
+      "he": "אֱלֹהֶיךָ",
+      "en": "your God",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:4",
+      "order": 11,
+      "freq": 24,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "אֲשֶׁר עָמַדְתָּ לִפְנֵי יְהֹוָה",
+        "after": "בְּחֹרֵב:",
+        "en": "[That what you witnessed] the day you stood before Adonoy your God at Chorev."
+      }
+    },
+    {
+      "id": "v:et",
+      "type": "vocab",
+      "he": "אֵת",
+      "en": "(marks the definite direct object; not translated)",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:6",
+      "order": 12,
+      "freq": 12,
+      "partOfSpeech": "particle",
+      "ctx": {
+        "before": "זָכוֹר",
+        "after": "אֲשֶׁר עָשָׂה לְךָ עֲמָלֵק,"
+      }
+    },
+    {
+      "id": "v:vaderech",
+      "type": "vocab",
+      "he": "בַדֶּרֶךְ",
+      "en": "on the way; on the road",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:6",
+      "order": 13,
+      "freq": 11,
+      "root": "ד-ר-ך",
+      "partOfSpeech": "noun with prefix",
+      "ctx": {
+        "before": "אֲשֶׁר עָשָׂה לְךָ עֲמָלֵק,",
+        "after": "בְּצֵאתְכֶם מִמִּצְרָיִם: אֲשֶׁר קָרְךָ"
+      }
+    },
+    {
+      "id": "w:כָל",
+      "type": "vocab",
+      "he": "כָּל",
+      "en": "all; every",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:6",
+      "order": 14,
+      "freq": 245,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "קָרְךָ בַּדֶּרֶךְ וַיְזַנֵּב בְּךָ",
+        "after": "הַנֶּחֱשָׁלִים אַחֲרֶיךָ, וְאַתָּה עָיֵף"
+      }
+    },
+    {
+      "id": "w:וְאַתָּה",
+      "type": "vocab",
+      "he": "וְאַתָּה",
+      "en": "and You",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:6",
+      "order": 15,
+      "freq": 31,
+      "ctx": {
+        "before": "בְּךָ כָּל הַנֶּחֱשָׁלִים אַחֲרֶיךָ,",
+        "after": "עָיֵף וְיָגֵעַ, וְלֺא יָרֵא"
+      }
+    },
+    {
+      "id": "w:מִכָּל",
+      "type": "vocab",
+      "he": "מִכָּל",
+      "en": "from all",
+      "prayer": "Six Remembrances",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Six Remembrances:6",
+      "order": 16,
+      "freq": 30,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "בְּהָנִיחַ יְהֹוָה אֱלֺהֶיךָ לְךָ,",
+        "after": "אֹיְבֶיךָ מִסָּבִיב, בָּאָרֶץ אֲשֶׁר"
+      }
+    },
+    {
+      "id": "v:anochi",
+      "type": "vocab",
+      "he": "אָנֹכִי",
+      "en": "I (emphatic, Biblical)",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:1",
+      "order": 17,
+      "freq": 14,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "",
+        "after": "יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ"
+      }
+    },
+    {
+      "id": "v:al",
+      "type": "vocab",
+      "he": "עַל",
+      "en": "on; upon; about",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:2",
+      "order": 18,
+      "freq": 249,
+      "partOfSpeech": "preposition",
+      "ctx": {
+        "before": "יִהְיֶה־לְךָ אֱלֹהִים אֲחֵרִים",
+        "after": "פָּנָי לֹא תַעֲשֶׂה־לְךָ"
+      }
+    },
+    {
+      "id": "w:לָהֶם",
+      "type": "vocab",
+      "he": "לָהֶם",
+      "en": "to them; for them",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:2",
+      "order": 19,
+      "freq": 24,
+      "ctx": {
+        "before": "מִתַּחַת לָאָרֶץ לֹא־תִשְׁתַּחְוֶה",
+        "after": "וְלֹא תָעָבְדֵם כִּי אָנֹכִי"
+      }
+    },
+    {
+      "id": "w:וְעַל",
+      "type": "vocab",
+      "he": "וְעַל",
+      "en": "and on; and through",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:2",
+      "order": 20,
+      "freq": 137,
+      "ctx": {
+        "before": "עַל־בָּנִים עַל־שִׁלֵּשִׁים",
+        "after": "רִבֵּעִים לְשֹׂנְאָי׃ וְעֹשֶׂה חֶסֶד"
+      }
+    },
+    {
+      "id": "v:shem",
+      "type": "vocab",
+      "he": "שֵׁם",
+      "en": "name",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:3",
+      "order": 21,
+      "freq": 40,
+      "partOfSpeech": "noun",
+      "ctx": {
+        "before": "לֹא תִשָּׂא אֶת־",
+        "after": "יְהוָה אֱלֹהֶיךָ לַשָּׁוְא כִּי"
+      }
+    },
+    {
+      "id": "w:יִשָּׂא",
+      "type": "vocab",
+      "he": "יִשָּׂא",
+      "en": "may (He) lift up; turn",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:3",
+      "order": 22,
+      "freq": 8,
+      "root": "נ-ש-א",
+      "ctx": {
+        "before": "יְנַקֶּה יְהוָה אֵת אֲשֶׁר־",
+        "after": "אֶת־שְׁמוֹ לַשָּׁוְא׃"
+      }
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:3",
+      "order": 23,
+      "freq": 40,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name).",
+      "ctx": {
+        "before": "אֵת אֲשֶׁר־יִשָּׂא אֶת־",
+        "after": "לַשָּׁוְא׃"
+      }
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:4",
+      "order": 24,
+      "freq": 244,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "לֹא־תַעֲשֶׂה כָל־מְלָאכָה",
+        "after": "וּבִנְךָ־וּבִתֶּךָ עַבְדְּךָ וַאֲמָתְךָ"
+      }
+    },
+    {
+      "id": "v:bam",
+      "type": "vocab",
+      "he": "בָּם",
+      "en": "of them; in them",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:4",
+      "order": 25,
+      "freq": 11,
+      "partOfSpeech": "preposition + suffix",
+      "ctx": {
+        "before": "הַיָּם וְאֶת־כָּל־אֲשֶׁר־",
+        "after": "וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־"
+      }
+    },
+    {
+      "id": "w:כֵן",
+      "type": "vocab",
+      "he": "כֵּן",
+      "en": "so; thus",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:4",
+      "order": 26,
+      "freq": 21,
+      "ctx": {
+        "before": "וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־",
+        "after": "בֵּרַךְ יְהוָה אֶת־יוֹם"
+      }
+    },
+    {
+      "id": "w:בֵית",
+      "type": "vocab",
+      "he": "בֵּית",
+      "en": "house of",
+      "prayer": "Ten Commandments",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Ten Commandments:10",
+      "order": 27,
+      "freq": 52,
+      "ctx": {
+        "before": "לֹא תַחְמֹד",
+        "after": "רֵעֶךָ לֹא־תַחְמֹד אֵשֶׁת"
+      }
+    },
+    {
+      "id": "v:ani",
+      "type": "vocab",
+      "he": "אֲנִי",
+      "en": "I",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:1",
+      "order": 28,
+      "freq": 27,
+      "partOfSpeech": "pronoun",
+      "ctx": {
+        "before": "",
+        "after": "מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה שֶׁהַבּוֹרֵא",
+        "en": "1. I believe with complete faith that the Creator, blessed is His Name, is the Creator and Guide of all created things, and He alone has made, does make, and will make all things."
+      }
+    },
+    {
+      "id": "w:לְכָל",
+      "type": "vocab",
+      "he": "לְכָל",
+      "en": "to all; for all",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:1",
+      "order": 29,
+      "freq": 47,
+      "root": "כ-ל-ל",
+      "ctx": {
+        "before": "שְׁמוֹ הוּא בוֹרֵא וּמַנְהִיג",
+        "after": "הַבְּרוּאִים וְהוּא לְבַדּוֹ עָשָׂה",
+        "en": "1. I believe with complete faith that the Creator, blessed is His Name, is the Creator and Guide of all created things, and He alone has made, does make, and will make all things."
+      }
+    },
+    {
+      "id": "w:הַמַּעֲשִׂים",
+      "type": "vocab",
+      "he": "הַמַּעֲשִׂים",
+      "en": "the works; the creations",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:1",
+      "order": 30,
+      "freq": 2,
+      "root": "ע-ש-ה",
+      "ctx": {
+        "before": "עָשָׂה וְעוֹשֶׂה וְיַעֲשֶׂה לְכָל",
+        "after": "",
+        "en": "1. I believe with complete faith that the Creator, blessed is His Name, is the Creator and Guide of all created things, and He alone has made, does make, and will make all things."
+      }
+    },
+    {
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:2",
+      "order": 31,
+      "freq": 203,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix",
+      "ctx": {
+        "before": "בְּשׁוּם פָּנִים וְהוּא לְבַדּוֹ",
+        "after": "הָיָה הֹוֶה וְיִהְיֶה:",
+        "en": "2. I believe with complete faith that the Creator, blessed is His Name, is unique, and there is no uniqueness like His in any manner; and that He alone is our God, Who was, is, and will ever be."
+      }
+    },
+    {
+      "id": "w:דִבְרֵי",
+      "type": "vocab",
+      "he": "דִּבְרֵי",
+      "en": "the words of",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:6",
+      "order": 32,
+      "freq": 5,
+      "root": "ד-ב-ר",
+      "ctx": {
+        "before": "מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה שֶׁכָּל",
+        "after": "נְבִיאִים אֱמֶת:",
+        "en": "6. I believe with complete faith that all the words of the prophets are true."
+      }
+    },
+    {
+      "id": "w:אָב",
+      "type": "vocab",
+      "he": "אָב",
+      "en": "father",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:7",
+      "order": 33,
+      "freq": 7,
+      "ctx": {
+        "before": "הָיְתָה אֲמִתִּית וְשֶׁהוּא הָיָה",
+        "after": "לַנְּבִיאִים לַקּוֹדְמִים לְפָנָיו וְלַבָּאִים",
+        "en": "7. I believe with complete faith that the prophecy of our teacher, Moses, may he rest in peace, was true, and that he was the father of all prophets, —of those who preceded him, and of those who followed him."
+      }
+    },
+    {
+      "id": "w:הַתּוֹרָה",
+      "type": "vocab",
+      "he": "הַתּוֹרָה",
+      "en": "the Torah",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:8",
+      "order": 34,
+      "freq": 7,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "מַאֲמִין בֶּאֱמוּנָה שְׁלֵמָה שֶׁכָּל",
+        "after": "הַמְּצוּיָה עַתָּה בְיָדֵינוּ הִיא",
+        "en": "8. I believe with complete faith that the entire Torah which is now in our possession, is the very one that was given to our teacher Moses, may he rest in peace."
+      }
+    },
+    {
+      "id": "w:הִיא",
+      "type": "vocab",
+      "he": "הִיא",
+      "en": "she; it (fem.)",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:8",
+      "order": 35,
+      "freq": 14,
+      "ctx": {
+        "before": "הַתּוֹרָה הַמְּצוּיָה עַתָּה בְיָדֵינוּ",
+        "after": "הַנְּתוּנָה לְמשֶׁה רַבֵּנוּ עָלָיו",
+        "en": "8. I believe with complete faith that the entire Torah which is now in our possession, is the very one that was given to our teacher Moses, may he rest in peace."
+      }
+    },
+    {
+      "id": "w:תוֹרָה",
+      "type": "vocab",
+      "he": "תּוֹרָה",
+      "en": "Torah; teaching",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:9",
+      "order": 36,
+      "freq": 13,
+      "root": "י-ר-ה",
+      "ctx": {
+        "before": "תְהֵא מֻחְלֶפֶת וְלֺא תְהֵא",
+        "after": "אַחֶרֶת מֵאֵת הַבּוֹרֵא יִתְבָּרַךְ",
+        "en": "9. I believe with complete faith that this Torah will not be exchanged, and that no additional Torah [will be given] by the Creator, blessed is His Name."
+      }
+    },
+    {
+      "id": "w:אָדָם",
+      "type": "vocab",
+      "he": "אָדָם",
+      "en": "person; man",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:10",
+      "order": 37,
+      "freq": 22,
+      "root": "א-ד-ם",
+      "ctx": {
+        "before": "יוֹדֵעַ כָּל מַעֲשֵׂה בְנֵי",
+        "after": "וְכָל מַחְשְׁבוֹתָם שֶׁנֶּאֱמַר הַיֹּצֵר",
+        "en": "10. I believe with complete faith that the Creator, blessed is His Name, knows all the deeds of men and all their thoughts, as it is said, He Who forms all their hearts as one, Who comprehends all their deeds."
+      }
+    },
+    {
+      "id": "v:gomel",
+      "type": "vocab",
+      "he": "גּוֹמֵל",
+      "en": "bestows; grants (one who bestows)",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:11",
+      "order": 38,
+      "freq": 6,
+      "root": "ג-מ-ל",
+      "partOfSpeech": "participle",
+      "ctx": {
+        "before": "שְׁלֵמָה שֶׁהַבּוֹרֵא יִתְבָּרַךְ שְׁמוֹ",
+        "after": "טוֹב לְשׁוֹמְרֵי מִצְוֹתָיו וּמַעֲנִישׁ",
+        "en": "11. I believe with complete faith that the Creator, blessed is His Name, rewards those who keep His commandments, and punishes those who transgress His commandments."
+      }
+    },
+    {
+      "id": "w:טוֹב",
+      "type": "vocab",
+      "he": "טוֹב",
+      "en": "good",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:11",
+      "order": 39,
+      "freq": 36,
+      "root": "ט-ו-ב",
+      "ctx": {
+        "before": "שֶׁהַבּוֹרֵא יִתְבָּרַךְ שְׁמוֹ גּוֹמֵל",
+        "after": "לְשׁוֹמְרֵי מִצְוֹתָיו וּמַעֲנִישׁ לְעוֹבְרֵי",
+        "en": "11. I believe with complete faith that the Creator, blessed is His Name, rewards those who keep His commandments, and punishes those who transgress His commandments."
+      }
+    },
+    {
+      "id": "v:bechol",
+      "type": "vocab",
+      "he": "בְּכָל",
+      "en": "with all; with every",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:12",
+      "order": 40,
+      "freq": 76,
+      "partOfSpeech": "preposition + noun",
+      "ctx": {
+        "before": "כָּל זֶה אֲחַכֶּה לּוֹ",
+        "after": "יוֹם שֶׁיָּבוֹא:",
+        "en": "12. I believe with complete faith in the coming of the Messiah and even though he may tarry, nevertheless, I yearn every day for his coming."
+      }
+    },
+    {
+      "id": "w:רָצוֹן",
+      "type": "vocab",
+      "he": "רָצוֹן",
+      "en": "will; desire; favor",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:13",
+      "order": 41,
+      "freq": 33,
+      "root": "ר-צ-ה",
+      "ctx": {
+        "before": "תְּחִיַּת הַמֵּתִים בְּעֵת שֶׁיַּעֲלֶה",
+        "after": "מֵאֵת הַבּוֹרֵא יִתְבָּרַךְ שְׁמוֹ",
+        "en": "13. I believe with complete faith that there will be a resurrection of the dead at a time that pleases the Creator, blessed is His Name, and His Name will be exalted forever and to all eternity."
+      }
+    },
+    {
+      "id": "w:לָעַד",
+      "type": "vocab",
+      "he": "לָעַד",
+      "en": "forever",
+      "prayer": "Thirteen Principles",
+      "ref": "Siddur Ashkenaz, Weekday, Shacharit, Post Service, Thirteen Principles:13",
+      "order": 42,
+      "freq": 13,
+      "root": "ע-ד-ה",
+      "ctx": {
+        "before": "יִתְבָּרַךְ שְׁמוֹ וְיִתְעַלֶּה זִכְרוֹ",
+        "after": "וּלְנֵצַח נְצָחִים:",
+        "en": "13. I believe with complete faith that there will be a resurrection of the dead at a time that pleases the Creator, blessed is His Name, and His Name will be exalted forever and to all eternity."
+      }
+    }
+  ]
+}

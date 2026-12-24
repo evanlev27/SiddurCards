@@ -33,3 +33,36 @@ export function MixedText({ text, showNiqqud = true }: { text: string; showNiqqu
     </>
   );
 }
+
+/** `before <mark>word</mark> after` as one RTL Hebrew line of text. */
+export function HebrewContext({
+  before,
+  word,
+  after,
+  showNiqqud = true,
+  className = '',
+}: {
+  before: string;
+  word: string;
+  after: string;
+  showNiqqud?: boolean;
+  className?: string;
+}) {
+  const fix = (s: string) => (showNiqqud ? s : stripNiqqud(s));
+  const gap = (s: string) => (s && !s.endsWith('\u05BE') ? ' ' : '');
+  return (
+    <div
+      dir="rtl"
+      lang="he"
+      className={`font-hebrew leading-[2] py-[0.15em] [overflow-wrap:anywhere] max-w-full [unicode-bidi:isolate] ${className}`}
+    >
+      {fix(before)}
+      {gap(before)}
+      <mark data-testid="ctx-word" className="rounded bg-gold/30 px-1 text-inherit">
+        {fix(word)}
+      </mark>
+      {after ? ' ' : ''}
+      {fix(after)}
+    </div>
+  );
+}
