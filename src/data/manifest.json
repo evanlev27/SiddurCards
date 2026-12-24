@@ -1,0 +1,245 @@
+{
+  "generatedAt": "2026-12-24T16:58:31.838Z",
+  "source": "Sefaria — Siddur Ashkenaz (Metsudah siddur, 1981; English translation by Avrohom Davis)",
+  "services": [
+    {
+      "id": "shacharit",
+      "title": "Shacharit (Morning)",
+      "decks": [
+        {
+          "id": "shacharit-preparatory",
+          "title": "Preparatory Prayers",
+          "phraseCount": 56,
+          "vocabCount": 12,
+          "prayers": [
+            "Modeh Ani",
+            "Netilat Yadayim",
+            "Asher Yatzar",
+            "Elokai Neshama",
+            "Torah Blessings",
+            "Ma Tovu",
+            "Adon Olam",
+            "Yigdal",
+            "Morning Blessings (Birkot HaShachar)"
+          ]
+        },
+        {
+          "id": "shacharit-pesukei",
+          "title": "Pesukei D'Zimra",
+          "phraseCount": 110,
+          "vocabCount": 0,
+          "prayers": [
+            "Introductory Psalm",
+            "Baruch SheAmar",
+            "Hodu",
+            "Psalm 100",
+            "Y'hi Chavod (18 verses)",
+            "Ashrei",
+            "Psalm 146",
+            "Psalm 147",
+            "Psalm 148",
+            "Psalm 149",
+            "Psalm 150",
+            "Closing Verses",
+            "Vayivarech David",
+            "Ata Hu",
+            "Az Yashir",
+            "Yishtabach"
+          ]
+        },
+        {
+          "id": "shacharit-shema",
+          "title": "Blessings of Shema & Shema",
+          "phraseCount": 45,
+          "vocabCount": 44,
+          "prayers": [
+            "Barchu",
+            "First Blessing before Shema",
+            "Second Blessing before Shema",
+            "Shema",
+            "Blessing after Shema"
+          ]
+        },
+        {
+          "id": "shacharit-amidah",
+          "title": "Amidah (Shemoneh Esrei)",
+          "phraseCount": 78,
+          "vocabCount": 37,
+          "prayers": [
+            "Patriarchs",
+            "Divine Might",
+            "Holiness of God",
+            "Kedushah",
+            "Knowledge",
+            "Repentance",
+            "Forgiveness",
+            "Redemption",
+            "Healing",
+            "Prosperity",
+            "Gathering the Exiles",
+            "Justice",
+            "Against Enemies",
+            "The Righteous",
+            "Rebuilding Jerusalem",
+            "Kingdom of David",
+            "Response to Prayer",
+            "Temple Service",
+            "Thanksgiving",
+            "Birkat Kohanim",
+            "Peace",
+            "Concluding Passage"
+          ]
+        },
+        {
+          "id": "shacharit-concluding",
+          "title": "Concluding Prayers",
+          "phraseCount": 54,
+          "vocabCount": 0,
+          "prayers": [
+            "Ashrei",
+            "Lamenatze'ach",
+            "Uva Letzion",
+            "Aleinu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mincha",
+      "title": "Mincha (Afternoon)",
+      "decks": [
+        {
+          "id": "mincha-ashrei",
+          "title": "Ashrei",
+          "phraseCount": 29,
+          "vocabCount": 0,
+          "prayers": [
+            "Ashrei"
+          ]
+        },
+        {
+          "id": "mincha-amidah",
+          "title": "Amidah",
+          "phraseCount": 76,
+          "vocabCount": 37,
+          "prayers": [
+            "Patriarchs",
+            "Divine Might",
+            "Holiness of God",
+            "Kedushah",
+            "Knowledge",
+            "Repentance",
+            "Forgiveness",
+            "Redemption",
+            "Healing",
+            "Prosperity",
+            "Gathering the Exiles",
+            "Justice",
+            "Against Enemies",
+            "The Righteous",
+            "Rebuilding Jerusalem",
+            "Kingdom of David",
+            "Response to Prayer",
+            "Temple Service",
+            "Thanksgiving",
+            "Peace",
+            "Concluding Passage"
+          ]
+        },
+        {
+          "id": "mincha-aleinu",
+          "title": "Aleinu",
+          "phraseCount": 2,
+          "vocabCount": 0,
+          "prayers": [
+            "Aleinu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maariv",
+      "title": "Ma'ariv (Evening)",
+      "decks": [
+        {
+          "id": "maariv-shema",
+          "title": "Blessings of Shema & Shema",
+          "phraseCount": 32,
+          "vocabCount": 44,
+          "prayers": [
+            "Barchu",
+            "First Blessing before Shema",
+            "Second Blessing before Shema",
+            "Shema",
+            "First Blessing after Shema",
+            "Second Blessing after Shema",
+            "Third Blessing after Shema"
+          ]
+        },
+        {
+          "id": "maariv-amidah",
+          "title": "Amidah",
+          "phraseCount": 64,
+          "vocabCount": 37,
+          "prayers": [
+            "Patriarchs",
+            "Divine Might",
+            "Holiness of God",
+            "Knowledge",
+            "Repentance",
+            "Forgiveness",
+            "Redemption",
+            "Healing",
+            "Prosperity",
+            "Gathering the Exiles",
+            "Justice",
+            "Against Enemies",
+            "The Righteous",
+            "Rebuilding Jerusalem",
+            "Kingdom of David",
+            "Response to Prayer",
+            "Temple Service",
+            "Thanksgiving",
+            "Peace",
+            "Concluding Passage"
+          ]
+        },
+        {
+          "id": "maariv-aleinu",
+          "title": "Aleinu",
+          "phraseCount": 2,
+          "vocabCount": 0,
+          "prayers": [
+            "Aleinu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berachot",
+      "title": "Berachot / General",
+      "decks": [
+        {
+          "id": "berachot-birkat-hamazon",
+          "title": "Birkat HaMazon",
+          "phraseCount": 71,
+          "vocabCount": 0,
+          "prayers": [
+            "Birkat HaMazon"
+          ]
+        },
+        {
+          "id": "berachot-common",
+          "title": "Common Blessings",
+          "phraseCount": 5,
+          "vocabCount": 0,
+          "prayers": [
+            "Blessings Before Eating",
+            "Blessings on Mitzvot",
+            "Traveler's Prayer"
+          ]
+        }
+      ]
+    }
+  ]
+}

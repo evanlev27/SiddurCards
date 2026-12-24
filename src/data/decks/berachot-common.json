@@ -1,0 +1,58 @@
+{
+  "id": "berachot-common",
+  "serviceId": "berachot",
+  "title": "Common Blessings",
+  "prayers": [
+    "Blessings Before Eating",
+    "Blessings on Mitzvot",
+    "Traveler's Prayer"
+  ],
+  "cards": [
+    {
+      "id": "berachot-common:barachot-rishonot:0",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו, וְצִוָּנוּ עַל נְטִילַת יָדָים:",
+      "en": "Praised are You, Lord our God, Ruler of the universe, who made us holy with the Divine commandments and commanded us regarding the washing of hands.",
+      "prayer": "Blessings Before Eating",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:1",
+      "order": 0
+    },
+    {
+      "id": "berachot-common:barachot-rishonot:1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ:",
+      "en": "Praised are you, Lord our G-d, Ruler of the universe, who brings forth bread from the earth.",
+      "prayer": "Blessings Before Eating",
+      "ref": "Siddur Ashkenaz, Berachot, Birkat Hanehenin, Eating, Barachot Rishonot:2",
+      "order": 1
+    },
+    {
+      "id": "berachot-common:birkhot-hamitzvot:8",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְ‑יָ אֱ‑לֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לִקְבֹּעַ מְזוּזָה:",
+      "en": "Blessed are You, Lord our God, King of the Universe, who sanctified us with His commandments and commanded us to affix the mezuzah.",
+      "prayer": "Blessings on Mitzvot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:9",
+      "order": 2
+    },
+    {
+      "id": "berachot-common:birkhot-hamitzvot:10",
+      "type": "phrase",
+      "he": "ואחר שיקבענה ינשקנה ויאמר - זֶה הַשַּׁעַר לַיֹיָ, צַדִּיקִים יָבֹאוּ בוֹ:",
+      "en": "And after he affixes it, he should kiss it and say, \"This is the gate of the Lord; the righteous shall come through it\" (Psalms 118:20).",
+      "prayer": "Blessings on Mitzvot",
+      "ref": "Siddur Ashkenaz, Berachot, Birkhot Hamitzvot:11",
+      "order": 3
+    },
+    {
+      "id": "berachot-common:tefillat-haderech:0",
+      "type": "phrase",
+      "he": "יְהִי רָצוֹן מִלְפָנֶיךָ יי אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתּוֹלִיכֵנוּ לְשָׁלוֹם וְתַצְעִידֵנוּ לְשָׁלוֹם וְתַדְרִיכֵנוּ לְשָׁלוֹם, וְתִסְמְכֵנוּ לְשָׁלוֹם, וְתַגִּיעֵנוּ לִמְחוֹז חֶפְצֵנוּ לְחַיִּים וּלְשִׂמְחָה וּלְשָׁלוֹם. ( וְתַחְזִירֵנוּ לְשָׁלוֹם) וְתַצִּילֵנוּ מִכַּף כָּל אוֹיֵב וְאוֹרֵב וְלִסְטִים וְחַיּוֹת רָעוֹת בַּדֶּרֶךְ, וּמִכָּל מִינֵי פֻּרְעָנֻיּוֹת הַמִּתְרַגְּשׁוֹת לָבוֹא לָעוֹלָם, וְתִתְּנֵנוּ לְחֵן וּלְחֶסֶד וּלְרַחֲמִים בְּעֵינֶיךָ וּבְעֵינֵי כָל רֹאֵינוּ, כִּי אל שׁוֹמֵעַ תְּפִלָּה וְתַחֲנוּן אַתָּה. בָּרוּךְ אַתָּה יי שׁוֹמֵעַ תְּפִלָּה:",
+      "en": "May it be Your will, Eternal One, our God and the God of our ancestors, that You lead us toward peace, support our footsteps towards peace, guide us toward peace, and make us reach our desired destination, for life, joy, and peace. May You rescue us from the hand of every foe, ambush, bandits and wild animals along the way, and from all manner of punishments that assemble to come to Earth. May You send blessing in our every handiwork, and grant us peace, kindness, and mercy in your eyes and in the eyes of all who see us. May You hear the sound of our supplication, because You are the God who hears prayer and supplications. Blessed are You, Eternal One, who hears prayer.",
+      "prayer": "Traveler's Prayer",
+      "ref": "Siddur Ashkenaz, Berachot, Tefillat HaDerech:1",
+      "order": 4,
+      "long": true
+    }
+  ]
+}

@@ -1,0 +1,986 @@
+{
+  "id": "maariv-amidah",
+  "serviceId": "maariv",
+  "title": "Amidah",
+  "prayers": [
+    "Patriarchs",
+    "Divine Might",
+    "Holiness of God",
+    "Knowledge",
+    "Repentance",
+    "Forgiveness",
+    "Redemption",
+    "Healing",
+    "Prosperity",
+    "Gathering the Exiles",
+    "Justice",
+    "Against Enemies",
+    "The Righteous",
+    "Rebuilding Jerusalem",
+    "Kingdom of David",
+    "Response to Prayer",
+    "Temple Service",
+    "Thanksgiving",
+    "Peace",
+    "Concluding Passage"
+  ],
+  "cards": [
+    {
+      "id": "maariv-amidah:patriarchs:1",
+      "type": "phrase",
+      "he": "אֲדֹנָי שְׂפָתַי תִּפְתָּח וּפִי יַגִּיד תְּהִלָּתֶֽךָ:",
+      "en": "My Master, open my lips, and my mouth will declare Your praise.",
+      "prayer": "Patriarchs",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs:2",
+      "order": 0
+    },
+    {
+      "id": "maariv-amidah:patriarchs:2",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:",
+      "en": "Blessed are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children’s children, for the sake of His Name, with love.",
+      "prayer": "Patriarchs",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs:3",
+      "order": 1,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:patriarchs:3",
+      "type": "phrase",
+      "he": "זָכְרֵֽנוּ לְחַיִּים מֶֽלֶךְ חָפֵץ בַּחַיִּים וְכָתְבֵֽנוּ בְּסֵֽפֶר הַחַיִּים לְמַעַנְךָ אֱלֹהִים חַיִּים:",
+      "en": "(During the Ten Days of Penitence add: Remember us for life King, Who desires life; and inscribe us in the Book of Life, for Your sake, Living God.)",
+      "prayer": "Patriarchs",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs:4",
+      "order": 2
+    },
+    {
+      "id": "maariv-amidah:patriarchs:5.0",
+      "type": "phrase",
+      "he": "מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן:",
+      "en": "King, Helper, and Deliverer and Shield.",
+      "prayer": "Patriarchs",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs:6",
+      "order": 3
+    },
+    {
+      "id": "maariv-amidah:patriarchs:5.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה מָגֵן אַבְרָהָם:",
+      "en": "Blessed are You, Adonoy, Shield of Abraham.",
+      "prayer": "Patriarchs",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Patriarchs:6",
+      "order": 4
+    },
+    {
+      "id": "v:melech",
+      "type": "vocab",
+      "he": "מֶלֶךְ",
+      "en": "king",
+      "prayer": "Patriarchs",
+      "order": 5,
+      "root": "מ-ל-ך",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "v:hashem",
+      "type": "vocab",
+      "he": "יְהֹוָה",
+      "en": "the LORD (the Divine Name)",
+      "prayer": "Patriarchs",
+      "order": 6,
+      "partOfSpeech": "proper noun",
+      "notes": "Never pronounced as written; read אֲדֹנָי (Adonai)."
+    },
+    {
+      "id": "v:eloheinu",
+      "type": "vocab",
+      "he": "אֱלֹהֵינוּ",
+      "en": "our God",
+      "prayer": "Patriarchs",
+      "order": 7,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun + suffix"
+    },
+    {
+      "id": "v:baruch",
+      "type": "vocab",
+      "he": "בָּרוּךְ",
+      "en": "blessed; praised; source of blessing",
+      "prayer": "Patriarchs",
+      "order": 8,
+      "root": "ב-ר-ך",
+      "partOfSpeech": "passive participle"
+    },
+    {
+      "id": "v:adonai",
+      "type": "vocab",
+      "he": "אֲדֹנָי",
+      "en": "my Lord; O Lord",
+      "prayer": "Patriarchs",
+      "order": 9,
+      "partOfSpeech": "proper noun"
+    },
+    {
+      "id": "v:sefatai",
+      "type": "vocab",
+      "he": "שְׂפָתַי",
+      "en": "my lips",
+      "prayer": "Patriarchs",
+      "order": 10,
+      "partOfSpeech": "noun (dual) + suffix",
+      "notes": "From שָׂפָה (lip; language)."
+    },
+    {
+      "id": "v:tiftach",
+      "type": "vocab",
+      "he": "תִּפְתָּח",
+      "en": "(may You) open",
+      "prayer": "Patriarchs",
+      "order": 11,
+      "root": "פ-ת-ח",
+      "partOfSpeech": "verb (future, 2nd m.s.)"
+    },
+    {
+      "id": "v:ufi",
+      "type": "vocab",
+      "he": "וּפִי",
+      "en": "and my mouth",
+      "prayer": "Patriarchs",
+      "order": 12,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From פֶּה (mouth)."
+    },
+    {
+      "id": "v:yagid",
+      "type": "vocab",
+      "he": "יַגִּיד",
+      "en": "will declare; will tell",
+      "prayer": "Patriarchs",
+      "order": 13,
+      "root": "נ-ג-ד",
+      "partOfSpeech": "verb (hif'il, future)",
+      "notes": "Same root as הַגָּדָה (the telling)."
+    },
+    {
+      "id": "v:tehilatecha",
+      "type": "vocab",
+      "he": "תְּהִלָּתֶךָ",
+      "en": "Your praise",
+      "prayer": "Patriarchs",
+      "order": 14,
+      "root": "ה-ל-ל",
+      "partOfSpeech": "noun + suffix",
+      "notes": "Same root as הַלְלוּיָהּ and תְּהִלִּים (Psalms)."
+    },
+    {
+      "id": "v:ata",
+      "type": "vocab",
+      "he": "אַתָּה",
+      "en": "You (m.s.)",
+      "prayer": "Patriarchs",
+      "order": 15,
+      "partOfSpeech": "pronoun"
+    },
+    {
+      "id": "v:elohei",
+      "type": "vocab",
+      "he": "אֱלֹהֵי",
+      "en": "the God of",
+      "prayer": "Patriarchs",
+      "order": 16,
+      "root": "א-ל-ה",
+      "partOfSpeech": "noun (construct)",
+      "notes": "וֵאלֹהֵי = and the God of."
+    },
+    {
+      "id": "v:avoteinu",
+      "type": "vocab",
+      "he": "אֲבוֹתֵינוּ",
+      "en": "our fathers; our ancestors",
+      "prayer": "Patriarchs",
+      "order": 17,
+      "partOfSpeech": "noun (pl.) + suffix",
+      "notes": "From אָב (father)."
+    },
+    {
+      "id": "v:avraham",
+      "type": "vocab",
+      "he": "אַבְרָהָם",
+      "en": "Abraham",
+      "prayer": "Patriarchs",
+      "order": 18,
+      "partOfSpeech": "proper noun"
+    },
+    {
+      "id": "v:yitzchak",
+      "type": "vocab",
+      "he": "יִצְחָק",
+      "en": "Isaac",
+      "prayer": "Patriarchs",
+      "order": 19,
+      "root": "צ-ח-ק",
+      "partOfSpeech": "proper noun",
+      "notes": "Lit. 'he will laugh'."
+    },
+    {
+      "id": "v:yaakov",
+      "type": "vocab",
+      "he": "יַעֲקֹב",
+      "en": "Jacob",
+      "prayer": "Patriarchs",
+      "order": 20,
+      "partOfSpeech": "proper noun",
+      "notes": "Related to עָקֵב (heel)."
+    },
+    {
+      "id": "v:hael",
+      "type": "vocab",
+      "he": "הָאֵל",
+      "en": "the God; the Mighty One",
+      "prayer": "Patriarchs",
+      "order": 21,
+      "partOfSpeech": "noun with article",
+      "notes": "אֵל = God, mighty one."
+    },
+    {
+      "id": "v:hagadol",
+      "type": "vocab",
+      "he": "הַגָּדוֹל",
+      "en": "the great",
+      "prayer": "Patriarchs",
+      "order": 22,
+      "root": "ג-ד-ל",
+      "partOfSpeech": "adjective with article"
+    },
+    {
+      "id": "v:hagibor",
+      "type": "vocab",
+      "he": "הַגִּבּוֹר",
+      "en": "the mighty; the powerful",
+      "prayer": "Patriarchs",
+      "order": 23,
+      "root": "ג-ב-ר",
+      "partOfSpeech": "adjective with article"
+    },
+    {
+      "id": "v:vehanora",
+      "type": "vocab",
+      "he": "וְהַנּוֹרָא",
+      "en": "and the awesome; the awe-inspiring",
+      "prayer": "Patriarchs",
+      "order": 24,
+      "root": "י-ר-א",
+      "partOfSpeech": "adjective with article"
+    },
+    {
+      "id": "v:elyon",
+      "type": "vocab",
+      "he": "עֶלְיוֹן",
+      "en": "Most High; supreme",
+      "prayer": "Patriarchs",
+      "order": 25,
+      "root": "ע-ל-ה",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "v:gomel",
+      "type": "vocab",
+      "he": "גּוֹמֵל",
+      "en": "bestows; grants (one who bestows)",
+      "prayer": "Patriarchs",
+      "order": 26,
+      "root": "ג-מ-ל",
+      "partOfSpeech": "participle"
+    },
+    {
+      "id": "v:chasadim",
+      "type": "vocab",
+      "he": "חֲסָדִים",
+      "en": "kindnesses; acts of lovingkindness",
+      "prayer": "Patriarchs",
+      "order": 27,
+      "root": "ח-ס-ד",
+      "partOfSpeech": "noun (pl.)",
+      "notes": "Singular: חֶסֶד."
+    },
+    {
+      "id": "v:tovim",
+      "type": "vocab",
+      "he": "טוֹבִים",
+      "en": "good (pl.)",
+      "prayer": "Patriarchs",
+      "order": 28,
+      "root": "ט-ו-ב",
+      "partOfSpeech": "adjective (pl.)"
+    },
+    {
+      "id": "v:vekoneh",
+      "type": "vocab",
+      "he": "וְקוֹנֵה",
+      "en": "and Possessor (Owner, Creator) of",
+      "prayer": "Patriarchs",
+      "order": 29,
+      "root": "ק-נ-ה",
+      "partOfSpeech": "participle (construct)"
+    },
+    {
+      "id": "v:hakol",
+      "type": "vocab",
+      "he": "הַכֹּל",
+      "en": "everything; all",
+      "prayer": "Patriarchs",
+      "order": 30,
+      "partOfSpeech": "noun with article"
+    },
+    {
+      "id": "v:vezocher",
+      "type": "vocab",
+      "he": "וְזוֹכֵר",
+      "en": "and remembers",
+      "prayer": "Patriarchs",
+      "order": 31,
+      "root": "ז-כ-ר",
+      "partOfSpeech": "participle"
+    },
+    {
+      "id": "v:chasdei-avot",
+      "type": "vocab",
+      "he": "חַסְדֵי אָבוֹת",
+      "en": "the kindnesses (good deeds) of the Patriarchs",
+      "prayer": "Patriarchs",
+      "order": 32,
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "v:umevi",
+      "type": "vocab",
+      "he": "וּמֵבִיא",
+      "en": "and brings",
+      "prayer": "Patriarchs",
+      "order": 33,
+      "root": "ב-ו-א",
+      "partOfSpeech": "participle (hif'il)"
+    },
+    {
+      "id": "v:goel",
+      "type": "vocab",
+      "he": "גּוֹאֵל",
+      "en": "a redeemer",
+      "prayer": "Patriarchs",
+      "order": 34,
+      "root": "ג-א-ל",
+      "partOfSpeech": "noun / participle",
+      "notes": "Same root as גְּאֻלָּה (redemption)."
+    },
+    {
+      "id": "v:livnei-veneihem",
+      "type": "vocab",
+      "he": "לִבְנֵי בְנֵיהֶם",
+      "en": "to their children's children",
+      "prayer": "Patriarchs",
+      "order": 35,
+      "partOfSpeech": "phrase"
+    },
+    {
+      "id": "v:lemaan",
+      "type": "vocab",
+      "he": "לְמַעַן",
+      "en": "for the sake of",
+      "prayer": "Patriarchs",
+      "order": 36,
+      "partOfSpeech": "preposition"
+    },
+    {
+      "id": "v:shemo",
+      "type": "vocab",
+      "he": "שְׁמוֹ",
+      "en": "His name",
+      "prayer": "Patriarchs",
+      "order": 37,
+      "partOfSpeech": "noun + suffix",
+      "notes": "From שֵׁם (name)."
+    },
+    {
+      "id": "v:beahava",
+      "type": "vocab",
+      "he": "בְּאַהֲבָה",
+      "en": "with love",
+      "prayer": "Patriarchs",
+      "order": 38,
+      "root": "א-ה-ב",
+      "partOfSpeech": "noun with prefix"
+    },
+    {
+      "id": "v:ozer",
+      "type": "vocab",
+      "he": "עוֹזֵר",
+      "en": "helper; who helps",
+      "prayer": "Patriarchs",
+      "order": 39,
+      "root": "ע-ז-ר",
+      "partOfSpeech": "participle"
+    },
+    {
+      "id": "v:umoshia",
+      "type": "vocab",
+      "he": "וּמוֹשִׁיעַ",
+      "en": "and Savior; who saves",
+      "prayer": "Patriarchs",
+      "order": 40,
+      "root": "י-ש-ע",
+      "partOfSpeech": "participle (hif'il)",
+      "notes": "Same root as יְשׁוּעָה (salvation)."
+    },
+    {
+      "id": "v:magen",
+      "type": "vocab",
+      "he": "מָגֵן",
+      "en": "shield; protector",
+      "prayer": "Patriarchs",
+      "order": 41,
+      "root": "ג-נ-ן",
+      "partOfSpeech": "noun",
+      "notes": "מָגֵן אַבְרָהָם = Shield of Abraham (the blessing's closing)."
+    },
+    {
+      "id": "maariv-amidah:divine-might:0",
+      "type": "phrase",
+      "he": "אַתָּה גִבּוֹר לְעוֹלָם אֲדֹנָי מְחַיֶּה מֵתִים אַתָּה רַב לְהוֹשִֽׁיעַ:",
+      "en": "You are mighty forever, my Master; You are the Resurrector of the dead the Powerful One to deliver us.",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:1",
+      "order": 42
+    },
+    {
+      "id": "maariv-amidah:divine-might:2",
+      "type": "phrase",
+      "he": "מוֹרִיד הַטָּל",
+      "en": "He causes the dew to descend.",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:3",
+      "order": 43
+    },
+    {
+      "id": "maariv-amidah:divine-might:4",
+      "type": "phrase",
+      "he": "מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם:",
+      "en": "Causer of the wind to blow and of the rain to fall.",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:5",
+      "order": 44
+    },
+    {
+      "id": "maariv-amidah:divine-might:6",
+      "type": "phrase",
+      "he": "מְכַלְכֵּל חַיִּים בְּחֶֽסֶד מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים סוֹמֵךְ נוֹפְלִים וְרוֹפֵא חוֹלִים וּמַתִּיר אֲסוּרִים וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר, מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת וּמִי דּֽוֹמֶה לָּךְ מֶֽלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִֽיחַ יְשׁוּעָה:",
+      "en": "Sustainer of the living with kindliness, Resurrector of the dead with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust. Who is like You, Master of mighty deeds, and who can be compared to You? King Who causes death and restores life, and causes deliverance to sprout forth.",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:7",
+      "order": 45,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:divine-might:7",
+      "type": "phrase",
+      "he": "מִי כָמֽוֹךָ אַב הָרַחֲמִים זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים:",
+      "en": "(During the Ten Days of Penitence add: Who is like You merciful Father, Who remembers His creatures for life, in His mercy.)",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:8",
+      "order": 46
+    },
+    {
+      "id": "maariv-amidah:divine-might:9.0",
+      "type": "phrase",
+      "he": "וְנֶאֱמָן אַתָּה לְהַחֲיוֹת מֵתִים:",
+      "en": "And You are faithful to restore the dead to life.",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:10",
+      "order": 47
+    },
+    {
+      "id": "maariv-amidah:divine-might:9.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה מְחַיֵּה הַמֵּתִים:",
+      "en": "Blessed are You, Adonoy, Resurrector of the dead.",
+      "prayer": "Divine Might",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might:10",
+      "order": 48
+    },
+    {
+      "id": "maariv-amidah:holiness-of-god:1",
+      "type": "phrase",
+      "he": "אַתָּה קָדוֹשׁ וְשִׁמְךָ קָדוֹשׁ וּקְדוֹשִׁים בְּכָל־יוֹם יְהַלְלֽוּךָ סֶּֽלָה.",
+      "en": "You are holy and Your Name is holy and holy beings praise You every day, forever.",
+      "prayer": "Holiness of God",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Holiness of God:2",
+      "order": 49
+    },
+    {
+      "id": "maariv-amidah:holiness-of-god:2",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ:",
+      "en": "Blessed are You, Adonoy, the Almighty, the Holy One.",
+      "prayer": "Holiness of God",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Holiness of God:3",
+      "order": 50
+    },
+    {
+      "id": "maariv-amidah:holiness-of-god:3",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:",
+      "en": "During the Ten Days of Penitence: Blessed are You, Adonoy, the King, the Holy One.",
+      "prayer": "Holiness of God",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Holiness of God:4",
+      "order": 51
+    },
+    {
+      "id": "maariv-amidah:knowledge:0",
+      "type": "phrase",
+      "he": "אַתָּה חוֹנֵן לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה:",
+      "en": "You favor man with perception and teach mankind understanding.",
+      "prayer": "Knowledge",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Knowledge:1",
+      "order": 52
+    },
+    {
+      "id": "maariv-amidah:knowledge:2.0",
+      "type": "phrase",
+      "he": "חָנֵּֽנוּ מֵאִתְּךָ דֵּעָה בִּינָה וְהַשְׂכֵּל:",
+      "en": "Grant us knowledge, understanding and intellect from You.",
+      "prayer": "Knowledge",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Knowledge:3",
+      "order": 53
+    },
+    {
+      "id": "maariv-amidah:knowledge:2.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה חוֹנֵן הַדָּֽעַת:",
+      "en": "Blessed are You, Adonoy, Grantor of perception.",
+      "prayer": "Knowledge",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Knowledge:3",
+      "order": 54
+    },
+    {
+      "id": "maariv-amidah:repentance:0",
+      "type": "phrase",
+      "he": "הֲשִׁיבֵֽנוּ אָבִֽינוּ לְתוֹרָתֶֽךָ וְקָרְבֵֽנוּ מַלְכֵּֽנוּ לַעֲבוֹדָתֶֽךָ וְהַחֲזִירֵֽנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ: בָּרוּךְ אַתָּה יְהֹוָה הָרוֹצֶה בִּתְשׁוּבָה:",
+      "en": "Cause us to return, our Father, to Your Torah and bring us near, our King, to Your service; and bring us back in whole-hearted repentance before You Blessed are You, Adonoy, Who desires penitence.",
+      "prayer": "Repentance",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Repentance:1",
+      "order": 55
+    },
+    {
+      "id": "maariv-amidah:forgiveness:0.0",
+      "type": "phrase",
+      "he": "סְלַח לָֽנוּ אָבִֽינוּ כִּי חָטָֽאנוּ מְחַל לָֽנוּ מַלְכֵּֽנוּ כִּי פָשָֽׁעְנוּ כִּי מוֹחֵל וְסוֹלֵֽחַ אָֽתָּה:",
+      "en": "Pardon us, our Father, for we have sinned, forgive us, our King, for we have transgressed; for You forgive and pardon.",
+      "prayer": "Forgiveness",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Forgiveness:1",
+      "order": 56
+    },
+    {
+      "id": "maariv-amidah:forgiveness:0.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה חַנּוּן הַמַּרְבֶּה לִסְלֽוֹחַ:",
+      "en": "Blessed are You, Adonoy, Gracious One, Who pardons abundantly.",
+      "prayer": "Forgiveness",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Forgiveness:1",
+      "order": 57
+    },
+    {
+      "id": "maariv-amidah:redemption:0.0",
+      "type": "phrase",
+      "he": "רְאֵה בְעָנְיֵֽנוּ וְרִיבָה רִיבֵֽנוּ וּגְאָלֵֽנוּ מְהֵרָה לְמַֽעַן שְׁמֶֽךָ כִּי גּוֹאֵל חָזָק אָֽתָּה:",
+      "en": "Look upon our affliction, and defend our cause: and redeem us speedily for the sake of Your Name; because You are a Mighty Redeemer.",
+      "prayer": "Redemption",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Redemption:1",
+      "order": 58
+    },
+    {
+      "id": "maariv-amidah:redemption:0.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה גּוֹאֵל יִשְׂרָאֵל:",
+      "en": "Blessed are You, Adonoy, Redeemer of Israel.",
+      "prayer": "Redemption",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Redemption:1",
+      "order": 59
+    },
+    {
+      "id": "maariv-amidah:healing:0",
+      "type": "phrase",
+      "he": "רְפָאֵֽנוּ יְהֹוָה וְנֵרָפֵא הוֹשִׁיעֵֽנוּ וְנִוָּשֵֽׁעָה כִּי תְהִלָּתֵֽנוּ אָֽתָּה וְהַעֲלֵה רְפוּאָה שְׁלֵמָה לְכָל מַכּוֹתֵֽינוּ כִּי אֵל מֶֽלֶךְ רוֹפֵא נֶאֱמָן וְרַחֲמָן אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה רוֹפֵא חוֹלֵי עַמּוֹ יִשְׂרָאֵל:",
+      "en": "Heal us, Adonoy, and we will be healed, deliver us and we will be delivered; for You are our praise. Grant a complete healing to all our affliction because You are the Almighty, King, Who is a faithful and merciful Healer. Blessed are You, Adonoy, Healer of the sick of His people Israel.",
+      "prayer": "Healing",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Healing:1",
+      "order": 60,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:prosperity:0",
+      "type": "phrase",
+      "he": "בָּרֵךְ עָלֵֽינוּ יְהֹוָה אֱלֹהֵֽינוּ אֶת־הַשָּׁנָה הַזֹּאת וְאֶת־כָּל־מִינֵי תְבוּאָתָהּ לְטוֹבָה, וְתֵן",
+      "en": "Bless for us, Adonoy our God, this year and all the varieties of its produce for good; and bestow",
+      "prayer": "Prosperity",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity:1",
+      "order": 61
+    },
+    {
+      "id": "maariv-amidah:prosperity:1",
+      "type": "phrase",
+      "he": "בְּרָכָה",
+      "en": "From the first day of Pesach until the evening service [Maariv] on December 4, or, on a civil leap year, December 5, we say the following line. blessing",
+      "prayer": "Prosperity",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity:2",
+      "order": 62
+    },
+    {
+      "id": "maariv-amidah:prosperity:2",
+      "type": "phrase",
+      "he": "טַל וּמָטָר לִבְרָכָה",
+      "en": "From the evening service [Maariv] on December 4, or, on a civil leap year, December 5, until the First day of Pesach, we say the following line. dew and rain for a blessing",
+      "prayer": "Prosperity",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity:3",
+      "order": 63
+    },
+    {
+      "id": "maariv-amidah:prosperity:3.0",
+      "type": "phrase",
+      "he": "עַל פְּנֵי הָאֲדָמָה וְשַׂבְּעֵֽנוּ מִטּוּבֶֽךָ וּבָרֵךְ שְׁנָתֵֽנוּ כַּשָּׁנִים הַטּוֹבוֹת:",
+      "en": "upon the face of the earth; satisfy us from Your bounty and bless our year, like the good years.",
+      "prayer": "Prosperity",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity:4",
+      "order": 64
+    },
+    {
+      "id": "maariv-amidah:prosperity:3.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה מְבָרֵךְ הַשָּׁנִים:",
+      "en": "Blessed are You, Adonoy, Blesser of the years.",
+      "prayer": "Prosperity",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity:4",
+      "order": 65
+    },
+    {
+      "id": "maariv-amidah:gathering-the-exiles:0.0",
+      "type": "phrase",
+      "he": "תְּקַע בְּשׁוֹפָר גָּדוֹל לְחֵרוּתֵֽנוּ וְשָׂא נֵס לְקַבֵּץ גָּלֻיּוֹתֵֽינוּ וְקַבְּצֵֽנוּ יַֽחַד מֵאַרְבַּע כַּנְפוֹת הָאָֽרֶץ:",
+      "en": "Sound the great shofar for our liberty, and raise a banner to gather our exiles, and gather us together from the four corners of the earth.",
+      "prayer": "Gathering the Exiles",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Gathering the Exiles:1",
+      "order": 66
+    },
+    {
+      "id": "maariv-amidah:gathering-the-exiles:0.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה מְקַבֵּץ נִדְחֵי עַמּוֹ יִשְׂרָאֵל:",
+      "en": "Blessed are You, Adonoy, Gatherer of the dispersed of His people Israel.",
+      "prayer": "Gathering the Exiles",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Gathering the Exiles:1",
+      "order": 67
+    },
+    {
+      "id": "maariv-amidah:justice:0",
+      "type": "phrase",
+      "he": "הָשִֽׁיבָה שׁוֹפְטֵֽינוּ כְּבָרִאשׁוֹנָה וְיוֹעֲצֵֽינוּ כְּבַתְּחִלָּה וְהָסֵר מִמֶּֽנּוּ יָגוֹן וַאֲנָחָה וּמְלוֹךְ עָלֵֽינוּ אַתָּה יְהֹוָה לְבַדְּךָ בְּחֶֽסֶד וּבְרַחֲמִים וְצַדְּקֵֽנוּ בַּמִשְׁפָּט:",
+      "en": "Restore our judges as before and our counselors as at first. Remove sorrow and sighing from us, and reign over us You, Adonoy, alone with kindness and compassion; and make us righteous with justice,",
+      "prayer": "Justice",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Justice:1",
+      "order": 68
+    },
+    {
+      "id": "maariv-amidah:justice:1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה מֶֽלֶךְ אֹהֵב צְדָקָה וּמִשְׁפָּט:",
+      "en": "Blessed are You, Adonoy, King, Lover of righteousness and justice.",
+      "prayer": "Justice",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Justice:2",
+      "order": 69
+    },
+    {
+      "id": "maariv-amidah:justice:2",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַמִּשְׁפָּט:",
+      "en": "*During the Ten Days of Penitence: Blessed are You, Adonoy, the King of Justice.",
+      "prayer": "Justice",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Justice:3",
+      "order": 70
+    },
+    {
+      "id": "maariv-amidah:against-enemies:0.0",
+      "type": "phrase",
+      "he": "וְלַמַּלְשִׁינִים אַל תְּהִי תִקְוָה וְכָל הָרִשְׁעָה כְּרֶֽגַע תֹּאבֵד וְכָל אֹיְבֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ וְהַזֵּדִים מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְמַגֵּר וְתַכְנִֽיעַ בִּמְהֵרָה בְיָמֵֽינוּ:",
+      "en": "Let there be no hope for informers and may all wickedness instantly perish; may all the enemies of Your people be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days.",
+      "prayer": "Against Enemies",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Against Enemies:1",
+      "order": 71
+    },
+    {
+      "id": "maariv-amidah:against-enemies:0.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה שׁוֹבֵר אֹיְבִים וּמַכְנִֽיעַ זֵדִים:",
+      "en": "Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.",
+      "prayer": "Against Enemies",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Against Enemies:1",
+      "order": 72
+    },
+    {
+      "id": "maariv-amidah:the-righteous:0",
+      "type": "phrase",
+      "he": "עַל־הַצַּדִּיקִים וְעַל־הַחֲסִידִים וְעַל־זִקְנֵי עַמְּךָ בֵּית יִשְׂרָאֵל וְעַל פְּלֵיטַת סוֹפְרֵיהֶם וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ יֶהֱמוּ רַחֲמֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וְתֵן שָׂכָר טוֹב לְכָל הַבּוֹטְחִים בְּשִׁמְךָ בֶּאֱמֶת וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם לְעוֹלָם וְלֹא נֵבוֹשׁ כִּי בְךָ בָּטָֽחְנוּ: בָּרוּךְ אַתָּה יְהֹוָה מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:",
+      "en": "May Your mercy be aroused, Adonoy our God, upon the righteous, upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth; and place our lot among them, and may we never be put to shame, for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.",
+      "prayer": "The Righteous",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, The Righteous:1",
+      "order": 73,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:rebuilding-jerusalem:0.0",
+      "type": "phrase",
+      "he": "וְלִירוּשָׁלַֽיִם עִירְךָ בְּרַחֲמִים תָּשׁוּב וְתִשְׁכּוֹן בְּתוֹכָהּ כַּאֲשֶׁר דִּבַּֽרְתָּ וּבְנֵה אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ בִּנְיַן עוֹלָם וְכִסֵּא דָוִד מְהֵרָה לְתוֹכָהּ תָּכִין:",
+      "en": "And return in mercy to Jerusalem, Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein.",
+      "prayer": "Rebuilding Jerusalem",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Rebuilding Jerusalem:1",
+      "order": 74
+    },
+    {
+      "id": "maariv-amidah:rebuilding-jerusalem:0.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה בּוֹנֵה יְרוּשָׁלָֽיִם:",
+      "en": "Blessed are You, Adonoy, Builder of Jerusalem.",
+      "prayer": "Rebuilding Jerusalem",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Rebuilding Jerusalem:1",
+      "order": 75
+    },
+    {
+      "id": "maariv-amidah:kingdom-of-david:0",
+      "type": "phrase",
+      "he": "אֶת־צֶֽמַח דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִֽיחַ וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ כִּי לִישׁוּעָתְךָ קִוִּֽינוּ כָּל הַיּוֹם: בָּרוּךְ אַתָּה יְהֹוָה מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:",
+      "en": "Speedily cause the sprout of David, Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.",
+      "prayer": "Kingdom of David",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Kingdom of David:1",
+      "order": 76
+    },
+    {
+      "id": "maariv-amidah:response-to-prayer:0.0",
+      "type": "phrase",
+      "he": "שְׁמַע קוֹלֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ חוּס וְרַחֵם עָלֵֽינוּ וְקַבֵּל בְּרַחֲמִים וּבְרָצוֹן אֶת־תְּפִלָּתֵֽנוּ כִּי אֵל שׁוֹמֵֽעַ תְּפִלּוֹת וְתַחֲנוּנִים אָֽתָּה וּמִלְּפָנֶֽיךָ מַלְכֵּֽנוּ רֵיקָם אַל־תְּשִׁיבֵֽנוּ כִּי אַתָּה שׁוֹמֵֽעַ תְּפִלַּת עַמְּךָ יִשְׂרָאֵל בְּרַחֲמִים:",
+      "en": "Hear our voice, Adonoy, our God; spare us and have compassion on us, and accept our prayers compassionately and willingly, for You are Almighty Who hears prayers and supplications; and do not turn us away empty-handed from Your Presence, our King, for You hear the prayers of Your people, Israel, with compassion.",
+      "prayer": "Response to Prayer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Response to Prayer:1",
+      "order": 77,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:response-to-prayer:0.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה שׁוֹמֵֽעַ תְּפִלָּה:",
+      "en": "Blessed are You, Adonoy, Who hears prayers.",
+      "prayer": "Response to Prayer",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Response to Prayer:1",
+      "order": 78
+    },
+    {
+      "id": "maariv-amidah:temple-service:0",
+      "type": "phrase",
+      "he": "רְצֵה יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:",
+      "en": "Be pleased, Adonoy, our God, with Your people, Israel, and their prayer; and restore the service to the Holy of Holies in Your abode, and the fire-offerings of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.",
+      "prayer": "Temple Service",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Temple Service:1",
+      "order": 79
+    },
+    {
+      "id": "maariv-amidah:temple-service:2",
+      "type": "phrase",
+      "he": "אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ. יַעֲלֶה וְיָבֹא וְיַגִּֽיעַ וְיֵרָאֶה וְיֵרָצֶה וְיִשָּׁמַע וְיִפָּקֵד וְיִזָּכֵר זִכְרוֹנֵֽנוּ וּפִקְדוֹנֵֽנוּ וְזִכְרוֹן אֲבוֹתֵֽינוּ. וְזִכְרוֹן מָשִֽׁיחַ בֶּן דָּוִד עַבְדֶּֽךָ. וְזִכְרוֹן יְרוּשָׁלַֽיִם עִיר קָדְשֶֽׁךָ. וְזִכְרוֹן כָּל עַמְּךָ בֵּית יִשְׂרָאֵל לְפָנֶֽיךָ. לִפְלֵיטָה לְטוֹבָה לְחֵן וּלְחֶֽסֶד וּלְרַחֲמִים לְחַיִּים וּלְשָׁלוֹם. בְּיוֹם רֹאשׁ הַחֹֽדֶשׁ הַזֶּה: חַג הַמַּצּוֹת הַזֶּה: חַג הַסֻּכּוֹת הַזֶּה: זָכְרֵֽנוּ יְהֹוָה אֱלֹהֵֽינוּ בּוֹ לְטוֹבָה. וּפָקְדֵֽנוּ בוֹ לִבְרָכָה. וְהוֹשִׁיעֵֽנוּ בוֹ לְחַיִּים. וּבִדְבַר יְשׁוּעָה וְרַחֲמִים חוּס וְחָנֵּֽנוּ וְרַחֵם עָלֵֽינוּ וְהוֹשִׁיעֵֽנוּ. כִּי אֵלֶֽיךָ עֵינֵֽינוּ כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה:",
+      "en": "Our God and God of our fathers, may there ascend, come, and reach, appear, be desired, and heard, counted and recalled our remembrance and reckoning; the remembrance of our fathers; the remembrance of the Messiah the son of David, Your servant; the remembrance of Jerusalem, city of Your Sanctuary and the remembrance of Your entire people, the House of Israel, before You for survival, for well-being, for favor, kindliness, compassion, for life and peace on this day of the: Rosh Chodesh/Festival of Matzos/Festival of Sukkos. Remember us Adonoy, our God, on this day for well-being; be mindful of us on this day for blessing, and deliver us for life. In accord with the promise of deliverance and compassion, spare us and favor us, have compassion on us and deliver us; for our eyes are directed to You, because You are the Almighty Who is King, Gracious, and Merciful.",
+      "prayer": "Temple Service",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Temple Service:3",
+      "order": 80,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:temple-service:3.0",
+      "type": "phrase",
+      "he": "וְתֶחֱזֶֽינָה עֵינֵֽינוּ בְּשׁוּבְךָ לְצִיּוֹן בְּרַחֲמִים:",
+      "en": "And may our eyes behold Your merciful return to Zion.",
+      "prayer": "Temple Service",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Temple Service:4",
+      "order": 81
+    },
+    {
+      "id": "maariv-amidah:temple-service:3.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַמַּחֲזִיר שְׁכִינָתוֹ לְצִיּוֹן:",
+      "en": "Blessed are You, Adonoy, Who returns His Divine Presence to Zion.",
+      "prayer": "Temple Service",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Temple Service:4",
+      "order": 82
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:1",
+      "type": "phrase",
+      "he": "מוֹדִים אֲנַֽחְנוּ לָךְ שָׁאַתָּה הוּא יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ לְעוֹלָם וָעֶד צוּר חַיֵּֽינוּ מָגֵן יִשְׁעֵֽנוּ אַתָּה הוּא לְדוֹר וָדוֹר נֽוֹדֶה לְּךָ וּנְסַפֵּר תְּהִלָּתֶֽךָ עַל־חַיֵּֽינוּ הַמְּסוּרִים בְּיָדֶֽךָ וְעַל נִשְׁמוֹתֵֽינוּ הַפְּקוּדוֹת לָךְ וְעַל נִסֶּֽיךָ שֶׁבְּכָל יוֹם עִמָּֽנוּ וְעַל נִפְלְאוֹתֶֽיךָ וְטוֹבוֹתֶֽיךָ שֶׁבְּכָל עֵת עֶֽרֶב וָבֹֽקֶר וְצָהֳרָֽיִם הַטּוֹב כִּי לֹא כָלוּ רַחֲמֶֽיךָ וְהַמְרַחֵם כִּי לֹא תַֽמּוּ חֲסָדֶֽיךָ מֵעוֹלָם קִוִּֽינוּ לָךְ:",
+      "en": "We are thankful to You that You Adonoy are our God and the God of our fathers forever; Rock of our lives, You are the Shield of our deliverance in every generation. We will give thanks to You and recount Your praise, for our lives which are committed into Your hand, and for our souls which are entrusted to You, and for Your miracles of every day with us, and for Your wonders and benefactions at all times— evening, morning and noon. (You are) The Beneficent One— for Your compassion is never withheld; And (You are) the Merciful One— for Your kindliness never ceases; we have always placed our hope in You.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:2",
+      "order": 83,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:3",
+      "type": "phrase",
+      "he": "עַל הַנִּסִּים וְעַל הַפֻּרְקָן וְעַל הַגְּבוּרוֹת וְעַל הַתְּשׁוּעוֹת וְעַל הַמִּלְחָמוֹת שֶׁעָשִֽׂיתָ לַאֲבוֹתֵֽינוּ בַּיָּמִים הָהֵם בִּזְּמַן הַזֶּה:",
+      "en": "[We thank You] for the miracles, for the redemption, for the mighty deeds, for the deliverances and for the wars that You performed for our fathers in those days at this season.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:4",
+      "order": 84
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:4",
+      "type": "phrase",
+      "he": "בִּימֵי מַתִּתְיָֽהוּ בֶּן יוֹחָנָן כֹּהֵן גָּדוֹל חַשְׁמוֹנָאִי וּבָנָיו כְּשֶׁעָמְדָה מַלְכוּת יָוָן הָרְשָׁעָה עַל־עַמְּךָ יִשְׂרָאֵל לְהַשְׁכִּיחָם תּוֹרָתֶֽךָ וּלְהַעֲבִירָם מֵחֻקֵּי רְצוֹנֶֽךָ, וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים עָמַֽדְתָּ לָהֶם בְּעֵת צָרָתָם רַֽבְתָּ אֶת־רִיבָם דַּֽנְתָּ אֶת־דִּינָם נָקַֽמְתָּ אֶת־נִקְמָתָם מָסַֽרְתָּ גִבּוֹרִים בְּיַד חַלָּשִׁים וְרַבִּים בְּיַד מְעַטִּים וּטְמֵאִים בְּיַד טְהוֹרִים וּרְשָׁעִים בְּיַד צַדִּיקִים וְזֵדִים בְּיַד עוֹסְקֵי תוֹרָתֶֽךָ וּלְךָ עָשִֽׂיתָ שֵׁם גָּדוֹל וְקָדוֹשׁ בְּעוֹלָמֶֽךָ וּלְעַמְּךָ יִשְׂרָאֵל עָשִֽׂיתָ תְּשׁוּעָה גְדוֹלָה וּפֻרְקָן כְּהַיּוֹם הַזֶּה וְאַחַר־כֵּן בָּֽאוּ בָנֶֽיךָ לִדְבִיר בֵּיתֶֽךָ וּפִנּוּ אֶת־הֵיכָלֶֽךָ וְטִהֲרוּ אֶת־מִקְדָּשֶֽׁךָ וְהִדְלִֽיקוּ נֵרוֹת בְּחַצְרוֹת קָדְשֶֽׁךָ וְקָבְעוּ שְׁמוֹנַת יְמֵי חֲנֻכָּה אֵֽלּוּ לְהוֹדוֹת וּלְהַלֵּל לְשִׁמְךָ הַגָּדוֹל:",
+      "en": "On Chanukah: In the days of Matisyahu, son of Yochanan the High Priest, the Hasmonean and his sons, when the evil Greek kingdom rose up against Your people Israel to make them forget Your Torah and to turn them away from the statutes of Your will— You, in Your abundant mercy, stood by them in their time of distress, You defended their cause, You judged their grievances, You avenged them. You delivered the mighty into the hands of the weak, many into the hands of the few, defiled people into the hands of the undefiled, the wicked into the hands of the righteous, and insolent [sinners] into the hands of diligent students of Your Torah. And You made Yourself a great and sanctified name in Your world. And for Your people, Israel, You performed a great deliverance and redemption unto this very day. Afterwards, Your sons entered the Holy of Holies of Your Abode, cleaned Your Temple, purified Your Sanctuary, and kindled lights in the Courtyards of Your Sanctuary, and designated these eight days of Chanukah to thank and praise Your great Name.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:5",
+      "order": 85,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:5.0",
+      "type": "phrase",
+      "he": "בִּימֵי מָרְדְּכַי וְאֶסְתֵּר בְּשׁוּשַׁן הַבִּירָה כְּשֶׁעָמַד עֲלֵיהֶם הָמָן הָרָשָׁע בִּקֵּשׁ לְהַשְׁמִיד לַהֲרוֹג וּלְאַבֵּד אֶת־כָּל־הַיְּהוּדִים מִנַּֽעַר וְעַד־זָקֵן טַף וְנָשִׁים בְּיוֹם אֶחָד בִּשְׁלוֹשָׁה עָשָׂר לְחֹֽדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹֽדֶשׁ אֲדָר וּשְׁלָלָם לָבוֹז:",
+      "en": "On Purim: In the days of Mordechai and Esther in Shushan the Capital [of Persia], when the evil Haman rose up against them, he sought to destroy, to kill, and to annihilate all the Jews, young and old, infants and women, in one day, the thirteenth day of the twelfth month, which is the month of Adar, and to plunder their wealth— And You, in Your abundant mercy, annulled his counsel, frustrated his intention, and brought his evil plan upon his own head, and they hanged him and his sons upon the gallows.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:6",
+      "order": 86,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:5.1",
+      "type": "phrase",
+      "he": "וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים הֵפַֽרְתָּ אֶת־עֲצָתוֹ וְקִלְקַֽלְתָּ אֶת־מַחֲשַׁבְתּוֹ וַהֲשֵׁבֽוֹתָ לּוֹ גְּמוּלוֹ בְּרֹאשׁוֹ וְתָלוּ אוֹתוֹ וְאֶת־בָּנָיו עַל־הָעֵץ (וְעָשִׂיתָ עמָּהֶם נֵס וָפֶלֶא וְנוֹדֶה לְשִׁמְךָ הָגָּדוֹל סֶלָה):",
+      "en": "And You made a miracle and a wonder for them, and we are thankful to Your great name forever.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:6",
+      "order": 87
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:6",
+      "type": "phrase",
+      "he": "וְעַל־כֻּלָּם יִתְבָּרַךְ וְיִתְרוֹמַם שִׁמְךָ מַלְכֵּֽנוּ תָּמִיד לְעוֹלָם וָעֶד:",
+      "en": "And for all the foregoing may Your Name, our King, constantly be blessed and extolled, forever and ever.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:7",
+      "order": 88
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:7",
+      "type": "phrase",
+      "he": "וּכְתוֹב לְחַיִּים טוֹבִים כָּל בְּנֵי בְרִיתֶֽךָ:",
+      "en": "During the Ten Days of Penitence, add: Inscribe for a good life all the children of Your covenant.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:8",
+      "order": 89
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:9.0",
+      "type": "phrase",
+      "he": "וְכֹל הַחַיִּים יוֹדֽוּךָ סֶּֽלָה וִיהַלְלוּ אֶת־שִׁמְךָ בֶּאֱמֶת הָאֵל יְשׁוּעָתֵֽנוּ וְעֶזְרָתֵֽנוּ סֶֽלָה:",
+      "en": "And all the living shall thank You forever and praise Your Name with sincerity — the Almighty, Who is our deliverance and our help forever.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:10",
+      "order": 90
+    },
+    {
+      "id": "maariv-amidah:thanksgiving:9.1",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַטּוֹב שִׁמְךָ וּלְךָ נָאֶה לְהוֹדוֹת:",
+      "en": "Blessed are You, Adonoy; Your Name is The Beneficent and You it is fitting to praise.",
+      "prayer": "Thanksgiving",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Thanksgiving:10",
+      "order": 91
+    },
+    {
+      "id": "maariv-amidah:peace:0",
+      "type": "phrase",
+      "he": "שָׁלוֹם רָב עַל יִשְׂרָאֵל עַמְּךָ תָּשִׂים לְעוֹלָם כִּי אַתָּה הוּא מֶֽלֶךְ אָדוֹן לְכָל־הַשָּׁלוֹם וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת־עַמְּךָ יִשְׂרָאֵל בְּכָל־עֵת וּבְכָל־שָׁעָה בִּשְׁלוֹמֶֽךָ.",
+      "en": "Bestow abundant peace upon Israel, Your people, forever. For You are King, the Master of all peace. And may it be good in Your sight to bless us and to bless Your people Israel, at all times and at every moment with Your peace.",
+      "prayer": "Peace",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Peace:1",
+      "order": 92
+    },
+    {
+      "id": "maariv-amidah:peace:1",
+      "type": "phrase",
+      "he": "בְּסֵֽפֶר חַיִּים בְּרָכָה וְשָׁלוֹם וּפַרְנָסָה טוֹבָה נִזָּכֵר וְנִכָּתֵב לְפָנֶֽיךָ אֲנַֽחְנוּ וְכָל עַמְּךָ בֵּית יִשְׂרָאֵל לְחַיִּים טוֹבִים וּלְשָׁלוֹם: (בָּרוּךְ אַתָּה יְהֹוָה עֹשֶׂה הַשָּׁלוֹם:)",
+      "en": "During the Ten Days of Penitence continue here: May we be remembered and inscribed before You in the book of life, blessing, peace and abundant maintenance; we and all Your people, the House of Israel, for a good life and peace.",
+      "prayer": "Peace",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Peace:2",
+      "order": 93
+    },
+    {
+      "id": "maariv-amidah:peace:3",
+      "type": "phrase",
+      "he": "בָּרוּךְ אַתָּה יְהֹוָה הַמְבָרֵךְ אֶת־עַמּוֹ יִשְׂרָאֵל בַּשָּׁלוֹם:",
+      "en": "Blessed are You, Adonoy, Who blesses His people Israel with peace.",
+      "prayer": "Peace",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Peace:4",
+      "order": 94
+    },
+    {
+      "id": "maariv-amidah:concluding-passage:0",
+      "type": "phrase",
+      "he": "יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:",
+      "en": "May the words of my mouth and the thoughts of my heart be acceptable before You, Adonoy, my Rock and my Redeemer.",
+      "prayer": "Concluding Passage",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage:1",
+      "order": 95
+    },
+    {
+      "id": "maariv-amidah:concluding-passage:1",
+      "type": "phrase",
+      "he": "אֱלֹהַי נְצוֹר לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה. וְלִמְקַלְלַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה. פְּתַח לִבִּי בְּתוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכֹל הַחוֹשְׁבִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם: עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ. לְמַֽעַן יֵחָלְצוּן יְדִידֶֽיךָ הוֹשִֽׁיעָה יְמִינְךָ וַעֲנֵֽנִי: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:",
+      "en": "My God, guard my tongue from evil and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments. And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.",
+      "prayer": "Concluding Passage",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage:2",
+      "order": 96,
+      "long": true
+    },
+    {
+      "id": "maariv-amidah:concluding-passage:2",
+      "type": "phrase",
+      "he": "עֹשֶׂה ( הַשָּׁלוֹם) שָׁלוֹם בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל וְאִמְרוּ אָמֵן:",
+      "en": "He Who makes peace in His high heavens may He make peace upon us and upon all Israel and say Amein.",
+      "prayer": "Concluding Passage",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage:3",
+      "order": 97
+    },
+    {
+      "id": "maariv-amidah:concluding-passage:3.0",
+      "type": "phrase",
+      "he": "יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁיִּבָּנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵֽינוּ וְתֵן חֶלְקֵֽנוּ בְּתוֹרָתֶֽךָ:",
+      "en": "May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy Temple be rebuilt speedily in our days, and grant us our share in Your Torah.",
+      "prayer": "Concluding Passage",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage:4",
+      "order": 98
+    },
+    {
+      "id": "maariv-amidah:concluding-passage:3.1",
+      "type": "phrase",
+      "he": "וְשָׁם נַעֲבָדְךָ בְּיִרְאָה כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמוֹנִיּוֹת:",
+      "en": "And there we will serve You reverently as in the days of old, and in earlier years.",
+      "prayer": "Concluding Passage",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage:4",
+      "order": 99
+    },
+    {
+      "id": "maariv-amidah:concluding-passage:3.2",
+      "type": "phrase",
+      "he": "וְעָרְבָה לַיהוָֹה מִנְחַת יְהוּדָה וִירוּשָׁלָֽםִ כִּימֵי עוֹלָם וּכְשָׁנִים קַדְמוֹנִיּוֹת:",
+      "en": "And let Adonoy be pleased with the offerings of Judah and Jerusalem as in the days of old and in earlier years.",
+      "prayer": "Concluding Passage",
+      "ref": "Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage:4",
+      "order": 100
+    }
+  ]
+}
