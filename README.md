@@ -42,7 +42,8 @@ Settings → Import deck accepts a file or pasted text:
 
 Service workers (offline mode) need **HTTPS** — `localhost` is the only exception, so a phone needs a real HTTPS URL. Deploy the contents of `dist/` to any free static host:
 
-- **GitHub Pages:** build with the repo name as base path: `VITE_BASE=/<repo>/ npm run build` (in Git Bash on Windows prefix with `MSYS_NO_PATHCONV=1` so the path isn't rewritten). Publish `dist/` (e.g. via a `gh-pages` branch or a Pages workflow). Note: GitHub Pages has no SPA fallback, so open the app from its root URL; deep links to `/deck/...` need `dist/404.html` copied from `index.html`.
+- **GitHub Pages (set up):** `.github/workflows/deploy.yml` tests, builds with the repo name as base path, adds `404.html` for deep links, and publishes on every push to `main`. In the repo: Settings → Pages → Source: **GitHub Actions**. The app is then at `https://<user>.github.io/<repo>/`.
+- **GitHub Pages (manual):** build with the repo name as base path: `VITE_BASE=/<repo>/ npm run build` (in Git Bash on Windows prefix with `MSYS_NO_PATHCONV=1` so the path isn't rewritten). Publish `dist/` (e.g. via a `gh-pages` branch or a Pages workflow). Note: GitHub Pages has no SPA fallback, so open the app from its root URL; deep links to `/deck/...` need `dist/404.html` copied from `index.html`.
 - **Netlify / Cloudflare Pages:** build command `npm run build`, publish directory `dist`; add a rewrite `/* /index.html 200` (Netlify `_redirects`) for deep links. Default base `/` works.
 
 Then on the phone: open the URL in **Safari → Share → Add to Home Screen** and launch from the new icon. Open it online once so the app caches itself; afterwards it works offline. iOS may evict site data for websites that aren't installed after about 7 days without use; Home Screen apps are exempt, but still use Settings → Export backup now and then.
