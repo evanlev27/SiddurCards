@@ -26,6 +26,12 @@ describe('hebrew', () => {
     expect(speechText('יְיָ:')).toBe('אֲדֹנָי:');
     expect(speechText('וַיהוָה אֱלֹהֵינוּ')).toBe('ואֲדֹנָי אֱלֹהֵינוּ');
   });
+  it('speechText joins words split by non-breaking or soft hyphen', () => {
+    expect(speechText('יְ\u2011יָ')).toBe('אֲדֹנָי');
+    expect(speechText('אֱ\u2011לֹהֵינוּ')).toBe('אֱלֹהֵינוּ');
+    expect(speechText('אֱל\u00ADֹהֵינוּ')).toBe('אֱלֹהֵינוּ');
+    expect(speechText('a\u2011b')).toBe('a\u2011b');
+  });
   it('speechText leaves other words', () => {
     expect(speechText('יִשְׂרָאֵל שָׁלוֹם')).toBe('יִשְׂרָאֵל שָׁלוֹם');
   });

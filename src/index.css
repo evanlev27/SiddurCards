@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@theme {
+  --font-hebrew: "Frank Ruhl Libre", "Noto Serif Hebrew", serif;
+  --color-parchment: #faf7f2;
+  --color-navy: #1e3a5f;
+  --color-gold: #c9a227;
+  --color-ink: #1f2937;
+}
+
+body {
+  margin: 0;
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:58:31.838Z",
+  "generatedAt": "2026-12-24T17:04:00.179Z",
   "source": "Sefaria — Siddur Ashkenaz (Metsudah siddur, 1981; English translation by Avrohom Davis)",
   "services": [
     {
@@ -231,7 +231,7 @@
         {
           "id": "berachot-common",
           "title": "Common Blessings",
-          "phraseCount": 5,
+          "phraseCount": 4,
           "vocabCount": 0,
           "prayers": [
             "Blessings Before Eating",

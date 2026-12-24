@@ -150,6 +150,18 @@ export function splitHebrew(he: string): string[] {
     .filter(Boolean);
 }
 
+const unvocalizedToken = (t: string) => /[א-ת]/.test(t) && !hasNiqqud(t);
+
+function hasUnvocalizedRun(he: string): boolean {
+  let run = 0;
+  for (const t of he.split(/\s+/)) {
+    if (unvocalizedToken(t)) {
+      if (++run >= 3) return true;
+    } else if (/[א-ת]/.test(t)) run = 0;
+  }
+  return false;
+}
+
 const wc = (s: string) => s.split(/\s+/).filter(Boolean).length;
 
 const ABBREV_RE = /\b(?:Mr|Mrs|Ms|Dr|St|vs|etc|e\.g|i\.e|Ps|Gen|Ex|Num|Deut|Lev)\.$/;
@@ -236,6 +248,7 @@ interface Stats {
   split: number;
   whole: number;
   droppedRubric: number;
+  droppedMixedRubric: number;
   droppedNoEnglish: number;
 }
 
@@ -289,9 +302,10 @@ async function main() {
   const seed = readSeed();
   if (!seed) console.warn('WARNING: scripts/vocab_seed.json not found; building phrase cards only');
 
-  const stats: Stats = { segments: 0, split: 0, whole: 0, droppedRubric: 0, droppedNoEnglish: 0 };
+  const stats: Stats = { segments: 0, split: 0, whole: 0, droppedRubric: 0, droppedMixedRubric: 0, droppedNoEnglish: 0 };
   const deckFiles: DeckFile[] = [];
   const unresolved: string[] = [];
+  const droppedMixed: string[] = [];
   const splitSamples: { id: string; he: string; en: string }[] = [];
 
   for (const service of SERVICES) {
@@ -319,6 +333,11 @@ async function main() {
           const en = cleanEnglish(data.en[i] ?? '');
           if (!he || !hasNiqqud(he)) {
             stats.droppedRubric++;
+            continue;
+          }
+          if (hasUnvocalizedRun(he)) {
+            stats.droppedMixedRubric++;
+            droppedMixed.push(`${deck.id} ${pr.ref}:${i + 1}`);
             continue;
           }
           if (!en) {
@@ -391,6 +410,9 @@ async function main() {
   writeFileSync(join(OUT_DIR, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');
 
   report(stats, deckFiles, splitSamples);
+  console.log(`
+Dropped mixed-in rubric segments (${droppedMixed.length}):`);
+  droppedMixed.forEach((d) => console.log('  - ' + d));
 }
 
 function deckCfgs(s: { decks: DeckConfig[] }): DeckConfig[] {

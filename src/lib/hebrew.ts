@@ -18,11 +18,13 @@ export function stripCantillation(s: string): string {
 
 const ADONAI = 'אֲדֹנָי';
 const NAME_RE = /^([והבלכמש]{0,2})(יהוה|יי)$/;
+const JOINER_RE = /(?<=[\u0590-\u05FF])[\u2011\u00AD](?=[\u0590-\u05FF])/g;
 const SEPARATOR_RE = /(\s+|\u05BE)/;
 const TRAIL_PUNCT_RE = /[.,:;!?"'()\u05F3\u05F4\u2013\u2014-]+$/;
 
 export function speechText(he: string): string {
   return he
+    .replace(JOINER_RE, '')
     .split(SEPARATOR_RE)
     .map((tok) => {
       if (!tok || SEPARATOR_RE.test(tok)) return tok;
