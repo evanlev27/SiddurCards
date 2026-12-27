@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buildClipList, clipFileName, EN_VOICE, FORBIDDEN_EN, HE_VOICE, type Clip } from '../../scripts/audio_lib';
+import { buildClipList, clipFileName, EN_VOICE, FORBIDDEN_EN, HE_VOICE } from '../../scripts/audio_lib';
 import { isForbiddenWord } from '../lib/hebrew';
 import type { LemmaData, Manifest } from './types';
 
@@ -11,7 +11,9 @@ const lemmas = JSON.parse(readFileSync(join(__dirname, 'lemmas.json'), 'utf8')) 
 const cards = lemmas.map((l, i) => ({ id: manifest.lemmaIds[i], he: l.he, en: l.en }));
 const decks = [{ cards }];
 const index = JSON.parse(readFileSync(join(__dirname, 'audio.json'), 'utf8')) as Record<string, { he?: string; en?: string }>;
-const clips = JSON.parse(readFileSync(join(ROOT, 'scripts/audio/clips.json'), 'utf8')) as Clip[];
+// the same list `npm run audio:list` writes to the (git-ignored) scripts/audio/clips.json
+const fresh = buildClipList(decks);
+const clips = fresh.clips;
 
 describe('clip naming', () => {
   it('is deterministic, 16 hex + .mp3, and depends on voice and text', () => {
@@ -33,11 +35,11 @@ describe('audio index', () => {
     expect(index['preview-en']?.en).toBeTruthy();
   });
 
-  it('is in sync with the decks and clips.json (re-run npm run audio:list if this fails)', () => {
-    const fresh = buildClipList(decks);
+  it('is in sync with the decks (re-run npm run audio:list if this fails)', () => {
     expect(fresh.problems).toEqual([]);
     expect(fresh.index).toEqual(index);
-    expect(new Set(fresh.clips.map((c) => c.file))).toEqual(new Set(clips.map((c) => c.file)));
+    expect(clips.length).toBeGreaterThan(4000);
+    expect(new Set(clips.map((c) => c.file)).size).toBe(clips.length);
   });
 
   it('has no forbidden text in any clip', () => {
