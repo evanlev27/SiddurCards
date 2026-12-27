@@ -1,9 +1,10 @@
 import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react';
 import type { StudyCard } from '../data';
 import type { Settings } from '../db/db';
-import { speak } from '../lib/tts';
+import { speak, speakOpts } from '../lib/tts';
 import { wordKey } from '../lib/words';
 import type { Rating } from '../lib/sm2';
+import { useAudioIndex } from '../hooks';
 import { HebrewContext, HebrewText, MixedText } from './HebrewText';
 
 interface Props {
@@ -19,7 +20,7 @@ const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 const heSize = (n: number) => (n <= 4 ? 'text-5xl' : n <= 12 ? 'text-3xl' : 'text-2xl');
 const enSize = (n: number) => (n <= 4 ? 'text-3xl' : n <= 12 ? 'text-2xl' : 'text-xl');
 
-function Speaker({ lang, text, settings, enabled }: { lang: 'he' | 'en'; text: string; settings: Settings; enabled: boolean }) {
+function Speaker({ lang, text, settings, enabled, clip }: { lang: 'he' | 'en'; text: string; settings: Settings; enabled: boolean; clip?: string }) {
   const { tts } = settings;
   return (
     <button
@@ -28,7 +29,7 @@ function Speaker({ lang, text, settings, enabled }: { lang: 'he' | 'en'; text: s
       disabled={!enabled}
       title={enabled ? `Speak ${lang === 'he' ? 'Hebrew' : 'English'}` : `No ${lang === 'he' ? 'Hebrew' : 'English'} voice available`}
       aria-label={`Speak ${lang === 'he' ? 'Hebrew' : 'English'}`}
-      onClick={() => speak(text, lang, { voiceURI: lang === 'he' ? tts.heVoiceURI : tts.enVoiceURI, rate: tts.rate, pitch: tts.pitch })}
+      onClick={() => speak(text, lang, speakOpts(tts, lang, clip))}
       className="mx-auto mt-1 flex min-h-10 items-center gap-1 rounded-full border border-navy/20 px-3 text-xs font-semibold text-navy disabled:opacity-30"
     >
       <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -42,6 +43,8 @@ function Speaker({ lang, text, settings, enabled }: { lang: 'he' | 'en'; text: s
 
 export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: Props) {
   const heFirst = settings.direction === 'he-en';
+  const clips = useAudioIndex()?.[card.id];
+  const canSpeak = (lang: 'he' | 'en') => (settings.tts.source === 'recorded' && !!clips?.[lang]) || voices[lang];
   const scroller = useRef<HTMLDivElement>(null);
   const [scrollable, setScrollable] = useState(false);
   const [dx, setDx] = useState(0);
@@ -81,7 +84,7 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
   const he = (cls = '') => (
     <div className="text-center">
       <HebrewText text={card.he} showNiqqud={settings.showNiqqud} className={`${heSize(words(card.he))} text-center ${cls}`} />
-      <Speaker lang="he" text={card.he} settings={settings} enabled={voices.he} />
+      <Speaker lang="he" text={card.he} settings={settings} enabled={canSpeak('he')} clip={clips?.he} />
     </div>
   );
   const en = (cls = '') => (
@@ -89,7 +92,7 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
       <p lang="en" className={`${enSize(words(card.en))} [overflow-wrap:anywhere] ${cls}`}>
         {card.en}
       </p>
-      <Speaker lang="en" text={card.en} settings={settings} enabled={voices.en} />
+      <Speaker lang="en" text={card.en} settings={settings} enabled={canSpeak('en')} clip={clips?.en} />
     </div>
   );
 

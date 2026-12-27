@@ -10,6 +10,8 @@
     "test": "vitest run",
     "build:data": "tsx scripts/build_siddur_decks.ts",
     "words:worklist": "tsx scripts/build_siddur_decks.ts --worklist",
+    "audio:list": "tsx scripts/build_audio_list.ts",
+    "audio:build": "npm run audio:list && scripts\\.venv\\Scripts\\python scripts/build_audio.py",
     "generate-pwa-assets": "pwa-assets-generator",
     "smoke": "tsx scripts/smoke.e2e.ts"
   },

@@ -6,7 +6,7 @@ import { SiddurDB, db, setDb } from './db';
 import {
   deleteCustomDeck,
   exportBackup,
-  getMetDays,
+  getKeptDays,
   getProgressMap,
   getSettings,
   getTodayStat,
@@ -67,7 +67,7 @@ describe('recordReview', () => {
     db.close();
     setDb(new SiddurDB());
     expect((await getProgressMap()).get('c1')?.due).toBe(addDays(TODAY, 1));
-    expect(currentStreak(await getMetDays(), TODAY)).toBe(1);
+    expect(currentStreak(await getKeptDays(), TODAY)).toBe(1);
   });
 });
 
@@ -83,7 +83,7 @@ describe('backup', () => {
     await importBackup(backup);
     expect(await db.progress.count()).toBe(2);
     expect(await db.reviewLog.count()).toBe(2);
-    expect(await getMetDays()).toEqual([TODAY]);
+    expect(await getKeptDays()).toEqual([TODAY]);
     expect((await getSettings()).dailyGoal).toBe(2);
     expect(await db.customCards.where('deckId').equals(deckId).count()).toBe(1);
   });

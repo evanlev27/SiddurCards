@@ -10,6 +10,12 @@ export interface CardProgress {
   lapses: number;
   due: DayKey;
   lastReviewed: number | null;
+  /** removed from the user's list; never queued or counted */
+  suspended?: boolean;
+  /** manually added to the user's list */
+  added?: boolean;
+  /** knowledge level chosen by the user; cleared by the next real review */
+  override?: 1 | 2 | 3 | 4;
 }
 
 const MIN_EF = 1.3;

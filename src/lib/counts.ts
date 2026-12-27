@@ -16,15 +16,18 @@ export function deckMode(cards: { type: 'phrase' | 'vocab' }[], saved?: DeckMode
 
 export const inMode = (c: { type: 'phrase' | 'vocab' }, mode: DeckMode) => mode === 'both' || c.type === mode;
 
-export function countCards(cards: QueueCard[], progress: Map<string, { due: DayKey }>, today: DayKey): Counts {
+export function countCards(cards: QueueCard[], progress: Map<string, { due: DayKey; suspended?: boolean }>, today: DayKey): Counts {
   let due = 0;
   let fresh = 0;
+  let total = 0;
   for (const c of cards) {
     const p = progress.get(c.id);
+    if (p?.suspended) continue;
+    total++;
     if (!p) fresh++;
     else if (p.due <= today) due++;
   }
-  return { due, fresh, total: cards.length };
+  return { due, fresh, total };
 }
 
 /** Cards a normal session would contain given the remaining new-card allowance. */

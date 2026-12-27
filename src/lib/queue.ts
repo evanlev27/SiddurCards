@@ -11,7 +11,7 @@ export interface QueueCard {
 
 export function selectStudyCards(
   cards: QueueCard[],
-  progress: Map<string, { due: DayKey }>,
+  progress: Map<string, { due: DayKey; suspended?: boolean }>,
   today: DayKey,
   opts: { newLimit: number; mode: 'phrase' | 'vocab' | 'both' },
 ): string[] {
@@ -20,6 +20,7 @@ export function selectStudyCards(
   let newCount = 0;
   for (const c of eligible) {
     const p = progress.get(c.id);
+    if (p?.suspended) continue;
     if (p) {
       if (p.due <= today) picked.add(c.id);
     } else if (newCount < opts.newLimit) {

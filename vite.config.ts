@@ -42,6 +42,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,json,woff2,woff,png,svg,ico}'],
+        globIgnores: ['audio/**'],
         navigateFallback: 'index.html',
       },
     }),

@@ -39,6 +39,7 @@ export default function DeckPage() {
   const status = (id: string) => {
     const p = progress.get(id);
     if (!p) return <Badge>new</Badge>;
+    if (p.suspended) return <Badge tone="gray">removed</Badge>;
     const d = diffDays(today, p.due);
     return d <= 0 ? <Badge tone="gold">due today</Badge> : <Badge tone="gray">due in {d}d</Badge>;
   };

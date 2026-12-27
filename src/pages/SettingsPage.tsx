@@ -218,6 +218,9 @@ export default function SettingsPage() {
               options={[{ value: 'siddur', label: 'Siddur' }, { value: 'shuffle', label: 'Shuffle' }]}
             />
           </Row>
+          <Row label="Shabbat rest day" hint="Saturdays never break my streak">
+            <Toggle label="Shabbat rest day" checked={s.shabbatRest} onChange={(v) => void updateSettings({ shabbatRest: v })} />
+          </Row>
           <Row label="Show niqqud"><Toggle label="Show niqqud" checked={s.showNiqqud} onChange={(v) => void updateSettings({ showNiqqud: v })} /></Row>
           <Row label="Default direction">
             <Segmented<'he-en' | 'en-he'>

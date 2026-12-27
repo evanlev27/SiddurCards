@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import type { Card } from '../data/types';
 import { dayKey } from '../lib/dates';
+import { applyOverride, clearOverride, type SetLevel } from '../lib/knowledge';
 import { newProgress, review, type CardProgress, type Rating } from '../lib/sm2';
 import { applyReview } from '../lib/streak';
 import { DEFAULT_SETTINGS, db, type CustomCard, type DayStat, type Settings } from './db';
@@ -43,7 +44,7 @@ export async function recordReview(cardId: string, rating: Rating, now = new Dat
   const today = dayKey(now);
   return db.transaction('rw', [db.progress, db.reviewLog, db.dailyStats, db.settings], async () => {
     const prev = await db.progress.get(cardId);
-    const next = review(prev ?? newProgress(cardId, today), rating, today, now.getTime());
+    const { override: _override, ...next } = review(prev ?? newProgress(cardId, today), rating, today, now.getTime());
     await db.progress.put(next);
     await db.reviewLog.add({ cardId, rating, ts: now.getTime(), dayKey: today });
     const { dailyGoal } = await getSettings();
@@ -58,8 +59,13 @@ export async function getProgressMap(): Promise<Map<string, CardProgress>> {
   return new Map((await db.progress.toArray()).map((p) => [p.cardId, p]));
 }
 
-export async function getMetDays(): Promise<string[]> {
-  return (await db.dailyStats.toArray()).filter((s) => s.goalMet).map((s) => s.dayKey);
+/** Days that count toward the streak: goal met or excused by the user. */
+export async function getKeptDays(): Promise<string[]> {
+  return (await db.dailyStats.toArray()).filter((s) => s.goalMet || s.excused).map((s) => s.dayKey);
+}
+
+export async function getExcusedDays(): Promise<string[]> {
+  return (await db.dailyStats.toArray()).filter((s) => s.excused).map((s) => s.dayKey);
 }
 
 export async function getTodayStat(now = new Date()): Promise<DayStat | undefined> {
@@ -127,6 +133,87 @@ export async function deleteCustomDeck(id: string): Promise<void> {
 
 export function toDeckCards(rows: CustomCard[]): Card[] {
   return rows
-    .map((r): Card => ({ id: r.id, type: r.type, he: r.he, en: r.en, prayer: r.prayer, order: r.order }))
+    .map((r): Card => ({ id: r.id, type: r.type, he: r.he, en: r.en, prayer: r.prayer, order: r.order, ...(r.notes ? { notes: r.notes } : {}) }))
     .sort((a, b) => a.order - b.order);
+}
+
+// ---------- My Words ----------
+
+export const MY_WORDS_DECK = 'my-words';
+
+const today = (now = new Date()) => dayKey(now);
+
+export async function setKnowledge(cardId: string, lvl: SetLevel, now = new Date()): Promise<void> {
+  await db.transaction('rw', db.progress, async () => {
+    await db.progress.put(applyOverride(await db.progress.get(cardId), cardId, lvl, today(now), now.getTime()));
+  });
+}
+
+export async function clearKnowledge(cardId: string): Promise<void> {
+  await db.transaction('rw', db.progress, async () => {
+    const p = await db.progress.get(cardId);
+    if (p) await db.progress.put(clearOverride(p));
+  });
+}
+
+export async function removeWord(cardId: string, now = new Date()): Promise<void> {
+  await db.transaction('rw', db.progress, async () => {
+    const p = (await db.progress.get(cardId)) ?? newProgress(cardId, today(now));
+    await db.progress.put({ ...p, suspended: true });
+  });
+}
+
+/** Puts a removed word back; a word that was never studied or added simply returns to "All words". */
+export async function restoreWord(cardId: string): Promise<void> {
+  await db.transaction('rw', db.progress, async () => {
+    const p = await db.progress.get(cardId);
+    if (!p) return;
+    const { suspended: _suspended, ...rest } = p;
+    if (rest.lastReviewed === null && !rest.added && !rest.override) await db.progress.delete(cardId);
+    else await db.progress.put(rest);
+  });
+}
+
+export async function addWord(cardId: string, now = new Date()): Promise<void> {
+  await db.transaction('rw', db.progress, async () => {
+    const p = (await db.progress.get(cardId)) ?? newProgress(cardId, today(now));
+    const { suspended: _suspended, ...rest } = p;
+    await db.progress.put({ ...rest, added: true });
+  });
+}
+
+export async function addCustomWord(word: { he: string; en: string; notes?: string }, now = new Date()): Promise<string> {
+  const he = word.he.trim();
+  const en = word.en.trim();
+  if (!/[א-ת]/.test(he)) throw new Error('Enter the Hebrew word (with Hebrew letters).');
+  if (!en) throw new Error('Enter the English meaning.');
+  const notes = word.notes?.trim();
+  return db.transaction('rw', [db.customDecks, db.customCards, db.progress], async () => {
+    if (!(await db.customDecks.get(MY_WORDS_DECK))) await db.customDecks.add({ id: MY_WORDS_DECK, title: 'My Words', createdAt: now.getTime() });
+    const existing = await db.customCards.where('deckId').equals(MY_WORDS_DECK).toArray();
+    const id = `c:${MY_WORDS_DECK}:${now.getTime().toString(36)}${Math.random().toString(36).slice(2, 5)}`;
+    const order = existing.reduce((m, c) => Math.max(m, c.order + 1), 0);
+    await db.customCards.add({ id, type: 'vocab', he, en, prayer: 'My Words', order, deckId: MY_WORDS_DECK, ...(notes ? { notes } : {}) });
+    await db.progress.put({ ...newProgress(id, today(now)), added: true });
+    return id;
+  });
+}
+
+export async function deleteCustomWord(cardId: string): Promise<void> {
+  await db.transaction('rw', [db.customDecks, db.customCards, db.progress], async () => {
+    const card = await db.customCards.get(cardId);
+    await db.customCards.delete(cardId);
+    await db.progress.delete(cardId);
+    if (card && !(await db.customCards.where('deckId').equals(card.deckId).count())) await db.customDecks.delete(card.deckId);
+  });
+}
+
+/** Marks a past day as kept (or removes the mark). Today and future days are not allowed. */
+export async function setDayExcused(day: string, excused: boolean, now = new Date()): Promise<void> {
+  if (day >= today(now)) throw new Error('Only past days can be excused.');
+  await db.transaction('rw', db.dailyStats, async () => {
+    const stat = (await db.dailyStats.get(day)) ?? { dayKey: day, reviews: 0, goalMet: false };
+    if (!excused && !stat.reviews && !stat.goalMet) await db.dailyStats.delete(day);
+    else await db.dailyStats.put({ ...stat, excused });
+  });
 }

@@ -1,11 +1,13 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
+import { loadAudioIndex, type AudioIndex } from './data/audio';
 import { buildCatalog, collectCards, loadAllDecks, type Catalog } from './data';
 import type { DeckFile } from './data/types';
 import { db } from './db/db';
-import { getMetDays, getProgressMap, getTodayStat, toDeckCards, useSettings } from './db/repo';
+import { getExcusedDays, getKeptDays, getProgressMap, getTodayStat, toDeckCards, useSettings } from './db/repo';
 import { countCards, studyCount, type Counts } from './lib/counts';
 import { dayKey } from './lib/dates';
+import { currentStreak, isSaturday, longestStreak, type StreakOpts } from './lib/streak';
 import type { CardProgress } from './lib/sm2';
 import { ttsSupported, voiceLang } from './lib/tts';
 
@@ -26,7 +28,19 @@ export function useCatalog(): Catalog | null {
 const EMPTY = new Map<string, CardProgress>();
 
 export const useProgress = (): Map<string, CardProgress> => useLiveQuery(getProgressMap, [], EMPTY);
-export const useMetDays = (): string[] => useLiveQuery(getMetDays, [], []);
+const NO_DAYS: string[] = [];
+export const useKeptDays = (): string[] => useLiveQuery(getKeptDays, [], NO_DAYS);
+export const useExcusedDays = (): string[] => useLiveQuery(getExcusedDays, [], NO_DAYS);
+
+/** Streak numbers and calendar options for the current settings (Shabbat rest, excused days). */
+export function useStreak() {
+  const { shabbatRest } = useSettings();
+  const kept = useKeptDays();
+  const excused = useExcusedDays();
+  const today = dayKey();
+  const opts = useMemo<StreakOpts>(() => ({ rest: shabbatRest ? isSaturday : undefined, excused }), [shabbatRest, excused]);
+  return { kept, excused, opts, today, current: currentStreak(kept, today, opts), longest: longestStreak(kept, opts) };
+}
 export const useTodayStat = () => useLiveQuery(() => getTodayStat(), []);
 
 export function useNewLeft(): number {
@@ -68,6 +82,18 @@ export function useVoices(): { voices: SpeechSynthesisVoice[]; refresh: () => vo
     };
   }, []);
   return { voices, refresh: () => setVoices(read()) };
+}
+
+export function useAudioIndex(): AudioIndex | null {
+  const [idx, setIdx] = useState<AudioIndex | null>(null);
+  useEffect(() => {
+    let live = true;
+    void loadAudioIndex().then((i) => live && setIdx(i));
+    return () => {
+      live = false;
+    };
+  }, []);
+  return idx;
 }
 
 export function useVoiceAvailability(): { he: boolean; en: boolean } {

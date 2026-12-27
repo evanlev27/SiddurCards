@@ -11,38 +11,26 @@ Features:
 - Text-to-speech via the browser's `speechSynthesis`, with a voice picker (see below).
 - A daily streak with a 7-day strip, JSON backup/restore, and import of your own Quizlet decks (these stay phrase/word pairs).
 
-## Speech voices (Settings → Speech)
+## Speech (Settings → Speech)
 
-The English voice defaults to **Samantha** when the device has it (otherwise the best-ranked English voice). The voice lists show every voice the browser exposes, tagged Premium / Enhanced / Siri / Compact / Default (and "online" for network voices), best first. "Automatic" picks the top-ranked voice for the language. "Show voices for all languages" lists every voice grouped by language, in case one is mislabeled. You can also set rate and pitch, preview each voice, tap **Refresh voices**, and open **Voice details** to see the Hebrew voices (name, language, URI, local/online).
+**Recorded (default).** Every built-in card has a pre-recorded Hebrew and English clip (Microsoft Edge neural voices: Hebrew *Hila*, English *Aria*), played through an HTML audio element. Unlike the browser's speech synthesis, audio playback is **not muted by the iPhone ringer switch**. Clips are fetched on first use and kept in the browser's Cache Storage (`audio-clips-v1`); "Download audio for offline" in Settings pre-fetches all of them (resumable). Imported decks have no clips and fall back to device voices. The speed slider applies as playback rate.
 
-Apple usually does not expose Siri voices to Safari or installed web apps, so they typically won't appear. Enhanced/Premium voices you download (iPhone Settings → Accessibility → Spoken Content → Voices → Hebrew) do; fully close SiddurCards and reopen it, then tap Refresh voices.
+**iPhone/device voices (optional).** Uses `speechSynthesis` and is silenced by the ringer switch. The voice lists show every voice the browser exposes, tagged Premium / Enhanced / Siri / Compact / Default, best first; the English voice defaults to **Samantha** when available. You can also set pitch, preview, **Refresh voices**, and open **Voice details**. Apple usually does not expose Siri voices to Safari or installed web apps; downloaded Enhanced/Premium voices (iPhone Settings → Accessibility → Spoken Content → Voices → Hebrew) do appear after you fully close and reopen SiddurCards.
 
-## Prerequisites
+Names of God are never spoken in either mode: clips are generated from text that already substitutes הַשֵּׁם/Elokim/Kel/Kah/Shakai, and the generator fails if forbidden text remains.
 
-- Node.js LTS (the app uses Vite 8, React 19, Tailwind v4, TypeScript).
-- **This machine:** Node is at `C:\Users\e489555\tools\node` (not on PATH). In Git Bash: `export PATH="/c/Users/e489555/tools/node:$PATH"`. Behind the corporate proxy npm/Node need the Windows certificate store: `export NODE_USE_SYSTEM_CA=1` (required for `npm install`, `npm run build:data`, and Playwright browser downloads).
+### Regenerating the audio clips
 
-## Commands
+The clips (`public/audio/**`, ~4000 small MP3s) and `src/data/audio.json` (card id → clip file names) are committed. They only need regenerating when card text changes.
 
 ```bash
-npm install
-npm run dev                 # dev server
-npm test                    # vitest (TZ forced to America/New_York)
-npm run build               # tsc -b && vite build -> dist/
-npm run preview             # serve dist/ locally
-npm run smoke               # headless e2e at 390px (run `npm run build` first)
-npm run build:data          # regenerate src/data/** from Sefaria (data is committed; only needed to refresh)
-npm run generate-pwa-assets # regenerate public/icons/* from public/icons/logo.svg
+# one-time: Python venv with the generator dependencies
+python -m venv scripts/.venv
+scripts\.venv\Scripts\pip install -r scripts/requirements.txt   # edge-tts 7.4.2 + truststore
+npm run audio:build      # writes scripts/audio/clips.json + src/data/audio.json, then generates only the missing MP3s
 ```
 
-`npm run smoke` starts and stops `vite preview` itself. It tries Microsoft Edge first and falls back to Playwright's bundled headless Chromium (`npx playwright-core install chromium-headless-shell`); on managed machines Edge may refuse remote debugging by policy.
-
-## Editing the decks
-
-- `scripts/deck_config.ts` lists services, decks and prayers (Sefaria refs, labels, slugs). Deck ids are used by the UI and by the vocab seed.
-- Decks are built by extracting every vocalized word from the Sefaria Hebrew text (`src/lib/words.ts`: tokenized on whitespace and maqaf, normalized with `wordKey` so dagesh/meteg variants merge). Each surface form is mapped to a **lemma** in `scripts/lemmas/lemma_map.tsv` (`form<TAB>lemma`; `-` excludes the form, used for divine names and junk). Lemmas are defined in `scripts/lemmas/lemmas.tsv` (`lemma<TAB>pos<TAB>en<TAB>root<TAB>notes`; pos is v, n, a, p, r, pn, num or x; a lemma may end with `#tag` to separate homographs, and the displayed Hebrew is the text before `#`). Card id is `l:<wordKey(lemma)>[#tag]`; the legacy `w:`/`v:` ids of its forms are stored in `aliases` for progress migration.
-- `build:data` is strict: it fails on an unmapped corpus form, a mapped lemma missing from `lemmas.tsv`, an empty gloss, an invalid pos, or any card that shows a Name of God.
-- **Adding or fixing words:** add the surface form to `scripts/lemmas/lemma_map.tsv` and, if the lemma is new, a row to `scripts/lemmas/lemmas.tsv`; then run `npm run build:data` (Sefaria responses are cached in `scripts/.cache/`) and commit `src/data/`. `npm run words:worklist` still lists corpus forms with their context to help with this (old per-form glosses live in `scripts/glosses/`).
+`npm run audio:list` runs only the list step. File names are `the first 16 hex of sha1(voice + newline + text)`, so unchanged text keeps its file and orphaned MP3s are deleted. The generator talks to Microsoft's unofficial Read-Aloud endpoint (about 4 concurrent requests, retries with backoff), uses `truststore` so it works behind a TLS-inspecting proxy, and takes about an hour for a full run. Note: `edge-tts` 6.1.12 is rejected by the service (HTTP 403); 7.4.2 works.
 
 ## Importing your own cards
 

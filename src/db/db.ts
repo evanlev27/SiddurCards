@@ -13,7 +13,7 @@ export interface ReviewLogEntry {
   dayKey: string;
 }
 
-export type DayStat = DailyStat & { newCards?: number };
+export type DayStat = DailyStat & { newCards?: number; excused?: boolean };
 export type { DeckMode };
 
 export interface Settings {
@@ -23,7 +23,8 @@ export interface Settings {
   showNiqqud: boolean;
   direction: 'he-en' | 'en-he';
   deckModes: Record<string, DeckMode>;
-  tts: { heVoiceURI: string | null; enVoiceURI: string | null; rate: number; pitch: number; autoPlay: boolean; playWhenMuted: boolean };
+  shabbatRest: boolean;
+  tts: { heVoiceURI: string | null; enVoiceURI: string | null; rate: number; pitch: number; autoPlay: boolean; source: 'recorded' | 'device' };
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -33,7 +34,8 @@ export const DEFAULT_SETTINGS: Settings = {
   showNiqqud: true,
   direction: 'he-en',
   deckModes: {},
-  tts: { heVoiceURI: null, enVoiceURI: null, rate: 0.9, pitch: 1, autoPlay: false, playWhenMuted: true },
+  shabbatRest: true,
+  tts: { heVoiceURI: null, enVoiceURI: null, rate: 0.9, pitch: 1, autoPlay: false, source: 'recorded' },
 };
 
 export interface CustomDeck {

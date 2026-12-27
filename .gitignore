@@ -4,3 +4,4 @@ dev-dist
 scripts/.cache
 e2e-artifacts
 *.local
+scripts/.venv

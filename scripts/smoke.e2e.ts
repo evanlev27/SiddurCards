@@ -94,6 +94,22 @@ const idbCount = (page: Page, store: string) =>
     store,
   );
 
+const idbPut = (page: Page, store: string, value: Record<string, unknown>) =>
+  page.evaluate(
+    ([s, v]) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('siddurcards');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const tx = open.result.transaction(s as string, 'readwrite');
+          tx.objectStore(s as string).put(v);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    [store, value] as const,
+  );
+
 const idbGet = (page: Page, store: string, key: string) =>
   page.evaluate(
     ([s, k]) =>
@@ -118,9 +134,16 @@ async function run() {
   });
   const context = await browser.newContext({ viewport: { width: W, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
   await context.addInitScript('window.__name = (f) => f;');
+  await context.addInitScript(`
+    window.__plays = [];
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () { window.__plays.push(this.src.slice(0, 5)); return play.apply(this, arguments); };
+  `);
   const page = await context.newPage();
   const pageErrors: string[] = [];
   page.on('pageerror', (e) => pageErrors.push(e.message));
+  const consoleErrors: string[] = [];
+  page.on('console', (m) => m.type() === 'error' && consoleErrors.push(m.text()));
 
   try {
     // 1. home
@@ -184,6 +207,11 @@ async function run() {
     await page.goto(`${URL_BASE}/study/shacharit-shema?all=1`);
     await page.getByTestId('card-face').waitFor();
     await checkLayout(page, '04-word-front');
+    check('Hebrew speaker is enabled in recorded mode', await page.getByTestId('speak-he').isEnabled());
+    await page.getByTestId('speak-he').click();
+    await page.waitForFunction(() => (window as unknown as { __plays: string[] }).__plays.includes('blob:'), undefined, { timeout: 10000 }).catch(() => {});
+    const plays = await page.evaluate(() => (window as unknown as { __plays: string[] }).__plays);
+    check('speaker plays a recorded clip through a blob URL', plays.includes('blob:'), plays.join(','));
     await page.getByTestId('flip').click();
     await page.getByTestId('ctx-block').waitFor();
     check('context block shows the highlighted word', ((await page.getByTestId('ctx-word').textContent()) ?? '').length > 0);
@@ -238,10 +266,14 @@ async function run() {
     await page.getByText('Reset progress').first().waitFor();
     await page.locator('textarea').fill('שָׁלוֹם\tpeace\nמֶלֶךְ\tking');
     await page.getByTestId('import-preview').waitFor();
+    check('recorded source is the default', (await page.getByTestId('source-recorded').getAttribute('aria-pressed')) === 'true');
+    check('offline audio status renders', /clips cached/.test((await page.getByTestId('clip-status').textContent()) ?? ''));
+    await page.getByTestId('clip-status').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: join(ART, '06-speech-recorded.png') });
+    await page.getByTestId('source-device').click();
     const status = (await page.getByTestId('voice-status').textContent()) ?? '';
     check('speech status line renders', /voices|not supported/.test(status), status);
     check('build id shown in Settings', /Version \S+ · \d{4}-\d{2}-\d{2}/.test((await page.getByTestId('build-id').textContent()) ?? ''));
-    check('ringer-off speech toggle present', (await page.getByRole('switch', { name: 'Play speech when the ringer is off' }).getAttribute('aria-checked')) === 'true');
     const allVoices = page.getByTestId('all-voices');
     await allVoices.check();
     await allVoices.uncheck();
@@ -261,8 +293,115 @@ async function run() {
     await checkLayout(page, '07-en-he-flipped');
     await page.getByTestId('toggle-direction').click();
 
+    // 7b. My Words
+    const studyAllCount = async () => {
+      await page.goto(`${URL_BASE}/`);
+      const read = async () => Number(/\((\d+)\)/.exec((await page.getByText(/Study all due \(\d+\)/).textContent()) ?? '')?.[1]);
+      let last = await read();
+      for (let i = 0; i < 10; i++) {
+        await page.waitForTimeout(300);
+        const now = await read();
+        if (now === last) return now;
+        last = now;
+      }
+      return last;
+    };
+    await page.goto(`${URL_BASE}/words`);
+    await page.getByTestId('word-search').waitFor();
+    await checkLayout(page, '07-words-list');
+    await page.getByTestId('tab-all').click();
+    await page.getByTestId('word-search').fill('שָׁלוֹם');
+    await page.getByTestId('word-row').first().waitFor();
+    const found = (await page.getByTestId('word-row').first().locator('[lang="he"]').first().textContent()) ?? '';
+    check('Hebrew search is niqqud-insensitive and finds the lemma', found.replace(/[\u0591-\u05C7]/g, '').includes('שלום'), found);
+    await page.getByTestId('word-search').fill('peace');
+    check('English search finds words', (await page.getByTestId('word-row').count()) > 0);
+    await page.getByTestId('word-search').fill('שלום');
+    check('plain Hebrew (no niqqud) finds the same word', (await page.getByTestId('word-row').count()) > 0);
+
+    const row = page.getByTestId('word-row').first();
+    const shalomId = (await row.getAttribute('data-card-id'))!;
+    await row.click();
+    await page.getByTestId('word-sheet').waitFor();
+    await checkLayout(page, '07-words-sheet');
+    await page.getByTestId('level-3').click();
+    await page.waitForFunction(() => document.querySelector('[data-testid="sheet-level"]')?.textContent === 'Known');
+    check('sheet shows Known and "set by you"', ((await page.getByTestId('word-sheet').textContent()) ?? '').includes('set by you'));
+    await page.getByRole('button', { name: 'Close' }).click();
+    const rowText = (await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).textContent()) ?? '';
+    check('row shows Known and "set by you"', rowText.includes('Known') && rowText.includes('set by you'), rowText);
+    await page.getByTestId('tab-mine').click();
+    check('overridden word is in My list', (await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).count()) === 1);
+    await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).click();
+    await page.getByTestId('remove-word').click();
+    await page.waitForFunction((id) => !document.querySelector(`[data-testid="word-row"][data-card-id="${id}"]`), shalomId);
+    check('removed word leaves My list', (await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).count()) === 0);
+    await page.getByTestId('tab-removed').click();
+    await page.getByTestId('word-search').fill('');
+    check('removed word is under Removed', (await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).count()) === 1);
+    await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).click();
+    await page.getByTestId('restore-word').click();
+    await page.getByRole('button', { name: 'Close' }).click();
+    check('restored word leaves Removed', (await page.locator(`[data-testid="word-row"][data-card-id="${shalomId}"]`).count()) === 0);
+
+    const dueBefore = await studyAllCount();
+    await page.goto(`${URL_BASE}/words`);
+    await page.getByTestId('add-word-toggle').click();
+    await page.getByTestId('add-save').click();
+    check('add form validates Hebrew', ((await page.getByRole('alert').textContent()) ?? '').includes('Hebrew'));
+    await checkLayout(page, '07-words-add-form');
+    await page.getByTestId('add-he').fill('חָבֵר');
+    await page.getByTestId('add-en').fill('friend');
+    await page.getByTestId('add-save').click();
+    await page.getByTestId('word-search').fill('friend');
+    const customRow = page.locator('[data-testid="word-row"][data-card-id^="c:my-words:"]');
+    await customRow.first().waitFor();
+    check('custom word appears in My list', ((await customRow.first().textContent()) ?? '').includes('friend'));
+    const customId = (await customRow.first().getAttribute('data-card-id'))!;
+    const dueWithWord = await studyAllCount();
+    check(`custom word is due in Study (${dueBefore} -> ${dueWithWord})`, dueWithWord === dueBefore + 1);
+    await page.goto(`${URL_BASE}/study/my-words`);
+    await page.getByTestId('card-face').waitFor();
+    check('Study serves the custom word', (await sessionState(page)).current === customId);
+    await page.goto(`${URL_BASE}/words`);
+    await page.getByTestId('word-search').fill('friend');
+    await page.locator('[data-testid="word-row"][data-card-id^="c:my-words:"]').first().click();
+    await page.getByTestId('remove-word').click();
+    await page.waitForFunction(() => !document.querySelector('[data-testid="word-row"][data-card-id^="c:my-words:"]'));
+    const dueAfter = await studyAllCount();
+    check(`removing a due word lowers the due count (${dueWithWord} -> ${dueAfter})`, dueAfter === dueBefore);
+
+    // 7c. Shabbat-aware streak with a fixed clock (Sunday 2026-06-07)
+    const ctx2 = await browser.newContext({ viewport: { width: W, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
+    await ctx2.addInitScript('window.__name = (f) => f;');
+    await ctx2.clock.setFixedTime(new Date(2026, 5, 7, 12, 0));
+    const pg2 = await ctx2.newPage();
+    pg2.on('dialog', (d) => void d.accept());
+    await pg2.goto(`${URL_BASE}/`);
+    await pg2.getByTestId('streak-count').waitFor();
+    for (const day of ['2026-06-05', '2026-06-07']) await idbPut(pg2, 'dailyStats', { dayKey: day, reviews: 10, goalMet: true });
+    await pg2.reload();
+    await pg2.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '2');
+    check('Fri + Sun kept with Shabbat missing gives a streak of 2', (await pg2.getByTestId('streak-count').textContent()) === '2');
+    const states = await pg2.getByTestId('streak-day').evaluateAll((els) => els.map((e) => e.getAttribute('data-state')));
+    check('strip marks Saturday as rest', states[5] === 'rest' && states[4] === 'met' && states[6] === 'met', states.join(','));
+    check('strip labels Shabbat', ((await pg2.locator('ol').first().textContent()) ?? '').includes('Shabbat'));
+    await checkLayout(pg2, '07-streak-shabbat');
+    await pg2.getByTestId('streak-day').nth(3).click();
+    await pg2.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '3');
+    check('counting a missed weekday raises the streak to 3', (await pg2.getByTestId('streak-count').textContent()) === '3');
+    check('excused day is marked', (await pg2.getByTestId('streak-day').nth(3).getAttribute('data-state')) === 'excused');
+    await pg2.goto(`${URL_BASE}/settings`);
+    const shabbatSwitch = pg2.getByRole('switch', { name: 'Shabbat rest day' });
+    await shabbatSwitch.click();
+    await pg2.waitForFunction(() => document.querySelector('[role="switch"][aria-label="Shabbat rest day"]')?.getAttribute('aria-checked') === 'false');
+    await pg2.goto(`${URL_BASE}/`);
+    await pg2.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '1');
+    check('with Shabbat rest off the streak is 1', (await pg2.getByTestId('streak-count').textContent()) === '1');
+    await ctx2.close();
+
     // gestures: tap flips, swipe right rates Good
-    await page.reload();
+    await page.goto(`${URL_BASE}/study/shacharit-amidah`);
     await page.getByTestId('card-face').waitFor();
     const face = page.getByTestId('card-face');
     const box = (await face.boundingBox())!;
@@ -280,6 +419,7 @@ async function run() {
     check('swipe right rates Good', (await sessionState(page)).completed === done0 + 1);
 
     check('no uncaught page errors', pageErrors.length === 0, pageErrors.join('; '));
+    check('no console errors', consoleErrors.length === 0, consoleErrors.slice(0, 3).join('; '));
   } finally {
     await browser.close();
   }

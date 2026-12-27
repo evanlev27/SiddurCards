@@ -1,4 +1,5 @@
-import { ensurePlaybackAudio } from './audioSession';
+import type { Settings } from '../db/db';
+import { clipUrl, playClip } from './clips';
 import { speechText } from './hebrew';
 
 export type Lang = 'he' | 'en';
@@ -58,8 +59,16 @@ export function resolveVoice<T extends VoiceLike>(voices: T[], voiceURI: string 
   return (voiceURI ? voices.find((v) => v.voiceURI === voiceURI) : undefined) ?? automaticVoice(voices, lang);
 }
 
-export function speak(text: string, lang: Lang, opts: { voiceURI?: string | null; rate?: number; pitch?: number } = {}): void {
-  ensurePlaybackAudio();
+export interface SpeakOpts {
+  voiceURI?: string | null;
+  rate?: number;
+  pitch?: number;
+  /** recorded clip file name for this text (see src/data/audio.json) */
+  clip?: string;
+  source?: 'recorded' | 'device';
+}
+
+function speakOnDevice(text: string, lang: Lang, opts: SpeakOpts): void {
   if (!ttsSupported()) return;
   const synth = window.speechSynthesis;
   synth.cancel();
@@ -71,3 +80,23 @@ export function speak(text: string, lang: Lang, opts: { voiceURI?: string | null
   utter.pitch = opts.pitch ?? 1;
   synth.speak(utter);
 }
+
+/** Plays the recorded clip when one is available (and wanted), otherwise speaks with the device voice. */
+export function speak(text: string, lang: Lang, opts: SpeakOpts = {}): void {
+  if (opts.source !== 'device' && opts.clip) {
+    void playClip(clipUrl(lang, opts.clip), opts.rate ?? 1).then((ok) => {
+      if (!ok) speakOnDevice(text, lang, opts);
+    });
+    return;
+  }
+  speakOnDevice(text, lang, opts);
+}
+
+/** speak() options for a card side, from the saved speech settings. */
+export const speakOpts = (tts: Settings['tts'], lang: Lang, clip?: string): SpeakOpts => ({
+  voiceURI: lang === 'he' ? tts.heVoiceURI : tts.enVoiceURI,
+  rate: tts.rate,
+  pitch: tts.pitch,
+  clip,
+  source: tts.source,
+});

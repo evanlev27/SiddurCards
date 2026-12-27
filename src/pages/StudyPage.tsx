@@ -7,14 +7,13 @@ import { HebrewText } from '../components/HebrewText';
 import { RatingBar } from '../components/RatingBar';
 import { collectCards, type StudyCard } from '../data';
 import { db } from '../db/db';
-import { getMetDays, getProgressMap, getSettings, getTodayStat, recordReview, updateSettings, useSettings } from '../db/repo';
-import { useCatalog, useVoiceAvailability } from '../hooks';
+import { getProgressMap, getSettings, getTodayStat, recordReview, updateSettings, useSettings } from '../db/repo';
+import { useAudioIndex, useCatalog, useStreak, useVoiceAvailability } from '../hooks';
 import { deckMode, inMode } from '../lib/counts';
 import { dayKey } from '../lib/dates';
 import { answer, createSession, selectStudyCards, setOrder, type QueueOrder, type SessionState } from '../lib/queue';
 import { newProgress, previewIntervals, type Rating } from '../lib/sm2';
-import { currentStreak } from '../lib/streak';
-import { speak } from '../lib/tts';
+import { speak, speakOpts } from '../lib/tts';
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -37,6 +36,7 @@ export default function StudyPage() {
   const cat = useCatalog();
   const settings = useLiveQuery(getSettings, []);
   const voices = useVoiceAvailability();
+  const audioIdx = useAudioIndex();
 
   const [session, setSession] = useState<SessionState | null>(null);
   const [empty, setEmpty] = useState(false);
@@ -58,7 +58,7 @@ export default function StudyPage() {
     const [progress, stat] = await Promise.all([getProgressMap(), getTodayStat()]);
     const newLimit = Math.max(0, settings.newPerDay - (stat?.newCards ?? 0));
     const ids = all
-      ? pool.map((c) => c.id)
+      ? pool.filter((c) => !progress.get(c.id)?.suspended).map((c) => c.id)
       : selectStudyCards(pool, progress, dayKey(), { newLimit, mode: 'both' });
     cards.current = new Map(pool.map((c) => [c.id, c]));
     setFlipped(false);
@@ -88,10 +88,9 @@ export default function StudyPage() {
   const speakSide = useCallback(
     (side: 'he' | 'en') => {
       if (!settings || !card) return;
-      const { tts } = settings;
-      speak(side === 'he' ? card.he : card.en, side, { voiceURI: side === 'he' ? tts.heVoiceURI : tts.enVoiceURI, rate: tts.rate, pitch: tts.pitch });
+      speak(side === 'he' ? card.he : card.en, side, speakOpts(settings.tts, side, audioIdx?.[card.id]?.[side]));
     },
-    [settings, card],
+    [settings, card, audioIdx],
   );
   const frontSide = settings?.direction === 'en-he' ? 'en' : 'he';
   useEffect(() => {
@@ -213,9 +212,8 @@ export default function StudyPage() {
 
 function Finish({ session, empty, onMore }: { session: SessionState; empty: boolean; onMore: () => void }) {
   const stat = useLiveQuery(() => getTodayStat(), []);
-  const met = useLiveQuery(getMetDays, [], []);
+  const { current } = useStreak();
   const { dailyGoal } = useSettings();
-  const today = dayKey();
   const goalMet = stat?.goalMet ?? false;
   return (
     <div data-testid="finish" className="m-auto w-full space-y-4 rounded-3xl border border-navy/10 bg-white p-6 text-center shadow-md">
@@ -230,7 +228,7 @@ function Finish({ session, empty, onMore }: { session: SessionState; empty: bool
       )}
       <p className="font-medium text-navy">
         {goalMet
-          ? `Daily goal met — streak ${currentStreak(met, today)} ${currentStreak(met, today) === 1 ? 'day' : 'days'}`
+          ? `Daily goal met — streak ${current} ${current === 1 ? 'day' : 'days'}`
           : `${Math.max(0, dailyGoal - (stat?.reviews ?? 0))} more cards today to keep your streak`}
       </p>
       <div className="grid gap-2">

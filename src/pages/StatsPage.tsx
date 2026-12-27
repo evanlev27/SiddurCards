@@ -1,27 +1,30 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Loading, Panel } from '../components/Controls';
-import { StreakHero } from '../components/StreakHero';
+import { dayLabel, StreakHero, useDayTap } from '../components/StreakHero';
 import { collectCards } from '../data';
 import { db } from '../db/db';
-import { useCatalog, useProgress } from '../hooks';
+import { useCatalog, useProgress, useStreak } from '../hooks';
 import { addDays, dayKey } from '../lib/dates';
+import { lastDays } from '../lib/streak';
 
 export default function StatsPage() {
   const cat = useCatalog();
   const progress = useProgress();
   const stats = useLiveQuery(() => db.dailyStats.toArray(), []);
   const reviewCount = useLiveQuery(() => db.reviewLog.count(), [], 0);
+  const { kept, opts } = useStreak();
+  const tap = useDayTap();
   if (!cat || !stats) return <Loading />;
 
   const today = dayKey();
   const tomorrow = addDays(today, 1);
   const byDay = new Map(stats.map((s) => [s.dayKey, s]));
-  const grid = Array.from({ length: 30 }, (_, i) => addDays(today, i - 29));
+  const month = lastDays(kept, today, 30, opts);
   const ids = new Set(collectCards(cat, [...cat.decks.values()]).map((c) => c.id));
-  const rows = [...progress.values()].filter((p) => ids.has(p.cardId));
+  const rows = [...progress.values()].filter((p) => ids.has(p.cardId) && !p.suspended);
   const tiles: [string, number][] = [
     ['Reviews all-time', reviewCount],
-    ['Cards seen', rows.length],
+    ['Cards seen', rows.filter((p) => p.lastReviewed !== null).length],
     ['Mature (21d+)', rows.filter((p) => p.interval >= 21).length],
     ['Due today', rows.filter((p) => p.due <= today).length],
     ['Due tomorrow', rows.filter((p) => p.due === tomorrow).length],
@@ -34,19 +37,35 @@ export default function StatsPage() {
       <Panel>
         <h2 className="mb-2 font-semibold text-navy">Last 30 days</h2>
         <div className="grid grid-cols-10 gap-1.5" data-testid="month-grid">
-          {grid.map((d) => {
-            const s = byDay.get(d);
-            return (
-              <div
-                key={d}
-                title={`${d}: ${s?.reviews ?? 0} reviews`}
-                data-state={s?.goalMet ? 'met' : s ? 'reviewed' : 'none'}
-                className={`aspect-square rounded ${s?.goalMet ? 'bg-gold' : s ? 'bg-gold/40' : 'bg-gray-200'} ${d === today ? 'ring-2 ring-navy' : ''}`}
-              />
+          {month.map((d) => {
+            const reviews = byDay.get(d.dayKey)?.reviews ?? 0;
+            const cls = `flex aspect-square items-center justify-center rounded text-[9px] font-semibold ${
+              d.state === 'met'
+                ? 'bg-gold'
+                : d.state === 'excused'
+                  ? 'border border-dashed border-gold bg-gold/30'
+                  : d.state === 'rest'
+                    ? 'bg-navy/10 text-navy/60'
+                    : reviews > 0
+                      ? 'bg-gold/40'
+                      : 'bg-gray-200'
+            } ${d.isToday ? 'ring-2 ring-navy' : ''}`;
+            const props = { 'data-state': d.state, 'aria-label': dayLabel(d, opts), title: `${dayLabel(d, opts)} (${reviews} reviews)`, className: cls };
+            const mark = d.state === 'rest' ? 'Sh' : '';
+            return d.state === 'missed' || d.state === 'excused' ? (
+              <button key={d.dayKey} type="button" {...props} onClick={() => tap(d.state, d.dayKey)}>
+                {mark}
+              </button>
+            ) : (
+              <div key={d.dayKey} {...props}>
+                {mark}
+              </div>
             );
           })}
         </div>
-        <p className="mt-2 text-xs text-gray-500">Gold: goal met · light: reviewed · grey: none</p>
+        <p className="mt-2 text-xs text-gray-500">
+          Gold: goal met · dashed: counted by you (tap a missed day) · Sh: Shabbat rest · light: reviewed · grey: none
+        </p>
       </Panel>
       <div className="grid grid-cols-2 gap-3">
         {tiles.map(([label, n]) => (
