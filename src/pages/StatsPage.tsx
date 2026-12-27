@@ -1,7 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Loading, Panel } from '../components/Controls';
-import { dayLabel, StreakHero, useDayTap } from '../components/StreakHero';
-import { collectCards } from '../data';
+import { dayLabel, StreakHero } from '../components/StreakHero';
 import { db } from '../db/db';
 import { useCatalog, useProgress, useStreak } from '../hooks';
 import { addDays, dayKey } from '../lib/dates';
@@ -13,14 +12,13 @@ export default function StatsPage() {
   const stats = useLiveQuery(() => db.dailyStats.toArray(), []);
   const reviewCount = useLiveQuery(() => db.reviewLog.count(), [], 0);
   const { kept, opts } = useStreak();
-  const tap = useDayTap();
   if (!cat || !stats) return <Loading />;
 
   const today = dayKey();
   const tomorrow = addDays(today, 1);
   const byDay = new Map(stats.map((s) => [s.dayKey, s]));
   const month = lastDays(kept, today, 30, opts);
-  const ids = new Set(collectCards(cat, [...cat.decks.values()]).map((c) => c.id));
+  const ids = cat.allIds();
   const rows = [...progress.values()].filter((p) => ids.has(p.cardId) && !p.suspended);
   const tiles: [string, number][] = [
     ['Reviews all-time', reviewCount],
@@ -39,33 +37,18 @@ export default function StatsPage() {
         <div className="grid grid-cols-10 gap-1.5" data-testid="month-grid">
           {month.map((d) => {
             const reviews = byDay.get(d.dayKey)?.reviews ?? 0;
+            const rest = opts.restLabel?.(d.dayKey) ?? null;
             const cls = `flex aspect-square items-center justify-center rounded text-[9px] font-semibold ${
-              d.state === 'met'
-                ? 'bg-gold'
-                : d.state === 'excused'
-                  ? 'border border-dashed border-gold bg-gold/30'
-                  : d.state === 'rest'
-                    ? 'bg-navy/10 text-navy/60'
-                    : reviews > 0
-                      ? 'bg-gold/40'
-                      : 'bg-gray-200'
+              d.state === 'met' ? 'bg-gold' : d.state === 'rest' ? 'bg-navy/10 text-navy/60' : reviews > 0 ? 'bg-gold/40' : 'bg-gray-200'
             } ${d.isToday ? 'ring-2 ring-navy' : ''}`;
-            const props = { 'data-state': d.state, 'aria-label': dayLabel(d, opts), title: `${dayLabel(d, opts)} (${reviews} reviews)`, className: cls };
-            const mark = d.state === 'rest' ? 'Sh' : '';
-            return d.state === 'missed' || d.state === 'excused' ? (
-              <button key={d.dayKey} type="button" {...props} onClick={() => tap(d.state, d.dayKey)}>
-                {mark}
-              </button>
-            ) : (
-              <div key={d.dayKey} {...props}>
-                {mark}
+            return (
+              <div key={d.dayKey} data-state={d.state} aria-label={dayLabel(d, opts)} title={`${dayLabel(d, opts)} (${reviews} reviews)`} className={cls}>
+                {d.state === 'rest' ? (rest === 'Shabbat' ? 'Sh' : 'YT') : ''}
               </div>
             );
           })}
         </div>
-        <p className="mt-2 text-xs text-gray-500">
-          Gold: goal met · dashed: counted by you (tap a missed day) · Sh: Shabbat rest · light: reviewed · grey: none
-        </p>
+        <p className="mt-2 text-xs text-gray-500">Gold: goal met · Sh / YT: Shabbat or Yom Tov rest day · light: reviewed · grey: none</p>
       </Panel>
       <div className="grid grid-cols-2 gap-3">
         {tiles.map(([label, n]) => (
@@ -79,7 +62,7 @@ export default function StatsPage() {
         <h2 className="mb-3 font-semibold text-navy">Progress by service</h2>
         <ul className="space-y-3">
           {cat.services.map((s) => {
-            const cards = collectCards(cat, s.decks);
+            const cards = cat.items(s.decks.map((d) => d.id));
             const seen = cards.filter((c) => progress.has(c.id)).length;
             return (
               <li key={s.id}>

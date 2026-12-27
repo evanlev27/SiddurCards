@@ -1,28 +1,48 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
 import { loadAudioIndex, type AudioIndex } from './data/audio';
-import { buildCatalog, collectCards, loadAllDecks, type Catalog } from './data';
-import type { DeckFile } from './data/types';
+import { useCatalog } from './catalog';
+import { loadDeck, loadFormGlosses, loadLemmas } from './data';
+import type { DeckFile, FormGlosses, LemmaData } from './data/types';
 import { db } from './db/db';
-import { getExcusedDays, getKeptDays, getProgressMap, getTodayStat, toDeckCards, useSettings } from './db/repo';
+import { getKeptDays, getProgressMap, getTodayStat, useSettings } from './db/repo';
 import { countCards, studyCount, type Counts } from './lib/counts';
 import { dayKey } from './lib/dates';
-import { currentStreak, isSaturday, longestStreak, type StreakOpts } from './lib/streak';
+import { currentStreak, longestStreak, restRules, type StreakOpts } from './lib/streak';
 import type { CardProgress } from './lib/sm2';
 import { ttsSupported, voiceLang } from './lib/tts';
 
-export function useCatalog(): Catalog | null {
-  const [builtIn, setBuiltIn] = useState<DeckFile[] | null>(null);
-  const decks = useLiveQuery(() => db.customDecks.toArray().then((d) => d.sort((a, b) => a.createdAt - b.createdAt)), []);
-  const cards = useLiveQuery(() => db.customCards.toArray(), []);
+export { useCatalog };
+
+/** A deck with its cards (built-in decks load their file on demand). undefined while loading, null if unknown. */
+export function useDeck(deckId: string): DeckFile | null | undefined {
+  const cat = useCatalog();
+  const [state, setState] = useState<{ key: string; deck: DeckFile | null } | null>(null);
   useEffect(() => {
-    void loadAllDecks().then(setBuiltIn);
+    if (!cat) return;
+    let live = true;
+    void loadDeck(cat, deckId).then((deck) => live && setState({ key: deckId, deck }));
+    return () => {
+      live = false;
+    };
+  }, [cat, deckId]);
+  return state?.key === deckId ? state.deck : undefined;
+}
+
+export function useFormGlosses(): FormGlosses | null {
+  const [glosses, setGlosses] = useState<FormGlosses | null>(null);
+  useEffect(() => {
+    void loadFormGlosses().then(setGlosses);
   }, []);
-  return useMemo(() => {
-    if (!builtIn || !decks || !cards) return null;
-    const custom = decks.map((d) => ({ id: d.id, title: d.title, cards: toDeckCards(cards.filter((c) => c.deckId === d.id)) }));
-    return buildCatalog(builtIn, custom);
-  }, [builtIn, decks, cards]);
+  return glosses;
+}
+
+export function useLemmas(): LemmaData[] | null {
+  const [lemmas, setLemmas] = useState<LemmaData[] | null>(null);
+  useEffect(() => {
+    void loadLemmas().then(setLemmas);
+  }, []);
+  return lemmas;
 }
 
 const EMPTY = new Map<string, CardProgress>();
@@ -30,17 +50,16 @@ const EMPTY = new Map<string, CardProgress>();
 export const useProgress = (): Map<string, CardProgress> => useLiveQuery(getProgressMap, [], EMPTY);
 const NO_DAYS: string[] = [];
 export const useKeptDays = (): string[] => useLiveQuery(getKeptDays, [], NO_DAYS);
-export const useExcusedDays = (): string[] => useLiveQuery(getExcusedDays, [], NO_DAYS);
 
-/** Streak numbers and calendar options for the current settings (Shabbat rest, excused days). */
+/** Streak numbers and calendar options for the current settings (rest days). */
 export function useStreak() {
-  const { shabbatRest } = useSettings();
+  const { shabbatRest, yomTovRest, israel } = useSettings();
   const kept = useKeptDays();
-  const excused = useExcusedDays();
   const today = dayKey();
-  const opts = useMemo<StreakOpts>(() => ({ rest: shabbatRest ? isSaturday : undefined, excused }), [shabbatRest, excused]);
-  return { kept, excused, opts, today, current: currentStreak(kept, today, opts), longest: longestStreak(kept, opts) };
+  const opts = useMemo<StreakOpts>(() => restRules({ shabbatRest, yomTovRest, israel }), [shabbatRest, yomTovRest, israel]);
+  return { kept, opts, today, current: currentStreak(kept, today, opts), longest: longestStreak(kept, opts) };
 }
+export const useReviewCount = (): number => useLiveQuery(() => db.reviewLog.count(), [], 0);
 export const useTodayStat = () => useLiveQuery(() => getTodayStat(), []);
 
 export function useNewLeft(): number {
@@ -56,8 +75,7 @@ export function useStudyAll(): { counts: Counts; count: number } | null {
   const newLeft = useNewLeft();
   return useMemo(() => {
     if (!cat) return null;
-    const cards = collectCards(cat, [...cat.decks.values()]);
-    const counts = countCards(cards, progress, dayKey());
+    const counts = countCards(cat.items(), progress, dayKey());
     return { counts, count: studyCount(counts, newLeft) };
   }, [cat, progress, newLeft]);
 }

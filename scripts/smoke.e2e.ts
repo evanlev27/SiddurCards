@@ -3,7 +3,8 @@ import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium, type Page } from 'playwright-core';
-import type { DeckFile } from '../src/data/types';
+import { hydrateDeck } from '../src/data/hydrate';
+import type { DeckData, LemmaData, Manifest } from '../src/data/types';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ART = join(ROOT, 'e2e-artifacts');
@@ -125,7 +126,8 @@ const idbGet = (page: Page, store: string, key: string) =>
   );
 
 async function run() {
-  const deck = JSON.parse(readFileSync(join(ROOT, 'src/data/decks/shacharit-amidah.json'), 'utf8')) as DeckFile;
+  const readData = <T>(f: string) => JSON.parse(readFileSync(join(ROOT, 'src/data', f), 'utf8')) as T;
+  const deck = hydrateDeck(readData<DeckData>('decks/shacharit-amidah.json'), readData<LemmaData[]>('lemmas.json'), readData<Manifest>('manifest.json').lemmaIds);
   const index = new Map(deck.cards.map((c, i) => [c.id, i]));
 
   const browser = await chromium.launch({ channel: 'msedge', headless: true, timeout: 8000 }).catch((e: Error) => {
@@ -232,6 +234,11 @@ async function run() {
       await page.getByTestId('flip').click();
       await page.getByTestId('forms-block').waitFor();
       check('forms chips shown', (await page.getByTestId('forms-block').locator('[lang="he"]').count()) >= 3);
+      const chips = page.getByTestId('form-chip');
+      await chips.nth(1).click();
+      await page.getByTestId('form-meaning').waitFor();
+      check('tapping a form chip shows its meaning', (await chips.nth(1).getAttribute('aria-pressed')) === 'true' && (((await page.getByTestId('form-meaning').textContent()) ?? '').split('—')[1] ?? '').trim().length > 0);
+      check('context shows the meaning of the word here', (await page.getByTestId('here-meaning').count()) === 1);
       await checkLayout(page, '04-forms-chips');
     }
 
@@ -266,6 +273,7 @@ async function run() {
     await page.getByText('Reset progress').first().waitFor();
     await page.locator('textarea').fill('שָׁלוֹם\tpeace\nמֶלֶךְ\tking');
     await page.getByTestId('import-preview').waitFor();
+    check('new words default to most common first', (await page.getByTestId('neworder-frequency').getAttribute('aria-pressed')) === 'true');
     check('recorded source is the default', (await page.getByTestId('source-recorded').getAttribute('aria-pressed')) === 'true');
     check('offline audio status renders', /clips cached/.test((await page.getByTestId('clip-status').textContent()) ?? ''));
     await page.getByTestId('clip-status').scrollIntoViewIfNeeded();
@@ -371,12 +379,12 @@ async function run() {
     const dueAfter = await studyAllCount();
     check(`removing a due word lowers the due count (${dueWithWord} -> ${dueAfter})`, dueAfter === dueBefore);
 
-    // 7c. Shabbat-aware streak with a fixed clock (Sunday 2026-06-07)
-    const ctx2 = await browser.newContext({ viewport: { width: W, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
+    // 7c. rest days with a fixed clock: Shabbat (Sun 2026-06-07) and Yom Tov (Sun 2025-10-05)
+    const mobile = { viewport: { width: W, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true };
+    const ctx2 = await browser.newContext(mobile);
     await ctx2.addInitScript('window.__name = (f) => f;');
     await ctx2.clock.setFixedTime(new Date(2026, 5, 7, 12, 0));
     const pg2 = await ctx2.newPage();
-    pg2.on('dialog', (d) => void d.accept());
     await pg2.goto(`${URL_BASE}/`);
     await pg2.getByTestId('streak-count').waitFor();
     for (const day of ['2026-06-05', '2026-06-07']) await idbPut(pg2, 'dailyStats', { dayKey: day, reviews: 10, goalMet: true });
@@ -386,19 +394,130 @@ async function run() {
     const states = await pg2.getByTestId('streak-day').evaluateAll((els) => els.map((e) => e.getAttribute('data-state')));
     check('strip marks Saturday as rest', states[5] === 'rest' && states[4] === 'met' && states[6] === 'met', states.join(','));
     check('strip labels Shabbat', ((await pg2.locator('ol').first().textContent()) ?? '').includes('Shabbat'));
+    check('missed days are not tappable', (await pg2.getByTestId('streak-day').nth(3).evaluate((e) => e.tagName)) === 'SPAN');
     await checkLayout(pg2, '07-streak-shabbat');
-    await pg2.getByTestId('streak-day').nth(3).click();
-    await pg2.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '3');
-    check('counting a missed weekday raises the streak to 3', (await pg2.getByTestId('streak-count').textContent()) === '3');
-    check('excused day is marked', (await pg2.getByTestId('streak-day').nth(3).getAttribute('data-state')) === 'excused');
     await pg2.goto(`${URL_BASE}/settings`);
-    const shabbatSwitch = pg2.getByRole('switch', { name: 'Shabbat rest day' });
-    await shabbatSwitch.click();
+    await pg2.getByRole('switch', { name: 'Shabbat rest day' }).click();
     await pg2.waitForFunction(() => document.querySelector('[role="switch"][aria-label="Shabbat rest day"]')?.getAttribute('aria-checked') === 'false');
     await pg2.goto(`${URL_BASE}/`);
     await pg2.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '1');
     check('with Shabbat rest off the streak is 1', (await pg2.getByTestId('streak-count').textContent()) === '1');
     await ctx2.close();
+
+    const ctxYt = await browser.newContext(mobile);
+    await ctxYt.addInitScript('window.__name = (f) => f;');
+    await ctxYt.clock.setFixedTime(new Date(2025, 9, 5, 12, 0));
+    const pgYt = await ctxYt.newPage();
+    await pgYt.goto(`${URL_BASE}/`);
+    await pgYt.getByTestId('streak-count').waitFor();
+    for (const day of ['2025-10-01', '2025-10-03', '2025-10-05']) await idbPut(pgYt, 'dailyStats', { dayKey: day, reviews: 10, goalMet: true });
+    await pgYt.reload();
+    await pgYt.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '3');
+    check('Yom Kippur and Shabbat missed: streak bridges both (3)', (await pgYt.getByTestId('streak-count').textContent()) === '3');
+    const rests = await pgYt.getByTestId('streak-day').evaluateAll((els) => els.map((e) => e.getAttribute('data-rest')));
+    check('strip labels Yom Kippur and Shabbat', rests.includes('Yom Kippur') && rests.includes('Shabbat'), rests.join(','));
+    check('rest label is shown under the day', ((await pgYt.locator('ol').first().textContent()) ?? '').includes('Yom Kippur'));
+    await checkLayout(pgYt, '07-streak-yomtov');
+    await pgYt.goto(`${URL_BASE}/settings`);
+    check('Yom Tov rest is on by default', (await pgYt.getByRole('switch', { name: 'Yom Tov rest days' }).getAttribute('aria-checked')) === 'true');
+    await pgYt.getByRole('switch', { name: 'Yom Tov rest days' }).click();
+    await pgYt.waitForFunction(() => document.querySelector('[role="switch"][aria-label="Yom Tov rest days"]')?.getAttribute('aria-checked') === 'false');
+    await pgYt.goto(`${URL_BASE}/`);
+    await pgYt.waitForFunction(() => document.querySelector('[data-testid="streak-count"]')?.textContent === '2');
+    check('with Yom Tov rest off the streak breaks at Yom Kippur (2)', (await pgYt.getByTestId('streak-count').textContent()) === '2');
+    await ctxYt.close();
+
+    // 7e. quiz mode in a fresh profile
+    const ctxQ = await browser.newContext(mobile);
+    await ctxQ.addInitScript('window.__name = (f) => f;');
+    const pgQ = await ctxQ.newPage();
+    await pgQ.goto(`${URL_BASE}/study/shacharit-amidah`);
+    await pgQ.getByTestId('card-face').waitFor();
+    await pgQ.getByTestId('style-quiz').click();
+    await pgQ.getByTestId('quiz-card').waitFor();
+    check('quiz shows four options', (await pgQ.getByTestId('quiz-option').count()) === 4);
+    check('quiz options are large tap targets', (await pgQ.getByTestId('quiz-option').first().evaluate((e) => e.getBoundingClientRect().height)) >= 55);
+    await checkLayout(pgQ, '07-quiz-question');
+    const lastReview = () =>
+      pgQ.evaluate(
+        () =>
+          new Promise<{ cardId: string; rating: string } | undefined>((resolve) => {
+            const open = indexedDB.open('siddurcards');
+            open.onsuccess = () => {
+              const req = open.result.transaction('reviewLog').objectStore('reviewLog').getAll();
+              req.onsuccess = () => resolve(req.result.at(-1));
+            };
+          }),
+      );
+    const qid = (await pgQ.getByTestId('quiz-card').getAttribute('data-card-id'))!;
+    await pgQ.locator('[data-testid="quiz-option"][data-correct="true"]').click();
+    await pgQ.getByTestId('quiz-next').waitFor();
+    check('correct option turns green', (await pgQ.locator('[data-testid="quiz-option"][data-correct="true"]').getAttribute('data-state')) === 'right');
+    const rec1 = await lastReview();
+    check('a correct answer records Good', rec1?.cardId === qid && rec1?.rating === 'good', JSON.stringify(rec1));
+    await checkLayout(pgQ, '07-quiz-answered');
+    await pgQ.getByTestId('quiz-next').click();
+    await pgQ.waitForFunction((id) => document.querySelector('[data-testid="quiz-card"]')?.getAttribute('data-card-id') !== id, qid);
+    const qid2 = (await pgQ.getByTestId('quiz-card').getAttribute('data-card-id'))!;
+    await pgQ.locator('[data-testid="quiz-option"][data-correct="false"]').first().click();
+    await pgQ.getByTestId('quiz-next').waitFor();
+    check('wrong pick turns red and the answer green', (await pgQ.locator('[data-testid="quiz-option"][data-state="wrong"]').count()) === 1 && (await pgQ.locator('[data-testid="quiz-option"][data-state="right"]').count()) === 1);
+    const rec2 = await lastReview();
+    check('a wrong answer records Again', rec2?.cardId === qid2 && rec2?.rating === 'again', JSON.stringify(rec2));
+    await pgQ.getByTestId('quiz-next').click();
+    await pgQ.getByTestId('toggle-direction').click();
+    await pgQ.getByTestId('quiz-card').waitFor();
+    await pgQ.locator('[data-testid="quiz-option"] [lang="he"]').first().waitFor();
+    check('EN→HE quiz offers four Hebrew options', (await pgQ.locator('[data-testid="quiz-option"] [lang="he"]').count()) === 4);
+    await checkLayout(pgQ, '07-quiz-en-he');
+    await ctxQ.close();
+
+    // 7f. backup reminder
+    const ctxB = await browser.newContext({ ...mobile, acceptDownloads: true });
+    await ctxB.addInitScript('window.__name = (f) => f;');
+    const pgB = await ctxB.newPage();
+    await pgB.goto(`${URL_BASE}/`);
+    await pgB.getByTestId('streak-count').waitFor();
+    check('no backup banner for a new user', (await pgB.getByTestId('backup-banner').count()) === 0);
+    for (let i = 0; i < 50; i++) await idbPut(pgB, 'reviewLog', { cardId: `l:x${i}`, rating: 'good', ts: Date.now(), dayKey: '2025-01-01' });
+    await pgB.reload();
+    await pgB.getByTestId('backup-banner').waitFor();
+    check('backup banner says never', ((await pgB.getByTestId('backup-banner').textContent()) ?? '').includes('never'));
+    await checkLayout(pgB, '07-backup-banner');
+    await pgB.getByTestId('backup-now').click();
+    await pgB.getByTestId('last-backup').waitFor();
+    check('"Back up now" opens the backup section', pgB.url().endsWith('/settings#backup'));
+    await pgB.goto(`${URL_BASE}/`);
+    await pgB.getByTestId('backup-later').click();
+    await pgB.waitForFunction(() => !document.querySelector('[data-testid="backup-banner"]'));
+    await pgB.reload();
+    await pgB.getByTestId('streak-count').waitFor();
+    await pgB.waitForTimeout(500);
+    check('"Later" hides the banner after a reload', (await pgB.getByTestId('backup-banner').count()) === 0);
+    await pgB.goto(`${URL_BASE}/settings`);
+    check('settings shows no backup yet', ((await pgB.getByTestId('last-backup').textContent()) ?? '').includes('never'));
+    const [download] = await Promise.all([pgB.waitForEvent('download'), pgB.getByRole('button', { name: 'Export backup' }).click()]);
+    check('export downloads a dated backup', /^siddurcards-backup-\d{4}-\d{2}-\d{2}\.json$/.test(download.suggestedFilename()));
+    await pgB.waitForFunction(() => !document.querySelector('[data-testid="last-backup"]')?.textContent?.includes('never'));
+    check('export records the backup date', !((await pgB.getByTestId('last-backup').textContent()) ?? '').includes('never'));
+    await ctxB.close();
+
+    // 7d. old per-form progress migrates onto the lemma card
+    const aliasMap = readData<Record<string, string>>('legacy-aliases.json');
+    const lemmaOfModeh = aliasMap['v:modeh'];
+    const ctx3 = await browser.newContext({ viewport: { width: W, height: 844 } });
+    const pg3 = await ctx3.newPage();
+    await pg3.goto(`${URL_BASE}/`);
+    await pg3.getByTestId('streak-count').waitFor();
+    await idbPut(pg3, 'progress', { cardId: 'v:modeh', easeFactor: 2.5, interval: 30, repetitions: 4, lapses: 0, due: '2099-01-01', lastReviewed: 1 });
+    await pg3.reload();
+    let migrated: Record<string, unknown> | undefined;
+    for (let i = 0; i < 20 && !migrated; i++) {
+      await pg3.waitForTimeout(250);
+      migrated = await idbGet(pg3, 'progress', lemmaOfModeh);
+    }
+    check('legacy progress is copied onto the lemma card', migrated?.interval === 30, String(lemmaOfModeh));
+    await ctx3.close();
 
     // gestures: tap flips, swipe right rates Good
     await page.goto(`${URL_BASE}/study/shacharit-amidah`);

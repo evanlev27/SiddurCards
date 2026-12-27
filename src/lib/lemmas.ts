@@ -1,4 +1,3 @@
-import type { Card } from '../data/types';
 import { isForbiddenWord } from './hebrew';
 import { surfaceOf, wordKey } from './words';
 
@@ -78,7 +77,6 @@ export interface LemmaOcc {
   key: string;
   surface: string;
   prayer: string;
-  ref: string;
   before: string;
   after: string;
   en: string;
@@ -87,55 +85,66 @@ export interface LemmaOcc {
 export interface LemmaContext {
   map: Map<string, string>;
   lemmas: Map<string, LemmaEntry>;
-  /** corpus-wide occurrences per lemma raw id */
-  freq: Map<string, number>;
   /** canonical display surface per form key */
   display: Map<string, string>;
-  /** legacy card ids per lemma raw id */
-  aliases: Map<string, string[]>;
   maxCtxEnWords?: number;
 }
 
+export interface BuiltCard {
+  raw: string;
+  id: string;
+  prayer: string;
+  order: number;
+  /** forms seen in this deck, first-occurrence order (capped) */
+  forms: string[];
+  ctx: { before: string; word: string; after: string; en?: string };
+}
+
 /** One card per lemma for a deck's occurrences (in liturgical order). Unmapped and excluded forms are skipped. */
-export function buildLemmaCards(occs: LemmaOcc[], c: LemmaContext): Card[] {
-  const cards: Card[] = [];
-  const byLemma = new Map<string, Card>();
+export function buildLemmaCards(occs: LemmaOcc[], c: LemmaContext): BuiltCard[] {
+  const cards: BuiltCard[] = [];
+  const byLemma = new Map<string, BuiltCard>();
   for (const o of occs) {
     const raw = c.map.get(o.key);
-    if (!raw || raw === EXCLUDE) continue;
-    const entry = c.lemmas.get(raw);
-    if (!entry) continue;
+    if (!raw || raw === EXCLUDE || !c.lemmas.has(raw)) continue;
     const form = c.display.get(o.key) ?? o.surface;
     let card = byLemma.get(raw);
     if (!card) {
-      card = {
-        id: lemmaId(raw),
-        type: 'vocab',
-        he: entry.he,
-        en: entry.en,
-        prayer: o.prayer,
-        ref: o.ref,
-        order: cards.length,
-        freq: c.freq.get(raw),
-        forms: [],
-        aliases: c.aliases.get(raw) ?? [],
-      };
-      if (entry.root) card.root = entry.root;
-      if (POS_LABELS[entry.pos]) card.partOfSpeech = POS_LABELS[entry.pos];
-      if (entry.notes) card.notes = entry.notes;
       const en = o.en.replace(/\s+/g, ' ').trim();
-      card.ctx = {
-        before: o.before,
-        after: o.after,
-        word: o.surface,
-        ...(en && en.split(/\s+/).length <= (c.maxCtxEnWords ?? 40) ? { en } : {}),
+      card = {
+        raw,
+        id: lemmaId(raw),
+        prayer: o.prayer,
+        order: cards.length,
+        forms: [],
+        ctx: {
+          before: o.before,
+          word: o.surface,
+          after: o.after,
+          ...(en && en.split(/\s+/).length <= (c.maxCtxEnWords ?? 40) ? { en } : {}),
+        },
       };
       byLemma.set(raw, card);
       cards.push(card);
     }
-    if (card.forms!.length < MAX_FORMS && !card.forms!.includes(form)) card.forms!.push(form);
+    if (card.forms.length < MAX_FORMS && !card.forms.includes(form)) card.forms.push(form);
   }
   return cards;
+}
+
+/** Every corpus form of each lemma, first-occurrence order, deduplicated by wordKey. */
+export function lemmaForms(occs: { key: string }[], map: Map<string, string>, display: Map<string, string>): Map<string, string[]> {
+  const out = new Map<string, string[]>();
+  const seen = new Set<string>();
+  for (const o of occs) {
+    const raw = map.get(o.key);
+    if (!raw || raw === EXCLUDE || seen.has(o.key)) continue;
+    seen.add(o.key);
+    const list = out.get(raw) ?? [];
+    list.push(display.get(o.key) ?? o.key);
+    out.set(raw, list);
+  }
+  return out;
 }
 
 /** Problems in the lemma data itself (strict mode). */
@@ -148,14 +157,12 @@ export function checkLemmaData(corpusKeys: string[], display: Map<string, string
   return { unmapped, missingLemmas, badLemmas };
 }
 
-/** Divine-name safety: no card may be (or show) a Name of God. */
-export function divineProblems(decks: { id: string; cards: Card[] }[]): string[] {
+/** Divine-name safety: nothing shown to the user may be (or contain) a Name of God. */
+export function divineProblems(items: { id: string; he: string; en: string; forms?: string[] }[]): string[] {
   const errs: string[] = [];
-  for (const d of decks)
-    for (const c of d.cards) {
-      for (const w of [c.he, ...(c.forms ?? [])])
-        if (isForbiddenWord(w)) errs.push(`${d.id} ${c.id}: divine name in "${w}"`);
-      if (FORBIDDEN_EN.test(c.en)) errs.push(`${d.id} ${c.id}: divine name in English "${c.en}"`);
-    }
+  for (const c of items) {
+    for (const w of [c.he, ...(c.forms ?? [])]) if (isForbiddenWord(w)) errs.push(`${c.id}: divine name in "${w}"`);
+    if (FORBIDDEN_EN.test(c.en)) errs.push(`${c.id}: divine name in English "${c.en}"`);
+  }
   return errs;
 }

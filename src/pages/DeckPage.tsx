@@ -1,11 +1,10 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Badge, Loading, Panel, Segmented } from '../components/Controls';
+import { Badge, Loading, Panel } from '../components/Controls';
 import { HebrewText } from '../components/HebrewText';
-import { collectCards } from '../data';
-import { updateSettings, useSettings } from '../db/repo';
-import { useCatalog, useNewLeft, useProgress } from '../hooks';
-import { countCards, deckMode, inMode, studyCount, type DeckMode } from '../lib/counts';
+import { useSettings } from '../db/repo';
+import { useCatalog, useDeck, useNewLeft, useProgress } from '../hooks';
+import { countCards, studyCount } from '../lib/counts';
 import { dayKey, diffDays } from '../lib/dates';
 
 const PAGE = 100;
@@ -13,24 +12,19 @@ const PAGE = 100;
 export default function DeckPage() {
   const { deckId = '' } = useParams();
   const cat = useCatalog();
+  const deck = useDeck(deckId);
   const progress = useProgress();
   const settings = useSettings();
   const newLeft = useNewLeft();
   const [prayer, setPrayer] = useState<string | null>(null);
   const today = dayKey();
-  const deck = cat?.decks.get(deckId);
-  const mixed = !!deck && new Set(deck.cards.map((c) => c.type)).size > 1;
-  const mode: DeckMode = deck ? deckMode(deck.cards, settings.deckModes[deckId]) : 'both';
-  const filterKey = `${deckId}|${prayer}|${mode}`;
+  const filterKey = `${deckId}|${prayer}`;
   const [limit, setLimit] = useState({ key: filterKey, n: PAGE });
   const shown = limit.key === filterKey ? limit.n : PAGE;
 
-  const cards = useMemo(
-    () => (cat && deck ? collectCards(cat, [deck]).filter((c) => inMode(c, mode) && (!prayer || c.prayer === prayer)) : []),
-    [cat, deck, mode, prayer],
-  );
+  const cards = useMemo(() => (deck ? deck.cards.filter((c) => !prayer || c.prayer === prayer) : []), [deck, prayer]);
 
-  if (!cat) return <Loading />;
+  if (!cat || deck === undefined) return <Loading />;
   if (!deck) return <Panel>Deck not found. <Link to="/" className="text-navy underline">Back to decks</Link></Panel>;
 
   const counts = countCards(cards, progress, today);
@@ -52,18 +46,6 @@ export default function DeckPage() {
         <div className="text-sm text-gray-500">{cat.services.find((s) => s.id === deck.serviceId)?.title}</div>
       </div>
 
-      {mixed && (
-        <Segmented<DeckMode>
-          value={mode}
-          onChange={(m) => void updateSettings({ deckModes: { [deckId]: m } })}
-          options={[
-            { value: 'phrase', label: 'Phrases' },
-            { value: 'vocab', label: 'Words' },
-            { value: 'both', label: 'Both' },
-          ]}
-        />
-      )}
-
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Prayer filter">
         {[null, ...deck.prayers].map((p) => (
           <button
@@ -82,7 +64,7 @@ export default function DeckPage() {
         <div className="flex flex-wrap gap-2 text-sm">
           <Badge tone="gold">{counts.due} due</Badge>
           <Badge>{counts.fresh} new</Badge>
-          <Badge tone="gray">{counts.total} {cards.every((c) => c.type === 'vocab') ? 'words' : 'cards'}</Badge>
+          <Badge tone="gray">{counts.total} {deck.serviceId === 'custom' ? 'cards' : 'words'}</Badge>
         </div>
         <div className="mt-3 grid gap-2">
           <Link

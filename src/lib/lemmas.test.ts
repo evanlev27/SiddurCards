@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildLemmaCards, checkLemmaData, divineProblems, lemmaId, parseLemmaMap, parseLemmas, type LemmaOcc } from './lemmas';
+import { buildLemmaCards, checkLemmaData, divineProblems, lemmaForms, lemmaId, parseLemmaMap, parseLemmas, type LemmaOcc } from './lemmas';
 import { wordKey } from './words';
 
 const MAP = `# comment
@@ -21,7 +21,6 @@ const occ = (surface: string, extra: Partial<LemmaOcc> = {}): LemmaOcc => ({
   key: key(surface),
   surface,
   prayer: 'P',
-  ref: 'R',
   before: 'b',
   after: 'a',
   en: 'He walks.',
@@ -57,35 +56,39 @@ describe('buildLemmaCards', () => {
   const map = parseLemmaMap(MAP);
   const lemmas = parseLemmas(LEMMAS);
   const display = new Map([...map.keys()].map((k) => [k, k]));
-  const ctx = {
-    map,
-    lemmas,
-    freq: new Map([['לָלֶכֶת', 9]]),
-    display,
-    aliases: new Map([['לָלֶכֶת', ['w:a', 'v:walk']]]),
-  };
+  const ctx = { map, lemmas, display };
 
   it('merges forms into one card in first-occurrence order', () => {
     const cards = buildLemmaCards([occ('אֶת'), occ('הוֹלֵךְ'), occ('הָלְכוּ'), occ('הוֹלֵךְ'), occ('יֵלֵךְ', { prayer: 'Q' })], ctx);
     expect(cards.map((c) => c.id)).toEqual([lemmaId('אֶת#obj'), lemmaId('לָלֶכֶת')]);
     const walk = cards[1];
-    expect(walk).toMatchObject({ he: 'לָלֶכֶת', en: 'to walk', partOfSpeech: 'verb', root: 'ה-ל-ך', freq: 9, order: 1, prayer: 'P' });
-    expect(walk.aliases).toEqual(['w:a', 'v:walk']);
+    expect(walk).toMatchObject({ raw: 'לָלֶכֶת', order: 1, prayer: 'P' });
     expect(walk.forms).toEqual([key('הוֹלֵךְ'), key('הָלְכוּ'), key('יֵלֵךְ')]);
     expect(walk.ctx).toMatchObject({ word: 'הוֹלֵךְ', before: 'b', after: 'a', en: 'He walks.' });
-    expect(cards[0].notes).toBe('not translated');
+    expect('ref' in walk || 'aliases' in walk || 'type' in walk).toBe(false);
   });
   it('skips excluded and unmapped forms, and long English context', () => {
     const cards = buildLemmaCards([occ('יְהֹוָה'), occ('שָׁלוֹם'), occ('הוֹלֵךְ', { en: Array(41).fill('w').join(' ') })], ctx);
     expect(cards).toHaveLength(1);
-    expect(cards[0].ctx?.en).toBeUndefined();
+    expect(cards[0].ctx.en).toBeUndefined();
   });
-  it('caps forms at 8', () => {
+  it('caps forms per deck at 8', () => {
     const m = new Map<string, string>();
     const forms = Array.from({ length: 12 }, (_, i) => 'אב' + 'ג'.repeat(i + 1));
     forms.forEach((f) => m.set(key(f), 'לָלֶכֶת'));
     const cards = buildLemmaCards(forms.map((f) => occ(f)), { ...ctx, map: m, display: new Map() });
     expect(cards[0].forms).toHaveLength(8);
+  });
+});
+
+describe('lemmaForms', () => {
+  it('lists every corpus form per lemma, deduplicated, in first-occurrence order', () => {
+    const map = parseLemmaMap(MAP);
+    const display = new Map([...map.keys()].map((k) => [k, k]));
+    const occs = ['הוֹלֵךְ', 'יְהֹוָה', 'הָלְכוּ', 'הוֹלֵךְ', 'יֵלֵךְ'].map((f) => ({ key: key(f) }));
+    const forms = lemmaForms(occs, map, display);
+    expect(forms.get('לָלֶכֶת')).toEqual([key('הוֹלֵךְ'), key('הָלְכוּ'), key('יֵלֵךְ')]);
+    expect(forms.has('-')).toBe(false);
   });
 });
 
@@ -102,15 +105,15 @@ describe('data checks', () => {
 });
 
 describe('divineProblems', () => {
-  const card = (he: string, en = 'x', forms?: string[]) => ({ id: 'l:1', type: 'vocab' as const, he, en, prayer: 'p', order: 0, forms });
+  const item = (he: string, en = 'x', forms?: string[]) => ({ id: 'l:1', he, en, forms });
   it('passes ordinary cards, including וְהָיָה', () => {
-    expect(divineProblems([{ id: 'd', cards: [card('הָיָה', 'to be', ['וְהָיָה', 'הוֹלֵךְ']), card('אֵל', 'God (El)')] }])).toEqual([]);
+    expect(divineProblems([item('הָיָה', 'to be', ['וְהָיָה', 'הוֹלֵךְ']), item('אֵל', 'God (El)')])).toEqual([]);
   });
   it('flags Names in he, forms and English', () => {
-    expect(divineProblems([{ id: 'd', cards: [card('יְהֹוָה')] }])).toHaveLength(1);
-    expect(divineProblems([{ id: 'd', cards: [card('טוֹב', 'good', ['לַיהוָה'])] }])).toHaveLength(1);
-    expect(divineProblems([{ id: 'd', cards: [card('אֱלֹהִים')] }])).toHaveLength(1);
-    expect(divineProblems([{ id: 'd', cards: [card('אֵלָיו', 'Adonoy is good')] }])).toHaveLength(1);
-    expect(divineProblems([{ id: 'd', cards: [card('אֵלָיו', 'a yahoo')] }])).toEqual([]);
+    expect(divineProblems([item('יְהֹוָה')])).toHaveLength(1);
+    expect(divineProblems([item('טוֹב', 'good', ['לַיהוָה'])])).toHaveLength(1);
+    expect(divineProblems([item('אֱלֹהִים')])).toHaveLength(1);
+    expect(divineProblems([item('אֵלָיו', 'Adonoy is good')])).toHaveLength(1);
+    expect(divineProblems([item('אֵלָיו', 'a yahoo')])).toEqual([]);
   });
 });

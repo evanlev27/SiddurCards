@@ -5,3 +5,4 @@ scripts/.cache
 e2e-artifacts
 *.local
 scripts/.venv
+scripts/audio/clips.json

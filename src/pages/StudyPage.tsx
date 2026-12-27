@@ -1,16 +1,17 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { Loading, Segmented } from '../components/Controls';
 import { Flashcard } from '../components/Flashcard';
+import { QuizCard } from '../components/QuizCard';
 import { HebrewText } from '../components/HebrewText';
 import { RatingBar } from '../components/RatingBar';
-import { collectCards, type StudyCard } from '../data';
+import { hydrateItems, loadDeck, manifest, type StudyCard } from '../data';
 import { db } from '../db/db';
 import { getProgressMap, getSettings, getTodayStat, recordReview, updateSettings, useSettings } from '../db/repo';
-import { useAudioIndex, useCatalog, useStreak, useVoiceAvailability } from '../hooks';
-import { deckMode, inMode } from '../lib/counts';
+import { useAudioIndex, useCatalog, useLemmas, useStreak, useVoiceAvailability } from '../hooks';
 import { dayKey } from '../lib/dates';
+import { buildOptions } from '../lib/quiz';
 import { answer, createSession, selectStudyCards, setOrder, type QueueOrder, type SessionState } from '../lib/queue';
 import { newProgress, previewIntervals, type Rating } from '../lib/sm2';
 import { speak, speakOpts } from '../lib/tts';
@@ -51,16 +52,16 @@ export default function StudyPage() {
 
   const start = useCallback(async () => {
     if (!cat || !settings) return;
-    const decks = deckId ? [cat.decks.get(deckId)].filter((d) => d !== undefined) : [...cat.decks.values()];
-    const only = decks[0];
-    const mode = deckId && only ? deckMode(only.cards, settings.deckModes[deckId]) : 'both';
-    const pool = collectCards(cat, decks).filter((c) => inMode(c, mode) && (!prayer || c.prayer === prayer));
     const [progress, stat] = await Promise.all([getProgressMap(), getTodayStat()]);
     const newLimit = Math.max(0, settings.newPerDay - (stat?.newCards ?? 0));
-    const ids = all
-      ? pool.filter((c) => !progress.get(c.id)?.suspended).map((c) => c.id)
-      : selectStudyCards(pool, progress, dayKey(), { newLimit, mode: 'both' });
-    cards.current = new Map(pool.map((c) => [c.id, c]));
+    let items = deckId ? (cat.decks.has(deckId) ? cat.items([deckId]) : []) : cat.items();
+    if (deckId && prayer) {
+      const inPrayer = new Set((await loadDeck(cat, deckId))?.cards.filter((c) => c.prayer === prayer).map((c) => c.id));
+      items = items.filter((i) => inPrayer.has(i.id));
+    }
+    const ids = all ? items.filter((c) => !progress.get(c.id)?.suspended).map((c) => c.id) : selectStudyCards(items, progress, dayKey(), { newLimit, newOrder: settings.newOrder });
+    const chosen = new Set(ids);
+    cards.current = await hydrateItems(cat, items.filter((i) => chosen.has(i.id)));
     setFlipped(false);
     setEmpty(ids.length === 0);
     setSession(createSession(ids, settings.defaultOrder));
@@ -103,6 +104,47 @@ export default function StudyPage() {
     setFlipped(!flipped);
   }, [flipped, autoPlay, speakSide, frontSide]);
 
+  const quiz = settings?.studyStyle === 'quiz';
+  const lemmas = useLemmas();
+  const [picked, setPicked] = useState<string | null>(null);
+  useEffect(() => {
+    setPicked(null);
+    setFlipped(false);
+  }, [quiz]);
+
+  const options = useMemo(() => {
+    if (!quiz || !card || !lemmas || !cat) return [];
+    const target = { id: card.id, he: card.he, en: card.en, pos: card.partOfSpeech, root: card.root, freq: card.freq ?? 0 };
+    const custom = cat.customCards.get(card.deckId);
+    const pool =
+      custom && custom.length >= 4
+        ? custom.map((c) => ({ id: c.id, he: c.he, en: c.en, freq: 0 }))
+        : lemmas.map((l, i) => ({ id: manifest.lemmaIds[i], he: l.he, en: l.en, pos: l.pos, root: l.root, freq: l.freq }));
+    return buildOptions(target, pool);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [quiz, card?.id, lemmas, cat]);
+
+  const pick = useCallback(
+    async (id: string) => {
+      if (!card || picked !== null || busy) return;
+      setBusy(true);
+      try {
+        await recordReview(card.id, id === card.id ? 'good' : 'again');
+        setPicked(id);
+      } finally {
+        setBusy(false);
+      }
+    },
+    [card, picked, busy],
+  );
+
+  const next = useCallback(() => {
+    const s = sessionRef.current;
+    if (!s || !card || picked === null) return;
+    setSession(answer(s, picked === card.id ? 'good' : 'again'));
+    setPicked(null);
+  }, [card, picked]);
+
   const rate = useCallback(
     async (rating: Rating) => {
       const s = sessionRef.current;
@@ -122,6 +164,13 @@ export default function StudyPage() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement).closest('input,textarea,select')) return;
+      if (quiz) {
+        if (picked !== null && (e.code === 'Space' || e.key === 'Enter')) {
+          e.preventDefault();
+          next();
+        } else if (picked === null && '1234'.includes(e.key) && e.key && options[Number(e.key) - 1]) void pick(options[Number(e.key) - 1].id);
+        return;
+      }
       if (e.code === 'Space') {
         e.preventDefault();
         flip();
@@ -129,7 +178,7 @@ export default function StudyPage() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [flip, flipped, rate]);
+  }, [flip, flipped, rate, quiz, picked, next, pick, options]);
 
   const close = () => (location.key === 'default' ? navigate('/') : navigate(-1));
   const changeOrder = (order: QueueOrder) => {
@@ -152,6 +201,14 @@ export default function StudyPage() {
           <div className="min-w-0 flex-1 text-sm text-gray-600">
             done <b data-testid="completed-count">{session.completed.length}</b> · left <b data-testid="left-count">{left}</b>
           </div>
+          <Segmented<'cards' | 'quiz'>
+            value={settings.studyStyle}
+            onChange={(v) => void updateSettings({ studyStyle: v })}
+            options={[
+              { value: 'cards', label: 'Cards', testId: 'style-cards' },
+              { value: 'quiz', label: 'Quiz', testId: 'style-quiz' },
+            ]}
+          />
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <Segmented<QueueOrder>
@@ -199,13 +256,26 @@ export default function StudyPage() {
           )}
         </div>
 
-        {card ? (
+        {card && quiz ? (
+          options.length ? (
+            <QuizCard key={card.id} card={card} settings={settings} options={options} picked={picked} voices={voices} clips={audioIdx?.[card.id]} onPick={(id) => void pick(id)} />
+          ) : (
+            <Loading />
+          )
+        ) : card ? (
           <Flashcard key={card.id} card={card} flipped={flipped} settings={settings} voices={voices} onFlip={flip} onRate={(r) => void rate(r)} />
         ) : (
           <Finish session={session} empty={empty} onMore={() => void start()} />
         )}
       </div>
-      {card && <RatingBar flipped={flipped} intervals={intervals} disabled={busy} onFlip={flip} onRate={(r) => void rate(r)} />}
+      {card && !quiz && <RatingBar flipped={flipped} intervals={intervals} disabled={busy} onFlip={flip} onRate={(r) => void rate(r)} />}
+      {card && quiz && picked !== null && (
+        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-navy/10 bg-white px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
+          <button type="button" data-testid="quiz-next" onClick={next} className="mx-auto block min-h-16 w-full max-w-xl rounded-xl bg-navy text-lg font-semibold text-white active:opacity-80">
+            Next
+          </button>
+        </div>
+      )}
     </div>
   );
 }

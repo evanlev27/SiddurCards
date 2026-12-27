@@ -3,7 +3,7 @@ import { countCards, formatInterval, studyCount } from './counts';
 
 describe('counts', () => {
   it('counts due, fresh and total', () => {
-    const cards = ['a', 'b', 'c', 'd'].map((id, order) => ({ id, order, type: 'phrase' as const }));
+    const cards = ['a', 'b', 'c', 'd'].map((id, order) => ({ id, order }));
     const progress = new Map([
       ['a', { due: '2026-06-01' }],
       ['b', { due: '2026-06-20' }],

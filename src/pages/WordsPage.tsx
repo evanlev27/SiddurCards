@@ -3,7 +3,9 @@ import { Loading, Panel, Segmented } from '../components/Controls';
 import { HebrewText } from '../components/HebrewText';
 import { LevelDots, WordSheet, type WordEntry } from '../components/WordSheet';
 import { addCustomWord, MY_WORDS_DECK, useSettings } from '../db/repo';
-import { useCatalog, useProgress } from '../hooks';
+import { lemmaCard } from '../data/hydrate';
+import { manifest } from '../data';
+import { useCatalog, useLemmas, useProgress } from '../hooks';
 import { dayKey, diffDays } from '../lib/dates';
 import { isHebrew, stripNiqqud } from '../lib/hebrew';
 import { LEVEL_LABELS, level } from '../lib/knowledge';
@@ -12,6 +14,16 @@ import type { CardProgress } from '../lib/sm2';
 type Tab = 'mine' | 'all' | 'removed';
 type Sort = 'freq' | 'az' | 'due' | 'level';
 const PAGE = 100;
+
+let decksByLemma: string[][] | null = null;
+/** For each lemma index, the titles of the decks it appears in (from the manifest alone). */
+function lemmaDecks(): string[][] {
+  if (!decksByLemma) {
+    decksByLemma = manifest.lemmaIds.map(() => []);
+    for (const s of manifest.services) for (const d of s.decks) for (const i of manifest.deckLemmas[d.id]) decksByLemma[i].push(d.title);
+  }
+  return decksByLemma;
+}
 
 const inMyList = (p?: CardProgress) => !!p && !p.suspended && (p.lastReviewed !== null || !!p.override || !!p.added);
 
@@ -81,20 +93,14 @@ export default function WordsPage() {
   const [limit, setLimit] = useState({ key: '', n: PAGE });
   const today = dayKey();
 
+  const lemmas = useLemmas();
   const words = useMemo(() => {
-    const map = new Map<string, WordEntry>();
-    if (cat)
-      for (const d of cat.decks.values()) {
-        const custom = d.serviceId === 'custom';
-        if (custom && d.id !== MY_WORDS_DECK) continue;
-        for (const card of d.cards) {
-          const w = map.get(card.id) ?? { card, decks: [], custom };
-          if (!custom) w.decks.push(d.title);
-          map.set(card.id, w);
-        }
-      }
-    return [...map.values()];
-  }, [cat]);
+    if (!cat || !lemmas) return [];
+    const decksOf = lemmaDecks();
+    const out: WordEntry[] = lemmas.map((_, i) => ({ card: lemmaCard(i, lemmas, manifest.lemmaIds), decks: decksOf[i], custom: false }));
+    for (const card of cat.customCards.get(MY_WORDS_DECK) ?? []) out.push({ card, decks: [], custom: true });
+    return out;
+  }, [cat, lemmas]);
 
   const filtered = useMemo(() => {
     const q = query.trim();
@@ -117,7 +123,7 @@ export default function WordsPage() {
     );
   }, [words, progress, tab, query, levels, sort]);
 
-  if (!cat) return <Loading />;
+  if (!cat || !lemmas) return <Loading />;
 
   const key = `${tab}|${query}|${levels.join()}|${sort}`;
   const shown = limit.key === key ? limit.n : PAGE;

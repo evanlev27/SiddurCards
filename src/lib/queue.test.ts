@@ -15,25 +15,47 @@ const all = (s: SessionState) => [...(s.currentId ? [s.currentId] : []), ...s.pe
 
 describe('selectStudyCards', () => {
   const cards: QueueCard[] = [
-    { id: 'a', order: 0, type: 'phrase' },
-    { id: 'b', order: 1, type: 'vocab' },
-    { id: 'c', order: 2, type: 'phrase' },
-    { id: 'd', order: 3, type: 'phrase' },
-    { id: 'e', order: 4, type: 'phrase' },
+    { id: 'a', order: 0 },
+    { id: 'b', order: 1 },
+    { id: 'c', order: 2 },
+    { id: 'd', order: 3 },
+    { id: 'e', order: 4 },
   ];
   const progress = new Map([
     ['e', { due: '2026-06-01' }],
     ['d', { due: '2026-07-01' }],
   ]);
   it('due + first N new, siddur order', () => {
-    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 2, mode: 'both' })).toEqual(['a', 'b', 'e']);
-  });
-  it('mode filter', () => {
-    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 1, mode: 'phrase' })).toEqual(['a', 'e']);
-    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 5, mode: 'vocab' })).toEqual(['b']);
+    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 2 })).toEqual(['a', 'b', 'e']);
   });
   it('limit 0 gives only due', () => {
-    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 0, mode: 'both' })).toEqual(['e']);
+    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 0 })).toEqual(['e']);
+  });
+});
+
+describe('selectStudyCards new-card order', () => {
+  const cards: QueueCard[] = [
+    { id: 'a', order: 0, freq: 5 },
+    { id: 'b', order: 1, freq: 50 },
+    { id: 'c', order: 2, freq: 50 },
+    { id: 'd', order: 3, freq: 9 },
+    { id: 'e', order: 4, freq: 100 },
+  ];
+  const none = new Map<string, { due: string }>();
+  it('takes the most frequent new cards first, ties in siddur order, returned in siddur order', () => {
+    expect(selectStudyCards(cards, none, '2026-06-10', { newLimit: 2, newOrder: 'frequency' })).toEqual(['b', 'e']);
+    expect(selectStudyCards(cards, none, '2026-06-10', { newLimit: 3, newOrder: 'frequency' })).toEqual(['b', 'c', 'e']);
+  });
+  it('takes new cards in siddur order otherwise', () => {
+    expect(selectStudyCards(cards, none, '2026-06-10', { newLimit: 2, newOrder: 'siddur' })).toEqual(['a', 'b']);
+    expect(selectStudyCards(cards, none, '2026-06-10', { newLimit: 2 })).toEqual(['a', 'b']);
+  });
+  it('always includes due cards and never suspended ones', () => {
+    const progress = new Map<string, { due: string; suspended?: boolean }>([
+      ['a', { due: '2026-06-01' }],
+      ['e', { due: '2026-06-01', suspended: true }],
+    ]);
+    expect(selectStudyCards(cards, progress, '2026-06-10', { newLimit: 1, newOrder: 'frequency' })).toEqual(['a', 'b']);
   });
 });
 

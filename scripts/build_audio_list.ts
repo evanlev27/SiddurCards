@@ -1,18 +1,15 @@
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { DeckFile } from '../src/data/types';
+import type { LemmaData, Manifest } from '../src/data/types';
 import { buildClipList } from './audio_lib';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DECKS = join(ROOT, 'src', 'data', 'decks');
+const read = <T>(f: string) => JSON.parse(readFileSync(join(ROOT, 'src', 'data', f), 'utf8')) as T;
 
-const decks = readdirSync(DECKS)
-  .filter((f) => f.endsWith('.json'))
-  .sort()
-  .map((f) => JSON.parse(readFileSync(join(DECKS, f), 'utf8')) as DeckFile);
-
-const { clips, index, problems } = buildClipList(decks);
+const manifest = read<Manifest>('manifest.json');
+const lemmas = read<LemmaData[]>('lemmas.json');
+const { clips, index, problems } = buildClipList([{ cards: lemmas.map((l, i) => ({ id: manifest.lemmaIds[i], he: l.he, en: l.en })) }]);
 if (problems.length) {
   console.error(`${problems.length} problem(s):`);
   problems.slice(0, 30).forEach((p) => console.error('  - ' + p));

@@ -1,27 +1,17 @@
-import { setDayExcused, useSettings } from '../db/repo';
+import { useSettings } from '../db/repo';
 import { useStreak, useTodayStat } from '../hooks';
 import { last7, type CalendarDay, type DayState, type StreakOpts } from '../lib/streak';
 
-/** Tapping a missed day offers to count it; tapping an excused day offers to undo that. */
-export function useDayTap() {
-  return (state: DayState, day: string) => {
-    if (state === 'missed' && confirm('Count this day toward my streak?')) void setDayExcused(day, true).catch(() => {});
-    else if (state === 'excused' && confirm('Remove the streak override for this day?')) void setDayExcused(day, false).catch(() => {});
-  };
-}
-
 export const dayLabel = (d: CalendarDay, opts: StreakOpts): string => {
   const base = `${d.dayKey}${d.isToday ? ' (today)' : ''}`;
+  const rest = opts.restLabel?.(d.dayKey);
   if (d.state === 'met') return `${base}: goal met`;
-  if (d.state === 'excused') return `${base}: counted by you. Tap to remove`;
-  if (d.state === 'rest') return `${base}: Shabbat rest day`;
-  if (d.state === 'missed') return `${base}: missed. Tap to count this day`;
-  return opts.rest?.(d.dayKey) ? `${base}: Shabbat rest day` : base;
+  if (d.state === 'rest' || (rest && d.state === 'today')) return `${base}: ${rest} rest day`;
+  return d.state === 'missed' ? `${base}: missed` : base;
 };
 
 const CIRCLE: Record<DayState, string> = {
   met: 'border-gold bg-gold text-navy',
-  excused: 'border-dashed border-gold bg-gold/25 text-gold',
   rest: 'border-white/15 bg-white/10 text-white/60',
   missed: 'border-white/30',
   today: 'border-white/30',
@@ -30,33 +20,29 @@ const CIRCLE: Record<DayState, string> = {
 
 export function StreakStrip({ kept, opts, today }: { kept: string[]; opts: StreakOpts; today: string }) {
   const days = last7(kept, today, opts);
-  const tap = useDayTap();
   return (
     <ol className="flex justify-between">
       {days.map((d) => {
-        const actionable = d.state === 'missed' || d.state === 'excused';
+        const rest = opts.restLabel?.(d.dayKey) ?? null;
         const cls = `flex h-8 w-8 items-center justify-center rounded-full border-2 text-sm font-bold ${CIRCLE[d.state]} ${
           d.isToday ? 'ring-2 ring-white ring-offset-2 ring-offset-navy' : ''
         }`;
-        const common = {
-          'data-testid': 'streak-day',
-          'data-met': d.met,
-          'data-today': d.isToday,
-          'data-state': d.state,
-          'aria-label': dayLabel(d, opts),
-          className: cls,
-        };
-        const mark = d.state === 'met' || d.state === 'excused' ? '✓' : d.state === 'rest' ? '·' : '';
         return (
-          <li key={d.dayKey} className="flex flex-col items-center gap-1 text-[11px] text-white/80">
-            {actionable ? (
-              <button type="button" {...common} onClick={() => tap(d.state, d.dayKey)}>
-                {mark}
-              </button>
-            ) : (
-              <span {...common}>{mark}</span>
-            )}
-            {opts.rest?.(d.dayKey) ? 'Shabbat' : d.weekday}
+          <li key={d.dayKey} className="flex w-11 flex-col items-center gap-1 text-center text-[10px] leading-tight text-white/80">
+            <span
+              data-testid="streak-day"
+              data-met={d.met}
+              data-today={d.isToday}
+              data-state={d.state}
+              data-rest={rest ?? ''}
+              aria-label={dayLabel(d, opts)}
+              className={cls}
+            >
+              {d.state === 'met' ? '✓' : d.state === 'rest' ? '·' : ''}
+            </span>
+            <span data-testid="streak-day-label" className="[overflow-wrap:anywhere]">
+              {rest ?? d.weekday}
+            </span>
           </li>
         );
       })}

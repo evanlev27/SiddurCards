@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { addDays, dayKey } from './dates';
-import { applyReview, currentStreak, isSaturday, last7, longestStreak } from './streak';
+import { applyReview, currentStreak, isSaturday, last7, longestStreak, restRules } from './streak';
 
 const run = (start: string, n: number) => Array.from({ length: n }, (_, i) => addDays(start, i));
 
@@ -78,10 +78,6 @@ describe('Shabbat rest days', () => {
   it('a kept Saturday counts normally', () => {
     expect(currentStreak(['2026-06-05', '2026-06-06', '2026-06-07'], '2026-06-07', rest)).toBe(3);
   });
-  it('an excused weekday counts as kept (+1)', () => {
-    expect(currentStreak(['2026-06-02', '2026-06-04'], '2026-06-04')).toBe(1);
-    expect(currentStreak(['2026-06-02', '2026-06-03', '2026-06-04'], '2026-06-04')).toBe(3);
-  });
   it('two consecutive missed non-rest days break the streak', () => {
     expect(currentStreak(['2026-06-01', '2026-06-04'], '2026-06-04', rest)).toBe(1);
     expect(currentStreak(['2026-06-03'], '2026-06-08', rest)).toBe(0);
@@ -97,12 +93,43 @@ describe('Shabbat rest days', () => {
 });
 
 describe('calendar states', () => {
-  it('classifies met, excused, rest, missed, today', () => {
-    const days = last7(['2026-06-04', '2026-06-08', '2026-06-09'], '2026-06-10', { rest: isSaturday, excused: ['2026-06-08'] });
-    expect(days.map((d) => d.state)).toEqual(['met', 'missed', 'rest', 'missed', 'excused', 'met', 'today']);
+  it('classifies met, rest, missed, today', () => {
+    const days = last7(['2026-06-04', '2026-06-08', '2026-06-09'], '2026-06-10', { rest: isSaturday });
+    expect(days.map((d) => d.state)).toEqual(['met', 'missed', 'rest', 'missed', 'met', 'met', 'today']);
     expect(days.map((d) => d.dayKey)[6]).toBe('2026-06-10');
     const today = last7([], '2026-06-10', { rest: isSaturday });
     expect(today[6].state).toBe('today');
     expect(today[6].met).toBe(false);
+  });
+});
+
+describe('restRules (Shabbat + Yom Tov)', () => {
+  const on = { shabbatRest: true, yomTovRest: true, israel: false };
+  // 2025-10-01 Wed, 10-02 Thu = Yom Kippur, 10-03 Fri, 10-04 Sat, 10-05 Sun
+  const kept = ['2025-10-01', '2025-10-03', '2025-10-05'];
+  it('bridges Yom Kippur and Shabbat', () => {
+    expect(currentStreak(kept, '2025-10-05', restRules(on))).toBe(3);
+    expect(longestStreak(kept, restRules(on))).toBe(3);
+  });
+  it('turning Yom Tov off breaks the streak at Yom Kippur', () => {
+    expect(currentStreak(kept, '2025-10-05', restRules({ ...on, yomTovRest: false }))).toBe(2);
+    expect(longestStreak(kept, restRules({ ...on, yomTovRest: false }))).toBe(2);
+  });
+  it('turning Shabbat off breaks it at Saturday', () => {
+    expect(currentStreak(kept, '2025-10-05', restRules({ ...on, shabbatRest: false }))).toBe(1);
+  });
+  it('labels rest days; Yom Tov wins over Shabbat; Israel keeps one day', () => {
+    const r = restRules(on);
+    expect(r.restLabel!('2025-10-02')).toBe('Yom Kippur');
+    expect(r.restLabel!('2025-10-04')).toBe('Shabbat');
+    expect(r.restLabel!('2025-10-03')).toBeNull();
+    expect(restRules(on).restLabel!('2026-09-12')).toBe('Rosh Hashanah');
+    expect(restRules({ ...on, israel: true }).rest!('2025-10-08')).toBe(false);
+    expect(restRules(on).rest!('2025-10-08')).toBe(true);
+  });
+  it('shows the rest label in the calendar', () => {
+    const days = last7(kept, '2025-10-05', restRules(on));
+    expect(days.find((d) => d.dayKey === '2025-10-02')!.state).toBe('rest');
+    expect(days.find((d) => d.dayKey === '2025-10-04')!.state).toBe('rest');
   });
 });

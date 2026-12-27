@@ -4,6 +4,7 @@ import { useAudioIndex, useVoiceAvailability } from '../hooks';
 import { LEVEL_LABELS, level, type SetLevel } from '../lib/knowledge';
 import type { CardProgress } from '../lib/sm2';
 import { speak, speakOpts } from '../lib/tts';
+import { FormList } from './Forms';
 import { HebrewText } from './HebrewText';
 
 export interface WordEntry {
@@ -76,11 +77,7 @@ export function WordSheet({ word, progress, inList, onClose }: { word: WordEntry
         {card.forms && card.forms.length > 0 && (
           <div>
             <div className="mb-1 text-xs font-medium text-gray-500">Forms</div>
-            <div className="flex flex-wrap gap-1.5">
-              {card.forms.map((f) => (
-                <HebrewText key={f} as="span" tight text={f} showNiqqud={settings.showNiqqud} className="rounded-full bg-parchment px-3 text-lg" />
-              ))}
-            </div>
+            <FormList forms={card.forms} showNiqqud={settings.showNiqqud} />
           </div>
         )}
 

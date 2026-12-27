@@ -1,5 +1,4 @@
 import { createHash } from 'node:crypto';
-import type { DeckFile } from '../src/data/types';
 import { isForbiddenWord, speechText } from '../src/lib/hebrew';
 import { speechEnglish } from '../src/lib/tts';
 
@@ -13,6 +12,8 @@ export const FORBIDDEN_EN = /\b(adonai|adonoy|elohim|shaddai|yah|jehovah|yahweh|
 
 export interface Clip {
   file: string;
+  /** raw edge-tts output name */
+  raw: string;
   voice: string;
   lang: 'he' | 'en';
   text: string;
@@ -20,10 +21,17 @@ export interface Clip {
 
 export type AudioIndex = Record<string, { he?: string; en?: string }>;
 
-export const clipFileName = (voice: string, text: string): string =>
-  createHash('sha1').update(`${voice}\n${text}`).digest('hex').slice(0, 16) + '.mp3';
+/** Encoding tag mixed into clip names so a different bitrate gets different files. */
+export const ENCODING = '24k';
 
-export function buildClipList(decks: Pick<DeckFile, 'cards'>[]): { clips: Clip[]; index: AudioIndex; problems: string[] } {
+const hash16 = (input: string) => createHash('sha1').update(input).digest('hex').slice(0, 16) + '.mp3';
+
+/** Name of the raw (untranscoded) edge-tts output, cached in scripts/.cache/raw. */
+export const rawFileName = (voice: string, text: string): string => hash16(`${voice}\n${text}`);
+
+export const clipFileName = (voice: string, text: string): string => hash16(`${voice}\n${text}\n${ENCODING}`);
+
+export function buildClipList(decks: { cards: { id: string; he: string; en: string }[] }[]): { clips: Clip[]; index: AudioIndex; problems: string[] } {
   const clips = new Map<string, Clip>();
   const index: AudioIndex = {};
   const problems: string[] = [];
@@ -34,7 +42,7 @@ export function buildClipList(decks: Pick<DeckFile, 'cards'>[]): { clips: Clip[]
     if (bad) problems.push(`${where}: forbidden text "${text}"`);
     if (!text.trim()) problems.push(`${where}: empty ${lang} text`);
     const file = clipFileName(voice, text);
-    clips.set(file, { file, voice, lang, text });
+    clips.set(file, { file, raw: rawFileName(voice, text), voice, lang, text });
     return file;
   };
   for (const d of decks)

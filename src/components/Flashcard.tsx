@@ -5,6 +5,7 @@ import { speak, speakOpts } from '../lib/tts';
 import { wordKey } from '../lib/words';
 import type { Rating } from '../lib/sm2';
 import { useAudioIndex } from '../hooks';
+import { FormChips, useGloss } from './Forms';
 import { HebrewContext, HebrewText, MixedText } from './HebrewText';
 
 interface Props {
@@ -20,7 +21,7 @@ const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 const heSize = (n: number) => (n <= 4 ? 'text-5xl' : n <= 12 ? 'text-3xl' : 'text-2xl');
 const enSize = (n: number) => (n <= 4 ? 'text-3xl' : n <= 12 ? 'text-2xl' : 'text-xl');
 
-function Speaker({ lang, text, settings, enabled, clip }: { lang: 'he' | 'en'; text: string; settings: Settings; enabled: boolean; clip?: string }) {
+export function Speaker({ lang, text, settings, enabled, clip }: { lang: 'he' | 'en'; text: string; settings: Settings; enabled: boolean; clip?: string }) {
   const { tts } = settings;
   return (
     <button
@@ -43,6 +44,9 @@ function Speaker({ lang, text, settings, enabled, clip }: { lang: 'he' | 'en'; t
 
 export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: Props) {
   const heFirst = settings.direction === 'he-en';
+  const gloss = useGloss();
+  const [selectedForm, setSelectedForm] = useState<string | undefined>(card.ctx?.word ?? card.forms?.[0]);
+  const hereMeaning = gloss(card.ctx?.word);
   const clips = useAudioIndex()?.[card.id];
   const canSpeak = (lang: 'he' | 'en') => (settings.tts.source === 'recorded' && !!clips?.[lang]) || voices[lang];
   const scroller = useRef<HTMLDivElement>(null);
@@ -111,8 +115,7 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
       <div className="flex flex-wrap items-center gap-1.5 px-4 pt-3 text-xs text-gray-500">
         <span className="rounded-full bg-navy/10 px-2 py-0.5 font-medium text-navy">{card.prayer}</span>
         <span className="truncate">{card.deckTitle}</span>
-        {card.type === 'vocab' && <span className="rounded-full bg-gold/20 px-2 py-0.5 font-medium text-amber-800">word</span>}
-      </div>
+              </div>
       <div ref={scroller} className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 py-3">
         <div className="m-auto w-full space-y-4">
           {heFirst ? he() : en()}
@@ -120,7 +123,7 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
             <>
               <hr className="border-navy/10" />
               {heFirst ? en('text-gray-800') : he()}
-              {card.type === 'vocab' && (card.root || card.partOfSpeech || card.notes) && (
+              {(card.root || card.partOfSpeech || card.notes) && (
                 <dl className="space-y-1 rounded-xl bg-parchment p-3 text-sm">
                   {card.root && (
                     <div className="flex items-center gap-2">
@@ -143,20 +146,18 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
                   )}
                 </dl>
               )}
-              {card.type === 'vocab' && card.forms?.some((f) => wordKey(f) !== wordKey(card.he)) && (
-                <div data-testid="forms-block">
-                  <div className="mb-1 text-xs font-medium text-gray-500">Forms in this deck</div>
-                  <div className="flex flex-wrap justify-center gap-1.5">
-                    {card.forms.map((f) => (
-                      <HebrewText key={f} as="span" tight text={f} showNiqqud={settings.showNiqqud} className="rounded-full bg-parchment px-3 text-xl" />
-                    ))}
-                  </div>
-                </div>
+              {card.forms?.some((f) => wordKey(f) !== wordKey(card.he)) && (
+                <FormChips forms={card.forms} selected={selectedForm} onSelect={setSelectedForm} showNiqqud={settings.showNiqqud} />
               )}
-              {card.type === 'vocab' && card.ctx && (
+              {card.ctx && (
                 <div data-testid="ctx-block" className="rounded-xl bg-parchment p-3">
                   <div className="mb-1 text-xs font-medium text-gray-500">In context · {card.prayer}</div>
                   <HebrewContext before={card.ctx.before} word={card.ctx.word ?? card.he} after={card.ctx.after} showNiqqud={settings.showNiqqud} className="text-xl" />
+                  {hereMeaning && (
+                    <p data-testid="here-meaning" className="mt-1 text-sm text-gray-800">
+                      Here: {hereMeaning}
+                    </p>
+                  )}
                   {card.ctx.en && <p lang="en" className="mt-1 text-xs text-gray-500">{card.ctx.en}</p>}
                 </div>
               )}

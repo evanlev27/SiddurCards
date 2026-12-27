@@ -27,12 +27,18 @@ beforeEach(async () => {
 });
 
 describe('settings', () => {
+  it('drops legacy per-deck modes stored by older versions', async () => {
+    await db.settings.put({ key: 'prefs', value: { dailyGoal: 4, deckModes: { x: 'vocab' } } });
+    const s = await getSettings();
+    expect(s.dailyGoal).toBe(4);
+    expect('deckModes' in s).toBe(false);
+  });
   it('merges defaults and deep-merges patches', async () => {
     expect((await getSettings()).dailyGoal).toBe(10);
-    await updateSettings({ tts: { rate: 1.2 }, deckModes: { a: 'vocab' } });
-    await updateSettings({ tts: { autoPlay: true }, deckModes: { b: 'phrase' }, dailyGoal: 3 });
+    await updateSettings({ tts: { rate: 1.2 } });
+    await updateSettings({ tts: { autoPlay: true }, dailyGoal: 3 });
     const s = await getSettings();
-    expect(s).toMatchObject({ dailyGoal: 3, tts: { rate: 1.2, autoPlay: true, heVoiceURI: null }, deckModes: { a: 'vocab', b: 'phrase' } });
+    expect(s).toMatchObject({ dailyGoal: 3, tts: { rate: 1.2, autoPlay: true, heVoiceURI: null } });
   });
 });
 

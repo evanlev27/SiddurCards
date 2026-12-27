@@ -6,28 +6,28 @@ export type QueueOrder = 'siddur' | 'shuffle';
 export interface QueueCard {
   id: string;
   order: number;
-  type: 'phrase' | 'vocab';
+  /** how often the word occurs in the siddur (higher = more common) */
+  freq?: number;
 }
 
 export function selectStudyCards(
   cards: QueueCard[],
   progress: Map<string, { due: DayKey; suspended?: boolean }>,
   today: DayKey,
-  opts: { newLimit: number; mode: 'phrase' | 'vocab' | 'both' },
+  opts: { newLimit: number; newOrder?: 'frequency' | 'siddur' },
 ): string[] {
-  const eligible = cards.filter((c) => opts.mode === 'both' || c.type === opts.mode).sort((a, b) => a.order - b.order);
+  const eligible = [...cards].sort((a, b) => a.order - b.order);
   const picked = new Set<string>();
-  let newCount = 0;
+  const fresh: QueueCard[] = [];
   for (const c of eligible) {
     const p = progress.get(c.id);
     if (p?.suspended) continue;
-    if (p) {
-      if (p.due <= today) picked.add(c.id);
-    } else if (newCount < opts.newLimit) {
-      picked.add(c.id);
-      newCount++;
-    }
+    if (!p) fresh.push(c);
+    else if (p.due <= today) picked.add(c.id);
   }
+  // fresh is already in siddur order; a stable sort keeps that order among equally common words
+  if (opts.newOrder === 'frequency') fresh.sort((a, b) => (b.freq ?? 0) - (a.freq ?? 0));
+  for (const c of fresh.slice(0, Math.max(0, opts.newLimit))) picked.add(c.id);
   return eligible.filter((c) => picked.has(c.id)).map((c) => c.id);
 }
 

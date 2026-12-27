@@ -81,8 +81,8 @@ export function Row({ label, hint, children }: { label: string; hint?: string; c
   );
 }
 
-export const Panel = ({ children, className = '' }: { children: ReactNode; className?: string }) => (
-  <section className={`rounded-2xl border border-navy/10 bg-white p-4 shadow-sm ${className}`}>{children}</section>
+export const Panel = ({ children, className = '', testId }: { children: ReactNode; className?: string; testId?: string }) => (
+  <section data-testid={testId} className={`rounded-2xl border border-navy/10 bg-white p-4 shadow-sm ${className}`}>{children}</section>
 );
 
 export const Badge = ({ children, tone = 'navy' }: { children: ReactNode; tone?: 'navy' | 'gold' | 'gray' }) => (

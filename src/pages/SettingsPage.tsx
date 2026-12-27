@@ -1,4 +1,5 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useLocation } from 'react-router-dom';
 import pkg from '../../package.json';
 import { Panel, Row, Segmented, Toggle } from '../components/Controls';
 import { SpeechSettings } from '../components/SpeechSettings';
@@ -14,7 +15,7 @@ import {
 } from '../db/repo';
 import { useCatalog } from '../hooks';
 import { dayKey } from '../lib/dates';
-import { parseDelimited, parseJsonDeck, swapColumns, type DelimitedResult, type PairCard } from '../lib/importers';
+import type { DelimitedResult, PairCard } from '../lib/importers';
 import type { QueueOrder } from '../lib/queue';
 
 const section = (title: string, children: ReactNode) => (
@@ -29,8 +30,11 @@ const btn = 'min-h-11 rounded-lg border border-navy/30 px-4 font-medium text-nav
 
 type Parsed = { cards: PairCard[]; csv?: DelimitedResult; warnings: string[] } | { error: string } | null;
 
-function parseInput(text: string, fileName: string): Parsed {
-  if (!text.trim()) return null;
+type Importers = typeof import('../lib/importers');
+
+function parseInput(importers: Importers | null, text: string, fileName: string): Parsed {
+  if (!text.trim() || !importers) return null;
+  const { parseDelimited, parseJsonDeck } = importers;
   const looksJson = /\.json$/i.test(fileName) || /^\s*[[{]/.test(text);
   try {
     if (looksJson) return { cards: parseJsonDeck(text).cards, warnings: [] };
@@ -49,7 +53,11 @@ function ImportDeck() {
   const [name, setName] = useState('');
   const [swapped, setSwapped] = useState<DelimitedResult | null>(null);
   const [msg, setMsg] = useState('');
-  const base = useMemo(() => parseInput(text, fileName), [text, fileName]);
+  const [importers, setImporters] = useState<Importers | null>(null);
+  useEffect(() => {
+    if (text.trim() && !importers) void import('../lib/importers').then(setImporters);
+  }, [text, importers]);
+  const base = useMemo(() => parseInput(importers, text, fileName), [importers, text, fileName]);
   const parsed = swapped && base && 'csv' in base ? { ...base, cards: swapped.cards, csv: swapped, warnings: swapped.warnings } : base;
   const custom = cat?.services.find((s) => s.id === 'custom')?.decks ?? [];
 
@@ -107,7 +115,7 @@ function ImportDeck() {
           ))}
           <div className="flex flex-wrap gap-2">
             {parsed.csv && (
-              <button type="button" className={btn} onClick={() => setSwapped(swapColumns(parsed.csv!))}>
+              <button type="button" className={btn} onClick={() => setSwapped(importers!.swapColumns(parsed.csv!))}>
                 Swap columns
               </button>
             )}
@@ -124,7 +132,7 @@ function ImportDeck() {
           <ul>
             {custom.map((d) => (
               <li key={d.id} className="flex items-center justify-between gap-2 py-1">
-                <span className="min-w-0 truncate text-sm">{d.title} ({d.cards.length})</span>
+                <span className="min-w-0 truncate text-sm">{d.title} ({d.cardCount})</span>
                 <button
                   type="button"
                   className={`${btn} !min-h-10 text-red-700`}
@@ -142,6 +150,7 @@ function ImportDeck() {
 }
 
 function Backup() {
+  const { lastBackupAt } = useSettings();
   const [msg, setMsg] = useState('');
   const doExport = async () => {
     const blob = new Blob([JSON.stringify(await exportBackup(), null, 2)], { type: 'application/json' });
@@ -149,6 +158,7 @@ function Backup() {
     if (navigator.canShare?.({ files: [file] })) {
       try {
         await navigator.share({ files: [file] });
+        await updateSettings({ lastBackupAt: Date.now() });
         return;
       } catch (e) {
         if ((e as Error).name === 'AbortError') return;
@@ -159,6 +169,7 @@ function Backup() {
     a.download = file.name;
     a.click();
     URL.revokeObjectURL(a.href);
+    await updateSettings({ lastBackupAt: Date.now() });
   };
   const doImport = async (f?: File) => {
     if (!f) return;
@@ -171,9 +182,14 @@ function Backup() {
       setMsg(e instanceof SyntaxError ? 'That file is not valid JSON.' : (e as Error).message);
     }
   };
-  return section(
+  return (
+    <div id="backup">
+      {section(
     'Backup',
     <div className="space-y-3">
+      <p data-testid="last-backup" className="text-sm text-gray-700">
+        Last backup: {lastBackupAt ? new Date(lastBackupAt).toLocaleDateString() : 'never'}
+      </p>
       <button type="button" className={btn} onClick={() => void doExport()}>
         Export backup
       </button>
@@ -183,10 +199,16 @@ function Backup() {
       </label>
       {msg && <p role="status" className="text-sm text-navy">{msg}</p>}
     </div>,
+      )}
+    </div>
   );
 }
 
 export default function SettingsPage() {
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash === '#backup') document.getElementById('backup')?.scrollIntoView({ block: 'start' });
+  }, [hash]);
   const s = useSettings();
   const num = (key: 'dailyGoal' | 'newPerDay', min: number, max: number) => (
     <input
@@ -218,8 +240,15 @@ export default function SettingsPage() {
               options={[{ value: 'siddur', label: 'Siddur' }, { value: 'shuffle', label: 'Shuffle' }]}
             />
           </Row>
-          <Row label="Shabbat rest day" hint="Saturdays never break my streak">
-            <Toggle label="Shabbat rest day" checked={s.shabbatRest} onChange={(v) => void updateSettings({ shabbatRest: v })} />
+          <Row label="New words" hint="Most common first teaches the words you'll meet most often in davening.">
+            <Segmented<'frequency' | 'siddur'>
+              value={s.newOrder}
+              onChange={(v) => void updateSettings({ newOrder: v })}
+              options={[
+                { value: 'frequency', label: 'Most common', testId: 'neworder-frequency' },
+                { value: 'siddur', label: 'Siddur order', testId: 'neworder-siddur' },
+              ]}
+            />
           </Row>
           <Row label="Show niqqud"><Toggle label="Show niqqud" checked={s.showNiqqud} onChange={(v) => void updateSettings({ showNiqqud: v })} /></Row>
           <Row label="Default direction">
@@ -228,6 +257,16 @@ export default function SettingsPage() {
               onChange={(v) => void updateSettings({ direction: v })}
               options={[{ value: 'he-en', label: 'HE→EN' }, { value: 'en-he', label: 'EN→HE' }]}
             />
+          </Row>
+          <div className="pt-3 text-sm font-semibold text-navy">Rest days</div>
+          <Row label="Shabbat" hint="Saturdays never break my streak">
+            <Toggle label="Shabbat rest day" checked={s.shabbatRest} onChange={(v) => void updateSettings({ shabbatRest: v })} />
+          </Row>
+          <Row label="Yom Tov" hint="Holidays never break my streak">
+            <Toggle label="Yom Tov rest days" checked={s.yomTovRest} onChange={(v) => void updateSettings({ yomTovRest: v })} />
+          </Row>
+          <Row label="I keep one-day Yom Tov (Israel)">
+            <Toggle label="Israel one-day Yom Tov" checked={s.israel} onChange={(v) => void updateSettings({ israel: v })} />
           </Row>
         </div>,
       )}

@@ -1,16 +1,15 @@
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { buildClipList, clipFileName, EN_VOICE, FORBIDDEN_EN, HE_VOICE, type Clip } from '../../scripts/audio_lib';
 import { isForbiddenWord } from '../lib/hebrew';
-import type { DeckFile } from './types';
+import type { LemmaData, Manifest } from './types';
 
 const ROOT = join(__dirname, '../..');
-const decksDir = join(__dirname, 'decks');
-const decks = readdirSync(decksDir)
-  .filter((f) => f.endsWith('.json'))
-  .sort()
-  .map((f) => JSON.parse(readFileSync(join(decksDir, f), 'utf8')) as DeckFile);
+const manifest = JSON.parse(readFileSync(join(__dirname, 'manifest.json'), 'utf8')) as Manifest;
+const lemmas = JSON.parse(readFileSync(join(__dirname, 'lemmas.json'), 'utf8')) as LemmaData[];
+const cards = lemmas.map((l, i) => ({ id: manifest.lemmaIds[i], he: l.he, en: l.en }));
+const decks = [{ cards }];
 const index = JSON.parse(readFileSync(join(__dirname, 'audio.json'), 'utf8')) as Record<string, { he?: string; en?: string }>;
 const clips = JSON.parse(readFileSync(join(ROOT, 'scripts/audio/clips.json'), 'utf8')) as Clip[];
 
@@ -26,11 +25,10 @@ describe('clip naming', () => {
 
 describe('audio index', () => {
   it('covers every built-in card with Hebrew and English clips, plus previews', () => {
-    for (const d of decks)
-      for (const c of d.cards) {
-        expect(index[c.id]?.he, c.id).toMatch(/\.mp3$/);
-        expect(index[c.id]?.en, c.id).toMatch(/\.mp3$/);
-      }
+    for (const c of cards) {
+      expect(index[c.id]?.he, c.id).toMatch(/\.mp3$/);
+      expect(index[c.id]?.en, c.id).toMatch(/\.mp3$/);
+    }
     expect(index['preview-he']?.he).toBeTruthy();
     expect(index['preview-en']?.en).toBeTruthy();
   });

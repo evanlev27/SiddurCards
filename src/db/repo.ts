@@ -6,31 +6,22 @@ import { newProgress, review, type CardProgress, type Rating } from '../lib/sm2'
 import { applyReview } from '../lib/streak';
 import { DEFAULT_SETTINGS, db, type CustomCard, type DayStat, type Settings } from './db';
 
-type SettingsPatch = Partial<Omit<Settings, 'tts' | 'deckModes'>> & {
-  tts?: Partial<Settings['tts']>;
-  deckModes?: Settings['deckModes'];
+type SettingsPatch = Partial<Omit<Settings, 'tts'>> & { tts?: Partial<Settings['tts']> };
+
+/** Defaults filled in; settings from older versions (e.g. per-deck modes) are dropped. */
+const merge = (stored?: Partial<Settings> & { deckModes?: unknown }): Settings => {
+  const { deckModes: _legacy, ...rest } = stored ?? {};
+  return { ...DEFAULT_SETTINGS, ...rest, tts: { ...DEFAULT_SETTINGS.tts, ...rest.tts } };
 };
 
-const merge = (stored?: Partial<Settings>): Settings => ({
-  ...DEFAULT_SETTINGS,
-  ...stored,
-  tts: { ...DEFAULT_SETTINGS.tts, ...stored?.tts },
-  deckModes: { ...stored?.deckModes },
-});
-
 export async function getSettings(): Promise<Settings> {
-  return merge((await db.settings.get('prefs'))?.value);
+  return merge((await db.settings.get('prefs'))?.value as Partial<Settings> | undefined);
 }
 
 export async function updateSettings(patch: SettingsPatch): Promise<Settings> {
   return db.transaction('rw', db.settings, async () => {
     const cur = await getSettings();
-    const next: Settings = {
-      ...cur,
-      ...patch,
-      tts: { ...cur.tts, ...patch.tts },
-      deckModes: { ...cur.deckModes, ...patch.deckModes },
-    };
+    const next: Settings = { ...cur, ...patch, tts: { ...cur.tts, ...patch.tts } };
     await db.settings.put({ key: 'prefs', value: next });
     return next;
   });
@@ -59,13 +50,9 @@ export async function getProgressMap(): Promise<Map<string, CardProgress>> {
   return new Map((await db.progress.toArray()).map((p) => [p.cardId, p]));
 }
 
-/** Days that count toward the streak: goal met or excused by the user. */
+/** Days whose daily goal was met. */
 export async function getKeptDays(): Promise<string[]> {
-  return (await db.dailyStats.toArray()).filter((s) => s.goalMet || s.excused).map((s) => s.dayKey);
-}
-
-export async function getExcusedDays(): Promise<string[]> {
-  return (await db.dailyStats.toArray()).filter((s) => s.excused).map((s) => s.dayKey);
+  return (await db.dailyStats.toArray()).filter((s) => s.goalMet).map((s) => s.dayKey);
 }
 
 export async function getTodayStat(now = new Date()): Promise<DayStat | undefined> {
@@ -108,7 +95,6 @@ export async function saveCustomDeck(title: string, cards: { he: string; en: str
   const id = `custom-${Date.now().toString(36)}`;
   const rows: CustomCard[] = cards.map((c, i) => ({
     id: `c:${id}:${i}`,
-    type: 'phrase',
     he: c.he,
     en: c.en,
     prayer: title,
@@ -133,7 +119,7 @@ export async function deleteCustomDeck(id: string): Promise<void> {
 
 export function toDeckCards(rows: CustomCard[]): Card[] {
   return rows
-    .map((r): Card => ({ id: r.id, type: r.type, he: r.he, en: r.en, prayer: r.prayer, order: r.order, ...(r.notes ? { notes: r.notes } : {}) }))
+    .map((r): Card => ({ id: r.id, he: r.he, en: r.en, prayer: r.prayer, order: r.order, ...(r.notes ? { notes: r.notes } : {}) }))
     .sort((a, b) => a.order - b.order);
 }
 
@@ -193,7 +179,7 @@ export async function addCustomWord(word: { he: string; en: string; notes?: stri
     const existing = await db.customCards.where('deckId').equals(MY_WORDS_DECK).toArray();
     const id = `c:${MY_WORDS_DECK}:${now.getTime().toString(36)}${Math.random().toString(36).slice(2, 5)}`;
     const order = existing.reduce((m, c) => Math.max(m, c.order + 1), 0);
-    await db.customCards.add({ id, type: 'vocab', he, en, prayer: 'My Words', order, deckId: MY_WORDS_DECK, ...(notes ? { notes } : {}) });
+    await db.customCards.add({ id, he, en, prayer: 'My Words', order, deckId: MY_WORDS_DECK, ...(notes ? { notes } : {}) });
     await db.progress.put({ ...newProgress(id, today(now)), added: true });
     return id;
   });
@@ -205,15 +191,5 @@ export async function deleteCustomWord(cardId: string): Promise<void> {
     await db.customCards.delete(cardId);
     await db.progress.delete(cardId);
     if (card && !(await db.customCards.where('deckId').equals(card.deckId).count())) await db.customDecks.delete(card.deckId);
-  });
-}
-
-/** Marks a past day as kept (or removes the mark). Today and future days are not allowed. */
-export async function setDayExcused(day: string, excused: boolean, now = new Date()): Promise<void> {
-  if (day >= today(now)) throw new Error('Only past days can be excused.');
-  await db.transaction('rw', db.dailyStats, async () => {
-    const stat = (await db.dailyStats.get(day)) ?? { dayKey: day, reviews: 0, goalMet: false };
-    if (!excused && !stat.reviews && !stat.goalMet) await db.dailyStats.delete(day);
-    else await db.dailyStats.put({ ...stat, excused });
   });
 }

@@ -1,6 +1,5 @@
 import Dexie, { type EntityTable } from 'dexie';
 import type { Card } from '../data/types';
-import type { DeckMode } from '../lib/counts';
 import type { QueueOrder } from '../lib/queue';
 import type { CardProgress, Rating } from '../lib/sm2';
 import type { DailyStat } from '../lib/streak';
@@ -13,8 +12,7 @@ export interface ReviewLogEntry {
   dayKey: string;
 }
 
-export type DayStat = DailyStat & { newCards?: number; excused?: boolean };
-export type { DeckMode };
+export type DayStat = DailyStat & { newCards?: number };
 
 export interface Settings {
   dailyGoal: number;
@@ -22,8 +20,15 @@ export interface Settings {
   defaultOrder: QueueOrder;
   showNiqqud: boolean;
   direction: 'he-en' | 'en-he';
-  deckModes: Record<string, DeckMode>;
+  /** which new cards enter a session first */
+  newOrder: 'frequency' | 'siddur';
+  studyStyle: 'cards' | 'quiz';
+  lastBackupAt?: number;
+  backupSnoozeUntil?: number;
   shabbatRest: boolean;
+  yomTovRest: boolean;
+  /** keeps one-day Yom Tov (Israel) */
+  israel: boolean;
   tts: { heVoiceURI: string | null; enVoiceURI: string | null; rate: number; pitch: number; autoPlay: boolean; source: 'recorded' | 'device' };
 }
 
@@ -33,8 +38,11 @@ export const DEFAULT_SETTINGS: Settings = {
   defaultOrder: 'siddur',
   showNiqqud: true,
   direction: 'he-en',
-  deckModes: {},
+  newOrder: 'frequency',
+  studyStyle: 'cards',
   shabbatRest: true,
+  yomTovRest: true,
+  israel: false,
   tts: { heVoiceURI: null, enVoiceURI: null, rate: 0.9, pitch: 1, autoPlay: false, source: 'recorded' },
 };
 
@@ -49,7 +57,7 @@ export class SiddurDB extends Dexie {
   progress!: EntityTable<CardProgress, 'cardId'>;
   reviewLog!: EntityTable<ReviewLogEntry, 'id'>;
   dailyStats!: EntityTable<DayStat, 'dayKey'>;
-  settings!: EntityTable<{ key: string; value: Settings }, 'key'>;
+  settings!: EntityTable<{ key: string; value: unknown }, 'key'>;
   customDecks!: EntityTable<CustomDeck, 'id'>;
   customCards!: EntityTable<CustomCard, 'id'>;
 

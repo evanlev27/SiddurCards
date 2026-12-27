@@ -1,27 +1,24 @@
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'node-html-parser';
 import { hasNiqqud, stripCantillation } from '../src/lib/hebrew';
-import { buildLemmaCards, checkLemmaData, divineProblems, EXCLUDE, parseLemmaMap, parseLemmas } from '../src/lib/lemmas';
+import { buildLemmaCards, checkLemmaData, divineProblems, EXCLUDE, lemmaForms, lemmaId, parseLemmaMap, parseLemmas, POS_LABELS, type BuiltCard } from '../src/lib/lemmas';
 import { contextAround, tokenize, wordKey } from '../src/lib/words';
-import type { DeckFile, Manifest } from '../src/data/types';
+import type { DeckCardData, DeckData, FormGlosses, LemmaData, Manifest } from '../src/data/types';
 import { ENGLISH_VERSION, HEBREW_VERSION, LABELS, REF_PREFIX, SERVICES } from './deck_config';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE_DIR = join(ROOT, 'scripts', '.cache');
 const OUT_DIR = process.env.DATA_OUT_DIR ?? join(ROOT, 'src', 'data');
-const GLOSS_DIR = join(ROOT, 'scripts', 'glosses');
 const LEMMA_MAP_PATH = join(ROOT, 'scripts', 'lemmas', 'lemma_map.tsv');
 const LEMMAS_PATH = join(ROOT, 'scripts', 'lemmas', 'lemmas.tsv');
-const SEED_PATH = join(ROOT, 'scripts', 'vocab_seed.json');
+const FORM_GLOSSES_PATH = join(ROOT, 'scripts', 'lemmas', 'form_glosses.tsv');
 const INDEX_URL = 'https://www.sefaria.org/api/v2/raw/index/Siddur_Ashkenaz';
 const MAX_CTX_EN_WORDS = 40;
 const ARGS = new Set(process.argv.slice(2));
 const ALLOW_MISSING = ARGS.has('--allow-missing') || process.env.ALLOW_MISSING === '1';
-const WORKLIST = ARGS.has('--worklist');
-const REMAINING_ONLY = ARGS.has('--remaining');
 
 const warnings: string[] = [];
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -238,6 +235,7 @@ function plausible(he: string[], en: string[]): boolean {
   });
 }
 
+
 // ---------- corpus ----------
 
 interface Occurrence {
@@ -245,64 +243,9 @@ interface Occurrence {
   surface: string;
   deckId: string;
   prayer: string;
-  ref: string;
   before: string;
   after: string;
   en: string;
-}
-
-interface SeedCard {
-  id: string;
-  he: string;
-  en: string;
-  root?: string;
-  partOfSpeech?: string;
-  notes?: string;
-}
-
-interface Gloss {
-  id: string;
-  en: string;
-  root?: string;
-  partOfSpeech?: string;
-  notes?: string;
-  curated: boolean;
-}
-
-function readCurated(): Map<string, Gloss> {
-  const out = new Map<string, Gloss>();
-  if (!existsSync(SEED_PATH)) return out;
-  const { cards = [] } = JSON.parse(readFileSync(SEED_PATH, 'utf8')) as { cards?: SeedCard[] };
-  for (const c of cards) {
-    if (/\s/.test(c.he.trim())) continue;
-    const key = wordKey(surfaceOfWord(c.he));
-    if (!out.has(key)) out.set(key, { id: c.id, en: c.en, root: c.root, partOfSpeech: c.partOfSpeech, notes: c.notes, curated: true });
-  }
-  return out;
-}
-
-const surfaceOfWord = (he: string) => tokenize(he)[0]?.surface ?? '';
-
-function readGlosses(): Map<string, Gloss> {
-  const out = new Map<string, Gloss>();
-  if (!existsSync(GLOSS_DIR)) return out;
-  const files = readdirSync(GLOSS_DIR).filter((f) => f.endsWith('.tsv') && f !== 'worklist.tsv').sort();
-  for (const f of files) {
-    readFileSync(join(GLOSS_DIR, f), 'utf8')
-      .split(/\r?\n/)
-      .forEach((line, i) => {
-        if (!line.trim() || line.startsWith('#')) return;
-        const [form = '', en = '', root = '', notes = ''] = line.split('\t').map((s) => s.trim());
-        if (!form || !en) {
-          warnings.push(`${f}:${i + 1}: missing form or English, ignored`);
-          return;
-        }
-        const key = wordKey(surfaceOfWord(form));
-        if (out.has(key)) warnings.push(`${f}:${i + 1}: duplicate gloss for ${form}, later entry wins`);
-        out.set(key, { id: `w:${key}`, en, root: root || undefined, notes: notes || undefined, curated: false });
-      });
-  }
-  return out;
 }
 
 async function collectOccurrences(schemaRoot: SchemaNode) {
@@ -336,7 +279,6 @@ async function collectOccurrences(schemaRoot: SchemaNode) {
           const enParts = parts.length > 1 && en ? splitEnglishTo(en, parts.length) : null;
           const split = enParts && plausible(parts, enParts) ? enParts : null;
           const tokens = parts.flatMap((p, pi) => tokenize(p).map((t) => ({ ...t, part: pi })));
-          const ref = data.nested ? leaf.ref : `${leaf.ref}:${i + 1}`;
           tokens.forEach((t, ti) => {
             if (!t.word) return;
             occs.push({
@@ -344,7 +286,6 @@ async function collectOccurrences(schemaRoot: SchemaNode) {
               surface: t.word,
               deckId: deck.id,
               prayer: leaf.label,
-              ref,
               ...contextAround(tokens, ti),
               en: split ? split[t.part] : en,
             });
@@ -356,26 +297,23 @@ async function collectOccurrences(schemaRoot: SchemaNode) {
   return { occs, noHebrew, failures, leafCounts };
 }
 
-const oneLine = (s: string) => s.replace(/[\t\r\n]+/g, ' ').trim();
-
-function writeWorklist(order: string[], first: Map<string, Occurrence>, display: Map<string, string>, freq: Map<string, number>) {
-  mkdirSync(GLOSS_DIR, { recursive: true });
-  const rows = ['n\tform\tfreq\tdeck\tprayer\tcontext\tenglish'];
-  order.forEach((k, i) => {
-    const o = first.get(k)!;
-    const form = display.get(k)!;
-    const ctx = [o.before, `[${form}]`, o.after].filter(Boolean).join(' ');
-    const en = oneLine(o.en);
-    rows.push([i + 1, form, freq.get(k), o.deckId, o.prayer, oneLine(ctx), en.length > 160 ? `${en.slice(0, 157)}...` : en].join('\t'));
-  });
-  writeFileSync(join(GLOSS_DIR, 'worklist.tsv'), rows.join('\n') + '\n', 'utf8');
-  writeFileSync(join(GLOSS_DIR, 'worklist_forms.txt'), order.map((k) => display.get(k)).join('\n') + '\n', 'utf8');
+function readFormGlosses(): Map<string, { form: string; en: string }> {
+  const out = new Map<string, { form: string; en: string }>();
+  if (!existsSync(FORM_GLOSSES_PATH)) return out;
+  readFileSync(FORM_GLOSSES_PATH, 'utf8')
+    .split(/\r?\n/)
+    .forEach((line, i) => {
+      if (!line.trim() || line.startsWith('#')) return;
+      const [form = '', en = ''] = line.split('\t').map((s) => s.trim());
+      if (!form || !en) return void warnings.push(`form_glosses.tsv:${i + 1}: needs form and English, ignored`);
+      out.set(wordKey(tokenize(form)[0]?.surface ?? form), { form, en });
+    });
+  return out;
 }
+
 
 async function main() {
   const schemaRoot = ((await fetchCached(INDEX_URL, 'index.json')) as { schema: SchemaNode }).schema;
-  const curated = readCurated();
-  const glossed = readGlosses();
   const { occs, noHebrew, failures, leafCounts } = await collectOccurrences(schemaRoot);
 
   if (failures.length) {
@@ -383,16 +321,19 @@ async function main() {
     failures.forEach((f) => console.error('  - ' + f));
     process.exit(1);
   }
+  if (noHebrew.length) {
+    console.log(`\nLeaves with NO Hebrew text (${noHebrew.length}):`);
+    noHebrew.forEach((n) => console.log('  - ' + n));
+  }
 
-  const freq = new Map<string, number>();
+  // canonical display form per form key: the most frequent surface, ties -> first seen
   const surfaces = new Map<string, Map<string, number>>();
-  const first = new Map<string, Occurrence>();
+  const keyFreq = new Map<string, number>();
   for (const o of occs) {
-    freq.set(o.key, (freq.get(o.key) ?? 0) + 1);
+    keyFreq.set(o.key, (keyFreq.get(o.key) ?? 0) + 1);
     const m = surfaces.get(o.key) ?? new Map<string, number>();
     m.set(o.surface, (m.get(o.surface) ?? 0) + 1);
     surfaces.set(o.key, m);
-    if (!first.has(o.key)) first.set(o.key, o);
   }
   const display = new Map<string, string>();
   for (const [k, m] of surfaces) {
@@ -401,59 +342,27 @@ async function main() {
     for (const [s, c] of m) if (c > n) [best, n] = [s, c];
     display.set(k, best);
   }
-  const allKeys = [...first.keys()];
-  const unknown = [...glossed.keys()].filter((k) => !first.has(k));
-  if (unknown.length) warnings.push(`${unknown.length} gloss form(s) not found in the corpus: ${unknown.slice(0, 20).join(' ')}`);
+  const allKeys = [...keyFreq.keys()];
 
-  const perDeck = new Map<string, Map<string, Occurrence>>();
-  for (const o of occs) {
-    const m = perDeck.get(o.deckId) ?? new Map<string, Occurrence>();
-    if (!m.has(o.key)) m.set(o.key, o);
-    perDeck.set(o.deckId, m);
-  }
-
-  if (noHebrew.length) {
-    console.log(`\nLeaves with NO Hebrew text (${noHebrew.length}):`);
-    noHebrew.forEach((n) => console.log('  - ' + n));
-  }
-
-  if (WORKLIST) {
-    const glossFor = (k: string): Gloss | undefined => curated.get(k) ?? glossed.get(k);
-    const worklistKeys = allKeys.filter((k) => !curated.has(k) && !(REMAINING_ONLY && glossed.has(k)));
-    const missingKeys = allKeys.filter((k) => !glossFor(k));
-    console.log('\n=== Words ===');
-    console.log(`unique words overall: ${allKeys.length} (occurrences ${occs.length}); curated matched: ${allKeys.filter((k) => curated.has(k)).length}; tsv-glossed: ${allKeys.filter((k) => !curated.has(k) && glossed.has(k)).length}; need glosses: ${missingKeys.length}`);
-    for (const s of SERVICES)
-      for (const d of s.decks) {
-        const keys = [...(perDeck.get(d.id)?.keys() ?? [])];
-        const cur = keys.filter((k) => curated.has(k)).length;
-        const gl = keys.filter((k) => !curated.has(k) && glossed.has(k)).length;
-        console.log(`  ${d.id.padEnd(26)} leaves=${String(leafCounts.get(d.id)).padStart(3)} words=${String(keys.length).padStart(5)} curated=${String(cur).padStart(3)} glossed=${String(gl).padStart(5)} need=${String(keys.length - cur - gl).padStart(5)}`);
-      }
-    console.log(`\nWarnings (${warnings.length}):`);
-    warnings.slice(0, 40).forEach((w) => console.log('  - ' + w));
-    writeWorklist(worklistKeys, first, display, freq);
-    console.log(`\nWrote ${worklistKeys.length} rows to scripts/glosses/worklist.tsv and worklist_forms.txt${REMAINING_ONLY ? ' (remaining only)' : ''}`);
-    return;
-  }
-
-  // ---- lemma cards
   if (!existsSync(LEMMA_MAP_PATH) || !existsSync(LEMMAS_PATH)) {
     console.error(`\nMissing lemma data: ${LEMMA_MAP_PATH} and ${LEMMAS_PATH} are required.`);
     process.exit(1);
   }
   const lemmaMap = parseLemmaMap(readFileSync(LEMMA_MAP_PATH, 'utf8'), (m) => warnings.push(m));
   const lemmas = parseLemmas(readFileSync(LEMMAS_PATH, 'utf8'), (m) => warnings.push(m));
-  const stale = [...lemmaMap.keys()].filter((k) => !first.has(k));
+  const formGlossRows = readFormGlosses();
+  const stale = [...lemmaMap.keys()].filter((k) => !keyFreq.has(k));
   if (stale.length) warnings.push(`${stale.length} lemma_map form(s) not in the corpus`);
   const problems = checkLemmaData(allKeys, display, lemmaMap, lemmas);
-  const excluded = allKeys.filter((k) => lemmaMap.get(k) === EXCLUDE).length;
+  const excluded = allKeys.filter((k) => lemmaMap.get(k) === EXCLUDE);
+  const noGloss = allKeys.filter((k) => lemmaMap.has(k) && lemmaMap.get(k) !== EXCLUDE && !formGlossRows.has(k)).map((k) => display.get(k) ?? k);
   console.log('\n=== Lemmas ===');
-  console.log(`corpus forms: ${allKeys.length}; mapped: ${allKeys.length - problems.unmapped.length} (excluded ${excluded}); lemmas defined: ${lemmas.size}; unmapped: ${problems.unmapped.length}; lemmas missing from lemmas.tsv: ${problems.missingLemmas.length}; bad lemma rows: ${problems.badLemmas.length}`);
+  console.log(`corpus forms: ${allKeys.length}; mapped: ${allKeys.length - problems.unmapped.length} (excluded ${excluded.length}); lemmas defined: ${lemmas.size}; unmapped: ${problems.unmapped.length}; lemmas missing from lemmas.tsv: ${problems.missingLemmas.length}; bad lemma rows: ${problems.badLemmas.length}; forms without a form gloss: ${noGloss.length}`);
   const strictErrors = [
     problems.unmapped.length && `${problems.unmapped.length} corpus form(s) have no lemma_map row. First 20: ${problems.unmapped.slice(0, 20).join(' ')}`,
     problems.missingLemmas.length && `${problems.missingLemmas.length} lemma(s) used in the map are missing from lemmas.tsv. First 20: ${problems.missingLemmas.slice(0, 20).join(' ')}`,
     problems.badLemmas.length && `${problems.badLemmas.length} lemma row(s) invalid. First 20: ${problems.badLemmas.slice(0, 20).join(' | ')}`,
+    noGloss.length && `${noGloss.length} form(s) have no entry in form_glosses.tsv. First 20: ${noGloss.slice(0, 20).join(' ')}`,
   ].filter(Boolean);
   if (strictErrors.length && !ALLOW_MISSING) {
     strictErrors.forEach((e) => console.error('  - ' + e));
@@ -462,30 +371,69 @@ async function main() {
   }
   if (strictErrors.length) console.log('--allow-missing: skipping problem forms');
 
+  // ---- per-deck lemma cards
+  const lctx = { map: lemmaMap, lemmas, display, maxCtxEnWords: MAX_CTX_EN_WORDS };
+  const built = new Map<string, BuiltCard[]>();
+  for (const s of SERVICES)
+    for (const d of s.decks) built.set(d.id, buildLemmaCards(occs.filter((o) => o.deckId === d.id), lctx));
+
+  // ---- lemma table: sorted by frequency desc, then Hebrew
   const lemmaFreq = new Map<string, number>();
   for (const o of occs) {
     const raw = lemmaMap.get(o.key);
-    if (raw && raw !== EXCLUDE) lemmaFreq.set(raw, (lemmaFreq.get(raw) ?? 0) + 1);
+    if (raw && raw !== EXCLUDE && lemmas.has(raw)) lemmaFreq.set(raw, (lemmaFreq.get(raw) ?? 0) + 1);
   }
-  const aliases = new Map<string, string[]>();
-  for (const k of allKeys) {
-    const raw = lemmaMap.get(k);
-    if (!raw || raw === EXCLUDE) continue;
-    const list = aliases.get(raw) ?? [];
-    for (const id of [`w:${k}`, curated.get(k)?.id]) if (id && !list.includes(id)) list.push(id);
-    aliases.set(raw, list);
-  }
-  const lctx = { map: lemmaMap, lemmas, freq: lemmaFreq, display, aliases, maxCtxEnWords: MAX_CTX_EN_WORDS };
+  const forms = lemmaForms(occs, lemmaMap, display);
+  const used = [...new Set([...built.values()].flatMap((cards) => cards.map((c) => c.raw)))];
+  used.sort((a, b) => lemmaFreq.get(b)! - lemmaFreq.get(a)! || lemmas.get(a)!.he.localeCompare(lemmas.get(b)!.he, 'he') || a.localeCompare(b));
+  const lemmaIndex = new Map(used.map((raw, i) => [raw, i]));
+  const lemmaIds = used.map(lemmaId);
+  const lemmaTable: LemmaData[] = used.map((raw) => {
+    const l = lemmas.get(raw)!;
+    const e: LemmaData = { he: l.he, en: l.en, freq: lemmaFreq.get(raw)!, forms: forms.get(raw) ?? [] };
+    if (l.root) e.root = l.root;
+    if (POS_LABELS[l.pos]) e.pos = POS_LABELS[l.pos];
+    if (l.notes) e.notes = l.notes;
+    return e;
+  });
 
-  const deckFiles: DeckFile[] = [];
+  // ---- deck files
+  const deckFiles: DeckData[] = [];
+  const deckLemmas: Record<string, number[]> = {};
   for (const s of SERVICES)
     for (const d of s.decks) {
-      const cards = buildLemmaCards(occs.filter((o) => o.deckId === d.id), lctx);
-      deckFiles.push({ id: d.id, serviceId: s.id, title: d.title, prayers: [...new Set(cards.map((c) => c.prayer))], cards });
+      const cards = built.get(d.id)!;
+      const prayers = [...new Set(cards.map((c) => c.prayer))];
+      const lines: string[] = [];
+      const lineIndex = new Map<string, number>();
+      const data: DeckCardData[] = cards.map((c) => {
+        const i = lemmaIndex.get(c.raw)!;
+        const card: DeckCardData = { i, o: c.order, p: prayers.indexOf(c.prayer) };
+        const only = c.forms.length === 1 && wordKey(c.forms[0]) === wordKey(lemmaTable[i].he);
+        if (!only && c.forms.length) card.f = c.forms;
+        if (c.ctx.en !== undefined && !lineIndex.has(c.ctx.en)) lineIndex.set(c.ctx.en, lines.push(c.ctx.en) - 1);
+        card.c = [c.ctx.before, c.ctx.word, c.ctx.after, c.ctx.en === undefined ? -1 : lineIndex.get(c.ctx.en)!];
+        return card;
+      });
+      deckLemmas[d.id] = data.map((c) => c.i);
+      deckFiles.push({ id: d.id, serviceId: s.id, title: d.title, prayers, lines, cards: data });
       console.log(`  ${d.id.padEnd(26)} leaves=${String(leafCounts.get(d.id)).padStart(3)} lemmas=${String(cards.length).padStart(5)}`);
     }
 
-  const errors = [...validate(deckFiles), ...divineProblems(deckFiles)];
+  // ---- form glosses for every non-excluded corpus form
+  const formGlosses: FormGlosses = {};
+  for (const k of allKeys) {
+    const raw = lemmaMap.get(k);
+    if (!raw || raw === EXCLUDE) continue;
+    const g = formGlossRows.get(k);
+    if (g) formGlosses[k] = g.en;
+  }
+
+  const errors = [
+    ...validate(deckFiles, lemmaTable),
+    ...divineProblems(lemmaTable.map((l, i) => ({ id: lemmaIds[i], he: l.he, en: l.en, forms: l.forms }))),
+    ...divineProblems(Object.entries(formGlosses).map(([k, en]) => ({ id: `form gloss ${k}`, he: '', en }))),
+  ];
   if (errors.length) {
     console.error(`\nVALIDATION FAILED (${errors.length}):`);
     errors.slice(0, 50).forEach((e) => console.error('  - ' + e));
@@ -494,40 +442,44 @@ async function main() {
   console.log(`\nWarnings (${warnings.length}):`);
   warnings.slice(0, 40).forEach((w) => console.log('  - ' + w));
 
-  mkdirSync(join(OUT_DIR, 'decks'), { recursive: true });
-  for (const d of deckFiles) writeFileSync(join(OUT_DIR, 'decks', `${d.id}.json`), JSON.stringify(d, null, 2) + '\n', 'utf8');
   const manifest: Manifest = {
     generatedAt: new Date().toISOString(),
     source: 'Sefaria — Siddur Ashkenaz (Metsudah siddur, 1981)',
-    totalUniqueWords: new Set(deckFiles.flatMap((d) => d.cards.map((c) => c.id))).size,
+    totalUniqueWords: lemmaIds.length,
+    lemmaIds,
+    lemmaFreq: lemmaTable.map((l) => l.freq),
+    deckLemmas,
     services: SERVICES.map((s) => ({
       id: s.id,
       title: s.title,
-      decks: deckFiles
-        .filter((d) => d.serviceId === s.id)
-        .map((d) => ({ id: d.id, title: d.title, phraseCount: 0, vocabCount: d.cards.length, prayers: d.prayers })),
+      decks: deckFiles.filter((d) => d.serviceId === s.id).map((d) => ({ id: d.id, title: d.title, prayers: d.prayers, cardCount: d.cards.length })),
     })),
   };
-  writeFileSync(join(OUT_DIR, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');
-  console.log(`\nWrote ${deckFiles.length} decks, ${manifest.totalUniqueWords} unique lemma cards`);
+  mkdirSync(join(OUT_DIR, 'decks'), { recursive: true });
+  for (const d of deckFiles) writeFileSync(join(OUT_DIR, 'decks', `${d.id}.json`), JSON.stringify(d) + '\n', 'utf8');
+  writeFileSync(join(OUT_DIR, 'lemmas.json'), JSON.stringify(lemmaTable) + '\n', 'utf8');
+  writeFileSync(join(OUT_DIR, 'form_glosses.json'), JSON.stringify(formGlosses) + '\n', 'utf8');
+  writeFileSync(join(OUT_DIR, 'manifest.json'), JSON.stringify(manifest) + '\n', 'utf8');
+  console.log(`\nWrote ${deckFiles.length} decks, ${lemmaIds.length} lemmas, ${Object.keys(formGlosses).length} form glosses`);
 }
 
-function validate(decks: DeckFile[]): string[] {
+function validate(decks: DeckData[], lemmaTable: LemmaData[]): string[] {
   const errs: string[] = [];
   const bad = /[<>\uFFFD]|&\w+;/;
-  const heById = new Map<string, string>();
+  lemmaTable.forEach((l, i) => {
+    if (!hasNiqqud(l.he)) errs.push(`lemma ${i}: Hebrew without vowels (${l.he})`);
+    if (l.he.includes('#')) errs.push(`lemma ${i}: tag left in Hebrew (${l.he})`);
+    if (bad.test(l.he) || bad.test(l.en)) errs.push(`lemma ${i}: HTML/entity residue`);
+    if (!l.en.trim()) errs.push(`lemma ${i}: empty English`);
+  });
   for (const d of decks) {
-    const ids = new Set<string>();
-    for (const c of d.cards) {
-      if (!hasNiqqud(c.he)) errs.push(`${d.id} ${c.id}: Hebrew without vowels`);
-      if (bad.test(c.he) || bad.test(c.en)) errs.push(`${d.id} ${c.id}: HTML/entity residue`);
-      if (!c.en.trim()) errs.push(`${d.id} ${c.id}: empty English`);
-      if (ids.has(c.id)) errs.push(`${d.id}: duplicate id ${c.id}`);
-      ids.add(c.id);
-      const prev = heById.get(c.id);
-      if (prev !== undefined && prev !== c.he) errs.push(`${c.id}: differing Hebrew across decks`);
-      heById.set(c.id, c.he);
-    }
+    const seen = new Set<number>();
+    d.cards.forEach((c, n) => {
+      if (seen.has(c.i)) errs.push(`${d.id}: duplicate lemma ${c.i}`);
+      seen.add(c.i);
+      if (c.o !== n) errs.push(`${d.id}: order mismatch at ${n}`);
+      if (c.c && c.c[3] >= d.lines.length) errs.push(`${d.id}: bad line index at ${n}`);
+    });
   }
   if (!ALLOW_MISSING)
     for (const s of SERVICES)

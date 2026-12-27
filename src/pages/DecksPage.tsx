@@ -1,37 +1,56 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { Badge, Loading, Panel } from '../components/Controls';
 import { StreakHero } from '../components/StreakHero';
-import { collectCards } from '../data';
-import { useSettings } from '../db/repo';
-import { useCatalog, useNewLeft, useProgress, useStudyAll } from '../hooks';
-import { countCards, deckMode, inMode, studyCount } from '../lib/counts';
+import { useCatalog, useNewLeft, useProgress, useReviewCount, useStudyAll } from '../hooks';
+import { updateSettings, useSettings } from '../db/repo';
+import { backupReminder, snoozeUntil } from '../lib/backup';
+import { countCards, studyCount } from '../lib/counts';
 import { dayKey } from '../lib/dates';
 
 export default function DecksPage() {
   const cat = useCatalog();
   const progress = useProgress();
-  const settings = useSettings();
   const newLeft = useNewLeft();
   const study = useStudyAll();
   const [open, setOpen] = useState<Record<string, boolean>>({});
   const today = dayKey();
+  const settings = useSettings();
+  const reviews = useReviewCount();
+  const navigate = useNavigate();
+  const reminder = backupReminder({ now: Date.now(), lastBackupAt: settings.lastBackupAt, snoozeUntil: settings.backupSnoozeUntil, totalReviews: reviews });
 
   const stats = useMemo(() => {
     const m = new Map<string, ReturnType<typeof countCards>>();
-    if (cat)
-      for (const d of cat.decks.values()) {
-        const mode = deckMode(d.cards, settings.deckModes[d.id]);
-        m.set(d.id, countCards(collectCards(cat, [d]).filter((c) => inMode(c, mode)), progress, today));
-      }
+    if (cat) for (const d of cat.decks.values()) m.set(d.id, countCards(cat.queue(d.id), progress, today));
     return m;
-  }, [cat, progress, settings.deckModes, today]);
+  }, [cat, progress, today]);
 
   if (!cat) return <Loading />;
   return (
     <div className="space-y-4">
       <h1 className="sr-only">SiddurCards</h1>
       <StreakHero />
+      {reminder.show && (
+        <Panel className="space-y-2 border-gold/60 bg-gold/10" testId="backup-banner">
+          <p className="text-sm font-medium text-navy">
+            Back up your progress — last backup: {reminder.daysAgo === null ? 'never' : `${reminder.daysAgo} days ago`}
+          </p>
+          <div className="flex gap-2">
+            <button type="button" data-testid="backup-now" onClick={() => navigate('/settings#backup')} className="min-h-11 rounded-lg bg-navy px-4 text-sm font-medium text-white active:opacity-80">
+              Back up now
+            </button>
+            <button
+              type="button"
+              data-testid="backup-later"
+              onClick={() => void updateSettings({ backupSnoozeUntil: snoozeUntil(Date.now()) })}
+              className="min-h-11 rounded-lg border border-navy/30 px-4 text-sm font-medium text-navy active:bg-navy/5"
+            >
+              Later
+            </button>
+          </div>
+        </Panel>
+      )}
       <Link
         to="/study"
         className="flex min-h-14 items-center justify-center rounded-xl bg-gold text-lg font-semibold text-navy shadow-sm active:opacity-80"

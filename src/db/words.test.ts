@@ -11,13 +11,11 @@ import {
   addWord,
   clearKnowledge,
   deleteCustomWord,
-  getExcusedDays,
   getKeptDays,
   getProgressMap,
   recordReview,
   removeWord,
   restoreWord,
-  setDayExcused,
   setKnowledge,
   updateSettings,
 } from './repo';
@@ -83,8 +81,8 @@ describe('remove / restore / add', () => {
     await removeWord('a', NOW);
     await recordReview('b', 'again', NOW);
     const progress = await getProgressMap();
-    const cards = ['a', 'b', 'c'].map((id, order) => ({ id, order, type: 'vocab' as const }));
-    expect(selectStudyCards(cards, progress, TODAY, { newLimit: 5, mode: 'both' })).toEqual(['b', 'c']);
+    const cards = ['a', 'b', 'c'].map((id, order) => ({ id, order }));
+    expect(selectStudyCards(cards, progress, TODAY, { newLimit: 5 })).toEqual(['b', 'c']);
     expect(countCards(cards, progress, TODAY)).toEqual({ due: 1, fresh: 1, total: 2 });
   });
 });
@@ -102,7 +100,7 @@ describe('custom words', () => {
     expect(id).not.toBe(id2);
     expect(await db.customDecks.get('my-words')).toMatchObject({ title: 'My Words' });
     expect(await db.customDecks.count()).toBe(1);
-    expect(await db.customCards.get(id)).toMatchObject({ type: 'vocab', he: 'חָבֵר', en: 'friend', notes: 'n', deckId: 'my-words', order: 0 });
+    expect(await db.customCards.get(id)).toMatchObject({ he: 'חָבֵר', en: 'friend', notes: 'n', deckId: 'my-words', order: 0 });
     expect((await db.customCards.get(id2))?.order).toBe(1);
     expect(await db.progress.get(id)).toMatchObject({ added: true, due: TODAY });
   });
@@ -116,32 +114,19 @@ describe('custom words', () => {
   });
 });
 
-describe('excused days', () => {
-  it('only past days can be excused, and they count as kept', async () => {
-    await expect(setDayExcused(TODAY, true, NOW)).rejects.toThrow(/past/);
-    await expect(setDayExcused(addDays(TODAY, 1), true, NOW)).rejects.toThrow(/past/);
-    await setDayExcused('2026-06-09', true, NOW);
-    expect(await getKeptDays()).toEqual(['2026-06-09']);
-    expect(await getExcusedDays()).toEqual(['2026-06-09']);
-    await setDayExcused('2026-06-09', false, NOW);
-    expect(await db.dailyStats.count()).toBe(0);
+describe('kept days', () => {
+  it('only goal-met days count; stored excused flags are ignored', async () => {
+    await db.dailyStats.put({ dayKey: '2026-06-09', reviews: 0, goalMet: false, excused: true } as never);
+    await db.dailyStats.put({ dayKey: '2026-06-08', reviews: 10, goalMet: true });
+    expect(await getKeptDays()).toEqual(['2026-06-08']);
   });
 
-  it('excusing a real day keeps its review counts', async () => {
-    await recordReview('c1', 'good', new Date(2026, 5, 8, 12));
-    await setDayExcused('2026-06-08', true, NOW);
-    expect(await db.dailyStats.get('2026-06-08')).toMatchObject({ reviews: 1, goalMet: false, excused: true });
-    await setDayExcused('2026-06-08', false, NOW);
-    expect(await db.dailyStats.get('2026-06-08')).toMatchObject({ reviews: 1, excused: false });
-  });
-
-  it('feeds the streak: Friday + Sunday with Shabbat rest, and an excused weekday', async () => {
+  it('feeds the streak: Friday + Sunday with Shabbat rest', async () => {
     await updateSettings({ dailyGoal: 1 });
     await recordReview('a', 'good', new Date(2026, 5, 5, 12)); // Fri
     await recordReview('b', 'good', new Date(2026, 5, 7, 12)); // Sun
     const kept = await getKeptDays();
     expect(currentStreak(kept, '2026-06-07', { rest: isSaturday })).toBe(2);
-    await setDayExcused('2026-06-08', true, NOW); // Mon missed -> kept
-    expect(currentStreak(await getKeptDays(), '2026-06-08', { rest: isSaturday })).toBe(3);
+    expect(currentStreak(kept, '2026-06-07')).toBe(1);
   });
 });
