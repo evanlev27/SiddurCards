@@ -98,3 +98,12 @@ create policy "admins can read usage" on public.usage_events
 revoke all on table public.submission_rate_limits from anon, authenticated;
 revoke all on function public.consume_submission_limit(text, integer, integer) from public;
 grant execute on function public.consume_submission_limit(text, integer, integer) to service_role;
+
+-- RLS policies restrict access, while these grants allow the intended roles to reach
+-- the tables. Edge Functions use service_role; the maintainer dashboard uses authenticated.
+grant usage on schema public to service_role, authenticated;
+grant insert on table public.card_reports to service_role;
+grant insert on table public.usage_events to service_role;
+grant select on table public.admin_users to authenticated;
+grant select, update on table public.card_reports to authenticated;
+grant select on table public.usage_events to authenticated;
