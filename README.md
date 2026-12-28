@@ -15,6 +15,43 @@ Features:
 - **A daily streak with rest days.** The 7-day strip and 30-day calendar treat Shabbat and Yom Tov (Rosh Hashanah, Yom Kippur, Sukkot, Shemini Atzeret/Simchat Torah, Pesach, Shavuot) as rest days: an unmet rest day neither breaks nor extends the streak. Settings → Rest days lets you turn Shabbat or Yom Tov off and choose one-day Yom Tov (Israel). Yom Tov dates come from the browser's built-in Hebrew calendar (`Intl`), no library.
 - **Backup reminder.** After 50 reviews, if there has been no backup in 30 days, the Decks page offers to back up (or snooze for a week).
 - JSON backup/restore, and import of your own Quizlet decks (plain Hebrew/English cards).
+- Optional privacy-first analytics (anonymous opens, study sessions and review counts), plus a card-level issue reporter and a protected maintainer dashboard. These require a Supabase project; the learning app remains fully local if it is not configured.
+
+## Reports and maintainer dashboard
+
+Every study and quiz card has a **Report issue** button. A learner can flag an incorrect translation, incorrect pronunciation/audio or another issue and optionally add a note. The report automatically contains only card metadata needed to investigate it (the displayed card, deck, prayer, context and build version).
+
+Usage analytics are **off by default**. When a learner enables them in Settings, the app sends only anonymous, aggregate-friendly event types: app opens, study sessions, review counts and quiz answers. It does not send card answers, backup data, imported decks, names or email addresses. A locally generated random installation ID is hashed on the server before storage.
+
+The protected web dashboard is at `/admin`. It shows the last 30 days of opted-in usage and incoming reports; reports can be marked New, Reviewing, Fixed or Closed and given a private maintainer note.
+
+### Supabase setup
+
+1. Create a Supabase project and create your administrator account in **Authentication → Users**. Do not enable public sign-up for the dashboard.
+2. Run `supabase/migrations/202612280001_reporting.sql` in the SQL editor (or use `supabase db push`). Then insert the administrator's Auth user id into `public.admin_users`:
+
+   ```sql
+   insert into public.admin_users (user_id) values ('YOUR_AUTH_USER_UUID');
+   ```
+
+3. Deploy the two Edge Functions, setting a long random `REPORT_HASH_SALT` secret first. The committed `supabase/config.toml` deliberately makes these two endpoints callable without a login; direct database access remains protected by Row Level Security.
+
+   ```bash
+   supabase secrets set REPORT_HASH_SALT="a-long-random-secret"
+   supabase functions deploy submit-card-report
+   supabase functions deploy record-usage
+   ```
+
+4. Add the public project URL and publishable key from `.env.example` as GitHub Actions repository secrets named `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. The key is meant for browser builds; the database is protected by Row Level Security and all public writes go through Edge Functions.
+5. The Pages workflow is already set up to pass those two GitHub Actions secrets into the build. Push to `main`, then visit `/admin` and sign in.
+
+```yaml
+- run: npm run build
+  env:
+    VITE_BASE: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
+    VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+    VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+```
 
 ## Speech (Settings → Speech)
 

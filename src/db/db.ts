@@ -23,6 +23,8 @@ export interface Settings {
   /** which new cards enter a session first */
   newOrder: 'frequency' | 'siddur';
   studyStyle: 'cards' | 'quiz';
+  /** Send only aggregate, anonymous usage events to help improve the app. */
+  analyticsEnabled: boolean;
   lastBackupAt?: number;
   backupSnoozeUntil?: number;
   shabbatRest: boolean;
@@ -40,6 +42,7 @@ export const DEFAULT_SETTINGS: Settings = {
   direction: 'he-en',
   newOrder: 'frequency',
   studyStyle: 'cards',
+  analyticsEnabled: false,
   shabbatRest: true,
   yomTovRest: true,
   israel: false,

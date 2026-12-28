@@ -268,6 +268,9 @@ export default function SettingsPage() {
           <Row label="I keep one-day Yom Tov (Israel)">
             <Toggle label="Israel one-day Yom Tov" checked={s.israel} onChange={(v) => void updateSettings({ israel: v })} />
           </Row>
+          <Row label="Anonymous usage analytics" hint="Share aggregate opens, sessions and reviews. No card answers or personal details are collected.">
+            <Toggle label="Anonymous usage analytics" checked={s.analyticsEnabled} onChange={(v) => void updateSettings({ analyticsEnabled: v })} />
+          </Row>
         </div>,
       )}
       <SpeechSettings />

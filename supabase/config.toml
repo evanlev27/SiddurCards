@@ -1,0 +1,9 @@
+project_id = "siddurcards"
+
+# Learners can send anonymous reports and opted-in aggregate usage events.
+# Database writes still occur only inside the service-role Edge Functions.
+[functions.submit-card-report]
+verify_jwt = false
+
+[functions.record-usage]
+verify_jwt = false

@@ -15,6 +15,7 @@ import { buildOptions } from '../lib/quiz';
 import { answer, createSession, selectStudyCards, setOrder, type QueueOrder, type SessionState } from '../lib/queue';
 import { newProgress, previewIntervals, type Rating } from '../lib/sm2';
 import { speak, speakOpts } from '../lib/tts';
+import { trackUsage } from '../lib/telemetry';
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -65,6 +66,7 @@ export default function StudyPage() {
     setFlipped(false);
     setEmpty(ids.length === 0);
     setSession(createSession(ids, settings.defaultOrder));
+    if (ids.length) trackUsage({ type: 'study_start', deckId, studyStyle: settings.studyStyle }, settings.analyticsEnabled);
   }, [cat, settings, deckId, prayer, all]);
 
   useEffect(() => {
@@ -130,12 +132,13 @@ export default function StudyPage() {
       setBusy(true);
       try {
         await recordReview(card.id, id === card.id ? 'good' : 'again');
+        trackUsage({ type: 'quiz_answer', deckId, studyStyle: 'quiz' }, settings?.analyticsEnabled ?? false);
         setPicked(id);
       } finally {
         setBusy(false);
       }
     },
-    [card, picked, busy],
+    [card, picked, busy, deckId, settings?.analyticsEnabled],
   );
 
   const next = useCallback(() => {
@@ -152,13 +155,14 @@ export default function StudyPage() {
       setBusy(true);
       try {
         await recordReview(s.currentId, rating);
+        trackUsage({ type: 'review', deckId, studyStyle: 'cards' }, settings?.analyticsEnabled ?? false);
         setSession(answer(s, rating));
         setFlipped(false);
       } finally {
         setBusy(false);
       }
     },
-    [busy],
+    [busy, deckId, settings?.analyticsEnabled],
   );
 
   useEffect(() => {

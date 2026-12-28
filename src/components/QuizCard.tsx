@@ -4,6 +4,7 @@ import type { QuizLemma } from '../lib/quiz';
 import { FormList, useGloss } from './Forms';
 import { Speaker } from './Flashcard';
 import { HebrewContext, HebrewText } from './HebrewText';
+import { ReportCardIssue } from './ReportCardIssue';
 
 interface Props {
   card: StudyCard;
@@ -30,6 +31,7 @@ export function QuizCard({ card, settings, options, picked, voices, clips, onPic
       <div className="flex flex-wrap items-center gap-1.5 px-4 pt-3 text-xs text-gray-500">
         <span className="rounded-full bg-navy/10 px-2 py-0.5 font-medium text-navy">{card.prayer}</span>
         <span className="truncate">{card.deckTitle}</span>
+        <ReportCardIssue card={card} />
       </div>
       <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-4 py-3">
         <div className="text-center">

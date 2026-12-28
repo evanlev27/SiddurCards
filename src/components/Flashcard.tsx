@@ -7,6 +7,7 @@ import type { Rating } from '../lib/sm2';
 import { useAudioIndex } from '../hooks';
 import { FormChips, useGloss } from './Forms';
 import { HebrewContext, HebrewText, MixedText } from './HebrewText';
+import { ReportCardIssue } from './ReportCardIssue';
 
 interface Props {
   card: StudyCard;
@@ -115,7 +116,8 @@ export function Flashcard({ card, flipped, settings, voices, onFlip, onRate }: P
       <div className="flex flex-wrap items-center gap-1.5 px-4 pt-3 text-xs text-gray-500">
         <span className="rounded-full bg-navy/10 px-2 py-0.5 font-medium text-navy">{card.prayer}</span>
         <span className="truncate">{card.deckTitle}</span>
-              </div>
+        <ReportCardIssue card={card} />
+      </div>
       <div ref={scroller} className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 py-3">
         <div className="m-auto w-full space-y-4">
           {heFirst ? he() : en()}

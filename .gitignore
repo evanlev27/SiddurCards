@@ -4,5 +4,7 @@ dev-dist
 scripts/.cache
 e2e-artifacts
 *.local
+.env
+supabase/.temp/
 scripts/.venv
 scripts/audio/clips.json

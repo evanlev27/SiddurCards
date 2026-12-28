@@ -181,6 +181,16 @@ async function run() {
     const s0 = await sessionState(page);
     check('session has at least 8 cards', s0.left >= 8, String(s0.left));
     check('queue shows up to 5 items', s0.queue.length === 5, String(s0.queue.length));
+    await page.getByTestId('report-card').click();
+    await page.getByRole('dialog', { name: 'Report an issue' }).waitFor();
+    check('report dialog offers all issue categories', await page.getByRole('radio').count() === 3);
+    await page.getByRole('radio', { name: 'Incorrect pronunciation / audio' }).check();
+    await page.getByRole('textbox', { name: /note/i }).fill('Smoke-test report note');
+    await page.getByRole('button', { name: 'Send report' }).click();
+    await page.getByRole('alert').waitFor();
+    check('unconfigured report backend explains the next step', /not configured yet/i.test((await page.getByRole('alert').textContent()) ?? ''));
+    await page.getByRole('button', { name: 'Close report form' }).click();
+    await checkLayout(page, '03-study-report');
     await page.getByTestId('order-shuffle').click();
     await page.waitForFunction((q) => [...document.querySelectorAll('[data-testid="queue-item"]')].map((e) => e.getAttribute('data-card-id')).join() !== q, s0.queue.join());
     const s1 = await sessionState(page);

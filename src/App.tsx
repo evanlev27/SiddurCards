@@ -5,6 +5,9 @@ import { BottomNav } from './components/BottomNav';
 import { Loading } from './components/Controls';
 import { migrateLegacyIfNeeded } from './db/migrate';
 import { installClipUnlock } from './lib/clips';
+import { installUsageFlush, trackUsage } from './lib/telemetry';
+import { useSettings } from './db/repo';
+import { dayKey } from './lib/dates';
 import DecksPage from './pages/DecksPage';
 
 const DeckPage = lazy(() => import('./pages/DeckPage'));
@@ -12,12 +15,23 @@ const WordsPage = lazy(() => import('./pages/WordsPage'));
 const StatsPage = lazy(() => import('./pages/StatsPage'));
 const SettingsPage = lazy(() => import('./pages/SettingsPage'));
 const StudyPage = lazy(() => import('./pages/StudyPage'));
+const AdminPage = lazy(() => import('./pages/AdminPage'));
 
 function Startup() {
+  const settings = useSettings();
   useEffect(() => {
     void migrateLegacyIfNeeded().catch(() => {});
     return installClipUnlock();
   }, []);
+  useEffect(() => {
+    if (!settings.analyticsEnabled) return;
+    const key = `siddurcards-analytics-open-${dayKey()}`;
+    if (!localStorage.getItem(key)) {
+      localStorage.setItem(key, '1');
+      trackUsage({ type: 'app_open' }, true);
+    }
+    return installUsageFlush();
+  }, [settings.analyticsEnabled]);
   return null;
 }
 
@@ -50,6 +64,7 @@ export default function App() {
             </Route>
             <Route path="/study" element={<StudyPage />} />
             <Route path="/study/:deckId" element={<StudyPage />} />
+            <Route path="/admin" element={<AdminPage />} />
           </Routes>
         </Suspense>
       </CatalogProvider>
